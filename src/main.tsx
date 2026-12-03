@@ -2,6 +2,10 @@
   import { createRoot } from "react-dom/client";
   import App from "./App";
   import "./index.css";
+  import { startTpoPrefetch } from "./utils/listCache";
+
+  // TPO 목록(가장 무거운 요청)을 React 마운트 전에 미리 시작
+  startTpoPrefetch();
 
   // After each deployment, JS chunk filenames change (cache-busting hashes).
   // If a browser tab was left open from before a new deploy, lazy-loading a

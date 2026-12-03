@@ -51,11 +51,12 @@ const TAB_CONFIG: Record<ReviewVariant, string[]> = {
   'speaking-interview': [],
 };
 
-const PANEL_THEME: Record<ReviewSection, { accent: string; soft: string; border: string }> = {
-  Reading: { accent: '#1d6f73', soft: '#edf7f6', border: '#b9dedd' },
-  Listening: { accent: '#2563eb', soft: '#eef4ff', border: '#c7d8ff' },
-  Writing: { accent: '#d97706', soft: '#fff6e7', border: '#f5d7aa' },
-  Speaking: { accent: '#7c3aed', soft: '#f4efff', border: '#d9c9ff' },
+const PANEL_THEME: Record<ReviewSection, { accent: string; soft: string; border: string; gradient: string }> = {
+  Reading: { accent: '#1d6f73', soft: '#edf7f6', border: '#b9dedd', gradient: 'linear-gradient(120deg, #134e4a 0%, #1d6f73 45%, #2dd4bf 100%)' },
+  // Listening — 인디고 → 스카이 그라데이션 (모던 글래스 톤)
+  Listening: { accent: '#4f46e5', soft: '#eef2ff', border: '#c7d2fe', gradient: 'linear-gradient(120deg, #312e81 0%, #4f46e5 45%, #0ea5e9 100%)' },
+  Writing: { accent: '#d97706', soft: '#fff6e7', border: '#f5d7aa', gradient: 'linear-gradient(120deg, #9a3412 0%, #d97706 50%, #fbbf24 100%)' },
+  Speaking: { accent: '#7c3aed', soft: '#f4efff', border: '#d9c9ff', gradient: 'linear-gradient(120deg, #4c1d95 0%, #7c3aed 50%, #ec4899 100%)' },
 };
 
 const TAB_META: Record<string, { icon: LucideIcon; title: string; description: string }> = {
@@ -283,13 +284,13 @@ export function ReviewAssistantPanel({ section, variant, contentKey, questionTyp
     // 기본 크기를 살짝 키움 (760×600 → 900×720) — 사용자가 받아쓰기
     // 빈칸/스크립트를 한눈에 편하게 보도록. 뷰포트 크기에 맞춰
     // 최대 92% 는 그대로 유지되므로 화면을 넘지 않음.
-    if (typeof window === 'undefined') return { width: 900, height: 720 };
+    // 받아쓰기 창 기본 크기 1080×820 — 뷰포트 90% 로 캡
+    if (typeof window === 'undefined') return { width: 1080, height: 820 };
     const vw = window.innerWidth;
     const vh = window.innerHeight;
-    if (vw < 640) return { width: Math.min(900, vw * 0.94), height: Math.min(720, vh * 0.88) };
-    // 태블릿/작은 노트북에서 900 이 너무 크지 않도록 뷰포트 90% 로 캡
-    const width = Math.min(900, Math.round(vw * 0.9));
-    const height = Math.min(720, Math.round(vh * 0.88));
+    if (vw < 640) return { width: Math.min(1080, vw * 0.94), height: Math.min(820, vh * 0.88) };
+    const width = Math.min(1080, Math.round(vw * 0.9));
+    const height = Math.min(820, Math.round(vh * 0.9));
     return { width, height };
   };
   const [panelPinned, setPanelPinned] = useState(false);
@@ -858,13 +859,13 @@ export function ReviewAssistantPanel({ section, variant, contentKey, questionTyp
   // ── Dictation 헤더 — 모드 토글(훈련/복습) + 전체 듣기 (공통) ──
   const renderDictationHeader = () => (
     <div className="space-y-2">
-      <div className="flex items-center justify-between gap-2 rounded-xl border px-3 py-2" style={{ backgroundColor: theme.soft, borderColor: theme.border }}>
+      <div className="flex items-center justify-between gap-2 rounded-2xl border px-4 py-3" style={{ backgroundColor: theme.soft, borderColor: theme.border }}>
         {/* 모드 토글 — 훈련(빈칸 받아쓰기) / 복습(풀 스크립트 + 싱크) */}
-        <div className="flex items-center gap-1 rounded-full bg-white/60 p-0.5 border border-gray-200">
+        <div className="flex items-center gap-1 rounded-full bg-white p-1 border border-gray-200 shadow-sm">
           <button
             type="button"
             onClick={() => { setDictationMode('training'); }}
-            className={`rounded-full px-3 py-1 text-xs font-bold transition-colors ${dictationMode === 'training' ? 'text-white shadow-sm' : 'text-gray-500 hover:text-gray-700'}`}
+            className={`rounded-full px-4 py-1.5 text-sm font-bold transition-colors ${dictationMode === 'training' ? 'text-white shadow-sm' : 'text-gray-500 hover:text-gray-700'}`}
             style={dictationMode === 'training' ? { backgroundColor: theme.accent } : undefined}
           >
             훈련
@@ -872,13 +873,13 @@ export function ReviewAssistantPanel({ section, variant, contentKey, questionTyp
           <button
             type="button"
             onClick={() => { setDictationMode('review'); setShowSentences(false); }}
-            className={`rounded-full px-3 py-1 text-xs font-bold transition-colors ${dictationMode === 'review' ? 'text-white shadow-sm' : 'text-gray-500 hover:text-gray-700'}`}
+            className={`rounded-full px-4 py-1.5 text-sm font-bold transition-colors ${dictationMode === 'review' ? 'text-white shadow-sm' : 'text-gray-500 hover:text-gray-700'}`}
             style={dictationMode === 'review' ? { backgroundColor: theme.accent } : undefined}
           >
             복습
           </button>
         </div>
-        <span className="text-[11px] text-gray-500 font-medium hidden sm:block">
+        <span className="text-sm text-slate-500 font-semibold hidden sm:block">
           {dictationMode === 'training' ? '받아쓰기 — 빈칸 채우기' : '풀 스크립트 — 클릭·하이라이트 싱크'}
         </span>
         {/* 전체 듣기 — pause/resume 토글 (멈춘 지점부터 이어서) */}
@@ -901,10 +902,10 @@ export function ReviewAssistantPanel({ section, variant, contentKey, questionTyp
             type="button"
             onClick={playDictation}
             title={isDictationPlaying ? '일시정지 (다시 누르면 이어서 재생)' : '전체 오디오 듣기'}
-            className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-white shadow-sm transition-opacity active:opacity-70"
-            style={{ backgroundColor: isDictationPlaying ? '#e67e22' : theme.accent }}
+            className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-white transition-all hover:scale-105 active:opacity-70"
+            style={{ background: isDictationPlaying ? '#f97316' : theme.gradient, boxShadow: `0 6px 16px ${theme.accent}45` }}
           >
-            {isDictationPlaying ? <Pause className="h-4 w-4" /> : <Volume2 className="h-4 w-4" />}
+            {isDictationPlaying ? <Pause className="h-5 w-5" /> : <Volume2 className="h-5 w-5" />}
           </button>
         </div>
       </div>
@@ -951,7 +952,7 @@ export function ReviewAssistantPanel({ section, variant, contentKey, questionTyp
                 }`} style={isCurrent ? { color: theme.accent } : undefined}>
                   {isDone ? '✓' : stepNum}
                 </span>
-                <span className="text-xs md:text-sm font-semibold whitespace-nowrap">{label}</span>
+                <span className="text-sm md:text-base font-semibold whitespace-nowrap">{label}</span>
               </div>
               {i < stepLabels.length - 1 && (
                 <div className={`h-0.5 flex-1 rounded ${isDone ? 'bg-gray-400' : 'bg-gray-200'}`} />
@@ -1030,8 +1031,8 @@ export function ReviewAssistantPanel({ section, variant, contentKey, questionTyp
       )}
 
       {/* 빈칸 받아쓰기 본문 — 2단계. 가독성을 위해 모바일/데스크탑 모두 크게. */}
-      <div className="rounded-xl border border-[#e5e7eb] bg-white px-4 py-4">
-        <div className="text-base md:text-lg leading-9 text-[#1f2937] whitespace-pre-wrap">
+      <div className="rounded-2xl border border-[#e5e7eb] bg-white px-6 py-6 shadow-[0_1px_3px_rgba(15,23,42,0.05)]">
+        <div className="text-lg md:text-[22px] leading-[2.6rem] md:leading-[3rem] text-[#1f2937] whitespace-pre-wrap">
           {dictationExercise.segments.map((segment, index) => (
             <span key={index}>
               <span>{segment}</span>
@@ -1060,12 +1061,12 @@ export function ReviewAssistantPanel({ section, variant, contentKey, questionTyp
                         }
                       }
                     }}
-                    className={`inline-block h-8 md:h-9 border-b-2 bg-transparent px-1 py-0 text-center text-base md:text-lg outline-none align-baseline ${
+                    className={`inline-block h-9 md:h-10 border-b-2 bg-transparent px-1 py-0 text-center text-lg md:text-[22px] outline-none align-baseline transition-colors focus:!border-[var(--dict-accent)] ${
                       dictationChecked
                         ? isDictationCorrect(index) ? 'border-green-500 text-green-700' : 'border-red-500 text-red-600'
                         : 'border-[#94a3b8] text-[#1f2937]'
                     }`}
-                    style={{ width: `${Math.max(dictationExercise.blanks[index].length * 12, 80)}px` }}
+                    style={{ width: `${Math.max(dictationExercise.blanks[index].length * 15, 96)}px`, ['--dict-accent' as string]: theme.accent } as React.CSSProperties}
                   />
                   {/* 첫 글자 힌트 — 클릭 시 첫 글자 표시/숨김 */}
                   <button
@@ -1090,17 +1091,17 @@ export function ReviewAssistantPanel({ section, variant, contentKey, questionTyp
         </div>
 
         {/* 3단계 — 갭 분석: 정답 확인 */}
-        <div className="mt-3 flex items-center gap-3 flex-wrap">
+        <div className="mt-5 flex items-center gap-3 flex-wrap">
           <button
             type="button"
             onClick={handleCheckDictation}
-            className="rounded-full px-4 py-1.5 text-sm font-semibold text-white"
-            style={{ backgroundColor: theme.accent }}
+            className="rounded-full px-6 py-2.5 text-base font-bold text-white transition-transform hover:-translate-y-0.5"
+            style={{ background: theme.gradient, boxShadow: `0 6px 18px ${theme.accent}40` }}
           >
             정답 확인
           </button>
           {dictationChecked && (
-            <p className="text-xs text-[#64748b]">
+            <p className="text-sm font-semibold text-[#64748b]">
               {dictationExercise.blanks.filter((_, i) => isDictationCorrect(i)).length}/{(dictationExercise?.blanks.length ?? 0)} 정답
             </p>
           )}
@@ -1385,39 +1386,13 @@ export function ReviewAssistantPanel({ section, variant, contentKey, questionTyp
 
   return (
     <div className={`fixed right-4 ${section === 'Speaking' ? 'bottom-4' : 'bottom-12'} md:bottom-6 z-[85] flex flex-col items-end gap-2`}>
-      {/* ── Right vertical icon sidebar (horizontal row) ── */}
-      <div className="flex flex-row gap-3 shrink-0">
-        {/* AI 튜터 버튼 — 맨 왼쪽. 배경 없이 로봇만, 팔(타자)·머리(포인터 추적) 애니메이션.
-            기본 위치는 위젯 맨 왼쪽, 드래그하면 자유 이동(위치 저장) */}
-        {onOpenAiTutor && (
-          <div
-            ref={tutorFab.boxRef}
-            className="z-[86]"
-            style={tutorFab.style ? { position: 'fixed', ...tutorFab.style } : undefined}
-          >
-            <button
-              {...tutorFab.handlers}
-              type="button"
-              title="AI 튜터"
-              onClick={() => { if (tutorFab.consumeDrag()) return; onOpenAiTutor(); }}
-              className="group flex flex-col items-center gap-1 transition-all duration-200 hover:-translate-x-0.5"
-              style={{ touchAction: 'none', cursor: tutorFab.dragging ? 'grabbing' : 'grab' }}
-            >
-              <span className="relative flex h-10 w-10 md:h-12 md:w-12 items-center justify-center">
-                <span className="scale-[0.82] md:scale-100 origin-center flex">
-                  <AiTutorRobot size={44} />
-                </span>
-              </span>
-              <span className="text-[10px] font-semibold leading-tight text-center max-w-[52px] text-[#64748b] opacity-0 max-h-0 overflow-hidden transition-all duration-200 group-hover:opacity-100 group-hover:max-h-4">
-                AI 튜터
-              </span>
-            </button>
-          </div>
-        )}
+      {/* ── 우측 하단 세로 위젯 스택 — 흰 카드(아이콘 + 라벨) · 맨 아래 AI 튜터(조금 크게) ── */}
+      <div className="flex flex-col items-center gap-2.5 shrink-0">
         {tabs.map((tab) => {
           const meta = getTabMeta(tab);
           const Icon = meta.icon;
           const isActive = activeTab === tab;
+          const label = tab === 'Dictation' ? '받아쓰기' : tab;
           return (
             <button
               key={tab}
@@ -1430,62 +1405,91 @@ export function ReviewAssistantPanel({ section, variant, contentKey, questionTyp
                     questionType,
                     difficulty: currentDifficulty,
                   });
+                } else if (activeTab === tab) {
+                  setActiveTab(null);
+                  setPanelPinned(false);
                 } else {
-                  setActiveTab((current) => current === tab ? null : tab);
+                  // 받아쓰기 등은 바로 중앙 모달(고정 창)로 열기
+                  setPanelPos({ x: 0, y: 0 });
+                  setPanelSize(getDefaultPanelSize());
+                  setPanelPinned(true);
+                  setActiveTab(tab);
                 }
               }}
-              className="group flex flex-col items-center gap-1 transition-all duration-200"
+              className="review-widget-card group"
+              data-active={isActive ? 'true' : undefined}
+              style={{ ['--w-accent' as string]: theme.accent, ['--w-soft' as string]: theme.soft, ['--w-border' as string]: theme.border } as React.CSSProperties}
             >
-              {/* 탭 아이콘 — 하늘색 계열 배경. 모바일: 원형+약간 작게 / 데스크탑: 네모 유지 */}
-              <span
-                className={`relative flex h-10 w-10 md:h-12 md:w-12 items-center justify-center rounded-full md:rounded-2xl transition-all duration-200 ${isActive ? '-translate-x-0.5 shadow-md' : 'hover:-translate-x-0.5'}`}
-                style={{
-                  background: isActive
-                    ? 'linear-gradient(135deg, #38bdf8 0%, #2563eb 100%)'
-                    : 'radial-gradient(circle at 32% 28%, #ffffff 0%, #e3f2fd 42%, #b3e0f7 100%)',
-                  boxShadow: isActive
-                    ? '0 6px 18px rgba(37,99,235,0.35)'
-                    : '0 4px 12px rgba(56,189,248,0.25), inset 0 1px 1px rgba(255,255,255,0.75), inset 0 -2px 4px rgba(56,189,248,0.10)',
-                }}
-              >
-                <Icon className="h-4 w-4 md:h-5 md:w-5" style={{ color: isActive ? 'white' : '#2563eb' }} strokeWidth={2.2} />
-              </span>
-              <span className="text-[10px] font-semibold leading-tight text-center max-w-[52px] opacity-0 max-h-0 overflow-hidden transition-all duration-200 group-hover:opacity-100 group-hover:max-h-4"
-                style={{ color: isActive ? theme.accent : '#64748b' }}>
-                {tab}
-              </span>
+              <Icon className="h-5 w-5 md:h-[22px] md:w-[22px]" strokeWidth={2} />
+              <span className="review-widget-label">{label}</span>
             </button>
           );
         })}
 
-        {/* Play Audio 버튼 — 하늘색 계열. 모바일: 원형+약간 작게 / 데스크탑: 네모 유지 */}
         {audioUrl && (
           <button
             type="button"
             title={isPlayingAudio ? 'Pause' : 'Play Audio'}
             onClick={handlePlayAudio}
-            className="group flex flex-col items-center gap-1 transition-all duration-200 hover:-translate-x-0.5"
+            className="review-widget-card group"
+            data-active={isPlayingAudio ? 'true' : undefined}
+            style={{ ['--w-accent' as string]: theme.accent, ['--w-soft' as string]: theme.soft, ['--w-border' as string]: theme.border } as React.CSSProperties}
           >
-            <span
-              className="relative flex h-10 w-10 md:h-12 md:w-12 items-center justify-center rounded-full md:rounded-2xl transition-all duration-200"
-              style={{
-                background: isPlayingAudio
-                  ? 'linear-gradient(135deg, #38bdf8 0%, #2563eb 100%)'
-                  : 'radial-gradient(circle at 32% 28%, #ffffff 0%, #e3f2fd 42%, #b3e0f7 100%)',
-                boxShadow: isPlayingAudio
-                  ? '0 6px 18px rgba(37,99,235,0.35)'
-                  : '0 4px 12px rgba(56,189,248,0.25), inset 0 1px 1px rgba(255,255,255,0.75), inset 0 -2px 4px rgba(56,189,248,0.10)',
-              }}
-            >
-              {isPlayingAudio ? <Pause className="h-4 w-4 md:h-5 md:w-5 text-white" /> : <Play className="h-4 w-4 md:h-5 md:w-5" style={{ color: '#2563eb' }} strokeWidth={2.2} fill="#2563eb" />}
-            </span>
-            <span className="text-[10px] font-semibold leading-tight text-center max-w-[52px] opacity-0 max-h-0 overflow-hidden transition-all duration-200 group-hover:opacity-100 group-hover:max-h-4"
-              style={{ color: isPlayingAudio ? theme.accent : '#64748b' }}>
-              {isPlayingAudio ? 'Pause' : 'Play'}
-            </span>
+            {isPlayingAudio
+              ? <Pause className="h-5 w-5 md:h-[22px] md:w-[22px]" strokeWidth={2.2} />
+              : <Play className="h-5 w-5 md:h-[22px] md:w-[22px] translate-x-[1px]" strokeWidth={2} fill="currentColor" />}
+            <span className="review-widget-label">{isPlayingAudio ? '정지' : '재생'}</span>
           </button>
         )}
+
+        {/* AI 튜터 — 맨 아래, 다른 버튼보다 조금 크게. 드래그로 자유 이동(위치 저장) */}
+        {onOpenAiTutor && (
+          <div
+            ref={tutorFab.boxRef}
+            className="z-[86] mt-1"
+            style={tutorFab.style ? { position: 'fixed', ...tutorFab.style } : undefined}
+          >
+            <button
+              {...tutorFab.handlers}
+              type="button"
+              title="AI 튜터"
+              onClick={() => { if (tutorFab.consumeDrag()) return; onOpenAiTutor(); }}
+              className="group relative flex flex-col items-center transition-transform duration-200 hover:-translate-y-0.5"
+              style={{ touchAction: 'none', cursor: tutorFab.dragging ? 'grabbing' : 'grab' }}
+            >
+              <span className="relative flex h-14 w-14 md:h-[72px] md:w-[72px] items-center justify-center">
+                <span className="scale-[0.85] md:scale-100 origin-center flex">
+                  <AiTutorRobot size={64} />
+                </span>
+              </span>
+              <span className="pointer-events-none absolute right-full top-1/2 mr-2 -translate-y-1/2 whitespace-nowrap rounded-lg bg-slate-900 px-2 py-1 text-[11px] font-semibold text-white opacity-0 shadow-lg transition-opacity duration-150 group-hover:opacity-100">
+                AI 튜터
+              </span>
+            </button>
+          </div>
+        )}
       </div>
+      <style>{`
+        .review-widget-card {
+          display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px;
+          width: 52px; height: 52px; border-radius: 16px;
+          background: #ffffff; color: #334155;
+          border: 1px solid #e5e7eb;
+          box-shadow: 0 1px 2px rgba(15,23,42,0.04), 0 4px 14px rgba(15,23,42,0.07);
+          transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease, color .18s ease, background .18s ease;
+        }
+        @media (min-width: 768px) { .review-widget-card { width: 62px; height: 62px; border-radius: 18px; } }
+        .review-widget-card:hover {
+          transform: translateY(-2px); color: var(--w-accent); border-color: var(--w-border);
+          box-shadow: 0 2px 4px rgba(15,23,42,0.05), 0 10px 22px rgba(15,23,42,0.10);
+        }
+        .review-widget-card[data-active="true"] {
+          background: var(--w-soft); color: var(--w-accent); border-color: var(--w-accent);
+          box-shadow: 0 0 0 3px color-mix(in srgb, var(--w-accent) 15%, transparent), 0 8px 20px rgba(15,23,42,0.10);
+        }
+        .review-widget-label { font-size: 11px; font-weight: 700; line-height: 1; letter-spacing: -0.01em; }
+        @media (max-width: 767px) { .review-widget-label { font-size: 10px; } }
+      `}</style>
 
       {/* ── Content panel ──
           • 미고정: 오른쪽 슬라이드 인 drawer (AI 튜터와 동일 스타일)
@@ -1529,7 +1533,7 @@ export function ReviewAssistantPanel({ section, variant, contentKey, questionTyp
               className={`relative flex items-center justify-between px-6 py-4 shrink-0 ${panelPinned ? 'cursor-grab active:cursor-grabbing select-none' : ''}`}
               onMouseDown={onPanelDragStart}
               style={panelPinned ? {
-                background: `linear-gradient(135deg, ${theme.accent} 0%, ${theme.accent}cc 60%, ${theme.accent}99 100%)`,
+                background: `radial-gradient(120% 140% at 100% 0%, rgba(255,255,255,0.18) 0%, rgba(255,255,255,0) 55%), ${theme.gradient}`,
                 borderBottom: 'none',
               } : {
                 borderBottom: '1px solid #f1f5f9',
@@ -1537,23 +1541,23 @@ export function ReviewAssistantPanel({ section, variant, contentKey, questionTyp
             >
               <div className="flex items-center gap-1.5 md:gap-3">
                 <div
-                  className="flex h-9 w-9 shrink-0 items-center justify-center rounded-2xl text-white shadow-sm"
+                  className={`flex shrink-0 items-center justify-center rounded-2xl text-white shadow-sm ${panelPinned ? 'h-11 w-11' : 'h-9 w-9'}`}
                   style={panelPinned
-                    ? { background: 'rgba(255,255,255,0.22)', backdropFilter: 'blur(8px)' }
-                    : { background: `linear-gradient(135deg, ${theme.accent} 0%, ${theme.accent}dd 100%)` }
+                    ? { background: 'rgba(255,255,255,0.2)', backdropFilter: 'blur(8px)', border: '1px solid rgba(255,255,255,0.3)' }
+                    : { background: theme.gradient }
                   }
                 >
-                  <activeTabMeta.icon className="h-4 w-4" />
+                  <activeTabMeta.icon className={panelPinned ? 'h-5 w-5' : 'h-4 w-4'} />
                 </div>
                 <div className="flex flex-col">
                   <h3
-                    className="text-base font-bold tracking-tight"
+                    className={`font-bold tracking-tight ${panelPinned ? 'text-xl' : 'text-base'}`}
                     style={{ color: panelPinned ? '#ffffff' : '#0f172a' }}
                   >
                     {activeTabMeta.title}
                   </h3>
                   {panelPinned && (
-                    <span className="text-[11px] font-medium text-white/70 leading-tight">
+                    <span className="text-xs font-medium text-white/75 leading-tight mt-0.5">
                       헤더를 드래그해 이동 · 우하단 핸들로 크기 조절
                     </span>
                   )}
@@ -1592,7 +1596,7 @@ export function ReviewAssistantPanel({ section, variant, contentKey, questionTyp
                 </button>
               </div>
             </div>
-            <div className="flex-1 overflow-y-auto p-6">
+            <div className="flex-1 overflow-y-auto p-6 md:p-7" style={panelPinned ? { background: `linear-gradient(180deg, ${theme.soft}66 0%, #ffffff 220px)` } : undefined}>
               {renderActiveTab()}
             </div>
             {/* ── 리사이즈 핸들 (우하단) — 고정 모드에서만 노출 ── */}

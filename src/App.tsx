@@ -90,6 +90,7 @@ import { ShareConfig } from './components/ShareSettings';
 import { ReadDailyLifeTemplates, renderDailyLifePassage } from './components/ReadDailyLifeTemplates';
 import { isContentLocked } from './utils/subscriptionUtils';
 import { SERVER_BASE_URL, getServerHeaders } from './utils/apiConfig';
+import { idbCacheGet, idbCacheSet, takeTpoPrefetch } from './utils/listCache';
 import { isMobileViewport, hideMobileBrowserChrome, restoreBrowserChrome } from './utils/fullscreen';
 import { preloadAllMedia, getCacheStats } from './utils/mediaCache';
 import { ActivationModal } from './components/ActivationModal';
@@ -1034,10 +1035,12 @@ function AppContent() {
         
         const { headers, baseUrl } = getSupabaseRequestContext();
 
-        const cachedTpoTests = loadCachedData<TPOTest[]>('tpo-tests');
-        const cachedTestTests = loadCachedData<TPOTest[]>('test-tests');
-        const cachedTrainingTests = loadCachedData<TPOTest[]>('training-tests');
-        const cachedAdvertisements = loadCachedData<Advertisement[]>('advertisements');
+        // Stale-while-revalidate: TTL 이 지난 캐시라도 즉시 화면에 그리고(빈 로딩 화면 방지),
+        // 서버 최신 데이터가 도착하면 바로 교체한다. (tpo-tests 응답이 ~2MB/수십 초라 캐시가 핵심)
+        const cachedTpoTests = loadCachedData<TPOTest[]>('tpo-tests', true) ?? await idbCacheGet<TPOTest[]>('tpo-tests');
+        const cachedTestTests = loadCachedData<TPOTest[]>('test-tests', true);
+        const cachedTrainingTests = loadCachedData<TPOTest[]>('training-tests', true);
+        const cachedAdvertisements = loadCachedData<Advertisement[]>('advertisements', true);
 
         let hasCachedData = false;
         if (Array.isArray(cachedTpoTests)) {
@@ -1067,14 +1070,16 @@ function AppContent() {
 
         // Batch 1a: TPO/Test lists first for faster initial rendering.
         const batch1a = await Promise.allSettled([
-          fetchSupabaseJson('tpo-tests'),
+          takeTpoPrefetch() ?? fetchSupabaseJson('tpo-tests'),
           fetchSupabaseJson('test-tests'),
           fetchSupabaseJson('advertisements'),
         ]);
 
-        if (batch1a[0].status === 'fulfilled') { const d = batch1a[0].value; if (Array.isArray(d)) { setTpoTests(d); saveCachedData('tpo-tests', d); anySuccess = true;} }
+        if (batch1a[0].status === 'fulfilled') { const d = batch1a[0].value; if (Array.isArray(d)) { setTpoTests(d); saveCachedData('tpo-tests', d); void idbCacheSet('tpo-tests', d); anySuccess = true;} }
         if (batch1a[1].status === 'fulfilled') { const d = batch1a[1].value; if (Array.isArray(d)) { setTestTests(d); saveCachedData('test-tests', d); anySuccess = true;} }
         if (batch1a[2].status === 'fulfilled') { const d = batch1a[2].value; if (Array.isArray(d)) { setAdvertisements(d); saveCachedData('advertisements', d); anySuccess = true;} }
+        // 목록이 도착하면 바로 로딩 해제 — LMS/Training/History 로딩을 기다리지 않음
+        setIsLoadingData(false);
 
         // Batch 1b: Remaining public content after the main lists are available.
         const batch1b = await Promise.allSettled([
