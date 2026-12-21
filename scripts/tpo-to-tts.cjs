@@ -1,0 +1,205 @@
+#!/usr/bin/env node
+/**
+ * TPO 리스닝/스피킹 음성을 화산엔진 TTS 로 교체.
+ *
+ *   node scripts/tpo-to-tts.cjs 27            # 생성만 (로컬 미리듣기: tts_samples/tpo27/)
+ *   node scripts/tpo-to-tts.cjs 27 --apply    # 업로드 + TPO 데이터의 audioUrl 교체 (백업 후)
+ *   node scripts/tpo-to-tts.cjs 27 --delete-old <backup.json>   # 교체 후 옛 오디오 파일 삭제
+ *
+ * - 스크립트의 "Narrator:/Man:/Woman:/Lecturer:/Professor:/Announcer:" 라벨로 화자 구분
+ * - 같은 스크립트를 공유하는 문항은 한 번만 생성, 원래 audioUrl 이 있던 문항만 교체
+ * - Take an Interview(영상 질문)는 건드리지 않음
+ * - 백업: backups/tpo<N>-<시각>/ (원본 JSON + 원본 오디오 파일)
+ */
+const fs = require('fs');
+const path = require('path');
+const { execFileSync } = require('child_process');
+const { synth, ROLES } = require('./volc-tts.cjs');
+
+const ROOT = path.resolve(__dirname, '..');
+const info = fs.readFileSync(path.join(ROOT, 'src/utils/supabase/info.tsx'), 'utf8');
+const PROJECT = info.match(/projectId\s*=\s*"([^"]+)"/)[1];
+const ANON = info.match(/publicAnonKey\s*=\s*"([^"]+)"/)[1];
+const API = `https://${PROJECT}.supabase.co/functions/v1/make-server-e46cd33a`;
+const STORAGE = `https://${PROJECT}.supabase.co/storage/v1`;
+const BUCKET = 'listening-audio';
+const H = { Authorization: `Bearer ${ANON}`, apikey: ANON };
+
+// 화자 라벨 → 음색 (volc-tts.cjs VOICES 키)
+const SPEAKER_VOICE = {
+  narrator: ROLES.narrator, // F1
+  man: 'M2',
+  woman: 'F2',
+  lecturer: 'M1',
+  professor: 'M3',
+  announcer: 'F3',
+};
+const RESPONSE_VOICE = ROLES.responseQ; // Listen and Response 질문 (M3)
+const REPEAT_VOICE = 'F3';              // Speaking Listen and Repeat
+
+/** 스크립트 → [[voice, text], …] (같은 화자 연속 줄은 합침) */
+function parseTurns(script, defaultVoice) {
+  const turns = [];
+  let voice = defaultVoice;
+  for (const raw of script.split('\n')) {
+    const line = raw.trim();
+    if (!line) continue;
+    const m = line.match(/^([A-Za-z][A-Za-z ]{0,20}):\s*(.*)$/);
+    let text = line;
+    if (m && SPEAKER_VOICE[m[1].trim().toLowerCase()]) {
+      voice = SPEAKER_VOICE[m[1].trim().toLowerCase()];
+      text = m[2];
+    }
+    if (!text.trim()) continue;
+    const last = turns[turns.length - 1];
+    if (last && last[0] === voice) last[1] += ' ' + text.trim();
+    else turns.push([voice, text.trim()]);
+  }
+  return turns;
+}
+
+/** 턴별 mp3 를 문장 사이 쉼(대화 0.5초, 내레이터 뒤 0.8초)과 함께 하나로 (24kHz mono 64kbps) */
+function joinWithPauses(partFiles, turns, outFile) {
+  const args = ['-hide_banner', '-loglevel', 'error', '-y'];
+  partFiles.forEach((f) => args.push('-i', f));
+  let filter = '';
+  const labels = [];
+  partFiles.forEach((_, i) => {
+    filter += `[${i}:a]aresample=24000,aformat=channel_layouts=mono[a${i}];`;
+    labels.push(`[a${i}]`);
+    if (i < partFiles.length - 1) {
+      const gap = turns[i][0] === SPEAKER_VOICE.narrator ? 0.8 : 0.5;
+      filter += `anullsrc=r=24000:cl=mono,atrim=0:${gap}[s${i}];`;
+      labels.push(`[s${i}]`);
+    }
+  });
+  filter += `${labels.join('')}concat=n=${labels.length}:v=0:a=1[out]`;
+  args.push('-filter_complex', filter, '-map', '[out]', '-c:a', 'libmp3lame', '-b:a', '64k', outFile);
+  execFileSync('ffmpeg', args);
+}
+
+async function fetchTpo(n) {
+  const r = await fetch(`${API}/tpo-tests/${n}`, { headers: H });
+  if (!r.ok) throw new Error(`tpo-tests/${n}: ${r.status}`);
+  return r.json();
+}
+
+async function uploadMp3(file, name) {
+  const r = await fetch(`${STORAGE}/object/${BUCKET}/${name}`, {
+    method: 'POST',
+    headers: { ...H, 'Content-Type': 'audio/mpeg', 'x-upsert': 'true', 'cache-control': '3600' },
+    body: fs.readFileSync(file),
+  });
+  if (!r.ok) throw new Error(`upload ${name}: ${r.status} ${(await r.text()).slice(0, 200)}`);
+  return `${STORAGE}/object/public/${BUCKET}/${name}`;
+}
+
+async function main() {
+  const [nArg, ...rest] = process.argv.slice(2);
+  const n = Number(nArg);
+  if (!n) { console.log('사용법: node scripts/tpo-to-tts.cjs <TPO번호> [--apply] | --delete-old <backup.json>'); return; }
+  if (rest[0] === '--delete-old') return deleteOld(n, rest[1]);
+  const apply = rest.includes('--apply');
+
+  const tpo = await fetchTpo(n);
+  const outDir = path.join(ROOT, 'tts_samples', `tpo${n}`);
+  const tmpDir = path.join(outDir, '_parts');
+  fs.mkdirSync(tmpDir, { recursive: true });
+
+  // 스크립트 그룹 만들기
+  const groups = new Map(); // script → { turns, targets: [{sec, idx}], file }
+  for (const sec of tpo.sections || []) {
+    const st = (sec.sectionType || '').toLowerCase();
+    if (st !== 'listening' && st !== 'speaking') continue;
+    (sec.questions || []).forEach((q, idx) => {
+      const type = q.questionType || '';
+      if (/interview/i.test(type)) return;                 // 영상 질문 제외
+      const script = (q.scriptText || '').trim();
+      if (!script || !q.audioUrl) return;                   // 원래 오디오가 있던 문항만 교체
+      const def = st === 'speaking' ? REPEAT_VOICE : (/listen and response/i.test(type) ? RESPONSE_VOICE : SPEAKER_VOICE.narrator);
+      if (!groups.has(script)) groups.set(script, { turns: parseTurns(script, def), targets: [], type: `${sec.sectionType} ${type}` });
+      groups.get(script).targets.push({ sec, idx, q });
+    });
+  }
+
+  console.log(`TPO ${n}: 생성할 음성 ${groups.size}개 (교체 문항 ${[...groups.values()].reduce((a, g) => a + g.targets.length, 0)}개)`);
+  let i = 0;
+  for (const [script, g] of groups) {
+    i++;
+    // 섹션 내 위치(1부터) 기준 — questionNumber 는 모듈마다 겹칠 수 있어 파일명 충돌
+    const base = `tpo${n}-${(g.type.split(' ')[0] || 'x').toLowerCase()}-${String(g.targets[0].idx + 1).padStart(2, '0')}`;
+    const parts = [];
+    for (let t = 0; t < g.turns.length; t++) {
+      const f = path.join(tmpDir, `${base}-${t}.mp3`);
+      fs.writeFileSync(f, await synth(g.turns[t][1], g.turns[t][0]));
+      parts.push(f);
+    }
+    const out = path.join(outDir, `${base}.mp3`);
+    if (parts.length === 1) fs.copyFileSync(parts[0], out);
+    else joinWithPauses(parts, g.turns, out);
+    g.file = out;
+    g.name = `tts-${base}-${Date.now().toString(36)}.mp3`;
+    const voices = [...new Set(g.turns.map((x) => x[0]))].join('/');
+    console.log(`  [${i}/${groups.size}] ${path.basename(out)}  ${(fs.statSync(out).size / 1024).toFixed(0)}KB  ${g.type}  voices=${voices}`);
+  }
+  fs.rmSync(tmpDir, { recursive: true, force: true });
+
+  if (!apply) { console.log(`\n미리듣기: ${outDir}\n적용하려면 --apply`); return; }
+
+  // ── 백업 (원본 JSON + 원본 오디오) ──
+  const stamp = new Date().toISOString().replace(/[:.]/g, '-');
+  const bdir = path.join(ROOT, 'backups', `tpo${n}-${stamp}`);
+  fs.mkdirSync(path.join(bdir, 'audio'), { recursive: true });
+  fs.writeFileSync(path.join(bdir, `tpo${n}.json`), JSON.stringify(tpo, null, 2));
+  const oldUrls = [];
+  for (const g of groups.values()) for (const t of g.targets) oldUrls.push(t.q.audioUrl);
+  for (const u of [...new Set(oldUrls)]) {
+    const r = await fetch(u);
+    if (!r.ok) throw new Error(`백업 실패 ${u}: ${r.status} — 중단 (아무것도 바뀌지 않음)`);
+    fs.writeFileSync(path.join(bdir, 'audio', decodeURIComponent(u.split('/').pop())), Buffer.from(await r.arrayBuffer()));
+  }
+  console.log(`\n백업 완료: ${bdir} (오디오 ${new Set(oldUrls).size}개)`);
+
+  // ── 업로드 + audioUrl 교체 ──
+  const replaced = [];
+  for (const g of groups.values()) {
+    const url = await uploadMp3(g.file, g.name);
+    for (const t of g.targets) {
+      replaced.push({ section: t.sec.sectionType, idx: t.idx + 1, old: t.q.audioUrl, new: url });
+      t.sec.questions[t.idx].audioUrl = url;
+    }
+  }
+  tpo.updatedAt = new Date().toISOString();
+  const r = await fetch(`${API}/tpo-tests`, { method: 'POST', headers: { ...H, 'Content-Type': 'application/json' }, body: JSON.stringify(tpo) });
+  if (!r.ok) throw new Error(`TPO 저장 실패: ${r.status} ${(await r.text()).slice(0, 200)} — 업로드된 새 파일만 남고 데이터는 그대로`);
+  fs.writeFileSync(path.join(bdir, 'replaced.json'), JSON.stringify(replaced, null, 2));
+  console.log(`TPO ${n} 저장 완료 — ${replaced.length}개 문항 audioUrl 교체. 기록: ${path.join(bdir, 'replaced.json')}`);
+}
+
+/** 교체된 옛 오디오 삭제 — 다른 TPO/Test 가 같은 파일을 쓰면 건너뜀 */
+async function deleteOld(n, replacedJson) {
+  const replaced = JSON.parse(fs.readFileSync(replacedJson, 'utf8'));
+  const olds = [...new Set(replaced.map((x) => x.old))];
+  const all = [];
+  for (const ep of ['tpo-tests', 'test-tests', 'training-tests']) {
+    const r = await fetch(`${API}/${ep}`, { headers: H });
+    if (r.ok) all.push(JSON.stringify(await r.json()));
+  }
+  const blob = all.join('\n');
+  const paths = [];
+  for (const u of olds) {
+    if (blob.includes(u)) { console.log(`  건너뜀 (아직 사용 중): ${u}`); continue; }
+    paths.push(decodeURIComponent(u.split(`/public/${BUCKET}/`)[1]));
+  }
+  if (!paths.length) { console.log('삭제할 파일 없음'); return; }
+  const r = await fetch(`${STORAGE}/object/${BUCKET}`, {
+    method: 'DELETE', headers: { ...H, 'Content-Type': 'application/json' }, body: JSON.stringify({ prefixes: paths }),
+  });
+  const body = await r.text();
+  let deleted = [];
+  try { deleted = JSON.parse(body); } catch { /* ignore */ }
+  console.log(`삭제 요청 ${paths.length}개 → HTTP ${r.status}, 실제 삭제 ${Array.isArray(deleted) ? deleted.length : 0}개`);
+  if (!Array.isArray(deleted) || deleted.length < paths.length) console.log('⚠️ 권한(RLS) 때문에 일부/전부 삭제되지 않았을 수 있음:', body.slice(0, 300));
+}
+
+main().catch((e) => { console.error('❌', e.message); process.exit(1); });

@@ -8,6 +8,7 @@
  */
 
 import { getGlobalAudioVolume, subscribeGlobalAudioVolume } from './mediaCache';
+import { getNarrationUrl } from './narration';
 
 const GOOGLE_TTS_BASE = 'https://translate.google.com/translate_tts';
 const MAX_CHUNK_LEN = 190; // Google TTS limit is ~200 chars
@@ -160,6 +161,25 @@ export async function speakHighQuality(text: string): Promise<() => void> {
   // Reset cancellation flag for this new speech session
   globalCancelled = false;
   const mySessionCancelled = () => globalCancelled;
+
+  // ── 미리 생성한 화산엔진 안내 음성이 있으면 그 파일을 재생 ──
+  const narrationUrl = getNarrationUrl(text);
+  if (narrationUrl) {
+    const played = await new Promise<boolean>((resolve) => {
+      const audio = new Audio(narrationUrl);
+      audio.volume = getGlobalAudioVolume();
+      globalCurrentAudio = audio;
+      let started = false;
+      audio.onplaying = () => { started = true; };
+      // stopAllSpeech() 가 pause 하면 여기로 — 중단된 것으로 간주
+      audio.onpause = () => { if (!audio.ended) resolve(true); };
+      audio.onended = () => { if (globalCurrentAudio === audio) globalCurrentAudio = null; resolve(true); };
+      audio.onerror = () => { if (globalCurrentAudio === audio) globalCurrentAudio = null; resolve(started); };
+      audio.play().catch(() => { if (globalCurrentAudio === audio) globalCurrentAudio = null; resolve(false); });
+    });
+    // 재생 성공(또는 사용자가 중단)이면 끝. 파일 재생 실패 시에만 아래 폴백으로.
+    if (played || mySessionCancelled()) return stopAllSpeech;
+  }
 
   const isElectron = typeof window !== 'undefined' && !!(window as any).electronAPI?.isElectron;
 

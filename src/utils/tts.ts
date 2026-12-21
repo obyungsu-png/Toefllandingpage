@@ -16,6 +16,7 @@
  */
 
 import { getGlobalAudioVolume } from './mediaCache';
+import { getNarrationUrl } from './narration';
 
 export interface SpeakOptions {
   text: string;
@@ -252,6 +253,19 @@ export function speakWithBritishFemaleVoice(options: SpeakOptions): () => void {
 
   speakTimer = setTimeout(() => {
     if (cancelled) return;
+    // 미리 생성한 화산엔진 안내 음성이 있으면 우선 재생 (실패 시 기존 경로로 폴백)
+    const narrationUrl = getNarrationUrl(text);
+    if (narrationUrl) {
+      const audio = new Audio(narrationUrl);
+      audio.volume = resolvedVolume;
+      currentAudio = audio;
+      let started = false;
+      audio.onplay = () => { started = true; onstart?.(); };
+      audio.onended = () => { if (!cancelled) onend?.(); };
+      audio.onerror = () => { if (!started) fallbackToSpeechSynthesis(); else if (!cancelled) onend?.(); };
+      audio.play().catch(() => { if (!started) fallbackToSpeechSynthesis(); });
+      return;
+    }
     if (mobile) {
       const audio = createGoogleTranslateTtsAudio(text, resolvedVolume);
       currentAudio = audio;
