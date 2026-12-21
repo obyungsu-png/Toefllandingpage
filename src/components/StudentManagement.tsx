@@ -8,6 +8,7 @@ import {
   ArrowUpRight, ArrowDownRight, Download, Eye, CheckSquare, Square
 } from 'lucide-react';
 import { calcExpireDate } from '../utils/licenseUtils';
+import { AdminPasswordReset } from './PasswordTools';
 
 // PostgREST가 스키마에 없는 컬럼을 거부할 때(예: actual_price 미추가) 나는 오류인지 판별
 function isMissingColumnError(error: unknown, column: string): boolean {
@@ -56,7 +57,7 @@ interface StudentManagementProps {
 
 // ─────────────────────── 메인 ───────────────────────
 export function StudentManagement({ students, scores, onAddStudent, onUpdateStudent, onDeleteStudent, onAddScore, onDeleteStudentData }: StudentManagementProps) {
-  const [activeTab, setActiveTab] = useState<'dashboard' | 'list' | 'license'>('dashboard');
+  const [activeTab, setActiveTab] = useState<'dashboard' | 'list' | 'license' | 'password'>('dashboard');
   const [searchQuery, setSearchQuery] = useState('');
   const [filterType, setFilterType] = useState<'all' | '내학생' | '외부구매자' | 'expiring' | 'expired'>('all');
   const [sortField, setSortField] = useState<SortField>('expire');
@@ -410,7 +411,7 @@ export function StudentManagement({ students, scores, onAddStudent, onUpdateStud
     <div className="space-y-6">
       {/* 탭 */}
       <div className="flex gap-2 bg-white rounded-xl p-1.5 border border-gray-200 shadow-sm">
-        {[{ id: 'dashboard' as const, label: '대시보드', icon: LayoutDashboard }, { id: 'list' as const, label: '학생 목록', icon: GraduationCap }, { id: 'license' as const, label: '수강권', icon: Ticket }].map(t => (
+        {[{ id: 'dashboard' as const, label: '대시보드', icon: LayoutDashboard }, { id: 'list' as const, label: '학생 목록', icon: GraduationCap }, { id: 'license' as const, label: '수강권', icon: Ticket }, { id: 'password' as const, label: '비밀번호', icon: Key }].map(t => (
           <button key={t.id} onClick={() => setActiveTab(t.id)} className={`flex items-center gap-2 px-4 py-2.5 rounded-lg font-bold text-sm transition-all ${activeTab === t.id ? 'bg-[#1e6b73] text-white shadow' : 'text-gray-600 hover:bg-gray-100'}`}><t.icon className="w-4 h-4" />{t.label}</button>
         ))}
         <button onClick={loadStudentsData} className="ml-auto px-3 py-2 text-gray-400 hover:text-gray-600 hover:bg-gray-100 rounded-lg" title="새로고침"><RefreshCw className="w-4 h-4" /></button>
@@ -583,6 +584,9 @@ export function StudentManagement({ students, scores, onAddStudent, onUpdateStud
           <p className="text-sm text-gray-500 text-center">전체 {enrichedStudents.length}명 / 표시 {filteredStudents.length}명</p>
         </div>
       )}
+
+      {/* 비밀번호 재설정 */}
+      {activeTab === 'password' && <AdminPasswordReset />}
 
       {/* 수강권 관리 */}
       {activeTab === 'license' && (

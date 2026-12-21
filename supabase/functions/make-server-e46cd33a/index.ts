@@ -332,7 +332,7 @@ app.use(
   "/*",
   cors({
     origin: "*",
-    allowHeaders: ["Content-Type", "Authorization"],
+    allowHeaders: ["Content-Type", "Authorization", "x-admin-key"],
     allowMethods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
     exposeHeaders: ["Content-Length"],
     maxAge: 600,
@@ -1538,6 +1538,82 @@ async function issueAuthSession(email: string): Promise<{ tokenHash: string } | 
   }
 }
 
+// ── 관리자: 아이디 계정 비밀번호 재설정 ──
+// 아이디 계정은 합성 이메일(@members.allmyexam.com)이라 메일로 재설정 링크를 보낼 수 없다.
+// 관리자가 CMS 에서 새 비밀번호를 직접 지정한다.
+// 보호: 요청 헤더 x-admin-key 가 서버 비밀값 ADMIN_RESET_KEY 와 일치해야 함
+//       (supabase secrets set ADMIN_RESET_KEY=... — 클라이언트 번들에는 없음)
+function safeEqual(a: string, b: string): boolean {
+  if (a.length !== b.length) return false;
+  let diff = 0;
+  for (let i = 0; i < a.length; i++) diff |= a.charCodeAt(i) ^ b.charCodeAt(i);
+  return diff === 0;
+}
+
+async function findAuthUserIdByEmail(emailLower: string): Promise<string | null> {
+  for (let page = 1; page <= 50; page++) {
+    const { data, error } = await supabase.auth.admin.listUsers({ page, perPage: 1000 });
+    if (error) throw error;
+    const users = data?.users || [];
+    const hit = users.find((u: any) => String(u.email || '').toLowerCase() === emailLower);
+    if (hit) return hit.id;
+    if (users.length < 1000) return null;
+  }
+  return null;
+}
+
+app.post('/make-server-e46cd33a/admin/users/reset-password', async (c) => {
+  try {
+    const adminKey = Deno.env.get('ADMIN_RESET_KEY') || '';
+    if (!adminKey) {
+      return c.json({ error: '서버에 ADMIN_RESET_KEY 가 설정되지 않았어요.' }, 503);
+    }
+    const provided = c.req.header('x-admin-key') || '';
+    if (!safeEqual(provided, adminKey)) {
+      return c.json({ error: '관리자 키가 올바르지 않아요.' }, 401);
+    }
+
+    const { username, newPassword } = await c.req.json();
+    const uname = String(username || '').trim().toLowerCase();
+    if (!/^[a-z0-9_]{3,20}$/.test(uname)) {
+      return c.json({ error: '아이디 형식이 올바르지 않아요. (영문/숫자/밑줄 3~20자)' }, 400);
+    }
+    if (typeof newPassword !== 'string' || newPassword.length < 6) {
+      return c.json({ error: '새 비밀번호는 6자 이상이어야 해요.' }, 400);
+    }
+
+    const emailLower = `${uname}@members.allmyexam.com`;
+    const userId = await findAuthUserIdByEmail(emailLower);
+    if (!userId) {
+      return c.json({ error: `'${uname}' 아이디로 가입된 계정이 없어요. (Google/이메일로 가입했을 수 있어요)` }, 404);
+    }
+
+    const { error: updateErr } = await supabase.auth.admin.updateUserById(userId, {
+      password: newPassword,
+      email_confirm: true,
+    });
+    if (updateErr) {
+      console.error('reset-password updateUserById error:', updateErr.message);
+      return c.json({ error: '비밀번호 변경에 실패했어요: ' + updateErr.message }, 500);
+    }
+
+    // 레거시 KV 사용자 레코드에 남아 있던 평문 비밀번호 제거 (로그인은 Supabase Auth 만 사용)
+    for (const key of [`user:username:${uname}`, `user:email:${emailLower}`]) {
+      const rec = await kv.get(key);
+      if (rec && typeof rec === 'object' && 'password' in rec) {
+        const { password: _drop, ...rest } = rec as Record<string, unknown>;
+        await kv.set(key, { ...rest, updatedAt: new Date().toISOString() });
+      }
+    }
+
+    console.log('🔑 Admin password reset:', uname);
+    return c.json({ success: true, username: uname });
+  } catch (err) {
+    console.error('reset-password error:', err);
+    return c.json({ error: '비밀번호 재설정 중 오류가 발생했어요.' }, 500);
+  }
+});
+
 // User registration endpoint (email-based)
 app.post('/make-server-e46cd33a/users/register', async (c) => {
   try {
@@ -1617,7 +1693,7 @@ app.post('/make-server-e46cd33a/users/register', async (c) => {
       id: `user_${Date.now()}`,
       email: emailLower,
       username,
-      password, // Note: In production, you should hash passwords
+      // 비밀번호는 KV 에 저장하지 않는다 — Supabase Auth(해시 저장)만 사용
       createdAt: new Date().toISOString(),
       updatedAt: new Date().toISOString()
     };
