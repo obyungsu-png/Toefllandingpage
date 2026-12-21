@@ -1,3 +1,4 @@
+import { ScriptSpeakerEditor } from './ScriptSpeakerEditor';
 import { useState, useEffect, useRef, useMemo } from 'react';
 import { Button } from './ui/button';
 import { Upload, FileText, Music, Video, Image as ImageIcon, Trash2, Edit, Eye, Plus, Book, Headphones, Mic, PenTool, BookOpen, LayoutGrid, List, X } from 'lucide-react';
@@ -3269,6 +3270,9 @@ function QuestionUploadForm({ testType, testNumber, displayNumber, section, ques
                 rows={3}
                 placeholder="리스닝 오디오의 스크립트(대본) 원본을 입력하세요..."
               />
+              <div className="mt-2">
+                <ScriptSpeakerEditor value={(formData as any).scriptText || ''} onChange={(v) => setFormData({ ...formData, scriptText: v } as any)} questionType={(formData as any).questionType} />
+              </div>
             </div>
             {/* ── 문장별 타임스탬프 입력 — 정확한 오디오-텍스트 싱크를 위해 (선택) ── */}
             {(() => {
@@ -4883,6 +4887,9 @@ function QuestionEditForm({ testType, testNumber, displayNumber, section, questi
                 rows={3}
                 placeholder="리스닝 오디오의 스크립트(대본) 원본을 입력하세요..."
               />
+              <div className="mt-2">
+                <ScriptSpeakerEditor value={(formData as any).scriptText || ''} onChange={(v) => setFormData({ ...formData, scriptText: v } as any)} questionType={(formData as any).questionType} />
+              </div>
             </div>
             {/* ── 문장별 타임스탬프 입력 — 정확한 오디오-텍스트 싱크를 위해 (선택) ── */}
             {(() => {
