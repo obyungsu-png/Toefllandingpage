@@ -41,6 +41,9 @@ export interface BankSet {
   questions: BankQuestion[];
 }
 
+/** 화면에 보일 제목. 원본 자료의 출처 번호('TTM 39 - ')는 학생에게 뜻이 없어 떼고 보인다. 저장된 제목(key)은 그대로 */
+export const shownTitle = (title: string) => title.replace(/^TTM\s*\d+\s*[-\u2013\u2014:]\s*/i, '').trim() || title;
+
 const slug = (s: string) => {
   let h = 7;
   for (const c of s.trim().toLowerCase()) h = (h * 31 + c.codePointAt(0)!) >>> 0;
@@ -89,7 +92,7 @@ export async function loadIndex(section: SectionName): Promise<BankMeta[]> {
     for (const row of (data || []) as any[]) if (row.meta?.title) out.push({ ...row.meta, id: row.key });
     if (!data || data.length < 1000) break;
   }
-  out.sort((a, b) => b.date.localeCompare(a.date) || TYPES[section].indexOf(a.type) - TYPES[section].indexOf(b.type) || a.title.localeCompare(b.title, 'en', { numeric: true }));
+  out.sort((a, b) => b.date.localeCompare(a.date) || TYPES[section].indexOf(a.type) - TYPES[section].indexOf(b.type) || shownTitle(a.title).localeCompare(shownTitle(b.title), 'en', { numeric: true }));
   void idbCacheSet(cacheKey(section), out);
   return out;
 }

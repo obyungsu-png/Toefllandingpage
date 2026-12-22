@@ -2,7 +2,7 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowLeft, ChevronRight, Lock, Moon, PanelLeftClose, PanelLeftOpen, Pencil, Search, Sun, Upload } from 'lucide-react';
 import { SECTIONS, type SectionName } from '../review/reviewModel';
-import { cachedIndex, loadIndex, TYPES, type BankMeta } from './bankStore';
+import { cachedIndex, loadIndex, shownTitle, TYPES, type BankMeta } from './bankStore';
 import { BankPractice } from './BankPractice';
 import { BankEdit, BankUpload } from './BankUpload';
 import '../review/tpoReview.css';
@@ -55,7 +55,7 @@ export default function BankPage({ isAdmin, onAdmin, access, accessReason, onUnl
   const shown = useMemo(() => {
     const words = query.toLowerCase().split(/\s+/).filter(Boolean);
     const hit = (sets || []).filter(s => (!type || s.type === type) && words.every(w => `${s.title} ${s.date} ${s.type}`.toLowerCase().includes(w)));
-    return sort === 'date' ? hit : [...hit].sort((a, b) => a.title.localeCompare(b.title, 'en', { numeric: true }) || b.date.localeCompare(a.date));
+    return sort === 'date' ? hit : [...hit].sort((a, b) => shownTitle(a.title).localeCompare(shownTitle(b.title), 'en', { numeric: true }) || b.date.localeCompare(a.date));
   }, [sets, type, query, sort]);
 
   /** 시험에 나온 횟수: 적어 둔 값이 없으면 같은 제목이 몇 번 있는지 센다 */
@@ -85,15 +85,15 @@ export default function BankPage({ isAdmin, onAdmin, access, accessReason, onUnl
     const n = seen(s), finished = (done[s.id] || 0) >= s.count && s.count > 0;
     return (
       <div className="qb-item" key={s.id}>
-        <button type="button" className="qb-open" aria-current={s.id === set?.id} onClick={() => open(s.id)}>
-          <span className="qb-name">{s.title}{!type && <small>{s.type}</small>}</span>
+        <button type="button" className="qb-open" aria-current={s.id === set?.id} title={isAdmin && shownTitle(s.title) !== s.title ? s.title : undefined} onClick={() => open(s.id)}>
+          <span className="qb-name">{shownTitle(s.title)}{!type && <small>{s.type}</small>}</span>
           <span className="qb-side">
             {sort === 'title' && <span>{s.date}</span>}
             {n > 1 && <span>시험 <b>{n}</b>회</span>}
             {done[s.id] > 0 && <span className={finished ? 'ok' : ''}>{finished ? '완료' : `${done[s.id]}/${s.count}`}</span>}
           </span>
         </button>
-        {isAdmin && <button type="button" className="qb-pencil" aria-label={`${s.title} 고치기`} title="고치기" onClick={() => setEdit(s)}><Pencil size={14} /></button>}
+        {isAdmin && <button type="button" className="qb-pencil" aria-label={`${shownTitle(s.title)} 고치기`} title="고치기" onClick={() => setEdit(s)}><Pencil size={14} /></button>}
       </div>
     );
   };

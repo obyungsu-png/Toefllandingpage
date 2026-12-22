@@ -10,7 +10,7 @@ import { Explain, GUIDE, Modal, Verdict, Words } from '../review/TpoReview';
 import { Choices, Essay, interviewText, Material, Player, Ring, Script, Sentence, Speak, speakLimit } from '../review/ReviewParts';
 import { speakWithBritishFemaleVoice } from '../../utils/tts';
 import { isOpen, rightCount, splitExplanation, tally, vocabOf, type Progress, type Rec, type ReviewItem } from '../review/reviewModel';
-import { itemsOf, loadSet, type BankMeta, type BankSet } from './bankStore';
+import { itemsOf, loadSet, shownTitle, type BankMeta, type BankSet } from './bankStore';
 
 const EMPTY: Rec = {};
 const TOOLS = [['exp', '해설', Lightbulb], ['voc', '단어', BookOpen]] as const;
@@ -105,7 +105,7 @@ export function BankPractice({ meta, startAt, before, total, onPrev, onNext, onD
   return (
     <>
       <div className="qb-head">
-        <p className="qb-crumb"><b>{meta.type}</b> · {meta.date} · {meta.title}</p>
+        <p className="qb-crumb"><b>{meta.type}</b> · {meta.date} · {shownTitle(meta.title)}</p>
         <span className="tr-score">{graded ? <>맞힌 문제 <b>{score.ok}</b> / {score.total} (푼 문제 {score.done})</> : <>푼 문제 <b>{score.done}</b> / {score.total}</>}</span>
       </div>
       {items.length > 1 && <div className="tr-chips" role="navigation" aria-label="문제 번호">
