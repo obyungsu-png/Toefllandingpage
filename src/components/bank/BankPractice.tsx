@@ -1,19 +1,19 @@
 /** 문제은행 묶음 하나를 푸는 화면 */
 import { useEffect, useRef, useState } from 'react';
-import { ArrowLeft, ArrowRight, BookOpen, Eye, EyeOff, Lightbulb, Pause, Pen, Play, RotateCcw, Volume2 } from 'lucide-react';
+import { ArrowLeft, ArrowRight, BookOpen, Eye, EyeOff, Lightbulb, Pause, Pen, Play, RotateCcw, Search, Volume2 } from 'lucide-react';
 import { ReviewAssistantPanel } from '../ReviewAssistantPanel';
 import { ToeflAiWidget } from '../ToeflAiWidget';
 import { tutorQuestionsFor } from '../../utils/tutorQuestions';
 import { createCachedAudio, getGlobalAudioVolume } from '../../utils/mediaCache';
 import { InkLayer, type InkPage } from '../review/InkLayer';
-import { Explain, GUIDE, Modal, Verdict, Words } from '../review/TpoReview';
+import { Analysis, Explain, GUIDE, Modal, Verdict, Words } from '../review/TpoReview';
 import { Choices, Essay, interviewText, Material, Player, Ring, Script, Sentence, Speak, speakLimit } from '../review/ReviewParts';
 import { speakWithBritishFemaleVoice } from '../../utils/tts';
 import { isOpen, rightCount, splitExplanation, tally, vocabOf, type Progress, type Rec, type ReviewItem } from '../review/reviewModel';
 import { itemsOf, loadSet, shownTitle, type BankMeta, type BankSet } from './bankStore';
 
 const EMPTY: Rec = {};
-const TOOLS = [['exp', '해설', Lightbulb], ['voc', '단어', BookOpen]] as const;
+const TOOLS = [['exp', '해설', Lightbulb], ['ana', '분석', Search], ['voc', '단어', BookOpen]] as const;
 type Tool = (typeof TOOLS)[number][0];
 const read = <T extends object>(key: string): T => { try { return JSON.parse(localStorage.getItem(key) || '{}'); } catch { return {} as T; } };
 /** 빈 기록은 남기지 않는다 */
@@ -154,7 +154,7 @@ export function BankPractice({ meta, startAt, before, total, onPrev, onNext, onD
         <Modal title={`${it.label}번 ${TOOLS.find(t => t[0] === tool)![1]}`} onClose={() => setTool(null)}>
           {tool === 'voc' ? <Words list={vocabOf(items.filter(x => x.group === it.group))} reading={it.section === 'Reading'} />
             : !rec.done ? <div className="tr-block"><p>아직 풀지 않은 문제예요.</p><div className="tr-row tr-nav"><button type="button" className="tr-btn primary" onClick={() => setRec({ done: 1 })}>{isOpen(it) ? '바로 보기' : '정답 보고 열기'}</button></div></div>
-            : <Explain key={unique.key} it={unique} rec={rec} ask={askTutor} />}
+            : tool === 'exp' ? <Explain key={unique.key} it={unique} rec={rec} ask={askTutor} /> : <Analysis key={unique.key} it={unique} rec={rec} ask={askTutor} />}
         </Modal>
       )}
       <p className="qb-tip">스페이스 키로 듣고, ← → 키로 문제를 넘길 수 있어요.</p>
