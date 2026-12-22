@@ -45,7 +45,7 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
         Authorization: `Bearer ${CLAUDE_API_KEY}`,
       },
       body: JSON.stringify({
-        model: model || 'claude-sonnet-5',
+        model: model || 'claude-opus-5-6',
         messages,
         max_tokens: max_tokens || 1200,
         temperature: temperature || 0.6,

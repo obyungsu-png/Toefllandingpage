@@ -25,7 +25,7 @@ const CLAUDE_PROXY_ENDPOINT = isElectron
     'https://toefl-allmyexam.vercel.app/api/claude/chat/completions'
   : '/api/claude/chat/completions';
 // GLM이 실패할 때 대신 답하는 Claude 모델. 다른 모델로 바꾸려면 이 한 줄만 고치면 된다.
-const CLAUDE_MODEL = 'claude-sonnet-5';
+const CLAUDE_MODEL = 'claude-opus-5-6';
 export const CLAUDE_MODEL_LABEL = 'Claude';
 
 export const AI_ENDPOINTS = {
