@@ -246,7 +246,10 @@ export const hashOf = (s: string) => { let h = 7; for (const c of s) h = (h * 31
 export const noteSourceOf = (it: ReviewItem) => (it.section === 'Reading' || it.section === 'Listening') ? filled(it.passageText || it.scriptText || '').trim() : '';
 export const noteItemHash = (it: ReviewItem) => it.kind === 'sentence'
   ? hashOf(`s|${it.answerText}|${(it.q.words || []).join('|')}`)
-  : hashOf(`c|${it.q.questionText || ''}|${it.options.join('|')}|${it.answer}`);
+  : it.kind === 'choice'
+  ? hashOf(`c|${it.q.questionText || ''}|${it.options.join('|')}|${it.answer}`)
+  // 말하기 · 쓰기 · 빈칸은 질문 문장이 모두 같을 수 있어 내용까지 넣는다
+  : hashOf(`${it.kind}|${it.q.questionText || ''}|${it.scriptText || ''}|${it.passageText || ''}|${it.q.correctAnswer || ''}|${it.q.emailScenario || ''}|${it.q.modelAnswer || ''}`);
 
 export const scriptLines = (script: string): { who: string; text: string }[] =>
   script.split('\n').map(l => l.trim()).filter(Boolean).map(l => {
