@@ -11,6 +11,7 @@ import { ReadingReviewPassage } from '../ReadingReviewPassage';
 import { renderDailyLifePassage } from '../ReadDailyLifeTemplates';
 import { buildAcademicDiscussionProps, buildEmailWritingQuestion } from '../WritingSectionWrapper';
 import { blankRight, scriptLines, sentenceOf, type Rec, type ReviewItem } from './reviewModel';
+import { discussionAvatars } from './discussionAvatars';
 
 export const LETTERS = 'ABCDEFGH';
 /** 인터뷰 질문 문장. '(Question 8 — audio only)' 같은 자리 표시 글이나 'Please answer the interviewer's question.' 같은 안내문은 질문으로 치지 않는다 */
@@ -136,7 +137,7 @@ function Cloze({ it, rec, set }: { it: ReviewItem; rec: Rec; set: SetRec }) {
 
 function Post({ image, name, text }: { image?: string; name: string; text: string }) {
   if (!text) return null;
-  return <div className="tr-post">{image && <img src={image} alt="" />}<div><b>{name}</b><p>{text}</p></div></div>;
+  return <div className="tr-post stack"><div className="tr-who">{image && <img src={image} alt="" />}<b>{name}</b></div><p>{text}</p></div>;
 }
 
 /* ---------- 왼쪽: 읽거나 들을 자료 ---------- */
@@ -154,7 +155,7 @@ export function Material({ it, rec, set, testId, passageKey }: { it: ReviewItem;
       <h2 className="tr-title">Make an appropriate sentence.</h2>
       {q.context && <p className="tr-context">{q.context}</p>}
       <Post image={q.avatar1ImageUrl} name="Question" text={q.questionText} />
-      {q.avatar2ImageUrl && <div className="tr-post"><img src={q.avatar2ImageUrl} alt="" /><div><b>Answer</b><p className="tr-note">단어를 놓아 대답을 완성하세요.</p></div></div>}
+      {q.avatar2ImageUrl && <div className="tr-post stack"><div className="tr-who"><img src={q.avatar2ImageUrl} alt="" /><b>Answer</b></div><p className="tr-note">단어를 놓아 대답을 완성하세요.</p></div>}
     </>
   );
   if (it.kind === 'essay') {
@@ -170,12 +171,16 @@ export function Material({ it, rec, set, testId, passageKey }: { it: ReviewItem;
       );
     }
     const d = buildAcademicDiscussionProps(q);
+    const people = [
+      { name: d.professorName || 'Professor', image: q.professorImageUrl, text: d.professorMessage },
+      { name: d.student1Name || 'Student 1', image: q.student1ImageUrl, text: d.student1Message },
+      { name: d.student2Name || 'Student 2', image: q.student2ImageUrl, text: d.student2Message },
+    ];
+    const faces = discussionAvatars(people);
     return (
       <>
         {(q.context || q.questionText) && <p className="tr-context">{q.context || q.questionText}</p>}
-        <Post image={q.professorImageUrl} name={d.professorName || 'Professor'} text={d.professorMessage} />
-        <Post image={q.student1ImageUrl} name={d.student1Name || 'Student 1'} text={d.student1Message} />
-        <Post image={q.student2ImageUrl} name={d.student2Name || 'Student 2'} text={d.student2Message} />
+        {people.map((p, i) => <Post key={i} image={faces[i]} name={p.name} text={p.text} />)}
       </>
     );
   }
