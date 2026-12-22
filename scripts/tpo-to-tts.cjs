@@ -58,8 +58,20 @@ function parseTurns(script, defaultVoice) {
   return turns;
 }
 
-/** 턴별 mp3 를 문장 사이 쉼(대화 0.5초, 내레이터 뒤 0.8초)과 함께 하나로 (24kHz mono 64kbps) */
-function joinWithPauses(partFiles, turns, outFile) {
+/** 문장 단위로 나누기 — 긴 글을 한 번에 합성하면 클론 음색이 중간에 끊기거나 음색이 흔들림 */
+function splitSentences(text) {
+  const parts = text.match(/[^.!?]+(?:[.!?]+["')\]]*|$)\s*/g) || [text];
+  const out = [];
+  for (const p of parts.map((x) => x.trim()).filter(Boolean)) {
+    // 너무 짧은 조각("Yes.", "Okay.")은 앞 문장에 붙여 억양이 자연스럽게
+    if (out.length && (p.length < 12 || out[out.length - 1].length < 12) && out[out.length - 1].length + p.length < 160) out[out.length - 1] += ' ' + p;
+    else out.push(p);
+  }
+  return out;
+}
+
+/** mp3 조각들을 지정한 쉼(초)과 함께 하나로 (24kHz mono 64kbps). gaps[i] = i번째 조각 뒤 쉼 */
+function joinWithPauses(partFiles, gaps, outFile) {
   const args = ['-hide_banner', '-loglevel', 'error', '-y'];
   partFiles.forEach((f) => args.push('-i', f));
   let filter = '';
@@ -68,7 +80,7 @@ function joinWithPauses(partFiles, turns, outFile) {
     filter += `[${i}:a]aresample=24000,aformat=channel_layouts=mono[a${i}];`;
     labels.push(`[a${i}]`);
     if (i < partFiles.length - 1) {
-      const gap = turns[i][0] === SPEAKER_VOICE.narrator ? 0.8 : 0.5;
+      const gap = gaps[i];
       filter += `anullsrc=r=24000:cl=mono,atrim=0:${gap}[s${i}];`;
       labels.push(`[s${i}]`);
     }
@@ -128,15 +140,18 @@ async function main() {
     i++;
     // 섹션 내 위치(1부터) 기준 — questionNumber 는 모듈마다 겹칠 수 있어 파일명 충돌
     const base = `tpo${n}-${(g.type.split(' ')[0] || 'x').toLowerCase()}-${String(g.targets[0].idx + 1).padStart(2, '0')}`;
-    const parts = [];
-    for (let t = 0; t < g.turns.length; t++) {
-      const f = path.join(tmpDir, `${base}-${t}.mp3`);
-      fs.writeFileSync(f, await synth(g.turns[t][1], g.turns[t][0]));
-      parts.push(f);
+    // 화자 턴 → 문장 조각 (조각 사이 0.3초, 화자 바뀔 때 0.5초, 내레이터 뒤 0.8초)
+    const jobs = [];
+    g.turns.forEach(([voice, text], t) => {
+      const sents = splitSentences(text);
+      sents.forEach((sent, k) => jobs.push({ voice, text: sent, gap: k < sents.length - 1 ? 0.3 : (voice === SPEAKER_VOICE.narrator ? 0.8 : 0.5) }));
+    });
+    const parts = jobs.map((_, k) => path.join(tmpDir, `${base}-${k}.mp3`));
+    for (let k = 0; k < jobs.length; k += 4) {
+      await Promise.all(jobs.slice(k, k + 4).map(async (j, m) => fs.writeFileSync(parts[k + m], await synth(j.text, j.voice))));
     }
     const out = path.join(outDir, `${base}.mp3`);
-    if (parts.length === 1) fs.copyFileSync(parts[0], out);
-    else joinWithPauses(parts, g.turns, out);
+    joinWithPauses(parts, jobs.map((j) => j.gap), out);
     g.file = out;
     g.name = `tts-${base}-${Date.now().toString(36)}.mp3`;
     const voices = [...new Set(g.turns.map((x) => x[0]))].join('/');
