@@ -4,7 +4,7 @@
  * 배치는 HSK2 사이트의 [복습용] 화면을 따랐다. 푼 기록과 필기는 이 브라우저에 저장된다.
  */
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
-import { ArrowLeft, ArrowRight, BookOpen, ChevronDown, FileText, Lightbulb, Loader2, MessageCircle, Moon, Pen, RotateCcw, Search, Sparkles, Sun, X } from 'lucide-react';
+import { ArrowLeft, ArrowRight, BookOpen, ChevronDown, FileText, Lightbulb, Loader2, MessageCircle, Moon, Pen, RotateCcw, Sparkles, Sun, X } from 'lucide-react';
 import type { TPOTest } from '../ContentManagement';
 import { ReviewAssistantPanel } from '../ReviewAssistantPanel';
 import { ToeflAiWidget } from '../ToeflAiWidget';
@@ -25,7 +25,7 @@ export const GUIDE: Record<ReviewItem['kind'], string> = {
   speak: '듣고 나서 녹음하세요. 예시 답안과 비교하거나 AI 채점을 받을 수 있어요.',
 };
 const EMPTY: Rec = {};
-type Tab = 'exp' | 'ana' | 'voc' | 'book' | 'reset';
+type Tab = 'exp' | 'voc' | 'book' | 'reset';
 
 const load = <T,>(key: string, d: T): T => { try { return JSON.parse(localStorage.getItem(key) || '') as T; } catch { return d; } };
 const store = (key: string, v: unknown) => { try { localStorage.setItem(key, JSON.stringify(v)); } catch { /* 저장 공간이 가득 차면 이번 화면에서만 유지 */ } };
@@ -197,21 +197,21 @@ export function TpoReview({ test, title, bank, initialSection, onExit }: TpoRevi
         sentenceTimestamps={it.q.sentenceTimestamps} translationNote={it.q.translationNote} hidePlay
         extraTools={<>
           <button type="button" className="review-widget-card" data-active={pen || undefined} aria-pressed={pen} style={{ ['--w-accent' as string]: 'var(--accent)', ['--w-soft' as string]: 'var(--soft)', ['--w-border' as string]: 'var(--accent)' }} onClick={() => setPen(!pen)}><Pen size={20} /><span className="review-widget-label">펜</span></button>
-          {toolBtn('exp', '해설', Lightbulb)}{toolBtn('ana', '분석', Search)}{toolBtn('voc', '단어', BookOpen)}
+          {toolBtn('exp', '해설', Lightbulb)}{toolBtn('voc', '단어', BookOpen)}
         </>} />
       <ToeflAiWidget position="right" zIndex={86} showFab={false} open={tutorOpen} onOpenChange={setTutorOpen} pinnable initialQuestion={ask}
         contextLabel={`${it.section} · ${it.type}`} suggestedQuestions={tutorQuestionsFor(it.section, it.type)}
         questionData={{ ...it.q, passageText: it.passageText, scriptText: it.scriptText, userAnswer: rec.pick != null ? it.options[rec.pick] : rec.text }} />
 
       {tab && (
-        <Modal title={{ exp: `${it.label}번 해설`, ana: `${it.label}번 분석`, voc: `${it.label}번 단어`, book: `${sec.name} 단어장`, reset: `${sec.name} 다시 풀기` }[tab]} onClose={() => setTab(null)}>
+        <Modal title={{ exp: `${it.label}번 해설`, voc: `${it.label}번 단어`, book: `${sec.name} 단어장`, reset: `${sec.name} 다시 풀기` }[tab]} onClose={() => setTab(null)}>
           {tab === 'reset' ? (
             <div className="tr-block"><p>{sec.name} 영역에서 푼 기록을 지우고 처음부터 다시 풀까요? 지운 기록은 되돌릴 수 없어요. 필기는 남아요.</p>
               <div className="tr-row tr-nav"><button type="button" className="tr-btn primary" onClick={() => { setProgress(p => { const n = { ...p }; sec.items.forEach(x => delete n[x.key]); return n; }); open(sec.name, sec.items[0].key); }}>기록 지우고 다시 풀기</button><button type="button" className="tr-btn" onClick={() => setTab(null)}>취소</button></div></div>
           ) : tab === 'book' ? <Words list={vocabOf(sec.items)} reading={sec.name === 'Reading'} />
             : tab === 'voc' ? <Words list={vocabOf(groupItems)} reading={sec.name === 'Reading'} />
             : !rec.done ? <div className="tr-block"><p>아직 풀지 않은 문제예요.</p><div className="tr-row tr-nav"><button type="button" className="tr-btn primary" onClick={() => setRec({ done: 1 })}>정답 보고 열기</button></div></div>
-            : tab === 'exp' ? <Explain it={it} ask={askTutor} /> : <Analysis key={it.key} it={it} rec={rec} ask={askTutor} />}
+            : <Explain key={it.key} it={it} rec={rec} ask={askTutor} />}
         </Modal>
       )}
     </div>
@@ -268,22 +268,10 @@ export function Words({ list, reading }: { list: [string, string][]; reading: bo
   return <table className="tr-words"><tbody>{list.map(([w, m]) => <tr key={w}><td lang="en">{w}</td><td>{m}</td></tr>)}</tbody></table>;
 }
 
-export function Explain({ it, ask }: { it: ReviewItem; ask: (t: string) => void }) {
+/** 해설 창 — 정답 · 풀이 · 보기 분석(AI) · 해석 · 예시 답안 · 스크립트를 한곳에 모은다 */
+export function Explain({ it, rec, ask }: { it: ReviewItem; rec: Rec; ask: (t: string) => void }) {
   const { note, samples } = splitExplanation(it.q);
   const plain = it.kind === 'sentence' && /^단어\s*은행/.test(note) ? '' : note;
-  return (
-    <>
-      {!isOpen(it) && it.answerText && <Block head="정답"><p className="tr-text">{it.answer >= 0 ? `${LETTERS[it.answer]}. ${it.options[it.answer]}` : it.answerText}</p></Block>}
-      {plain && <Block head={isOpen(it) ? '이렇게 답하세요' : '풀이'}><p className="tr-text">{plain}</p></Block>}
-      {samples.map((s, i) => <Block key={i} head={s.title}><p className="tr-sample">{s.text}</p></Block>)}
-      {it.scriptText && <Script text={it.scriptText} />}
-      {!plain && !samples.length && <p className="tr-note">등록된 풀이가 없어요. AI 튜터에게 물어보세요.</p>}
-      <div><button type="button" className="tr-btn" onClick={() => ask('이 문제를 더 자세히 설명해 줘')}><MessageCircle size={16} />AI 튜터에게 더 물어보기</button></div>
-    </>
-  );
-}
-
-export function Analysis({ it, rec, ask }: { it: ReviewItem; rec: Rec; ask: (t: string) => void }) {
   const cacheKey = `tpo-review-ai:${it.key}`;
   const [text, setText] = useState(() => localStorage.getItem(cacheKey) || ''), [busy, setBusy] = useState(false), [error, setError] = useState(false);
   const canAnalyse = it.kind === 'choice' && it.options.length > 0 && it.answer >= 0 || it.kind === 'sentence' && !!it.sentence;
@@ -302,16 +290,21 @@ export function Analysis({ it, rec, ask }: { it: ReviewItem; rec: Rec; ask: (t: 
   };
   return (
     <>
-      {it.options.length > 0 && <Block head="보기"><ul className="tr-why">{it.options.map((o, i) => (
+      {it.options.length > 0 && <Block head="정답"><ul className="tr-why">{it.options.map((o, i) => (
         <li key={i} className={i === it.answer ? 'correct' : i === rec.pick ? 'wrong' : ''}><span className="tr-letter">{LETTERS[i]}</span><span>{o}{i === it.answer && <em>정답</em>}{i === rec.pick && i !== it.answer && <em className="mine">내가 고른 답</em>}</span></li>
       ))}</ul></Block>}
+      {!it.options.length && !isOpen(it) && it.answerText && <Block head="정답"><p className="tr-text">{it.answerText}</p></Block>}
+      {plain && <Block head={isOpen(it) ? '이렇게 답하세요' : '풀이'}><p className="tr-text">{plain}</p></Block>}
       {it.q.analysisNote && <Block head="분석"><p className="tr-text">{it.q.analysisNote}</p></Block>}
-      {it.q.translationNote && <Block head="해석"><p className="tr-text">{it.q.translationNote}</p></Block>}
-      {rec.score && <Block head="AI 채점"><ul className="tr-lines">{rec.score.lines.map((l, i) => <li key={i}>{l}</li>)}</ul></Block>}
       {text ? <Block head={it.kind === 'sentence' ? 'AI 문장 분석' : 'AI 보기 분석'}><p className="tr-text">{text}</p></Block>
         : canAnalyse && <div><button type="button" className="tr-btn primary" disabled={busy} onClick={run}>{busy ? <Loader2 size={16} className="animate-spin" /> : <Sparkles size={16} />}{busy ? '분석하는 중' : it.kind === 'sentence' ? 'AI로 문장 구조 분석하기' : 'AI로 보기마다 이유 보기'}</button></div>}
       {error && <p className="tr-result bad" role="alert">분석하지 못했어요. 잠시 뒤 다시 눌러 주세요.</p>}
-      <div><button type="button" className="tr-btn" onClick={() => ask(it.options.length ? '보기마다 왜 맞고 틀린지 분석해 줘' : '이 문제를 분석해 줘')}><MessageCircle size={16} />AI 튜터에게 물어보기</button></div>
+      {rec.score && <Block head="AI 채점"><ul className="tr-lines">{rec.score.lines.map((l, i) => <li key={i}>{l}</li>)}</ul></Block>}
+      {it.q.translationNote && <Block head="해석"><p className="tr-text">{it.q.translationNote}</p></Block>}
+      {samples.map((s, i) => <Block key={i} head={s.title}><p className="tr-sample">{s.text}</p></Block>)}
+      {it.scriptText && <Script text={it.scriptText} />}
+      {!plain && !samples.length && !canAnalyse && <p className="tr-note">등록된 풀이가 없어요. AI 튜터에게 물어보세요.</p>}
+      <div><button type="button" className="tr-btn" onClick={() => ask('이 문제를 더 자세히 설명해 줘')}><MessageCircle size={16} />AI 튜터에게 더 물어보기</button></div>
     </>
   );
 }

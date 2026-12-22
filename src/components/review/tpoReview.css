@@ -53,7 +53,7 @@
 .tr-color:before{content:'';width:18px;height:18px;border-radius:50%;background:var(--c);box-shadow:0 0 0 1px #8885}.tr-width:before{content:'';width:18px;height:var(--w);border-radius:9px;background:currentColor}
 /* 오른쪽 도구 묶음은 ReviewAssistantPanel 이 그린다 — 어두운 화면 색만 맞춤 */
 .tr-root.dark .review-widget-card{background:var(--surface);color:var(--ink);border-color:var(--line)}.tr-root.dark .review-widget-card[data-active='true']{background:var(--soft);color:var(--accent);border-color:var(--accent)}
-/* 해설 · 분석 · 단어 창 */
+/* 해설 · 단어 창 */
 .tr-shade{position:fixed;inset:0;z-index:88;display:grid;place-items:center;padding:14px;background:#0a1c1e66}.tr-modal{display:flex;flex-direction:column;width:min(820px,100%);max-height:min(84vh,860px);border-radius:16px;background:var(--surface);box-shadow:0 18px 50px #0005;overflow:hidden}
 .tr-modal>header{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 14px 11px 24px;border-bottom:1px solid var(--line)}.tr-modal>header h2{font-size:17px;font-weight:700}.tr-modalbody{overflow:auto;padding:22px 24px;display:grid;gap:22px;align-content:start}
 .tr-block p{white-space:pre-wrap}.tr-block .tr-text{font-size:16px;line-height:1.75}.tr-why{list-style:none;margin:0;padding:0;display:grid;gap:10px}.tr-why li{display:flex;gap:12px;align-items:flex-start}.tr-why em{margin-left:9px;font-style:normal;font-size:13px;font-weight:700;color:var(--ok)}.tr-why .mine{color:var(--bad)}

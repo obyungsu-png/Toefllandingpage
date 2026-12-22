@@ -33,7 +33,7 @@ interface ReviewAssistantPanelProps {
   /** 문장별 타임스탬프 (초 단위) — CMS에 입력되면 정확한 오디오-텍스트 싱크.
    *  없으면 글자 수 비율로 근사 (기존 동작 유지) */
   sentenceTimestamps?: { start: number; end: number }[];
-  /** 아이콘 묶음 맨 위에 추가로 보여 줄 버튼들 (복습 화면의 펜 · 해설 · 분석 · 단어) */
+  /** 아이콘 묶음 맨 위에 추가로 보여 줄 버튼들 (복습 화면의 펜 · 해설 · 단어) */
   extraTools?: ReactNode;
   /** 재생 버튼 숨김 — 화면에 플레이어가 이미 있을 때 */
   hidePlay?: boolean;
