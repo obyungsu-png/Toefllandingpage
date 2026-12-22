@@ -334,8 +334,8 @@ export function Explain({ it, rec, ask }: { it: ReviewItem; rec: Rec; ask: (t: s
       </Block>}
       {it.q.translationNote && <More head="전문해석"><p className="tr-text">{it.q.translationNote}</p></More>}
       {it.scriptText && <More head={it.section === 'Listening' ? '듣기 원문' : '원문'}><Script text={it.scriptText} /></More>}
-      {empty && <p className="tr-note">등록된 해설이 없어요. AI 튜터에게 물어보세요.</p>}
-      <div><button type="button" className="tr-btn" onClick={() => ask('이 문제의 정답과 해설을 자세히 알려 줘')}><MessageCircle size={16} />AI 튜터에게 더 물어보기</button></div>
+      {empty && <p className="tr-note">이 문제에는 아직 해설이 없어요. AI 튜터에게 물어보세요.</p>}
+      <div><button type="button" className="tr-btn" onClick={() => ask(it.options.length ? '이 문제의 정답과 해설, 선택지별로 맞고 틀린 이유, 지문 해석을 자세히 알려줘.' : '이 문제의 정답과 해설, 지문 해석을 자세히 알려줘.')}><MessageCircle size={16} />AI 튜터에게 더 물어보기</button></div>
     </>
   );
 }
@@ -354,11 +354,11 @@ export function Analysis({ it, rec, ask }: { it: ReviewItem; rec: Rec; ask: (t: 
   return (
     <>
       {canStructure && <Block head="문장 구조">{ai.text ? <p className="tr-text">{ai.text}</p> : <AiButton busy={ai.busy} label={sentence ? 'AI로 문장 구조 분석하기' : 'AI로 근거 문장 구조 보기'} onClick={ai.run} />}{ai.error && <Failed />}</Block>}
-      {memo && <Block head="근거 · 분석 메모"><p className="tr-text">{memo}</p></Block>}
+      {memo && <Block head="근거·분석 메모"><p className="tr-text">{memo}</p></Block>}
       {plan && <Block head={`풀이 전략 · ${plan.name}`}><ul className="tr-lines">{plan.tips.map((t, i) => <li key={i}>{t}</li>)}</ul></Block>}
       {rec.score && <Block head="AI 채점"><ul className="tr-lines">{rec.score.lines.map((l, i) => <li key={i}>{l}</li>)}</ul></Block>}
       {!canStructure && !memo && !plan && !rec.score && <p className="tr-note">이 문제에는 아직 분석이 없어요. AI 튜터에게 물어보세요.</p>}
-      <div><button type="button" className="tr-btn" onClick={() => ask(it.options.length ? '이 문제의 문장 구조와 근거, 풀이 전략을 분석해 줘' : '이 문제를 분석해 줘')}><MessageCircle size={16} />AI 튜터에게 분석 물어보기</button></div>
+      <div><button type="button" className="tr-btn" onClick={() => ask('이 문제의 문장 구조와 정답의 근거, 풀이 전략을 분석해줘.')}><MessageCircle size={16} />AI 튜터에게 분석 물어보기</button></div>
     </>
   );
 }
