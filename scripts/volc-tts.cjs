@@ -119,6 +119,8 @@ async function synth(text, voice, opts = {}) {
         text,
         speaker,
         audio_params: { format: 'mp3', sample_rate: 24000, bit_rate: 64000, speech_rate: opts.speechRate ?? 0 },
+        // 말투 지시 (예: 'Speak like a professor giving a lecture.') — 읽지 않고 억양/분위기에만 반영
+        ...(opts.context ? { additions: JSON.stringify({ context_texts: [opts.context] }) } : {}),
       },
     }),
   });

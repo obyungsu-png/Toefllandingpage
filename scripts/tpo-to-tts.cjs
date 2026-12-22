@@ -34,6 +34,23 @@ const SPEAKER_VOICE = {
   professor: 'M3',
   announcer: 'F3',
 };
+// 유형별 말투: 속도(speechRate -50..100), 문장 사이 쉼, 화자 바뀔 때 쉼, 말투 지시
+// 내레이터(안내) 줄은 모든 세트에서 같은 톤을 쓰도록 말투 지시/속도를 적용하지 않음
+const STYLES = {
+  conversation: { speechRate: 6, sentGap: 0.2, turnGap: 0.35, context: 'A casual, friendly chat between two college students on campus. Warm, relaxed and natural, like talking to a friend.' },
+  announcement: { speechRate: 0, sentGap: 0.4, turnGap: 0.5, context: 'A clear, steady announcement read to a group, like a calm narrator giving information. Even pace and neutral tone.' },
+  lecture:      { speechRate: -4, sentGap: 0.45, turnGap: 0.5, context: 'A university professor teaching a class. Explaining ideas clearly and engagingly, with natural emphasis, like a real classroom lecture.' },
+  response:     { speechRate: 0, sentGap: 0.3, turnGap: 0.4, context: 'Speaking naturally and casually to someone on campus.' },
+  default:      { speechRate: 0, sentGap: 0.3, turnGap: 0.5, context: '' },
+};
+function styleFor(type) {
+  const t = type.toLowerCase();
+  if (/conversation/.test(t)) return STYLES.conversation;
+  if (/announcement/.test(t)) return STYLES.announcement;
+  if (/academic talk|lecture/.test(t)) return STYLES.lecture;
+  if (/listen and response/.test(t)) return STYLES.response;
+  return STYLES.default;
+}
 const RESPONSE_VOICE = ROLES.responseQ; // Listen and Response 질문 (M3)
 const REPEAT_VOICE = 'F3';              // Speaking Listen and Repeat
 
@@ -141,14 +158,25 @@ async function main() {
     // 섹션 내 위치(1부터) 기준 — questionNumber 는 모듈마다 겹칠 수 있어 파일명 충돌
     const base = `tpo${n}-${(g.type.split(' ')[0] || 'x').toLowerCase()}-${String(g.targets[0].idx + 1).padStart(2, '0')}`;
     // 화자 턴 → 문장 조각 (조각 사이 0.3초, 화자 바뀔 때 0.5초, 내레이터 뒤 0.8초)
+    // --reuse: 미리듣기로 이미 확인한 파일을 그대로 업로드 (다시 합성하지 않음)
+    const ready = path.join(outDir, `${base}.mp3`);
+    if (rest.includes('--reuse') && fs.existsSync(ready)) {
+      g.file = ready;
+      g.name = `tts-${base}-${Date.now().toString(36)}.mp3`;
+      console.log(`  [${i}/${groups.size}] ${path.basename(ready)} (기존 파일 사용)`);
+      continue;
+    }
+    const st = styleFor(g.type);
     const jobs = [];
-    g.turns.forEach(([voice, text], t) => {
+    g.turns.forEach(([voice, text]) => {
+      const isNarr = voice === SPEAKER_VOICE.narrator && g.turns.length > 1;
+      const opts = isNarr ? {} : { speechRate: st.speechRate, context: st.context };
       const sents = splitSentences(text);
-      sents.forEach((sent, k) => jobs.push({ voice, text: sent, gap: k < sents.length - 1 ? 0.3 : (voice === SPEAKER_VOICE.narrator ? 0.8 : 0.5) }));
+      sents.forEach((sent, k) => jobs.push({ voice, text: sent, opts, gap: k < sents.length - 1 ? st.sentGap : (isNarr ? 0.8 : st.turnGap) }));
     });
     const parts = jobs.map((_, k) => path.join(tmpDir, `${base}-${k}.mp3`));
     for (let k = 0; k < jobs.length; k += 4) {
-      await Promise.all(jobs.slice(k, k + 4).map(async (j, m) => fs.writeFileSync(parts[k + m], await synth(j.text, j.voice))));
+      await Promise.all(jobs.slice(k, k + 4).map(async (j, m) => fs.writeFileSync(parts[k + m], await synth(j.text, j.voice, j.opts))));
     }
     const out = path.join(outDir, `${base}.mp3`);
     joinWithPauses(parts, jobs.map((j) => j.gap), out);
