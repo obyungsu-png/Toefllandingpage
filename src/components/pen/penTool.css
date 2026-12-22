@@ -1,0 +1,53 @@
+/* 보조자료 HTML(자료방)의 펜과 같은 모양 — 오른쪽 아래 유리 버튼, "펜" 창, 캔버스 */
+.pt-scope{--pt-surface:#ffffff;--pt-bg:#ffffff;--pt-line:#B7C3D0;--pt-ink:#1a1a1a;--pt-muted:#555;--pt-accent:#1F3A68;--pt-accent-soft:#EEF3F8;--pt-ok:#1B7A3D;
+  font-family:Arial,"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-serif;font-size:16px;line-height:1.65;color:var(--pt-ink)}
+.pt-scope *,.pt-scope *::before,.pt-scope *::after{box-sizing:border-box}
+
+/* 캔버스 — 펜이 꺼져 있으면 클릭이 그대로 아래로 지나간다 */
+.pt-ink{position:fixed;left:0;top:0;z-index:9990;pointer-events:none;touch-action:none}
+.pt-ink.pt-fill{position:absolute;z-index:5}
+.pt-ink.pt-on{pointer-events:auto;cursor:crosshair}
+
+/* 오른쪽 아래 버튼 */
+.pt-fab{position:fixed;right:14px;bottom:14px;z-index:10000;display:grid;gap:8px;transform-origin:100% 100%}
+.pt-tab{all:unset;cursor:pointer;width:44px;height:44px;display:grid;place-items:center;align-content:center;gap:0;border-radius:12px;font-size:11px;font-weight:700;line-height:1.2;color:#1c2233;
+  font-family:Arial,"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+  background:rgb(255 255 255 / .55);border:1px solid rgb(0 0 0 / .08);box-shadow:0 2px 8px rgb(0 0 0 / .10);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);opacity:.75;transition:opacity .15s,background-color .15s}
+.pt-tab .pt-ic{font-size:17px;line-height:1.1}
+.pt-tab:hover,.pt-tab:focus-visible{opacity:1;background:rgb(255 255 255 / .9)}
+.pt-tab:focus-visible{outline:2px solid var(--pt-accent,#1F3A68);outline-offset:2px}
+.pt-tab[aria-pressed="true"]{opacity:1;background:rgb(31 58 104 / .88);color:#fff}
+.pt-tab.pt-live{opacity:1;box-shadow:inset 0 0 0 2px #D32F2F;color:#D32F2F}
+/* 복습 화면의 펜 위젯 버튼에도 같은 빨간 테두리 */
+.review-widget-card[data-pen-live]{box-shadow:inset 0 0 0 2px #D32F2F;color:#D32F2F}
+
+/* 창 */
+.pt-modal{position:fixed;inset:0;z-index:10050;background:rgb(10 14 24 / .45);display:grid;place-items:center;padding:16px}
+.pt-mbox{background:var(--pt-surface);color:var(--pt-ink);border-radius:14px;width:min(430px,100%);max-height:min(82vh,900px);display:flex;flex-direction:column;box-shadow:0 18px 50px rgb(0 0 0 / .3);overflow:hidden}
+.pt-mhead{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px 12px 22px;border-bottom:1px solid var(--pt-line);font-weight:700}
+.pt-mx{all:unset;cursor:pointer;width:32px;height:32px;display:grid;place-items:center;border-radius:8px;font-size:1rem}.pt-mx:hover{background:var(--pt-accent-soft)}
+.pt-panel{padding:20px 24px;display:grid;gap:14px;overflow:auto}
+.pt-tcard{border:1px solid var(--pt-line);border-radius:14px;padding:16px 18px;display:grid;gap:14px;background:var(--pt-bg);align-content:start}
+.pt-tcard header{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.pt-tcard header b{font-size:1rem}.pt-tcard header small{display:block;font-size:.76rem;color:var(--pt-muted);font-weight:400}
+.pt-tcard.off .pt-trow{opacity:.5}
+.pt-tgl{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:.88rem}
+.pt-tgl i{width:38px;height:22px;border-radius:999px;background:var(--pt-line);position:relative;transition:background-color .15s}
+.pt-tgl i::after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:#fff;transition:left .15s}
+.pt-tgl[aria-checked="true"] i{background:var(--pt-ok)}.pt-tgl[aria-checked="true"] i::after{left:19px}
+.pt-trow{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.pt-tl{width:40px;font-size:.78rem;font-weight:700;color:var(--pt-muted)}
+.pt-sw2{all:unset;cursor:pointer;display:grid;justify-items:center;gap:5px;min-width:50px;padding:7px 6px;border-radius:10px;border:2px solid transparent;font-size:.72rem;color:var(--pt-muted);font-weight:600}
+.pt-sw2:hover{background:var(--pt-surface)}.pt-sw2.sel{border-color:var(--pt-accent);background:var(--pt-surface);color:var(--pt-ink)}
+.pt-sw2 i{display:block}
+.pt-sw2 i.dot{width:22px;height:22px;border-radius:50%;border:0}
+.pt-sw2 i.bar{width:30px;border:0;border-radius:4px;background:var(--pt-ink);margin:auto 0}
+.pt-tcard footer{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:.76rem;color:var(--pt-muted);border-top:1px solid var(--pt-line);padding-top:10px}
+.pt-linkbtn{all:unset;cursor:pointer;color:var(--pt-accent);font-weight:600;font-size:.8rem;white-space:nowrap}
+.pt-tgl:focus-visible,.pt-sw2:focus-visible,.pt-linkbtn:focus-visible,.pt-mx:focus-visible{outline:2px solid var(--pt-accent);outline-offset:2px}
+@media print{.pt-ink,.pt-fab,.pt-modal{display:none!important}}
+/* 도구(펜 · 형광펜 · 지우개) · 되돌리기 */
+.pt-sw2 i.ico{font-style:normal;font-size:18px;line-height:22px;height:22px}
+.pt-links{display:flex;gap:12px;align-items:center}
+.pt-linkbtn:disabled{opacity:.4;cursor:default}
+.pt-ink.pt-on.pt-erase{cursor:cell}
