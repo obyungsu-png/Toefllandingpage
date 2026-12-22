@@ -47,7 +47,7 @@ function rolesOf(script, key) {
 const kindOf = (type) => (/conversation/i.test(type) ? 'conversation' : /announcement/i.test(type) ? 'announcement' : /talk|lecture/i.test(type) ? 'talk' : 'response');
 
 function planTpo(n, tpo) {
-  const speaking = (tpo.sections || []).filter((s) => /^speaking$/i.test(s.sectionType || '') && (s.questions || []).some((q) => q.audioUrl || q.videoUrl));
+  const speaking = (tpo.sections || []).filter((s) => /^speaking$/i.test(s.sectionType || '') && (s.questions || []).some((q) => q.audioUrl || q.videoUrl || (s.sectionType === 'Speaking' && q.scriptText))); // 앱은 'Speaking' 섹션만 씀 (소문자는 옛 자료)
   const ctx = speaking.flatMap((s) => s.questions).find((q) => /repeat/i.test(q.questionType || ''))?.context || '';
   const set = voicesForSet(n, ctx, INTERVIEWER[n]);
   const groups = [];
@@ -114,7 +114,7 @@ function planTpo(n, tpo) {
       const part = /interview/i.test(q.questionType || '') ? 'interview' : 'repeat';
       const block = Math.floor(count[part]++ / (part === 'repeat' ? 7 : 4));
       const text = squash(q.scriptText || (part === 'repeat' && q.correctAnswer) || '');
-      if (!q.audioUrl || q.videoUrl || !text) return;
+      if ((!q.audioUrl && sec.sectionType !== 'Speaking') || q.videoUrl || !text) return;
       const v = block === 0 ? set : voicesForSet(n + block, q.context || '');
       groups.push({ section: 'speaking', type: `${sec.sectionType} ${q.questionType}`, turns: [[v[part], text]], intro: null, targets: [{ sec, idx, q }], name: `tpo${n}-speaking-${String(idx + 1).padStart(2, '0')}` });
     });

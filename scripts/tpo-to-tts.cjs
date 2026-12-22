@@ -6,6 +6,7 @@
  *   node scripts/tpo-to-tts.cjs 27 --check    # 음성 인식으로 대본과 비교
  *   node scripts/tpo-to-tts.cjs 27 --apply    # 백업 → 업로드 → 음원·사진 교체 (만든 파일 그대로)
  *   … --section listening                     # 한 섹션만 (listening | speaking)
+ *   … --missing                               # 아직 음원이 없는 문항만
  *   node scripts/tpo-to-tts.cjs 27 --delete-old <replaced.json>   # 교체 후 옛 오디오 파일 삭제
  *
  * 누가 무엇을 읽는지는 tpo-plan.cjs, 인물별 음색은 listening-casting.cjs. 영상 질문은 건드리지 않는다.
@@ -245,7 +246,7 @@ async function applyAll(n, tpo, groups) {
     const si = tpo.sections.indexOf(t.sec), q = fresh.sections[si]?.questions?.[t.idx];
     if (!q || q.id !== t.q.id || (q.audioUrl || '') !== (t.q.audioUrl || '') || (q.scriptText || '') !== (t.q.scriptText || '')) throw new Error(`${g.name}: 그 사이 문항이 바뀜 — 저장하지 않음`);
     const rec = { section: t.sec.sectionType, idx: t.idx + 1, old: q.audioUrl, new: g.url };
-    if (q.audioUrl) q.audioUrl = g.url; // 원래 음원이 있던 문항만
+    if (q.audioUrl || g.section === 'speaking') q.audioUrl = g.url; // 리스닝은 원래 음원이 있던 문항만
     if (g.newPhoto) { rec.oldImage = q.imageUrl; rec.newImage = g.photo; q.imageUrl = g.photo; if (q.introImageUrl) q.introImageUrl = g.photo; }
     replaced.push(rec);
   }
@@ -264,7 +265,7 @@ async function main() {
   const only = rest.includes('--section') ? rest[rest.indexOf('--section') + 1] : '';
   const tpo = await fetchTpo(n);
   const { set, groups: all } = planTpo(n, tpo);
-  const groups = all.filter((g) => !only || g.section === only);
+  const groups = all.filter((g) => (!only || g.section === only) && (!rest.includes('--missing') || !g.targets.some((t) => t.q.audioUrl)));
   if (rest.includes('--check')) return check(n, groups);
   if (rest.includes('--apply')) return applyAll(n, tpo, groups);
   console.log(`TPO ${n} 목소리: 안내 ${set.intro}, Repeat ${set.repeat}, Interview ${set.interview}`);
@@ -274,7 +275,7 @@ async function main() {
 /** 교체된 옛 오디오 삭제 — 다른 TPO/Test 가 같은 파일을 쓰면 건너뜀 */
 async function deleteOld(n, replacedJson) {
   const replaced = JSON.parse(fs.readFileSync(replacedJson, 'utf8'));
-  const olds = [...new Set(replaced.map((x) => x.old))];
+  const olds = [...new Set(replaced.map((x) => x.old).filter(Boolean))];
   const all = [];
   for (const ep of ['tpo-tests', 'test-tests', 'training-tests']) {
     const r = await fetch(`${API}/${ep}`, { headers: H });
