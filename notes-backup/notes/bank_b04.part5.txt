@@ -1,0 +1,399 @@
+@Q 1383xp6
+[보기별]
+A (정답): 몇 년 걸릴 일을 몇 주 만에 해냈다고 하며 발견 과정이 빨라진다고 했습니다.
+B (오답): 오히려 비용을 줄인다(reduces costs)고 했습니다.
+C (오답): 실험실 작업이 필요 없다는 것이 아니라, 예측을 실험으로 검증해야 한다고 했습니다.
+D (오답): 연구자 수는 나오지 않습니다.
+[근거]
+근거 문장: In one case, researchers identified a promising compound for treating a rare disease in weeks, a task that would have taken years using traditional methods.
+구조: 수식어 In one case / 주어 researchers / 동사 identified / 목적어 a promising compound (for treating a rare disease가 수식) / 수식어 in weeks / 동격 a task (that would have taken years using traditional methods가 수식, 가정법 과거완료)
+해석: 한 사례에서 연구자들은 희귀병 치료에 유망한 화합물을 몇 주 만에 찾아냈는데, 기존 방법으로는 몇 년이 걸렸을 일이었습니다.
+[메모]
+in weeks와 would have taken years의 대비가 보기 A의 far less time-consuming의 근거이고, 앞 문장의 speeds up the discovery process도 같은 내용입니다. C는 before moving to the lab, must be validated experimentally와 어긋나는 함정입니다.
+
+@V 1383xp6
+drug discovery: 신약 개발
+trial and error: 시행착오
+drug candidate: 후보 약물
+time-consuming: 시간이 많이 걸리는
+promising: 유망한
+
+@Q dbfrxp
+[보기별]
+A (오답): 화학 공간의 크기를 줄이는 것이 아니라, 그 넓은 공간을 분석해 후보를 줄입니다.
+B (정답): 수백만 화합물의 결합력을 예측해 시험할 후보를 좁힌다고 했으므로 유망하지 않은 화합물을 걸러 냅니다.
+C (오답): 표적 단백질의 수를 늘린다는 말은 없습니다.
+D (오답): 모든 후보의 목록을 주는 것이 아니라 후보를 좁힙니다.
+[근거]
+근거 문장: For example, machine learning algorithms can predict the binding affinity of millions of compounds to a target protein, narrowing down candidates for testing.
+구조: 연결어 For example / 주어 machine learning algorithms / 동사 can predict / 목적어 the binding affinity of millions of compounds to a target protein / 분사구 narrowing down candidates for testing (결과)
+해석: 예를 들어 기계 학습 알고리즘은 수백만 개 화합물이 표적 단백질과 얼마나 잘 결합하는지 예측해 시험할 후보를 좁힐 수 있습니다.
+[메모]
+narrowing down candidates(후보를 좁히다)를 뒤집어 말하면 가망 없는 것을 걸러 낸다는 뜻이라 보기 B가 됩니다. A는 narrowing이라는 같은 단어를 쓰지만 좁히는 대상이 chemical spaces로 바뀌어 있습니다. 무엇을 좁히는지 확인하세요.
+
+@V dbfrxp
+chemical space: 화학 공간(가능한 화합물 전체)
+binding affinity: 결합력
+target protein: 표적 단백질
+narrow down: 좁히다
+eliminate: 걸러 내다, 없애다
+
+@Q 5sr11h
+[보기별]
+A (오답): 새로운 생물학적 표적을 만든다는 말은 없습니다.
+B (오답): 시뮬레이션 횟수를 줄이려는 것이 아니라 오히려 반복합니다.
+C (정답): 반복하고 다듬어 후보 약물이 최적의 치료 특성에 이르도록 미세 조정한다고 했습니다.
+D (오답): 실험 검증은 여전히 필요하다고 했습니다.
+[근거]
+근거 문장: Repeating and refining this process fine-tunes drug candidates to achieve optimal therapeutic profiles.
+구조: 주어 Repeating and refining this process (동명사 두 개) / 동사 fine-tunes / 목적어 drug candidates / 목적 to achieve optimal therapeutic profiles
+해석: 이 과정을 반복하고 다듬으면 후보 약물을 미세 조정해 최적의 치료 특성을 얻을 수 있습니다.
+[메모]
+fine-tunes ... to achieve optimal therapeutic profiles가 보기 C의 enhance the therapeutic profiles로 바뀌었습니다. D는 마지막 부분의 must be validated experimentally와 정반대입니다. 목적을 묻는 문제는 to부정사(to achieve)를 찾으면 빠릅니다.
+
+@V 5sr11h
+modification: 변형, 수정
+efficacy: 효능
+refine: 다듬다
+fine-tune: 미세 조정하다
+therapeutic profile: 치료 특성
+
+@Q i337pv
+[보기별]
+A (정답): formidable은 "만만찮은, 벅찬"이라 very challenging과 같습니다.
+B (오답): very exciting은 "아주 신나는"으로 뜻이 다릅니다.
+C (오답): urgent는 "긴급한"입니다.
+D (오답): manageable은 "감당할 만한"으로 반대 뜻입니다.
+[근거]
+근거 문장: Accurately simulating the human body's complex environment remains a formidable task.
+구조: 주어 Accurately simulating the human body's complex environment (동명사구) / 동사 remains / 보어 a formidable task
+해석: 인체의 복잡한 환경을 정확하게 모의 실험하는 것은 여전히 매우 어려운 과제입니다.
+[메모]
+complex environment(복잡한 환경)를 정확히 재현하는 일이라는 점, 그리고 앞 문장의 false positives(위양성) 문제와 함께 한계를 말하는 자리라는 점이 단서입니다. formidable은 "만만찮은"이라 very challenging이 맞습니다. manageable은 정반대입니다.
+
+@V i337pv
+formidable: 만만찮은, 매우 어려운
+validate: 검증하다
+false positive: 위양성(잘못된 양성 결과)
+accurately: 정확하게
+manageable: 감당할 수 있는
+
+@Q dm43t
+[보기별]
+A (오답): 미세 조정이라는 장점과 그 예(For example ...) 사이를 끊게 됩니다.
+B (정답): 혈류 속 안정성이라는 성공 예시 뒤, 실험 검증과 위양성이라는 한계가 시작되기 직전에 Despite these advancements, challenges remain이 전환점 역할을 합니다.
+C (오답): 이미 한계를 하나 말한 뒤라 challenges remain이 늦게 나옵니다.
+D (오답): 마지막 한계 뒤에 넣으면 소개 문장이 맨 끝에 와서 순서가 뒤집힙니다.
+[근거]
+근거 문장: Computational predictions must be validated experimentally, as computer models can sometimes produce false positives.
+구조: 주어 Computational predictions / 동사 must be validated (조동사 + 수동태) / 수식어 experimentally / 이유 as computer models can sometimes produce false positives
+해석: 컴퓨터 모델은 때때로 위양성 결과를 내기 때문에 계산으로 얻은 예측은 실험으로 검증해야 합니다.
+[메모]
+넣을 문장은 장점(advancements)에서 문제점(challenges)으로 넘어가는 다리입니다. 첫 번째 문제점인 이 문장 바로 앞, 즉 [B]에 들어가야 these advancements가 앞의 성과를, challenges가 뒤의 한계를 가리키게 됩니다. C는 첫 번째 한계 뒤라 전환이 늦습니다.
+
+@V dm43t
+advancement: 발전
+experimentally: 실험으로
+challenge: 어려움, 과제
+bloodstream: 혈류
+stability: 안정성
+
+@Q 11eu74a
+[보기별]
+A (오답): limit는 "제한하다"입니다.
+B (오답): distribute는 "나누어 주다"입니다.
+C (오답): release는 "풀어놓다, 내보내다"입니다.
+D (정답): harness는 자원을 "활용하다"라서 exploit(이용하다)과 같은 뜻입니다.
+[근거]
+근거 문장: The deeper placement means the wind turbines can harness untapped wind resources that traditional turbines cannot access.
+구조: 주어 The deeper placement / 동사 means / 목적어 (that) the wind turbines can harness untapped wind resources (that traditional turbines cannot access가 resources 수식)
+해석: 더 깊은 곳에 설치할 수 있다는 것은 기존 터빈이 닿지 못하는, 아직 쓰이지 않은 바람 자원을 이 터빈이 활용할 수 있다는 뜻입니다.
+[메모]
+untapped(아직 이용되지 않은) 자원을 harness한다는 말이라 "이용하다"는 뜻입니다. 여기서 exploit은 나쁜 뜻의 "착취하다"가 아니라 자원을 "활용하다"라는 뜻이라는 점에 주의하세요. limit와 release는 바람을 붙잡아 쓰는 터빈의 역할과 맞지 않습니다.
+
+@V 11eu74a
+harness: (자원을) 활용하다
+untapped: 아직 이용되지 않은
+exploit: (자원을) 이용하다
+access: 접근하다
+placement: 설치, 배치
+
+@Q imwppq
+[보기별]
+A (오답): 크기와 날개 길이는 풍력 터빈 전반에 대한 설명입니다.
+B (오답): 오히려 설계와 유지 보수가 복잡하다고 했습니다.
+C (정답): 해저에 고정하지 않고 계류 시스템으로 붙잡아 두어 바람이 더 일정한 깊은 바다에 설치할 수 있다고 했습니다.
+D (오답): 설계가 더 복잡하다고 했으므로 반대입니다.
+[근거]
+근거 문장: Floating wind turbines are a special type of wind turbines because they are not fixed to the seabed but are anchored using advanced mooring systems, allowing placement in deeper waters where winds are more consistent.
+구조: 주어 Floating wind turbines / 동사 are / 보어 a special type of wind turbines / 이유 because they are not fixed to the seabed but are anchored using advanced mooring systems (not A but B) / 분사구 allowing placement in deeper waters (where winds are more consistent가 수식)
+해석: 부유식 풍력 터빈은 해저에 고정되지 않고 첨단 계류 시스템으로 붙잡아 두기 때문에 특별한 종류의 풍력 터빈이며, 덕분에 바람이 더 일정한 깊은 바다에 설치할 수 있습니다.
+[메모]
+allowing placement in deeper waters가 보기 C와 그대로 일치합니다. B와 D는 뒤 문장의 design and maintenance complex와 정반대이고, A는 첫 문장의 일반적인 풍력 터빈 설명을 가져온 함정입니다.
+
+@V imwppq
+seabed: 해저
+anchor: 고정하다, 정박시키다
+mooring system: 계류 시스템
+consistent: 일정한, 꾸준한
+offshore: 앞바다의, 해상의
+
+@Q 1ywekmr
+[보기별]
+A (정답): 단단한 땅이 아니라 부력에 의존하기 때문에 설계와 유지 보수가 복잡하다고 하며 어려움을 설명합니다.
+B (오답): 앞으로의 연구 분야를 제안하는 것이 아닙니다.
+C (오답): 유연성을 강조하는 것이 아닙니다.
+D (오답): 비용 절감과 관계없고, 오히려 비용이 늘어난다고 했습니다.
+[근거]
+근거 문장: They rely on buoyancy principles rather than on solid ground, making their design and maintenance complex.
+구조: 주어 They (= floating turbines) / 동사 rely on / 목적어 buoyancy principles / 대조 rather than on solid ground / 분사구 making their design and maintenance complex (결과, make + 목적어 + 형용사)
+해석: 부유식 터빈은 단단한 땅이 아니라 부력의 원리에 의존하기 때문에 설계와 유지 보수가 복잡합니다.
+[메모]
+바로 앞 문장 Engineering floating turbines involves unique challenges가 주제이고, 부력 이야기는 그 어려움의 이유입니다. making their design and maintenance complex가 보기 A의 a challenge로 연결됩니다. D는 다음 문장의 increased costs와 반대입니다.
+
+@V 1ywekmr
+buoyancy: 부력
+principle: 원리
+solid ground: 단단한 땅
+maintenance: 유지 보수
+engineering: 설계·제작, 공학
+
+@Q 63mat0
+[보기별]
+A (오답): 노력이 실패할 것이라는 말은 없습니다.
+B (정답): 마모 문제를 말한 뒤 일부 전문가들이 내구성을 높일 소재와 설계를 연구한다고 했습니다.
+C (오답): 해안 가까이 옮긴다는 말은 없고, 오히려 먼 바다에 둘 수 있다는 것이 장점입니다.
+D (오답): 시각적 공해는 오히려 줄어든다고 했습니다.
+[근거]
+근거 문장: Some experts are investigating materials and designs to enhance durability.
+구조: 주어 Some experts / 동사 are investigating (현재진행) / 목적어 materials and designs / 목적 to enhance durability
+해석: 일부 전문가들은 내구성을 높이기 위한 소재와 설계를 연구하고 있습니다.
+[메모]
+첫 문단 끝의 wear and tear(마모) 문제 다음에 Research continues to explore solutions for these problems와 이 문장이 이어집니다. enhance durability가 마모를 막는 방법이라 보기 B가 맞습니다. D는 reduce visual ... pollution을 뒤집은 함정입니다.
+
+@V 63mat0
+wear and tear: 마모, 닳음
+harsh: 혹독한
+viability: 실행 가능성
+durability: 내구성
+investigate: 연구하다, 조사하다
+
+@Q ni7o9e
+[보기별]
+A (오답): Research continues 앞이라 Others가 짝을 이룰 Some experts가 아직 없습니다.
+B (오답): Some experts 문장보다 앞이면 Others가 먼저 나와 순서가 뒤집힙니다.
+C (정답): Some experts ... 문장 바로 뒤에서 Others가 짝을 이루어, 다른 전문가들은 경제 모델을 검토한다고 덧붙입니다.
+D (오답): 결론 문장 뒤라 세부 연구 내용이 다시 나오면 흐름이 어색합니다.
+[근거]
+근거 문장: Some experts are investigating materials and designs to enhance durability.
+구조: 주어 Some experts (넣을 문장의 Others와 짝: Some ~, Others ~) / 동사 are investigating / 목적어 materials and designs / 목적 to enhance durability
+해석: 일부 전문가들은 내구성을 높이기 위한 소재와 설계를 연구하고 있습니다.
+[메모]
+Some ... Others ...는 "어떤 사람들은 ~하고, 다른 사람들은 ~한다"라는 짝 표현입니다. 그래서 Others 문장은 Some experts 문장 바로 뒤인 [C]에 와야 합니다. offset higher initial expenses도 첫 문단의 increased costs 문제에 대한 해결책이라 these problems와 잘 맞습니다.
+
+@V ni7o9e
+assess: 평가하다
+economic model: 경제 모델
+offset: 상쇄하다
+initial expense: 초기 비용
+persist: 계속되다
+
+@Q 1dtiel8
+[보기별]
+A (정답): subtle은 "미약한, 희미한"이라 faint와 같습니다.
+B (오답): quick은 "빠른"입니다.
+C (오답): strong은 "강한"으로 반대 뜻입니다.
+D (오답): constant는 "지속적인"으로, 앞 문장의 constantly vibrating을 이용한 함정입니다.
+[근거]
+근거 문장: These subtle vibrations, known as microseisms, are typically caused by ocean waves.
+구조: 주어 These subtle vibrations / 삽입 known as microseisms / 동사 are typically caused (수동태) / 수식어 by ocean waves
+해석: 미세 지진동이라고 불리는 이 미약한 진동은 대개 바다의 파도 때문에 생깁니다.
+[메모]
+지진이 없을 때도 생기는 아주 작은 진동이고, 마지막 문단에서 mild signals(약한 신호)라고 다시 표현합니다. 그래서 subtle은 "희미한"인 faint가 맞습니다. constant는 앞 문장의 constantly를 이용한 함정입니다.
+
+@V 1dtiel8
+subtle: 미묘한, 미약한
+microseism: 미세 지진동
+vibrate: 진동하다
+faint: 희미한, 약한
+seismometer: 지진계
+
+@Q hbm2yh
+[보기별]
+A (오답): 지각과 맨틀이 폭풍 때 더 활발해진다는 말은 없습니다.
+B (정답): 미세 지진동은 파도가 부딪혀 생기는데 폭풍 때는 파도가 더 강하다고 했으므로, 더 크게 더 세게 부딪힌다고 볼 수 있습니다.
+C (오답): 지진계가 폭풍 때 더 잘 작동하도록 만들어졌다는 말은 없습니다.
+D (오답): 지질 구조가 폭풍 때 더 잘 드러난다는 말은 없습니다.
+[근거]
+근거 문장: Interestingly, microseisms are strongest during storms when ocean waves are more powerful.
+구조: 수식어 Interestingly / 주어 microseisms / 동사 are / 보어 strongest (최상급) / 때 during storms / 관계부사절 when ocean waves are more powerful
+해석: 흥미롭게도 미세 지진동은 파도가 더 강한 폭풍 때 가장 셉니다.
+[메모]
+앞의 When waves collide, they create pressure variations와 이 문장의 ocean waves are more powerful을 연결하면, 파도가 강할수록 더 세게 부딪혀 진동이 커진다고 추론할 수 있습니다. A는 crust and mantle이라는 둘째 문단의 단어를 가져온 함정입니다.
+
+@V hbm2yh
+collide: 충돌하다
+pressure variation: 압력 변화
+energy transfer: 에너지 전달
+vigorously: 격렬하게
+seismic wave: 지진파
+
+@Q 6ebo0t
+[보기별]
+A (오답): 지진과의 관계를 더 연구해야 한다는 말은 없습니다.
+B (오답): 지각과 맨틀의 가장 중요한 특징이라고 하지 않았습니다.
+C (오답): 미세 지진동이 지질 구조를 바꾼다는 것이 아니라, 그 구조를 드러낸다(revealing)고 했습니다.
+D (정답): 미세 지진동이 알려 주는 지구 내부 정보의 구체적인 예입니다.
+[근거]
+근거 문장: Microseisms travel through the Earth's crust and mantle, revealing details about the geological structures they pass through, including variations in rock density and the presence of faults or fractures.
+구조: 주어 Microseisms / 동사 travel through / 목적어 the Earth's crust and mantle / 분사구 revealing details about the geological structures (they pass through가 수식) / 예시 including variations in rock density and the presence of faults or fractures
+해석: 미세 지진동은 지구의 지각과 맨틀을 지나가면서 암석 밀도의 차이나 단층, 균열의 존재처럼 지나가는 지질 구조에 대한 자세한 정보를 드러냅니다.
+[메모]
+including 이하는 앞의 details의 예입니다. 앞 문장의 provide important information about the Earth's interior와 이어져 보기 D가 됩니다. C는 revealing(드러내다)을 alter(바꾸다)로 바꾼 함정입니다.
+
+@V 6ebo0t
+crust: 지각
+mantle: 맨틀
+rock density: 암석 밀도
+fault: 단층
+fracture: 균열
+
+@Q 14v2kem
+[보기별]
+A (오답): 과거 해양 상태 자료는 기후 연구에 쓰이는 용도입니다.
+B (정답): 땅속 구조를 드러내 시추할 만한 장소를 찾아낸다고 했습니다.
+C (오답): 지진파의 세기를 잰다는 말은 없습니다.
+D (오답): 지진계가 덜 필요해진다는 말은 없습니다.
+[근거]
+근거 문장: They identify potential drilling sites by highlighting subsurface structures without more invasive techniques.
+구조: 주어 They (= microseisms) / 동사 identify / 목적어 potential drilling sites / 방법 by highlighting subsurface structures / 수식어 without more invasive techniques
+해석: 미세 지진동은 더 침습적인 기술 없이도 지하 구조를 드러내 시추 후보지를 찾아냅니다.
+[메모]
+identify potential drilling sites가 보기 B의 pinpointing potential drilling sites로 바뀌었습니다. A는 바로 앞 climate studies의 용도를 가져온 함정입니다. 용도가 여러 개 나열된 문단에서는 각 용도와 분야를 짝지어 읽으세요.
+
+@V 14v2kem
+drilling site: 시추 장소
+subsurface: 지하의
+invasive: 침습적인, 파고드는
+exploration: 탐사
+pinpoint: 정확히 찾아내다
+
+@Q 1621ypy
+[보기별]
+A (정답): 미세 지진동을 정확히 해석하는 데 필요한 분석 기술로 연구자들이 쓰는 방법이라고 했습니다.
+B (오답): 지진계가 낡았다는 말은 없습니다.
+C (오답): 여러 지진 잡음을 연구하는 방법이 아니라, 잡음 속에서 미세 지진동을 골라내는 방법입니다.
+D (오답): 현재 연구 방법의 결함을 보여 주는 것이 아닙니다.
+[근거]
+근거 문장: Researchers often employ filtering methods and cross-referencing data from multiple seismometers.
+구조: 주어 Researchers / 동사 often employ / 목적어 filtering methods and cross-referencing data from multiple seismometers (명사구와 동명사구 병렬)
+해석: 연구자들은 흔히 걸러 내기 방법을 쓰고 여러 지진계의 자료를 서로 대조합니다.
+[메모]
+앞 문장의 Advanced data analysis techniques ... are essential for accurately interpreting microseisms에 이어 그 기술의 예로 나오므로 보기 A가 맞습니다. C는 seismic noises라는 단어를 가져왔지만, 잡음은 연구 대상이 아니라 걸러 내야 할 방해 요소입니다.
+
+@V 1621ypy
+filtering: 걸러 내기
+cross-reference: 서로 대조하다
+mask: 가리다
+state-of-the-art: 최신식의
+interpret: 해석하다
+
+@Q 13mucoz
+[보기별]
+A (오답): 논리적 분석으로 세계를 이해할 수 있는지에 대한 의문은 나오지 않습니다.
+B (오답): 논증이 알맞은 도구인지는 다루지 않습니다.
+C (오답): 인간 경험이 좋은 통찰의 원천인지는 다루지 않습니다.
+D (정답): 전통 철학이 찾는 보편적 진리가 다양한 맥락에서 통하는지 의문을 제기한다고 했습니다.
+[근거]
+근거 문장: While traditional philosophy often aims to uncover universal truths, metaphilosophy questions whether such truths are even accessible across diverse contexts.
+구조: 대조 While traditional philosophy often aims to uncover universal truths / 주어 metaphilosophy / 동사 questions / 목적어 whether such truths are even accessible across diverse contexts (whether절 = ~인지)
+해석: 전통 철학이 흔히 보편적 진리를 밝히려 하는 반면, 메타철학은 그런 진리가 다양한 맥락에서 과연 접근 가능한지 의문을 제기합니다.
+[메모]
+questions whether such truths are even accessible across diverse contexts가 보기 D의 challenges ... universal로 이어집니다. 다음 문장들의 global applicability of philosophical frameworks도 같은 의심입니다. A, B, C는 그럴듯한 철학의 전제지만 지문은 다루지 않습니다.
+
+@V 13mucoz
+metaphilosophy: 메타철학
+inquiry: 탐구
+transcend: 넘어서다
+universal truth: 보편적 진리
+accessible: 접근 가능한
+
+@Q 12qfsku
+[보기별]
+A (오답): 철학의 틀이 전 세계에 통한다는 주장을 뒷받침하는 것이 아니라 의심합니다.
+B (오답): 경계를 넘는 모습이 아니라 경계를 넘기 어렵다는 점을 보여 줍니다.
+C (정답): 개념의 뜻이 문화마다 달라 철학의 보편성에 의문이 생기므로, 메타철학적 탐구가 필요한 이유가 됩니다.
+D (오답): 언어가 생각의 표현에 영향을 준다는 주장을 반박하는 것이 아니라 뒷받침합니다.
+[근거]
+근거 문장: This raises concerns about the global applicability of philosophical frameworks developed in specific cultural milieus.
+구조: 주어 This (= 개념의 뜻이 문화마다 다르다는 점) / 동사 raises / 목적어 concerns about the global applicability of philosophical frameworks (developed in specific cultural milieus가 frameworks 수식)
+해석: 이 때문에 특정 문화 환경에서 만들어진 철학의 틀이 전 세계에 적용될 수 있는지에 대한 우려가 생깁니다.
+[메모]
+다른 함의(connotations) 이야기 바로 뒤에 This raises concerns가 이어져, 그 예가 메타철학이 던지는 질문의 근거임을 보여 줍니다. 그래서 보기 C가 맞습니다. D는 앞 문장(Language ... shapes and limits)과 같은 방향의 내용을 반대로 바꾼 함정입니다.
+
+@V 12qfsku
+connotation: 함의, 속뜻
+resonate: 공감을 불러일으키다
+applicability: 적용 가능성
+raise concerns: 우려를 낳다
+justification: 정당한 이유
+
+@Q 64nqf7
+[보기별]
+A (정답): milieu는 사람을 둘러싼 사회적·문화적 "환경"이라 environments와 같습니다.
+B (오답): categories는 "범주"입니다.
+C (오답): centers는 "중심지"입니다.
+D (오답): identities는 "정체성"으로, cultural과 잘 어울려 끌리는 함정입니다.
+[근거]
+근거 문장: This raises concerns about the global applicability of philosophical frameworks developed in specific cultural milieus.
+구조: 주어 This / 동사 raises / 목적어 concerns about the global applicability of philosophical frameworks / 분사구 developed in specific cultural milieus (milieus = 그 틀이 생겨난 환경)
+해석: 이 때문에 특정 문화 환경에서 만들어진 철학의 틀이 전 세계에 적용될 수 있는지에 대한 우려가 생깁니다.
+[메모]
+frameworks developed in specific cultural milieus는 "특정 문화 환경에서 만들어진 틀"이라는 뜻입니다. 전치사 in과 함께 어디에서 만들어졌는지를 나타내므로 environments가 맞습니다. identities는 그럴듯하지만 "어디에서"라는 장소의 뜻이 없습니다.
+
+@V 64nqf7
+milieu: (사회적·문화적) 환경
+specific: 특정한
+develop: 만들어 내다
+culturally contingent: 문화에 따라 달라지는
+assumption: 가정, 전제
+
+@Q kncx2x
+[보기별]
+A (오답): 기존 틀에 도전하지 못한다는 비판이 아니라, 너무 스스로를 되돌아보다 진전이 멈출 수 있다는 비판입니다.
+B (정답): 비판자들은 이런 자기 성찰이 진전을 멈추게 할 수 있다고 걱정하므로, 철학이 할 일을 하지 못하게 막을 수 있다는 뜻입니다.
+C (오답): 새로운 생각이 자리 잡지 못하게 하는 데 쓰인다는 말은 없습니다.
+D (오답): 다양한 전통의 생각을 평가할 수 없다는 말은 없습니다.
+[근거]
+근거 문장: Critics worry this reflexivity may stall progress, but others see it as essential for avoiding intellectual overreach.
+구조: 주어 Critics / 동사 worry / 목적어 (that) this reflexivity may stall progress + but 주어 others / 동사 see / 목적어 it / 보어 as essential for avoiding intellectual overreach
+해석: 비판자들은 이런 자기 성찰이 진전을 멈추게 할 수 있다고 걱정하지만, 다른 사람들은 지적인 무리를 피하는 데 꼭 필요하다고 봅니다.
+[메모]
+stall progress(진전을 멈추게 하다)가 보기 B의 prevent philosophy from accomplishing its mission으로 바뀌었습니다. reflexivity는 자기 방법과 전제를 스스로 되돌아보는 태도를 말합니다. but 뒤는 비판이 아니라 옹호하는 쪽이니 헷갈리지 마세요.
+
+@V kncx2x
+reflexivity: 자기 성찰(자기 반성적 태도)
+stall: 멈추게 하다
+intellectual overreach: 지적인 과욕, 무리한 일반화
+dilute: 약하게 하다, 희석하다
+methodological rigor: 방법론적 엄밀성
+
+@Q 44x8hu
+[보기별]
+A (정답): 고통, 정의, 죽음 같은 관심사는 사회를 넘어 공유되므로 보편성의 근거가 있다는 주장으로, 메타철학의 의심에 반대합니다.
+B (오답): Yet으로 그 반론을 다시 반박하는, 메타철학 쪽의 입장입니다.
+C (오답): 메타철학의 입장을 설명하는 문장입니다.
+D (오답): 메타철학이 철학자들에게 권하는 내용입니다.
+[근거]
+근거 문장: Some insist that despite linguistic and cultural variation, certain philosophical concerns—like suffering, justice, or mortality—are shared across societies, suggesting a basis for universality.
+구조: 주어 Some / 동사 insist / 목적어 that절(양보 despite linguistic and cultural variation / 주어 certain philosophical concerns (like suffering, justice, or mortality는 예시) / 동사 are shared (수동태) / 수식어 across societies) / 분사구 suggesting a basis for universality
+해석: 어떤 사람들은 언어와 문화가 달라도 고통, 정의, 죽음 같은 철학적 관심사는 여러 사회가 공유하며, 이는 보편성의 근거가 된다고 주장합니다.
+[메모]
+Some insist that ~는 다른 사람들의 반대 의견을 소개하는 표현이고, a basis for universality가 메타철학의 보편성 의심과 정면으로 맞섭니다. B는 Yet으로 시작해 그 반론을 다시 메타철학 쪽에서 반박하는 문장이라 함정입니다. 누구의 입장인지 표시하며 읽으세요.
+
+@V 44x8hu
+insist: 주장하다
+mortality: 죽음, 언젠가 죽는다는 것
+universality: 보편성
+lens: 관점, 시각
+seamless: 매끄러운, 걸림 없는

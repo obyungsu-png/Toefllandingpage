@@ -1,0 +1,57 @@
+@P 1danbc
+Topic: Music recommendations
+1. Woman: bored with the same old pop singers → wants recommendations
+2. Man: always looking for the next big thing
+   - lately into a punk rock band
+3. Woman: wants something more mellow
+4. Man: jazz quartet at a café last night (on a date)
+   - singer: smooth baritone, probably a former opera singer
+   → "If you're looking for something relaxed, you'll love her."
+
+@P 1eb04c7
+Topic: Solomon Asch's conformity experiment
+1. Social influence: behavior can be shaped by group pressure
+2. Asch's study (1950s): American university students
+   - groups of 7–9; all but one worked with the researcher
+   - task: pick the comparison line that matches a standard line (answer obvious)
+   - helpers gave the wrong answer first; real participant answered last
+3. Result: across 12 trials, 75% conformed to wrong answers at least once
+   → strong influence of group pressure
+4. Replication (1980): British university students
+   → much lower conformity → culture/country may affect conformity
+
+@P mael2o
+Topic: Overcoming challenges of urban green spaces
+1. Benefits: better air quality, less heat, healthier residents
+2. Challenge: limited space in dense cities (expensive or developed land)
+3. Solutions
+   - green roofs: plants on rooftops → cool buildings, absorb rainwater, no ground space
+   - repurposing unused lots (old parking areas, vacant lots) → small parks/gardens
+   - vertical gardens: plant-covered walls → good where horizontal space is limited
+4. Green space quotas: minimum greenery required in new developments
+   - may raise construction costs
+   → planners support them: green space not overlooked; step toward sustainability
+
+@T 1nu6dnk
+식물은 광합성(빛 에너지를 받아들여 바꾸는 과정)과 생존을 최적화하기 위해 다양한 구조를 발달시켜 왔습니다. 뿌리는 식물을 고정하고 흙에서 물과 무기질을 흡수합니다. 잎은 광합성이 일어나는 주요 장소입니다. 잎의 넓고 평평한 표면은 빛을 최대한 많이 흡수하게 해 줍니다. 줄기는 잎을 받치고, 물관부와 체관부로 이루어진 관다발 조직을 통해 양분과 물을 나릅니다. 다육 식물 같은 일부 식물은 건조한 환경을 견디기 위해 두꺼운 잎에 물을 저장합니다.
+
+@T 1b5qjkf
+스트레칭은 오랫동안 체력 관리에 꼭 필요한 것으로 여겨져 왔으며, 유연성을 높이고 부상 위험을 줄인다고 널리 믿어져 왔습니다. 하지만 연구 결과는 더 미묘한 그림을 보여 주는데, 특히 동적 스트레칭과 정적 스트레칭의 차이가 매우 중요합니다.
+
+동적 스트레칭은 운동 범위 전체에 걸쳐 조절된 부드러운 동작을 하는 것으로, 근육을 활동에 대비시켜 운동 수행 능력을 높이는 것으로 보입니다. 반대로 한 자세를 오래 유지하는 정적 스트레칭은 그 뒤에 하는 운동의 수행을 방해하는 것으로 보입니다. 관련 연구에 따르면 정적 스트레칭은 근력을 일시적으로 떨어뜨릴 수 있는데, 아마 신경계를 통한 근육 활성화가 줄고 근육의 뻣뻣함이 줄어들기 때문이며, 이 둘 모두 힘을 내는 능력을 약하게 할 수 있습니다. 예를 들어 경기 전에 정적 스트레칭을 하는 선수들은 달리기 속도와 수직 점프 높이가 떨어지는 경우가 많습니다.
+
+하지만 이 대조에는 중요한 단서가 하나 있습니다. 정적 스트레칭은 힘을 쓰기 전에는 해로울 수 있지만, 운동 후에는 회복과 유연성 유지에 도움을 주어 여전히 가치가 있습니다. 한편 동적 스트레칭은 몸을 신체적으로 준비시킬 뿐 아니라 협응력과 신경근 효율도 높일 수 있습니다. 이 기법들에 대한 이해가 발전하면서 누구에게나 똑같이 스트레칭하는 방식에 의문이 제기되고 있으며, 이는 언제, 어떤 상황에서, 어떤 종류로 하느냐가 신체 준비 상태와 장기적인 체력 결과를 최적화하는 데 꼭 필요한 변수라는 것을 보여 줍니다.
+
+@T 1danbc
+여자: 있잖아, 맨날 듣던 팝 가수들 노래만 들으려니 지겨워지고 있어. 추천해 줄 거 있어?
+남자: 사람 제대로 찾아왔네. 나 늘 다음에 뜰 음악을 찾아다니는 거 알잖아. 요즘은 이 펑크 록 밴드에 푹 빠져 있어.
+여자: 재밌겠다. 그런데 나는 좀 더 잔잔한 걸 찾고 있어.
+남자: 음, 어젯밤에 카페에서 데이트를 했는데 재즈 사중주가 연주하고 있었어. 그 가수 목소리가 부드러운 바리톤이었어. 예전에 오페라 가수였던 것 같아. 편안한 걸 찾는다면 그 가수를 정말 좋아할 거야.
+
+@T 1eb04c7
+내레이터: 심리학 팟캐스트의 이야기를 들으세요.
+진행자: 사람의 행동에 영향을 주는 요인은 아주 많습니다. 그중 하나는 사회적 영향, 즉 우리 행동이 집단의 압력에 따라 달라질 수 있다는 생각과 관련이 있습니다. 이 생각을 검증하려고 Solomon Asch라는 심리학자가 1950년대에 유명한 연구를 했고, 이 연구는 그 분야에 엄청난 영향을 미쳤습니다. 실험에서 Asch는 미국 대학생들을 불러 간단한 시각 판단 과제에 참여하게 했습니다. 참가자는 각각 일곱 명에서 아홉 명으로 이루어진 모둠에 들어갔는데, 그중 한 명을 뺀 나머지는 모두 연구자와 함께 일하는 사람들이었습니다. 모둠원들은 한 카드에 있는 기준 선과 다른 카드에 있는 비교 선 세 개를 보았습니다. 비교 선 하나는 기준 선과 길이가 같았고, 나머지 둘은 길이가 확연히 달랐습니다. 한마디로 정답이 아주 뻔했습니다. 각자 어느 선이 기준 선과 같은지 소리 내어 말했는데, 연구에 가담한 사람들이 먼저 일부러 틀린 답을 말했습니다. 진짜 참가자는 마지막에 답했습니다. 12번의 시행에서 참가자의 75퍼센트가 적어도 한 번은 자기보다 먼저 답한 모둠 사람들의 틀린 답을 따랐고, 그래서 분명히 틀린 선을 골랐습니다. 이는 집단 압력의 영향이 강하다는 것을 보여 줍니다. 이 연구는 Asch가 실험을 한 지 약 30년 뒤인 1980년에 다시 재현되었습니다. 이 실험의 피험자들은 영국 대학생이었습니다. 흥미롭게도 이 참가자들의 동조 정도는 훨씬 낮았습니다. 이는 동조가 문화와 사람들이 자란 나라의 영향을 받을 수 있다는 것을 시사합니다.
+
+@T mael2o
+내레이터: 환경 과학 수업의 강의를 들으세요.
+교수: 오늘은 도시 녹지, 즉 공원이나 정원처럼 도시 안에 있는 초록 공간이라는 주제를 다시 살펴보겠습니다. 이런 공간은 도시의 공기 질을 높이고 열을 줄이는 것으로 알려져 있습니다. 도시 주민들의 건강에도 도움이 됩니다. 하지만 도시 녹지를 만들고 유지하는 일은 특히 인구가 밀집한 도시에서는 어려울 수 있습니다. 가장 뚜렷한 문제는 공간이 부족하다는 것입니다. 땅값이 비싸거나 이미 개발된 지역에서는 공원이나 정원을 만들 자리를 찾기 어려울 수 있습니다. 도시들이 이 문제를 해결하는 한 가지 방법은 옥상 녹화를 하는 것입니다. 건물 꼭대기에 식물을 심어 한 층을 덮는 것이죠. 옥상 녹화는 건물을 식히고, 빗물을 흡수하고, 땅을 차지하지 않으면서 녹지를 늘리는 데 도움이 됩니다. 도시들은 또 오래된 주차장이나 빈터 같은 쓰지 않는 땅의 용도를 바꿔 작은 공원이나 정원으로 만드는 경우가 많습니다. 수직 정원도 또 하나의 혁신입니다. 식물로 뒤덮인 벽인데, 흔히 식물이 위로 자랄 수 있게 해 주는 특수 구조물을 씁니다. 수직 정원은 평평한 공간이 부족한 곳에서 유용하고 공기 질과 단열을 개선할 수 있습니다. 녹지의 비용과 관리는 정당한 걱정거리이지만, 많은 도시가 신규 개발 지역에 최소한의 녹지를 두도록 하는 정책인 녹지 할당제를 도입하고 있습니다. 이 할당제는 건축업자에게 나무, 옥상 정원, 안뜰 같은 시설을 넣도록 의무화합니다. 할당제가 건축비를 올릴 수는 있지만, 도시가 성장할 때 녹지가 소홀히 다뤄지지 않도록 보장해 주기 때문에 도시 계획가들은 이를 지지합니다. 할당제는 개발과 환경 건강 사이의 균형을 잡도록 도와주며 더 지속 가능한 도시 생활로 나아가는 한 걸음입니다.

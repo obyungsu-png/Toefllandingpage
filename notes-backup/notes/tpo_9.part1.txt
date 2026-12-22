@@ -1,0 +1,259 @@
+@Q l1l8p
+[보기별]
+A (오답): 책갈피(bookmark)는 메일에 나오지 않습니다. 서점이라 그럴듯해 보이는 보기입니다.
+B (오답): 소식지(newsletter)를 보낸다는 말은 없습니다.
+C (정답): 단골 고객이라서 주문품과 함께 무료 책을 받는다고 했습니다.
+D (오답): 카탈로그(catalog)는 언급되지 않았습니다.
+[근거]
+근거 문장: As a loyal customer, you will receive a free book with your order.
+구조: 수식어 As a loyal customer (자격: ~로서) / 주어 you / 동사 will receive / 목적어 a free book / 수식어 with your order
+해석: 단골 고객이시므로 주문하신 상품과 함께 무료 책 한 권을 받으시게 됩니다.
+[메모]
+둘째 문장이 근거입니다. 질문의 for free가 지문에서는 free book으로, 셋째 문장에서는 complimentary book(무료로 드리는 책)으로 두 번 나옵니다. 책갈피나 카탈로그는 서점에서 흔히 주는 물건이라 그럴듯해 보이지만 지문에 없는 내용입니다.
+
+@Q 1t26hc3
+[보기별]
+A (정답): 구매 기록을 바탕으로(On the basis of your purchasing history) 무료 책의 종류를 정했다고 했습니다.
+B (오답): 예산이 부족하다는 말은 없습니다.
+C (오답): 재고가 줄었다는 말은 없습니다.
+D (오답): 설문 조사를 했다는 말은 없습니다.
+[근거]
+근거 문장: On the basis of your purchasing history, we decided your complimentary book should be nonfiction.
+구조: 수식어 On the basis of your purchasing history (~을 근거로) / 주어 we / 동사 decided / 목적어 (that) your complimentary book should be nonfiction (that이 생략된 명사절)
+해석: 고객님의 구매 기록을 바탕으로 무료로 드리는 책은 논픽션으로 정했습니다.
+[메모]
+질문의 On what basis가 지문의 On the basis of와 거의 같아서 바로 찾을 수 있습니다. decided 뒤에 that이 생략된 절이 오는 구조도 알아 두세요. 예산, 재고, 설문은 모두 지문에 없는 내용이니, 이런 문제는 질문 표현이 그대로 나오는 문장부터 찾는 것이 가장 빠릅니다.
+
+@Q e8w7kp
+[보기별]
+A (오답): award-winning은 감독 Amara Patel을 꾸미는 말이고, 주인공이 상을 받는다는 말은 없습니다.
+B (오답): 숲에서 현장 조사를 하지만 숲 생태계의 수수께끼를 발견한다는 말은 없습니다.
+C (오답): 외딴 숲(remote forest)이 배경일 뿐 길을 잃는다는 내용은 없습니다.
+D (정답): unexpected reunion(뜻밖의 재회)은 예전에 알던 사람을 다시 만난다는 뜻입니다.
+[근거]
+근거 문장: This week's University Cineclub offering, Whispering Woods by award-winning filmmaker Amara Patel, features Tomas Ruiz as Dr. Daniel Salazar, a botanist who endures an unexpected reunion while doing fieldwork in a remote forest.
+구조: 주어 This week's University Cineclub offering (동격 Whispering Woods by award-winning filmmaker Amara Patel) / 동사 features / 목적어 Tomas Ruiz / 수식어 as Dr. Daniel Salazar (배역) / 동격 a botanist (who endures an unexpected reunion while doing fieldwork in a remote forest가 botanist 수식)
+해석: 이번 주 대학 시네클럽 상영작인, 수상 경력의 영화감독 Amara Patel의 Whispering Woods에는 Tomas Ruiz가 Daniel Salazar 박사 역으로 나오는데, Salazar는 외딴 숲에서 현장 조사를 하다가 뜻밖의 재회를 겪는 식물학자입니다.
+[메모]
+botanist를 꾸미는 관계절 who endures an unexpected reunion이 주인공의 경험입니다. reunion(재회)은 전에 알던 사람을 다시 만나는 것이므로 보기 D의 someone from his past로 바뀌었습니다. A는 award-winning이 누구를 꾸미는지 확인하지 않으면 고르기 쉬운 함정입니다.
+
+@Q 1h4f9gi
+[보기별]
+A (오답): 영화감독(filmmaker)은 Amara Patel입니다.
+B (정답): features Tomas Ruiz as Dr. Daniel Salazar는 Tomas Ruiz가 Salazar 역으로 출연한다는 뜻이므로 배우입니다.
+C (오답): 영화 속 인물은 Dr. Daniel Salazar이고, Tomas Ruiz는 그 역을 연기하는 사람입니다.
+D (오답): 비평가(critics)는 영화를 칭찬했다고만 나오고 이름은 나오지 않습니다.
+[근거]
+근거 문장: This week's University Cineclub offering, Whispering Woods by award-winning filmmaker Amara Patel, features Tomas Ruiz as Dr. Daniel Salazar, a botanist who endures an unexpected reunion while doing fieldwork in a remote forest.
+구조: 주어 This week's University Cineclub offering / 동사 features (영화가 ~을 출연시키다) / 목적어 Tomas Ruiz (배우) / 수식어 as Dr. Daniel Salazar (as + 배역: ~ 역으로)
+해석: 이번 주 대학 시네클럽 상영작인, 수상 경력의 영화감독 Amara Patel의 Whispering Woods에는 Tomas Ruiz가 Daniel Salazar 박사 역으로 나오는데, Salazar는 외딴 숲에서 현장 조사를 하다가 뜻밖의 재회를 겪는 식물학자입니다.
+[메모]
+"feature 배우 as 배역"은 영화 소개에서 "누가 무슨 역으로 나온다"는 뜻의 정해진 표현입니다. as 뒤의 Dr. Daniel Salazar가 등장인물이므로, C는 배우와 배역을 바꿔 놓은 함정입니다. 사람 이름이 여럿 나오는 글은 이름마다 역할을 표시해 두세요.
+
+@Q s905us
+[보기별]
+A (정답): 채식 메뉴가 있느냐는 질문에 "괜찮을 거야(you'll be fine)"라고 했으므로 Emma가 채식 메뉴를 찾는 데 어려움이 없을 것이라는 뜻입니다.
+B (오답): if절은 조건일 뿐이고, 메뉴가 바뀌지 않았다고 확인해 준 것은 아닙니다.
+C (오답): 다른 카페의 메뉴는 이야기하지 않았습니다.
+D (오답): 채식 메뉴가 있을 가능성만 말한 보기라, Emma에게 "넌 괜찮을 거야"라고 안심시킨 말의 핵심을 담지 못합니다.
+[근거]
+근거 문장: If their menu hasn't changed, you'll be fine.
+구조: 조건 If their menu hasn't changed (현재완료 부정: 바뀌지 않았다면) / 주어 you / 동사 will be ('ll be) / 보어 fine
+해석: 메뉴가 안 바뀌었으면 넌 괜찮을 거야.
+[메모]
+바로 앞 12:49 Emma의 질문 "Do they have vegetarian options?"와 함께 읽어야 뜻이 잡힙니다. you'll be fine은 "채식 메뉴를 고르는 데 문제없을 것"이라는 뜻이고 A가 이를 풀어 쓴 보기입니다. B는 if절의 조건을 사실처럼 바꾼 함정이고, D도 추론할 수는 있지만 Emma를 주어로 바꿔 말한 A가 더 정확합니다.
+
+@Q 11jp8ht
+[보기별]
+A (오답): 수업이 늦게 끝난 것(Class ran late)은 이미 지난 일이고 Liam과 비교하지도 않았습니다.
+B (오답): 도서관에서 오후를 보낸다는 말은 없습니다.
+C (오답): 과학관(science building)은 카페 위치를 설명하는 말이고 만나는 장소가 아닙니다.
+D (정답): 실험 보고서를 끝내고 나서 나가겠다고 했으므로 점심 전에 할 일을 마치려 합니다.
+[근거]
+근거 문장: I'll just finish my lab report and then head out.
+구조: 주어 I / 동사 will ('ll) finish와 then head out이 순서대로 병렬 / 목적어 my lab report / 부사 just (그냥, 금방)
+해석: 실험 보고서만 끝내고 나갈게.
+[메모]
+12:53 Emma의 메시지가 근거입니다. finish my lab report가 보기 D의 complete a task로, and then head out이 before lunch로 바뀌었습니다. C는 Liam이 말한 cafe near the science building의 장소 이름만 가져온 함정입니다.
+
+@Q 165g8rk
+[보기별]
+A (오답): 기숙사에 물건을 가지러 간다는 말은 없습니다.
+B (오답): 다회용 컵을 챙겨 간다고 했을 뿐 커피를 직접 내린다는 말은 없습니다.
+C (정답): 가방을 싸서 곧 출발하겠다고 했으므로 카페에 갈 준비를 할 것입니다.
+D (오답): Mia에게 연락하는 사람은 Emma이고, Liam은 기다리겠다는 말 없이 곧 떠나겠다고 했습니다.
+[근거]
+근거 문장: Cool, I'll pack my bag and leave soon.
+구조: 감탄 Cool / 주어 I / 동사 will pack과 leave 병렬 / 목적어 my bag / 부사 soon
+해석: 좋아, 가방 싸서 곧 출발할게.
+[메모]
+다음 행동을 묻는 문제는 대화의 마지막 메시지에 답이 있는 경우가 많습니다. pack my bag and leave soon이 보기 C의 Get ready to go로 바뀌었습니다. D는 바로 앞 Emma의 Mia 이야기를 Liam의 행동으로 착각하게 만드는 함정입니다.
+
+@Q 1iqmzfr
+[보기별]
+A (오답): Frankson 도서관은 공사 중이라 운영 업무가 다른 건물로 옮겨집니다.
+B (정답): 도서관 운영 업무(operational services)가 Meyer 학생회관 2층과 3층으로 옮겨진다고 했습니다.
+C (오답): Main Building으로 옮기는 것은 행정 사무실(administrative offices)입니다.
+D (오답): Main Quad는 셔틀버스가 오가는 곳일 뿐입니다.
+[근거]
+근거 문장: During this period, the library's operational services will be temporarily relocated to the second and third floors of the Meyer Student Union Building.
+구조: 시간 During this period / 주어 the library's operational services / 동사 will be relocated (미래 수동태, temporarily가 사이에서 수식) / 수식어 to the second and third floors of the Meyer Student Union Building (옮겨 가는 곳)
+해석: 이 기간에 도서관 운영 업무는 Meyer 학생회관 2층과 3층으로 임시 이전됩니다.
+[메모]
+질문의 check out and return books(책 대출과 반납)는 지문에 그대로 나오지 않고, operational services(운영 업무)를 바꿔 말한 것입니다. 셋째 문단의 Main Building은 administrative offices의 이전 장소라서 C가 가장 헷갈리는 함정입니다.
+
+@Q pzqh4i
+[보기별]
+A (오답): 온라인 포털로 이용하는 자료라서 임시 도서관 운영 시간에만 쓸 수 있다는 근거가 없습니다.
+B (정답): 공사로 이용이 불편해지는 시기에 확장된 디지털 자료를 이용해 보라고 권하므로 불편을 덜어 줄 수 있다는 뜻입니다.
+C (오답): expanded(확장된)라고만 했고 공사 때문에 새로 만들었다는 말은 없습니다.
+D (오답): 포털에서 등록한 학생만 쓸 수 있다는 제한은 나오지 않습니다.
+[근거]
+근거 문장: Students are encouraged to explore our expanded digital resources available through the university's online portal.
+구조: 주어 Students / 동사 are encouraged (수동태: 권장되다) / to explore our expanded digital resources (to부정사) / 수식어 available through the university's online portal (resources를 뒤에서 꾸밈)
+해석: 학생 여러분은 대학 온라인 포털에서 이용할 수 있는 확장된 디지털 자료도 살펴보시기 바랍니다.
+[메모]
+넷째 문단에서 셔틀버스 추가 운행과 나란히 나오는 문장입니다. 공사 기간의 불편을 줄이는 방법들을 이어서 소개하는 흐름이라 보기 B의 compensate for reduced convenience를 추론할 수 있습니다. C는 expanded를 "새로 개발했다"로 지나치게 넓힌 함정입니다.
+
+@Q 7b2db0
+[보기별]
+A (오답): Main Building과의 거리는 나오지 않습니다.
+B (오답): 학생회관만 도서관 업무를 수용할 만큼 크다는 말은 없습니다. only 같은 극단적인 표현에 주의하세요.
+C (정답): Main Quad와 학생회관 사이에 셔틀버스를 추가로 운행한다는 것은 걸어가기에 가깝지 않다는 뜻입니다.
+D (오답): 학생회관에 평소 공부 공간이 있는지 없는지는 알 수 없습니다.
+[근거]
+근거 문장: Extra shuttle buses will run between the Main Quad and the Meyer Student Union Building to accommodate increased traffic.
+구조: 주어 Extra shuttle buses / 동사 will run / 수식어 between the Main Quad and the Meyer Student Union Building (between A and B) / 목적 to accommodate increased traffic
+해석: 늘어나는 이용객을 감당하기 위해 Main Quad와 Meyer 학생회관 사이에 셔틀버스가 추가로 운행됩니다.
+[메모]
+넷째 문단 첫 문장이 근거입니다. 두 곳 사이에 셔틀버스를 다니게 한다는 사실에서 거리가 꽤 멀다는 점을 추론해야 합니다. A는 Main Building이라는 비슷한 이름으로 Main Quad와 헷갈리게 만든 함정입니다.
+
+@Q qhj7jl
+[보기별]
+A (오답): 월동지와 번식지 사이 거리가 예전에 더 가까웠다는 말은 없습니다.
+B (오답): 번식에 알맞은 지역의 크기는 언급되지 않았습니다.
+C (오답): 과거의 새가 더 많았다는 내용은 없습니다.
+D (정답): 평균 기온이 몹시 낮았던 빙하기에 이동하는 새가 생존에 유리해서 이동 행동이 널리 퍼졌다고 했습니다.
+[근거]
+근거 문장: During the Ice Age, when average temperatures were frigid, migrating birds had a survival advantage, and the behavior became widespread.
+구조: 시간 During the Ice Age (when average temperatures were frigid가 Ice Age 보충 설명) / 주어 migrating birds / 동사 had / 목적어 a survival advantage / and 주어 the behavior / 동사 became / 보어 widespread
+해석: 평균 기온이 혹독하게 낮았던 빙하기에 이동하는 새들은 생존에 유리했고, 그래서 이동 행동이 널리 퍼졌습니다.
+[메모]
+첫 문단 셋째 문장이 근거이고, 바로 앞 문장의 evolved in response to climatic changes도 같은 방향의 단서입니다. frigid(몹시 추운)가 보기 D의 much colder로 바뀌었으니 frigid의 뜻을 알아야 확신을 갖고 고를 수 있습니다.
+
+@Q kin4tv
+[보기별]
+A (정답): 햇빛이 늘면 조류, 동물성 플랑크톤, 제비갈매기의 먹이가 차례로 늘어나므로, 이동하면 먹이가 많아지는 이유를 설명합니다.
+B (오답): 멀리 이동하는 것은 제비갈매기이고, 작은 바다 생물이 이동한다는 말은 없습니다.
+C (오답): 햇빛은 먹이를 늘리는 원인으로 나왔을 뿐, 이동하는 동안 햇빛에 의존한다는 말은 없습니다.
+D (오답): 동물성 플랑크톤이 이동한다는 말은 없습니다.
+[근거]
+근거 문장: This prey is most abundant when increased sunlight results in the increased availability of algae, the microscopic marine plantlike organisms that are food for the tiny marine animals known as zooplankton, which are in turn consumed by terns' prey.
+구조: 주어 This prey / 동사 is / 보어 most abundant / 때 when increased sunlight results in the increased availability of algae / 동격 the microscopic marine plantlike organisms (that are food for the tiny marine animals known as zooplankton이 수식) / 관계절 , which are in turn consumed by terns' prey (zooplankton 보충 설명)
+해석: 이 먹이는 햇빛이 늘어 조류가 많아질 때 가장 풍부한데, 조류는 동물성 플랑크톤이라는 작은 바다 동물의 먹이가 되는 아주 작은 식물 같은 바다 생물이고, 동물성 플랑크톤은 다시 제비갈매기의 먹이가 되는 동물에게 먹힙니다.
+[메모]
+둘째 문단 첫 문장 Migration is also linked to resource availability가 이 문단의 요지입니다. 햇빛, 조류, 동물성 플랑크톤, 작은 물고기로 이어지는 먹이 사슬 설명은 여름에 극지방으로 이동하면 먹이가 풍부하다는 것을 보여 줍니다. B와 D는 문장에 나오는 작은 생물을 이동의 주체로 바꾼 함정입니다.
+
+@Q o3e9ov
+[보기별]
+A (정답): 먹이와 이동이 관련 있다고만 했지, 먹이에 따라 이동 경로를 바꾼다는 말은 없습니다.
+B (오답): 모든 동물 가운데 가장 긴 이동(the longest migrations of any animal)을 한다고 했으므로 지문과 맞습니다.
+C (오답): 북극의 번식지와 남극 지방의 월동지를 오가므로 극지방 주변에서 지냅니다.
+D (오답): 주로 작은 물고기와 다른 작은 바다 동물을 먹는다고 했습니다.
+[근거]
+근거 문장: Arctic terns, which undertake the longest migrations of any animal by flying from their summer breeding grounds in Earth's north polar (Arctic) regions to their wintering grounds in Earth's south polar regions, feed primarily on small fish and other small marine animals.
+구조: 주어 Arctic terns / 관계절 , which undertake the longest migrations of any animal by flying from A to B (북극 번식지에서 남극 월동지로) / 동사 feed / 수식어 primarily on small fish and other small marine animals
+해석: 북극제비갈매기는 여름 번식지인 지구의 북극 지방에서 겨울을 나는 남극 지방까지 날아가며 모든 동물 가운데 가장 긴 이동을 하는데, 주로 작은 물고기와 다른 작은 바다 동물을 먹습니다.
+[메모]
+주어와 동사 사이에 긴 관계절이 끼어 있는 이 문장 하나에 B, C, D의 근거가 모두 들어 있습니다. EXCEPT 문제는 지문에서 확인되는 보기를 하나씩 지우면 됩니다. A는 resource availability라는 지문 표현을 써서 맞는 말처럼 보이지만 "경로를 바꾼다"는 내용은 없습니다.
+
+@Q 14w2i9u
+[보기별]
+A (오답): 눈 굴은 바위뇌조가 겨울을 나는 방법의 하나일 뿐, 그 유용성을 강조하려는 것이 아닙니다.
+B (정답): "Not all birds migrate."로 시작해 같은 북극 지역에 살면서도 이동하지 않는 새를 소개하므로 북극제비갈매기와 대조하려는 것입니다.
+C (오답): 자작나무와 버드나무는 바위뇌조의 먹이로만 나왔고 철새도 먹는다는 말은 없습니다.
+D (오답): 바위뇌조는 철새가 아니라 한곳에 머무는 새(sedentary)의 예입니다.
+[근거]
+근거 문장: Not all birds migrate.
+구조: 주어 Not all birds (부분 부정: 모든 새가 ~하는 것은 아니다) / 동사 migrate
+해석: 모든 새가 이동하는 것은 아닙니다.
+[메모]
+셋째 문단 첫 문장이 문단의 역할을 알려 줍니다. 이어서 Rock ptarmigans also live in Arctic이라며 같은 지역에 사는데도 이동하지 않는다고 하고, 마지막 문장에서 migratory와 sedentary를 직접 비교합니다. D는 부분 부정 Not all을 놓치면 고르게 되는 함정입니다.
+
+@Q 3581lt
+[보기별]
+A (오답): move는 "옮기다"라서, 따뜻한 곳으로 날아가지 않는다는 문맥과 반대입니다.
+B (오답): land는 "내려앉다"로 뜻이 다릅니다.
+C (오답): seek food는 "먹이를 찾다"이고, 먹이 이야기는 다음 문장에 나옵니다.
+D (정답): shelter in snow burrows는 눈 굴에 들어가 추위를 피한다는 뜻이므로 take protection과 같습니다.
+[근거]
+근거 문장: Instead of flying to warmer climes in winter, they shelter in snow burrows and reduce activity to conserve energy.
+구조: 수식어 Instead of flying to warmer climes in winter (~하는 대신에) / 주어 they (= rock ptarmigans) / 동사 shelter (in snow burrows)와 reduce (activity) 병렬 / 목적 to conserve energy
+해석: 바위뇌조는 겨울에 따뜻한 지역으로 날아가는 대신 눈 굴에 몸을 피하고 활동을 줄여 에너지를 아낍니다.
+[메모]
+Instead of가 "날아가는 것" 대신 하는 행동을 알려 주므로 shelter는 이동과 반대되는 "피해 머무르다"라는 뜻입니다. 명사 shelter(피난처)를 알면 동사 뜻도 짐작할 수 있습니다. C는 다음 문장의 feed on plants에서 끌어온 함정입니다.
+
+@Q djyywc
+[보기별]
+A (오답): 뉴턴은 중력을 질량 사이에 작용하는 보편적인 힘으로 설명했으므로 모든 물체가 서로 당긴다는 말과 맞습니다.
+B (오답): 지상과 행성의 운동(terrestrial and planetary motion)을 모두 이해하는 틀을 제공했다고 했습니다.
+C (오답): 1915년 아인슈타인의 일반 상대성 이론이 중력을 새롭게 정의했으므로 다른 이론으로 대체된 셈입니다.
+D (정답): 나중에 관측으로 확인된 블랙홀과 중력파 예측은 아인슈타인 이론에 대한 내용입니다.
+[근거]
+근거 문장: Einstein's theory, which marked a revolution in physics, also predicted black holes and gravitational waves, phenomena later confirmed by observation.
+구조: 주어 Einstein's theory / 관계절 , which marked a revolution in physics / 동사 predicted / 목적어 black holes and gravitational waves / 동격 phenomena (later confirmed by observation이 phenomena 수식)
+해석: 물리학의 혁명이 된 아인슈타인의 이론은 블랙홀과 중력파도 예측했는데, 이 현상들은 나중에 관측으로 확인되었습니다.
+[메모]
+첫 문단 마지막 문장의 주어가 Einstein's theory라는 점이 핵심입니다. 나중에 확인된 예측은 뉴턴이 아니라 아인슈타인의 업적이므로 D가 답입니다. EXCEPT 문제는 각 보기의 내용이 맞는지뿐 아니라 누구에 관한 내용인지까지 확인해야 합니다.
+
+@Q nxqhr
+[보기별]
+A (정답): 중력 렌즈는 뉴턴의 모델이 설명하지 못한 현상을 아인슈타인의 이론이 설명한 예이므로, 아인슈타인 이론이 더 나은 이유를 보여 줍니다.
+B (오답): 아인슈타인이 예측한 것은 블랙홀과 중력파이고, 중력 렌즈는 설명한(explained) 현상으로 나옵니다.
+C (오답): 중력 렌즈는 오히려 뉴턴의 법칙으로 설명할 수 없었던 현상입니다.
+D (오답): 지상과 행성의 운동은 뉴턴 이론을 설명할 때 나온 말로 중력 렌즈와 관계없습니다.
+[근거]
+근거 문장: This shift explained phenomena Newton's model could not, such as the bending of light near massive bodies (gravitational lensing).
+구조: 주어 This shift / 동사 explained / 목적어 phenomena (Newton's model could not (explain)이 phenomena 수식, 관계대명사 생략) / 예시 such as the bending of light near massive bodies (gravitational lensing)
+해석: 이 변화로 질량이 큰 천체 근처에서 빛이 휘는 현상(중력 렌즈)처럼 뉴턴의 모델이 설명하지 못한 현상들이 설명되었습니다.
+[메모]
+could not 뒤에 explain이 생략된 문장이라 구조를 정확히 봐야 합니다. 뉴턴이 못 한 것을 아인슈타인이 해냈다는 대비가 보기 A의 superior로 바뀌었습니다. B는 다음 문장의 predicted를 끌어온 함정입니다.
+
+@Q 1ilq689
+[보기별]
+A (오답): eliminated는 "완전히 없애다"라서 너무 강합니다. 무중력이 아니라 microgravity(미세 중력)이므로 중력이 조금은 남아 있습니다.
+B (정답): minimize는 "최소한으로 줄이다"라서 reduced와 뜻이 같습니다.
+C (오답): observed는 "관찰되다"로 뜻이 다릅니다.
+D (오답): applied는 "적용되다"로 뜻이 다릅니다.
+[근거]
+근거 문장: In microgravity environments, such as those aboard the International Space Station (ISS), gravitational effects are minimized.
+구조: 장소 In microgravity environments (such as those aboard the International Space Station: 예시, those = environments) / 주어 gravitational effects / 동사 are minimized (현재 수동태)
+해석: 국제 우주 정거장(ISS) 안처럼 미세 중력 환경에서는 중력의 영향이 최소로 줄어듭니다.
+[메모]
+micro(아주 작은)와 gravity가 합쳐진 microgravity는 중력이 아주 약하게 남아 있다는 단서입니다. 그래서 완전히 없앤다는 A보다 줄인다는 B가 정확합니다. 어휘 문제에서는 뜻은 비슷하지만 정도가 지나친 보기를 조심하세요.
+
+@Q 1ghe8wu
+[보기별]
+A (오답): 사람 몸속 단백질에 중력이 미치는 영향은 나오지 않습니다.
+B (정답): 결정의 원자 구조를 정확히 알면 질병과 관련된 단백질을 정확히 겨냥하는 약을 만들 수 있다고 했습니다.
+C (오답): 산업용 결정을 만든다는 말은 없습니다. 더 완벽한 결정은 목적이 아니라 수단입니다.
+D (오답): 기존 약을 더 빨리, 싸게 만든다는 말은 없습니다.
+[근거]
+근거 문장: This is crucial for rational drug design, allowing scientists to develop medications that precisely target disease-related proteins.
+구조: 주어 This (= 결정의 원자 구조를 정확히 밝히는 것) / 동사 is / 보어 crucial / 수식어 for rational drug design / 분사구 allowing scientists to develop medications (that precisely target disease-related proteins가 medications 수식)
+해석: 이는 합리적 약물 설계에 매우 중요한데, 과학자들이 질병과 관련된 단백질을 정확히 겨냥하는 약을 개발할 수 있게 해 주기 때문입니다.
+[메모]
+마지막 문장이 근거이고, This는 앞 문장의 "결정의 원자 구조를 더 정확히 밝히는 것"을 가리킵니다. precisely target disease-related proteins가 보기 B의 target specific proteins로 바뀌었습니다. C는 앞 문장의 less flawed(결함이 적은)에서 끌어온 함정입니다.
+
+@Q pbf15l
+[보기별]
+A (오답): [A]에 넣으면 중력이 결정의 성장을 방해한다는 주장보다 예가 먼저 나와 For instance가 가리킬 내용이 없습니다.
+B (정답): 무거운 성분이 가라앉아 결정이 고르지 않게 자란다는 예는 "gravity interferes with the uniform growth of crystals" 바로 뒤에 와야 합니다.
+C (오답): [C] 앞은 우주에서 중력의 영향이 줄어든다는 내용이라 지구에서 생기는 문제의 예가 오면 흐름이 끊깁니다.
+D (오답): [D] 앞은 우주에서 자란 결정의 장점이라 문제점의 예와 이어지지 않습니다.
+[근거]
+근거 문장: However, on Earth, gravity interferes with the uniform growth of crystals.
+구조: 연결어 However / 장소 on Earth / 주어 gravity / 동사 interferes with (~을 방해하다) / 목적어 the uniform growth of crystals
+해석: 하지만 지구에서는 중력이 결정이 고르게 자라는 것을 방해합니다.
+[메모]
+넣을 문장의 For instance는 바로 앞에 일반적인 주장이 있어야 한다는 신호입니다. 넣을 문장의 grow unevenly와 heavier components settle은 앞 문장의 uniform growth를 중력이 방해한다는 내용의 구체적인 예이므로 [B]가 맞습니다. [C]에 넣으면 우주 이야기 뒤에 지구의 문제가 다시 나와 어색합니다.

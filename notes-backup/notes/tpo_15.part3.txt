@@ -1,0 +1,96 @@
+@V pr979u
+enroll in: ~에 등록하다
+platform: (온라인) 플랫폼, 이용 환경
+technical issue: 기술적인 문제
+log in: 접속하다, 로그인하다
+resolve: 해결하다
+propose a solution: 해결책을 제안하다
+
+@V rj15cn
+commend: 칭찬하다
+consistently: 한결같이, 꾸준히
+meet a deadline: 마감을 지키다
+acknowledge one's efforts: ~의 노고를 인정하다
+benefit: ~에 도움이 되다
+brief presentation: 짧은 발표
+
+@V 1i5j3ff
+onboarding: 신입 적응 절차
+direct deposit: 급여 계좌 자동 입금
+paycheck: 급여
+HR department: 인사부
+inquire about: ~에 대해 문의하다
+error message: 오류 메시지
+
+@V 28fsy6
+miss a class: 수업에 빠지다
+come down with: (병에) 걸리다
+catch up on: 밀린 것을 따라잡다
+go over: 검토하다, 살펴보다
+I'd be grateful if: ~해 주면 고맙겠어
+in return: 보답으로
+
+@V 1wtg7yf
+back pain: 허리 통증
+discomfort: 불편함
+pose: (요가) 자세
+strain: 무리를 주다
+modify: 조정하다, 바꾸다
+prevent: 막다, 예방하다
+
+@P 48cd9w
+Topic: Marine snow
+1. Mid-1800s: dredging found life in the deep sea (brittlestars, sea cucumbers, corals)
+   → overturned the belief that deep conditions couldn't support life
+2. Surface food chain: phytoplankton → zooplankton → small fish → larger predators
+3. Deep sea has no sunlight → food = marine snow
+   - not ice: slow snowfall of organic particles (dead plankton, decaying bits, waste)
+4. Climate role: carries carbon to the seafloor → locked away for centuries or millennia
+   → pulls carbon out of surface waters and the atmosphere
+5. Scale: about 10 billion tons a year ≈ all human carbon emissions
+
+@P 1abmwrm
+Topic: Edgar Degas: Impressionist or realist?
+1. Famous for paintings of ballet dancers; born 1834
+   - often seen as a key figure in French Impressionism
+2. Impressionists: bright colors, effects of light, outdoor scenes and landscapes
+3. Degas rejected the label
+   - hated painting outdoors → preferred his studio, painted indoor scenes
+4. Saw himself as a realist: everyday life, not idealized
+   - e.g., tired, uncomfortable dancers waiting backstage
+5. Later took up photography (liked its sharpness)
+   - shared only with close people; fewer than 50 survive → "a bummer"
+
+@P 14y25jm
+Topic: Positive reinforcement
+1. Definition: reward after a desired action → action more likely to be repeated
+2. Animals: reward must come immediately (dog sits → treat)
+   - too late → connection lost
+3. Humans: can work for delayed rewards (a degree) or for praise
+4. Cautions
+   - candy to stop whining → rewards the wrong behavior ("watering weeds")
+   - too many rewards → less internal motivation
+5. Conclusion: effective when used thoughtfully, with clear intent
+
+@P xvh7ai
+Topic: Permafrost thaw and microbes
+1. Permafrost: soil frozen for thousands of years; rising temperatures make it unstable
+2. Thaw → dormant microbes activate → decompose organic matter → CO2 and methane
+3. Feedback loop: gases → more warming → more thawing
+   - recent discovery, more influential than once assumed
+4. Permafrost holds about twice the carbon in the whole atmosphere
+   → must understand microbes to forecast climate (sophisticated models)
+5. If loops persist → more greenhouse gases, stronger warming
+   → monitor permafrost regions, develop mitigation strategies
+
+@P 1ske4zk
+Topic: Asch's conformity experiment
+1. Social influence: group pressure can shape behavior
+2. 1950s, Solomon Asch: U.S. university students in groups of 7-9
+   - all but one were working with the researcher
+3. Task: say which of three lines matches a standard line (answer obvious)
+   - confederates gave wrong answers first; real participant answered last
+4. Result: 75% conformed to a wrong answer at least once in 12 trials
+   → strong group pressure
+5. 1980 replication with British students → much lower conformity
+   → conformity may depend on culture

@@ -1,0 +1,259 @@
+@Q ricwkt
+[보기별]
+A (오답): 반납함은 도서관 건물 입구 바깥(outdoor)에 있다고 했고, 기숙사 안의 반납함은 나오지 않습니다.
+B (정답): "any university library building"이라고 했으므로 도서관 건물이 하나가 아니라 여러 개라고 추론할 수 있습니다.
+C (오답): 문헌정보학(library science) 학위에 관한 말은 전혀 없습니다. library라는 단어를 이용한 함정입니다.
+D (오답): 연체료(late fees)는 나오지만 학기마다 내는 대여료는 없습니다.
+[근거]
+근거 문장: Most books may be returned at any time to the outdoor drop boxes located outside the entrance of any university library building.
+구조: 주어 Most books / 동사 may be returned (조동사 + 수동태) / 시간 at any time / 수식어 to the outdoor drop boxes (located outside the entrance of any university library building이 drop boxes를 뒤에서 꾸미는 과거분사구)
+해석: 대부분의 책은 언제든지 대학 도서관 건물 어디든 그 입구 바깥에 있는 야외 반납함에 반납할 수 있습니다.
+[메모]
+공지 첫 문장 끝의 any university library building이 단서입니다. any + 단수 명사는 "어느 ~든"이라는 뜻이라 건물이 여럿 있다는 전제가 깔려 있고, 이것이 보기 B의 more than one library building으로 바뀌었습니다. D는 마지막 줄의 late fees를 대여료로 바꿔 놓은 함정입니다.
+
+@Q xq57hk
+[보기별]
+A (오답): at any time(언제든지) 반납할 수 있다고 했으므로 도서관 운영 시간에만 쓸 수 있다는 말과 반대입니다.
+B (오답): 연체료는 온라인 계정에서 확인하라고 했을 뿐, 연체된 책을 반납함에 넣지 말라는 말은 없습니다.
+C (정답): 지도책 같은 대형 자료(Oversized items)는 대출 데스크에 반납해야 하므로 반납함에 넣을 수 없는 책이 있습니다.
+D (오답): 기숙사생만 쓸 수 있다는 제한은 나오지 않습니다.
+[근거]
+근거 문장: Oversized items (e.g., atlases) must be returned to the relevant library circulation desk.
+구조: 주어 Oversized items (괄호 속 e.g., atlases는 예시) / 동사 must be returned (의무 + 수동태) / 수식어 to the relevant library circulation desk
+해석: 지도책 같은 대형 자료는 해당 도서관의 대출 데스크에 반납해야 합니다.
+[메모]
+첫 문장의 Most books(대부분의 책)부터 "모든 책은 아니다"라는 신호이고, 첫째 항목이 그 예외를 밝힙니다. Oversized items가 보기 C에서 certain types of books로 넓게 바뀌었습니다. B는 late fees를 보고 연체 도서와 연결하게 만드는 함정입니다.
+
+@Q p53ts8
+[보기별]
+A (오답): 잉크 카트리지 설치는 4단계 하나일 뿐이고, 교체(replace) 방법을 설명하는 글이 아닙니다.
+B (정답): 포장에서 꺼내기부터 전원 연결, 잉크 설치, 처음 켜기까지 새 프린터를 쓸 수 있게 준비하는 과정입니다.
+C (오답): 고장 난 프린터를 고치는 내용은 없습니다.
+D (오답): 전원 연결은 2단계 하나일 뿐 글 전체의 목적이 아닙니다.
+[근거]
+근거 문장: Step 1: Remove the printer from the packaging.
+구조: 명령문 동사 Remove / 목적어 the printer / 수식어 from the packaging (포장에서)
+해석: 1단계: 포장에서 프린터를 꺼내세요.
+[메모]
+1단계의 Remove the printer from the packaging에서 막 산 새 프린터라는 것을 알 수 있고, 5단계의 complete the process가 설치를 마무리하는 단계입니다. 목적 문제는 단계 전체를 묶는 보기를 골라야 하며, A와 D는 한 단계만 떼어 낸 함정입니다.
+
+@Q 1c1w5ov
+[보기별]
+A (오답): 시험 인쇄(test page)는 안내에 나오지 않습니다.
+B (오답): 용지를 넣는 단계는 없습니다.
+C (정답): 5단계에서 프린터를 켠 뒤 화면에 나오는 단계를 따라 과정을 마치라고 했습니다.
+D (오답): 잉크 설치는 전원을 켜기 전인 4단계입니다.
+[근거]
+근거 문장: Step 5: Turn on the printer and follow the on-screen steps to complete the process.
+구조: 명령문 동사 Turn on (목적어 the printer) and follow (목적어 the on-screen steps) 병렬 / 목적 to complete the process
+해석: 5단계: 프린터를 켜고 화면에 나오는 단계를 따라 과정을 마치세요.
+[메모]
+5단계의 and 뒤가 켠 다음에 할 일입니다. on-screen steps가 보기 C의 instructions on the printer screen으로 바뀌었습니다. D는 순서를 거꾸로 본 함정으로, 잉크는 켜기 전에 이미 설치합니다.
+
+@Q qu4le7
+[보기별]
+A (오답): 수리점에서 일한다는 말은 없습니다. 같은 수업을 듣는 David를 통해 고치는 솜씨가 알려졌을 뿐입니다.
+B (정답): 이런 것을 잘 고친다는 평판이 있고, 증상만 듣고 condenser coil 고장을 짐작하며 여분 부품까지 있으므로 냉장고를 고쳐 본 적이 있다고 볼 수 있습니다.
+C (오답): 기계공학 전공 이야기는 없습니다. 함께 있는 것은 수학 스터디 그룹입니다.
+D (오답): 지금 수학 스터디 그룹과 도서관에 있다고만 했지 매주 만난다는 말은 없습니다.
+[근거]
+근거 문장: David from our history class tells me you're good at fixing things like this.
+구조: 주어 David (from our history class가 수식) / 동사 tells / 간접목적어 me / 직접목적어 (that) you're good at fixing things like this (be good at + 동명사 = ~을 잘하다)
+해석: 역사 수업 같이 듣는 David가 그러는데 네가 이런 거 잘 고친다며.
+[메모]
+4:44 Elena의 메시지와 4:50 Eli의 답을 함께 봐야 합니다. good at fixing things like this와 Chances are it's a broken condenser coil(아마 응축 코일이 고장 났을 거야)에서 경험이 있다는 결론이 나옵니다. D는 4:45의 math study group을 가져와 every week로 부풀린 함정입니다.
+
+@Q tym3vq
+[보기별]
+A (오답): 일찍 가야 한다는 말이 아니라 그 시간에 수업이 있다는 뜻입니다.
+B (오답): Elena가 곧바로 1:30을 다시 제안하므로 수업 중에 고쳐 달라는 뜻이 아닙니다.
+C (정답): 12:30을 제안받자 정오에 수업이 시작한다고 답하고 1:30을 제안하므로 그 시간에는 만날 수 없다는 뜻입니다.
+D (오답): 수업 시간이 바뀌었다는 말은 없습니다.
+[근거]
+근거 문장: My economics class starts at noon. Does 1:30 work?
+구조: 주어 My economics class / 동사 starts / 시간 at noon · 조동사 Does / 주어 1:30 / 동사 work (work = 시간이 괜찮다, 되다)
+해석: 경제학 수업이 정오에 시작해. 1시 반은 괜찮아?
+[메모]
+의도 문제는 바로 앞 메시지(How about tomorrow at 12:30?)와 바로 뒤 메시지(Does 1:30 work?)를 함께 읽어야 합니다. 수업 시간을 말한 것은 제안을 돌려서 거절하는 방식입니다. A는 문장 표면의 시간 정보만 보고 고르게 만드는 함정입니다.
+
+@Q wjjr4o
+[보기별]
+A (정답): 고장 난 condenser coil이 원인일 것 같다며 여분을 가져가겠다고 했으므로 새 부품이 필요하다고 봅니다.
+B (오답): 고칠 수 없다면 부품을 가져갈 이유가 없습니다. Eli는 고칠 수 있다고 보고 있습니다.
+C (오답): 냉장고의 품질을 평가하는 말은 없습니다.
+D (오답): Eli가 직접 와서 보겠다고 했으므로 가게로 가져갈 필요가 없습니다.
+[근거]
+근거 문장: Chances are it's a broken condenser coil.
+구조: Chances are (that) + 주어 it (= 냉장고 고장의 원인) / 동사 is / 보어 a broken condenser coil (Chances are ~ = 아마 ~일 것이다)
+해석: 아마 응축 코일이 고장 났을 거야.
+[메모]
+Chances are ~는 "아마 ~일 것이다"라는 추측 표현이고, 바로 뒤의 I've got an extra one, so I'll bring it with me가 부품을 바꾸겠다는 뜻을 분명히 합니다. broken condenser coil과 an extra one이 보기 A의 a new part로 묶였습니다. D는 수리하려면 가게로 가야 한다는 상식에 기댄 함정인데, Eli는 come by(들르다) 부탁을 이미 받아들였습니다.
+
+@Q 14ybi4e
+[보기별]
+A (오답): 무료 모종(seedlings)을 준다는 말은 없습니다. 작은 허브 정원을 직접 만든다는 내용만 있습니다.
+B (정답): 날짜가 This Saturday, April 13이므로 주말에 열립니다.
+C (오답): 발표자로 소개된 사람은 Dr. Elena Tan 한 명뿐입니다.
+D (오답): 등록은 전화가 아니라 웹사이트 주소에서 하라고 했습니다.
+[근거]
+근거 문장: Date: This Saturday, April 13
+구조: 항목 이름 Date + 콜론 뒤에 요일 This Saturday와 날짜 April 13 (문장이 아닌 공지의 일정 항목)
+해석: 날짜: 이번 주 토요일, 4월 13일
+[메모]
+일정 항목의 Saturday가 보기 B의 a weekend로 바뀌었습니다. 요일을 주말이나 평일로 바꿔 묻는 것은 실용문 문제의 단골 패러프레이즈입니다. D는 Preregister now만 보고 고르면 걸리는 함정이니 등록 방법(웹사이트)까지 확인하세요.
+
+@Q c95azb
+[보기별]
+A (오답): 공공 정원을 설계한다는 내용은 없습니다. 참가자들이 만드는 것은 자기만의 작은 허브 정원입니다.
+B (오답): 장소는 이미 Student Union Courtyard로 정해져 있고, 새 공동체 정원 이야기는 없습니다.
+C (정답): 친환경 원예 전문가(eco-friendly gardening expert)로 소개되고 발표를 맡으므로 지속 가능한 원예에 대해 전문적인 조언을 할 것입니다.
+D (오답): 대회나 심사에 관한 말은 없습니다.
+[근거]
+근거 문장: Presentation by Dr. Elena Tan, eco-friendly gardening expert
+구조: 명사구 Presentation / 수식어 by Dr. Elena Tan (발표자) / 동격 eco-friendly gardening expert (Dr. Elena Tan이 어떤 사람인지 설명)
+해석: 친환경 원예 전문가 Elena Tan 박사의 발표
+[메모]
+워크숍 하이라이트 첫째 줄이 근거입니다. eco-friendly가 보기의 sustainable로, expert와 Presentation이 provide expert advice로 바뀌었습니다. A와 B는 garden이라는 단어만 살리고 하는 일을 지어낸 함정입니다.
+
+@Q 3ek9ni
+[보기별]
+A (오답): 기숙사 방과 좁은 공간을 위한 기법이므로 야외에서 식물을 기르라는 뜻이 아닙니다.
+B (오답): 다른 어떤 방법보다 쉽다는 비교는 없습니다.
+C (오답): 수직 정원은 좁은 공간을 위한 방식이지 전통적인 원예 방법을 알리는 것이 아닙니다.
+D (정답): 기숙사 방과 좁은 공간을 위한 기법이라고 했으므로 공간을 아끼는 해결책을 알려 주려는 것입니다.
+[근거]
+근거 문장: Vertical-gardening techniques for dorm rooms and small spaces
+구조: 명사구 Vertical-gardening techniques / 수식어 for dorm rooms and small spaces (용도: ~을 위한)
+해석: 기숙사 방과 좁은 공간을 위한 수직 정원 가꾸기 기법
+[메모]
+for dorm rooms and small spaces의 for가 기법의 용도를 알려 줍니다. small spaces가 보기 D의 space-saving으로 바뀌었습니다. A는 행사 장소가 야외 안뜰(Courtyard)이라서 끌릴 수 있지만, 질문은 수직 정원 기법을 소개하는 목적을 묻습니다.
+
+@Q 12tm5qg
+[보기별]
+A (오답): 유전과 성장 환경은 무의식적 습관의 원인이 아니라 습관과 나란히 놓인 별개의 요인입니다.
+B (정답): 유전, 성장 환경, 무의식적 습관은 자유롭게 선택한다는 느낌과 달리 우리도 모르게 결정을 좌우할 수 있는 요인으로 제시되었습니다.
+C (오답): 사람마다 자유의 정도가 다르다는 주장은 없습니다.
+D (오답): 성격 형성이 아니라 결정(decisions)과 자유에 관한 논의입니다.
+[근거]
+근거 문장: Although we may feel like we choose freely, influences such as genetics, upbringing, and unconscious habits suggest our freedom may be limited.
+구조: 양보 Although we may feel like we choose freely / 주어 influences (such as genetics, upbringing, and unconscious habits는 예시) / 동사 suggest / 목적어 (that) our freedom may be limited
+해석: 우리는 자유롭게 선택한다고 느낄지 모르지만, 유전, 성장 환경, 무의식적 습관 같은 영향은 우리의 자유가 제한되어 있을 수 있음을 보여 줍니다.
+[메모]
+첫 문단 둘째 문장이 근거입니다. Although we may feel like we choose freely가 "우리는 알아차리지 못한다"는 점을, 첫 문장의 factors beyond our control이 shape our decision-making을 뒷받침합니다. A는 세 요소가 and로 나란히 놓인 것을 원인과 결과로 잘못 읽게 만드는 함정입니다.
+
+@Q 1hjfdr2
+[보기별]
+A (오답): 스스로 훈련하면 통제감이 행동을 이끈다는 말은 없습니다. 오히려 행동을 이끄는 것이 아닐 수 있다고 했습니다.
+B (오답): story라는 단어를 이용한 함정입니다. 통제감 자체가 나중에 지어낸 이야기일 수 있다는 것이지, 선택을 만드는 이야기를 돕는다는 뜻이 아닙니다.
+C (오답): 무의식적 습관은 결정에 영향을 주는 요인 중 하나로 나왔을 뿐 통제감을 만든다고 하지 않았습니다.
+D (정답): 통제감이 행동을 이끄는 것이 아니라 일이 끝난 뒤 스스로에게 하는 이야기에 가깝다면, 실제로는 착각에 불과하다는 뜻입니다.
+[근거]
+근거 문장: If they determine them, then our sense of control may be more of a story we tell ourselves after the fact than something that drives our actions.
+구조: 조건 If they determine them (they = 여러 영향, them = 우리의 선택) / 주어 our sense of control / 동사 may be / 보어 more of a story (we tell ourselves after the fact가 story 수식) than something (that drives our actions가 수식) (more A than B = B라기보다 A)
+해석: 만약 그 영향들이 선택을 결정한다면, 우리의 통제감은 행동을 이끄는 무언가라기보다 일이 일어난 뒤에 스스로에게 들려주는 이야기에 더 가까울 수 있습니다.
+[메모]
+첫 문단 마지막 문장의 more A than B 구조가 핵심입니다. "행동을 이끄는 힘이 아니라 사후에 지어낸 이야기"라는 말이 보기 D의 an illusion으로 요약되었습니다. B는 story를 그대로 가져와 뜻을 바꾼 함정입니다.
+
+@Q 1q1d9xk
+[보기별]
+A (오답): 둘째 문장은 Yet으로 시작해 첫 문장에 의문을 던지므로 쉽게 다시 말한 것이 아닙니다.
+B (오답): 둘째 문장은 증거로 뒷받침하지 않고 오히려 문제를 제기합니다.
+C (정답): 첫 문장은 자기 이성과 욕구를 따르면 자유롭다는 생각을 내놓고, 둘째 문장은 그 욕구가 정말 우리 것이라는 전제를 의심합니다.
+D (오답): 그 견해가 낳을 결과(implications)를 따지는 것이 아니라 그 견해의 바탕이 되는 가정을 문제 삼습니다.
+[근거]
+근거 문장: Yet this view raises questions about whether those desires are truly ours or merely the result of prior conditions.
+구조: 연결어 Yet (그러나) / 주어 this view / 동사 raises / 목적어 questions / 수식어 about whether those desires are truly ours or merely the result of prior conditions (whether A or B = A인지 B인지)
+해석: 하지만 이 견해는 그 욕구가 정말 우리 것인지, 아니면 단지 이전 조건들의 결과일 뿐인지에 대한 의문을 불러일으킵니다.
+[메모]
+둘째 문단 첫 문장의 our own reasoning and desires가 "욕구는 우리 것"이라는 전제를 담고 있고, 둘째 문장이 Yet으로 바로 그 전제(truly ours)를 의심합니다. D는 문장 관계 문제의 흔한 함정으로, 결과를 따지는 내용은 문단 뒷부분(responsibility in law ...)에 가서야 나옵니다.
+
+@Q kvxxrs
+[보기별]
+A (정답): 가정이 unravel하면 책임 개념을 새로 생각해야 한다고 했으므로 "무너지다"라는 뜻의 fall apart가 맞습니다.
+B (오답): gather strength는 "힘을 얻다"로 반대 방향입니다.
+C (오답): form은 "생기다, 형성되다"로 뜻이 다릅니다.
+D (오답): evolve는 "발전하다"라서, 책임 개념을 새로 그려야 할 만큼 가정이 흔들린다는 문맥과 맞지 않습니다.
+[근거]
+근거 문장: If the assumption that someone might have acted differently begins to unravel, then our notions of accountability may need to be reimagined.
+구조: 조건 If + 주어 the assumption (that someone might have acted differently는 assumption의 내용을 설명하는 동격절) / 동사 begins / 목적어 to unravel · 주절 주어 our notions of accountability / 동사 may need / 목적어 to be reimagined (수동 to부정사)
+해석: 누군가 다르게 행동할 수도 있었다는 가정이 무너지기 시작한다면, 책임에 대한 우리의 개념도 새로 그려야 할지 모릅니다.
+[메모]
+unravel은 원래 "엉킨 실이 풀리다"라는 뜻으로, 생각이나 계획이 "무너지다, 허물어지다"라는 뜻으로 자주 쓰입니다. 결과 부분의 need to be reimagined(새로 그려야 한다)가 기존 가정이 버티지 못한다는 뜻을 확인해 줍니다. 보기를 넣어 읽으면 fall apart만 자연스럽습니다.
+
+@Q gty1c2
+[보기별]
+A (정답): 자유 의지 문제가 법, 교육, 인간관계에서 책임을 어떻게 생각하는지를 좌우한다고 했으므로 서로에게 책임을 묻는 방식에 영향을 줍니다.
+B (오답): 자유 의지가 현대인다움의 핵심이라는 말은 없습니다.
+C (오답): 이 시대의 가장 근본적인 질문이라고 평가하지 않았습니다.
+D (오답): 법과 교육이 나오지만 그 제도들이 가치가 없어진다는 말은 없습니다. 책임의 개념을 새로 생각해야 할 수 있다고 했을 뿐입니다.
+[근거]
+근거 문장: These tensions are not just theoretical: they shape how we think about responsibility in law, education, and relationships.
+구조: 주어 These tensions / 동사 are / 보어 not just theoretical + 콜론 뒤 설명: 주어 they / 동사 shape / 목적어 how we think about responsibility in law, education, and relationships (how절 = 우리가 ~을 어떻게 생각하는지)
+해석: 이런 긴장은 이론에만 머무르지 않습니다. 법, 교육, 인간관계에서 우리가 책임을 어떻게 생각하는지를 좌우합니다.
+[메모]
+둘째 문단의 not just theoretical(이론에 그치지 않는다)이 "왜 중요한가"에 대한 답이 나온다는 신호입니다. responsibility가 보기 A에서 hold each other responsible로 바뀌었습니다. D는 law and education을 그대로 쓰면서 "가치가 없다"로 지나치게 밀고 나간 함정입니다.
+
+@Q 1hrbeg0
+[보기별]
+A (오답): 첫 문장에서 언어 유형론이 보편적 패턴과 언어별 차이를 모두 드러낸다고 했습니다.
+B (오답): 어순이 핵심 연구 분야이고, 주어를 먼저 두면 이해를 돕는다고 했습니다.
+C (정답): 모든 언어에 공통된 세 가지 기본 구조는 나오지 않습니다. SVO와 SOV 두 가지를 예로 들고 "몇 가지로 한정된 우세한 어순"이라고만 했습니다.
+D (오답): 둘째 문단에서 언어마다 형태적 복잡성이 다르다고 설명합니다.
+[근거]
+근거 문장: Most languages conform to a limited set of dominant word orders, which may reflect cognitive efficiency.
+구조: 주어 Most languages / 동사 conform to (~을 따르다) / 목적어 a limited set of dominant word orders / 관계절 , which may reflect cognitive efficiency (앞 내용 보충 설명)
+해석: 대부분의 언어는 몇 가지로 한정된 우세한 어순을 따르는데, 이는 인지적 효율성을 반영하는 것일 수 있습니다.
+[메모]
+NOT 문제는 보기를 하나씩 지문과 맞춰 지웁니다. A는 첫 문장, B는 첫 문단 둘째·마지막 문장, D는 둘째 문단 첫 문장에 있습니다. C는 Most languages와 a limited set을 "모든 언어"와 "세 가지"로 바꿔 지나치게 일반화한 보기입니다.
+
+@Q 2svg3v
+[보기별]
+A (오답): 모든 언어의 보편적 특징을 보여 주는 예가 아니라, 대부분의 언어가 몇 가지 어순을 따르는 이유를 설명하는 문장입니다.
+B (오답): 반대입니다. 어순의 수가 적다(a limited set)는 점을 인지적 효율성과 연결했습니다.
+C (정답): 주어를 먼저 두면 이해가 빨라진다는 설명은 앞 문장의 "우세한 어순이 한정된 것은 인지적 효율성 때문일 수 있다"를 뒷받침합니다.
+D (오답): 다른 어순을 쓰는 언어가 배우기 어렵다는 말은 없습니다.
+[근거]
+근거 문장: Placing the subject first helps listeners quickly identify the sentence's main actor, aiding comprehension.
+구조: 주어 Placing the subject first (동명사구) / 동사 helps / 목적어 listeners / 목적격 보어 (to) quickly identify the sentence's main actor / 분사구 aiding comprehension (결과)
+해석: 주어를 먼저 두면 듣는 사람이 문장의 주된 행위자를 빨리 알아볼 수 있어 이해에 도움이 됩니다.
+[메모]
+바로 앞 문장의 cognitive efficiency를 구체적으로 풀어 준 문장입니다. 수사적 목적 문제는 그 문장이 앞 문장의 어떤 주장을 받쳐 주는지 보면 됩니다. B는 limited를 larger로 뒤집은 함정입니다.
+
+@Q uwa2ay
+[보기별]
+A (정답): 터키어는 굴절을 폭넓게 쓰고 중국어는 어순과 문맥에 더 기댄다고 대조했으므로 터키어의 형태적 복잡성이 더 큽니다.
+B (오답): 터키어의 굴절 체계는 단순한 것이 아니라 폭넓습니다(extensive).
+C (오답): 다른 요소와 따로 발달했다는 말은 없습니다. 오히려 형태와 통사가 서로 균형을 맞춘다고 했습니다.
+D (오답): 굴절이 많은 언어는 어순이 자유롭다고 했으므로 반대입니다.
+[근거]
+근거 문장: Turkish uses extensive inflection to express subtle distinctions, whereas Mandarin Chinese relies more on word order and context.
+구조: 주어 Turkish / 동사 uses / 목적어 extensive inflection / 목적 to express subtle distinctions + 대조 whereas (주어 Mandarin Chinese / 동사 relies more on / 목적어 word order and context)
+해석: 터키어는 미묘한 차이를 나타내려고 굴절을 폭넓게 쓰는 반면, 중국어는 어순과 문맥에 더 의존합니다.
+[메모]
+whereas가 두 언어를 대조하는 신호입니다. 바로 앞 문장에서 형태적 복잡성을 "굴절이 문법 관계를 표시하는 정도"라고 정의했으므로 extensive inflection은 곧 복잡성이 크다는 뜻입니다. D는 문단 마지막 두 문장의 관계(굴절이 많음 → 어순이 자유로움)를 거꾸로 적용한 함정입니다.
+
+@Q 5f74g9
+[보기별]
+A (오답): difficulties는 "어려움"이라 언어를 변하게 하는 힘이라는 뜻과 다릅니다.
+B (오답): conflicts는 "갈등"이라 맞지 않습니다. trade-off라는 말 때문에 대립을 떠올리기 쉽습니다.
+C (오답): features는 "특징"으로 뜻이 다릅니다.
+D (정답): functional pressures는 언어를 특정 방향으로 바꾸는 기능적인 힘을 말하므로 influences가 가장 가깝습니다.
+[근거]
+근거 문장: This trade-off reflects deeper functional pressures.
+구조: 주어 This trade-off (= 형태와 어순 사이의 맞바꿈) / 동사 reflects / 목적어 deeper functional pressures
+해석: 이런 맞바꿈은 더 깊은 기능적 압력을 반영합니다.
+[메모]
+다음 문장의 in response to cognitive constraints and social factors가 pressures의 내용을 풀어 줍니다. 언어가 그 요인들에 "반응해" 변한다고 했으니 pressures는 변화를 일으키는 영향력입니다. pressure를 "스트레스, 어려움"으로만 기억하면 A를 고르기 쉬운 함정입니다.
+
+@Q qkw1qp
+[보기별]
+A (오답): [A] 앞에는 굴절과 어순의 관계 설명만 있어 Such changes가 가리킬 "변화"가 아직 나오지 않았습니다.
+B (오답): [B] 앞 문장은 trade-off와 functional pressures를 말할 뿐 구체적인 변화를 말하지 않습니다.
+C (정답): [C] 바로 앞 문장에 언어 접촉과 문화 변화(contact with other languages and cultural shifts)가 나오므로 Such changes가 이를 받습니다.
+D (오답): [D] 앞 문장은 언어학자가 연구로 얻는 것을 말하는 마무리 문장이라, 그 뒤에 변화 이야기가 오면 흐름이 끊깁니다.
+[근거]
+근거 문장: Languages evolve not randomly but in response to cognitive constraints and social factors, including contact with other languages and cultural shifts.
+구조: 주어 Languages / 동사 evolve / 수식어 not randomly but in response to cognitive constraints and social factors (not A but B = A가 아니라 B) / 분사구 including contact with other languages and cultural shifts (social factors의 예)
+해석: 언어는 아무렇게나 변하는 것이 아니라 인지적 제약과 사회적 요인, 예를 들어 다른 언어와의 접촉이나 문화 변화에 반응하며 진화합니다.
+[메모]
+문장 삽입은 지시어 Such changes가 가리킬 말을 찾는 것이 핵심입니다. cultural shifts의 shifts가 changes로 이어지고, 삽입 문장의 a speech community(언어 공동체)는 다음 문장의 across communities로 자연스럽게 연결됩니다. D는 문단 끝이라 무난해 보이지만 앞뒤를 잇는 연결 고리가 없습니다.

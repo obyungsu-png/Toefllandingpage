@@ -1,0 +1,220 @@
+@Q 1hk1fvt
+[보기별]
+A (오답): 지중해의 전략적 위치(strategic location) 덕분에 강력한 도시 국가가 되었다고 첫 문장에 나옵니다.
+B (오답): 지중해를 넘어 아프리카, 유럽, 아시아까지 뻗은 무역망을 세웠다고 했습니다.
+C (정답): 어업은 지문 어디에도 나오지 않으므로 카르타고가 부유하고 강해진 원인이 아닙니다.
+D (오답): 먼 항해와 큰 화물 운송을 위한 선진적인 배를 만들었다고 했습니다.
+[근거]
+근거 문장: Carthage, founded by Phoenician merchants around 814 B.C.E., became a powerful city-state due to its strategic location on the Mediterranean.
+구조: 주어 Carthage (founded by Phoenician merchants around 814 B.C.E.가 삽입되어 수식) / 동사 became / 보어 a powerful city-state / 이유 due to its strategic location on the Mediterranean
+해석: 기원전 814년쯤 페니키아 상인들이 세운 카르타고는 지중해의 전략적 위치 덕분에 강력한 도시 국가가 되었습니다.
+[메모]
+EXCEPT 문제는 지문에 나온 원인을 하나씩 지워 갑니다. strategic location은 보기 A의 geographic position으로, Africa, Europe, and Asia는 B의 three continents로, advanced ships는 D의 ship-building technology로 바뀌었습니다. 배와 바다 이야기가 많아서 C의 fishing이 그럴듯하게 들리는 것이 함정입니다.
+
+@Q 1fo1zqc
+[보기별]
+A (오답): 부피가 큰 화물(bulky cargo)을 나르는 배라고 했으므로 작고 값비싼 물건용이라는 것은 반대입니다.
+B (오답): 로마의 배와 비교한 말은 없습니다.
+C (오답): 식민지를 세웠다는 말은 있지만 식민지 항구에서 배를 바꿨다는 말은 없습니다.
+D (정답): 장거리 항해용 배를 만들었고 항해 실력(prowess in navigation)이 뛰어났다고 했습니다.
+[근거]
+근거 문장: The Carthaginians excelled in maritime technology, constructing advanced ships for long-distance journeys and bulky cargo transport.
+구조: 주어 The Carthaginians / 동사 excelled in / 목적어 maritime technology / 분사구 constructing advanced ships for long-distance journeys and bulky cargo transport
+해석: 카르타고인들은 해양 기술이 뛰어나서 장거리 항해와 부피가 큰 화물 운송을 위한 선진적인 배를 만들었습니다.
+[메모]
+둘째 문단 첫 문장의 long-distance journeys와 셋째 문장의 prowess in navigation(뛰어난 항해술)을 합치면 보기 D가 됩니다. A는 bulky cargo와 정반대인 small items를 쓴 함정이고, C는 colonies라는 지문 단어를 이용했습니다.
+
+@Q kysg3e
+[보기별]
+A (오답): 해양 기술보다 훨씬 못했다는 비교는 없습니다. 농업도 부의 바탕이었다고 했습니다.
+B (정답): 수확이 풍부해 자기들이 먹고도 수출할 만큼 남았다고 했습니다.
+C (오답): 로마의 기술을 빌렸다는 말은 없습니다. 로마는 경쟁자로만 나옵니다.
+D (오답): 아프리카, 유럽, 아시아는 무역망이 뻗은 곳이지 농부들이 온 곳이 아닙니다.
+[근거]
+근거 문장: Carthaginian farmers employed advanced irrigation techniques and crop rotation, leading to abundant harvests that supported both local consumption and export.
+구조: 주어 Carthaginian farmers / 동사 employed / 목적어 advanced irrigation techniques and crop rotation / 분사구 leading to abundant harvests (that supported both local consumption and export가 harvests 수식: both A and B)
+해석: 카르타고 농부들은 앞선 관개 기술과 윤작을 활용했고, 그 결과 풍부한 수확으로 지역에서 먹을 양과 수출할 양을 모두 댈 수 있었습니다.
+[메모]
+both local consumption and export가 핵심입니다. 자기들이 먹고 남은 것을 수출했다는 것은 필요한 양보다 많이 생산했다는 뜻이라 보기 B의 more than enough로 바뀌었습니다. D는 첫 문단의 대륙 이름을 가져온 함정입니다.
+
+@Q 1va2rd7
+[보기별]
+A (오답): 로마와 서로 이로운 관계가 아니라 경쟁 관계(rivalry)가 되었습니다.
+B (오답): 카르타고 상인들 사이의 내부 갈등은 나오지 않습니다.
+C (오답): 군대를 소홀히 했다는 말은 없습니다.
+D (정답): 커지는 부와 무역 지배력이 로마와의 경쟁으로 이어져 세 차례의 포에니 전쟁이 일어났습니다.
+[근거]
+근거 문장: Its growing wealth and dominance in trade led to rivalry with Rome.
+구조: 주어 Its growing wealth and dominance in trade / 동사 led to (~로 이어졌다) / 목적어 rivalry with Rome
+해석: 카르타고의 커지는 부와 무역 지배력은 로마와의 경쟁으로 이어졌습니다.
+[메모]
+셋째 문단의 However 뒤가 근거입니다. 성공(부와 무역 지배)이 로마와의 경쟁, 그리고 전쟁으로 이어졌으므로 보기 D의 external conflicts(외부와의 갈등)가 됩니다. A는 Rome이라는 이름만 맞고 관계의 성격이 반대인 함정입니다.
+
+@Q c24pty
+[보기별]
+A (오답): reveal은 "드러내다"라서 포위 공격이 파괴로 끝났다는 흐름과 맞지 않습니다.
+B (정답): culminate in은 "결국 ~로 끝나다"라는 뜻이라 ending with와 같습니다.
+C (오답): coincide with는 "동시에 일어나다"라서 과정의 끝이라는 뜻이 없습니다.
+D (오답): follow는 "~ 뒤에 오다"라서 순서를 거꾸로 말하게 됩니다.
+[근거]
+근거 문장: The final blow came when the Romans launched a brutal siege on Carthage, culminating in the city's destruction.
+구조: 주어 The final blow / 동사 came / 때 when the Romans launched a brutal siege on Carthage / 분사구 culminating in the city's destruction (결국 ~로 끝나다)
+해석: 마지막 결정타는 로마가 카르타고를 무자비하게 포위 공격했을 때였고, 이 공격은 결국 도시의 파괴로 끝났습니다.
+[메모]
+The final blow(마지막 결정타)와 destruction(파괴)에서 포위 공격이 "마침내 파괴로 끝났다"는 흐름을 읽을 수 있습니다. 보기를 넣어 읽으면 a siege ending with the city's destruction만 자연스럽습니다. D following은 "파괴 뒤에 공격이 왔다"는 뜻이 되어 순서가 뒤집힙니다.
+
+@Q 1b17qh7
+[보기별]
+A (오답): 단순함과 군더더기 없애기를 강조하는 미니멀리즘은 나오지 않습니다.
+B (오답): honors라는 동사를 명예(honor)로 바꾼 단어 함정입니다. 규율에 관한 말도 없습니다.
+C (정답): 킨츠기는 불완전함과 덧없음을 귀하게 여기는 와비사비 철학을 담고 있다고 했습니다.
+D (오답): 영적인 깨끗함이나 의식은 나오지 않습니다. renewal이라는 지문 단어를 이용한 함정입니다.
+[근거]
+근거 문장: Originating in the late fifteenth century, kintsugi reflects the philosophy of wabi-sabi, which honors imperfection and transience.
+구조: 분사구 Originating in the late fifteenth century / 주어 kintsugi / 동사 reflects / 목적어 the philosophy of wabi-sabi / 관계절 , which honors imperfection and transience (wabi-sabi 보충 설명)
+해석: 15세기 후반에 시작된 킨츠기는 불완전함과 덧없음을 귀하게 여기는 와비사비 철학을 담고 있습니다.
+[메모]
+둘째 문단 첫 문장이 근거입니다. imperfection and transience가 보기 C의 imperfection and the transient nature of life로 거의 그대로 옮겨졌습니다. B와 D는 honors, renewal처럼 지문에 있는 단어를 다른 뜻으로 쓴 함정입니다.
+
+@Q po30f7
+[보기별]
+A (오답): 금과 은을 쓰지만 부와 사치가 진정한 예술에 꼭 필요하다는 뜻은 아닙니다.
+B (정답): 금을 감추지 않고 귀금속으로 돋보이게 해 원래보다 더 가치 있는 작품을 만든다고 했습니다.
+C (오답): 오늘날 기술과 철학을 함께 가르친다고 했으므로 철학보다 겉모습을 중시한다는 것은 맞지 않습니다.
+D (오답): 값싼 재료로 고치는 경우는 언급되지 않았습니다.
+[근거]
+근거 문장: Artisans use lacquer mixed with powdered gold, silver, or platinum to repair fractures, creating pieces that often become more valued than their original form.
+구조: 주어 Artisans / 동사 use / 목적어 lacquer (mixed with powdered gold, silver, or platinum이 수식) / 목적 to repair fractures / 분사구 creating pieces (that often become more valued than their original form이 수식: 비교급)
+해석: 장인들은 금, 은, 백금 가루를 섞은 옻으로 갈라진 곳을 고쳐, 원래 모습보다 더 귀하게 여겨지는 경우가 많은 작품을 만들어 냅니다.
+[메모]
+첫 문장의 highlighting, not hiding, their cracks와 이 문장의 more valued than their original form이 보기 B의 Flaws can be turned into sources of value and beauty로 이어집니다. A는 gold, silver를 부와 사치의 상징으로 오해하게 만드는 함정입니다.
+
+@Q d8ihll
+[보기별]
+A (오답): 오히려 전 세계 워크숍에서 킨츠기를 가르친다고 했으므로 전통 예술을 버렸다는 것은 맞지 않습니다.
+B (오답): 흠 없는 솜씨를 목표로 인정하는 말이라, 흠을 받아들이라는 글쓴이의 의도와 반대입니다.
+C (정답): 완벽함을 좇는 요즘 세상의 태도와, 흠을 변화로 보는 킨츠기의 메시지를 대조하려는 것입니다.
+D (오답): 전문 도예에서 거의 쓰이지 않는다는 말은 없습니다.
+[근거]
+근거 문장: Rather than viewing damage as failure, kintsugi reframes it as transformation, symbolizing strength, authenticity, and renewal in a perfection-driven world.
+구조: 대조 Rather than viewing damage as failure / 주어 kintsugi / 동사 reframes / 목적어 it (= damage) / 보어 as transformation / 분사구 symbolizing strength, authenticity, and renewal in a perfection-driven world
+해석: 킨츠기는 손상을 실패로 보지 않고 변화로 새롭게 바라보며, 완벽함을 좇는 세상 속에서 강인함, 진정성, 새로움을 상징합니다.
+[메모]
+Rather than(~하기보다)이 이미 대조의 신호이고, a perfection-driven world는 킨츠기의 메시지와 맞서는 오늘날의 흔한 태도로 쓰였습니다. 그래서 보기 C가 맞습니다. B는 완벽함을 긍정하는 쪽이라 지문의 방향과 반대입니다.
+
+@Q 67yfdq
+[보기별]
+A (오답): 친구의 의견이 사람의 생각에 영향을 준다는 것이지, 의견이 같으면 우정이 깊어진다는 내용이 아닙니다.
+B (오답): 도표 그리기가 어렵다는 말은 없습니다. 도표만 그리는 대신 다른 것을 본다고 했습니다.
+C (오답): 감정적인 대화일수록 영향이 특히 강하다고 했으므로 반대입니다.
+D (정답): 잦은 교류가 행동을 어떻게 만들어 가는지 살펴본다고 했습니다.
+[근거]
+근거 문장: Instead of just drawing diagrams of who is connected to whom, researchers now look more closely at how frequent interactions shape behavior.
+구조: 대조 Instead of just drawing diagrams of who is connected to whom / 주어 researchers / 부사 now / 동사 look more closely at / 목적어 how frequent interactions shape behavior (간접의문문)
+해석: 연구자들은 이제 누가 누구와 연결되어 있는지 도표만 그리는 대신, 잦은 교류가 행동을 어떻게 만들어 가는지 더 자세히 살펴봅니다.
+[메모]
+첫 문단 둘째 문장이 근거이고, frequent interactions shape behavior가 보기 D에서 behavior is affected by frequent interactions로 수동태로 바뀌었습니다. A는 친구와 의견이라는 지문 단어를 쓰면서 원인과 결과를 뒤집은 함정입니다.
+
+@Q 19m76on
+[보기별]
+A (오답): generally는 "대체로"라서 정도를 강조하는 뜻이 없습니다.
+B (정답): incredibly complex는 "엄청나게 복잡한"이라는 뜻이라 extremely와 같습니다.
+C (오답): somewhat은 "약간"이라서 정도가 정반대로 약합니다.
+D (오답): often은 "자주"라서 빈도를 나타냅니다.
+[근거]
+근거 문장: Still, predicting human behavior is incredibly complex.
+구조: 연결어 Still / 주어 predicting human behavior (동명사 주어, 단수 취급) / 동사 is / 보어 incredibly complex (부사 incredibly가 형용사 complex를 강조)
+해석: 그래도 인간의 행동을 예측하는 것은 엄청나게 복잡합니다.
+[메모]
+뒤 문장들이 문화, 규범, 경험 때문에 어디에나 맞는 모델을 만들기 어렵다고 길게 설명하므로 "아주 많이"라는 강한 정도가 어울립니다. incredibly는 "믿을 수 없게"라는 글자 뜻보다 강조어로 쓰인다는 것을 기억하세요.
+
+@Q t2jb7l
+[보기별]
+A (정답): 사람은 문화, 사회 규범, 개인 경험의 영향을 받고, 이 요인들이 서로 작용하는 방식을 이해하기 어렵다고 했습니다.
+B (오답): 모든 메시지가 빠르게 퍼지는 것이 아니라, 어떤 나라에서는 반응이 없을 수도 있다고 했습니다.
+C (오답): 나라는 문화 차이의 예로 나왔을 뿐 사람들이 나라 사이를 옮겨 다닌다는 말은 없습니다.
+D (오답): 연구자들 사이의 협력 부족은 언급되지 않았습니다.
+[근거]
+근거 문장: People are shaped by their culture, social norms, and personal experiences, which makes it hard to build models that work universally.
+구조: 주어 People / 동사 are shaped (수동태) / 행위자 by their culture, social norms, and personal experiences / 관계절 , which makes it hard to build models (which = 앞 내용 전체, it은 가목적어, to build ...가 진목적어) / that work universally (models 수식)
+해석: 사람은 문화, 사회 규범, 개인 경험의 영향을 받아 형성되며, 이 때문에 어디에나 맞는 모델을 만들기가 어렵습니다.
+[메모]
+마지막 문단 둘째 문장과 마지막 문장(how all these subtle factors interact)을 합치면 보기 A가 됩니다. culture, social norms, personal experiences가 보기의 cultural, social, and personal factors로 그대로 바뀌었습니다. C는 예시에 나온 country를 사람의 이동으로 바꾼 함정입니다.
+
+@Q xjxabz
+[보기별]
+A (오답): [A]는 첫 문단 끝이라 유명한 사람(top)과 일상 대화(bottom) 이야기가 아직 나오지 않았습니다.
+B (정답): 가장 유명하거나 힘 있는 사람이 늘 영향력이 큰 것은 아니라는 문장 뒤에 "사실 영향은 아래에서 생긴다"가 오고, 다음 문장의 동료 사이 대화가 그 예가 됩니다.
+C (오답): [C]는 메시지 확산을 분석하는 모델 이야기 사이라 흐름이 끊깁니다.
+D (오답): [D]는 모델의 예측 능력을 말한 뒤라 위아래 영향 이야기와 이어지지 않습니다.
+[근거]
+근거 문장: Interestingly, it is not always the most famous or powerful people who have the biggest impact.
+구조: 연결어 Interestingly / It is ... who 강조 구문(강조되는 말 not always the most famous or powerful people) / 동사 have / 목적어 the biggest impact
+해석: 흥미롭게도 가장 큰 영향을 주는 사람이 늘 가장 유명하거나 힘 있는 사람인 것은 아닙니다.
+[메모]
+삽입 문장의 In fact는 앞 내용을 더 강하게 보충하는 말이고, top down은 famous or powerful people을, bottom up은 바로 뒤의 Everyday conversations between coworkers를 가리킵니다. 앞뒤 문장과 이렇게 짝이 맞는 자리는 [B]뿐입니다.
+
+@Q yh1oh1
+[보기별]
+A (정답): 빛을 받으면 색을 내는데, 그 색은 입자의 크기를 바꿔서 세밀하게 조절할 수 있다고 했습니다.
+B (오답): 화면에 놓이는 방향은 언급되지 않았습니다.
+C (오답): 빛의 양으로 색을 바꾼다는 말은 없습니다. exposed to light를 이용한 함정입니다.
+D (오답): 받는 빛의 색이 아니라 입자의 크기가 색을 정합니다.
+[근거]
+근거 문장: When exposed to light, these nanoparticles emit bright, pure colors that can be finely tuned by varying their size.
+구조: 때 When (they are) exposed to light (주어와 be동사 생략) / 주어 these nanoparticles / 동사 emit / 목적어 bright, pure colors / 관계절 that can be finely tuned by varying their size (수동태 + by -ing: ~함으로써)
+해석: 이 나노 입자들은 빛을 받으면 밝고 순수한 색을 내는데, 이 색은 입자의 크기를 바꿔서 세밀하게 조절할 수 있습니다.
+[메모]
+by varying their size가 질문의 controlled by changing과 그대로 이어집니다. C와 D는 문장 앞부분의 exposed to light를 가져와 빛이 색을 정하는 것처럼 꾸민 함정입니다. 질문의 핵심 동사(controlled)와 같은 뜻의 말(tuned) 바로 뒤를 보세요.
+
+@Q 4y2hg3
+[보기별]
+A (오답): 색이 선명하다는 것은 화질의 장점이지 에너지 효율의 이유가 아닙니다.
+B (정답): 백라이트가 덜 필요하기 때문에 에너지를 아낀다고 했습니다.
+C (오답): 더 넓은 색 범위는 같은 문장에 나란히 나온 다른 장점일 뿐 효율의 이유가 아닙니다.
+D (오답): 입자의 크기는 색을 조절하는 방법으로 나왔습니다.
+[근거]
+근거 문장: For example, quantum dot-enhanced televisions offer a broader color spectrum and energy conservation compared to conventional light-emitting diode (LED) displays because they require less backlighting.
+구조: 연결어 For example / 주어 quantum dot-enhanced televisions / 동사 offer / 목적어 a broader color spectrum and energy conservation / 비교 compared to conventional light-emitting diode (LED) displays / 이유 because they require less backlighting
+해석: 예를 들어 양자점을 적용한 텔레비전은 기존 발광 다이오드(LED) 디스플레이보다 더 넓은 색 범위를 보여 주고 에너지도 아끼는데, 백라이트가 덜 필요하기 때문입니다.
+[메모]
+질문의 efficient는 지문의 energy conservation에 해당하고, 그 이유는 because 뒤의 require less backlighting입니다. C는 같은 문장에 함께 나온 장점이라 가장 끌리는 함정이니 because 뒤를 정확히 확인하세요.
+
+@Q 47ze2r
+[보기별]
+A (오답): 카드뮴을 더 순수하게 만드는 것이 아니라 아예 카드뮴이 없는 양자점을 연구한다고 했습니다.
+B (오답): 납은 기존 디스플레이의 해로운 재료로 나왔고, 생물 몸에서 납을 없앤다는 말은 없습니다.
+C (오답): 환경 영향을 좁은 지역에 묶어 둔다는 말은 없습니다.
+D (정답): 양자점은 독성이 덜한 재료로 만들 수 있다고 했으므로 해로운 물질을 덜 쓰게 됩니다.
+[근거]
+근거 문장: Quantum dots can be made from less toxic materials, and researchers are working on cadmium-free quantum dots to further reduce environmental impact.
+구조: 주어 Quantum dots / 동사 can be made from (수동태) / 목적어 less toxic materials + and + 주어 researchers / 동사 are working on / 목적어 cadmium-free quantum dots / 목적 to further reduce environmental impact
+해석: 양자점은 독성이 덜한 재료로 만들 수 있고, 연구자들은 환경 영향을 더 줄이기 위해 카드뮴이 없는 양자점을 개발하고 있습니다.
+[메모]
+less toxic materials가 보기 D의 Less use of some poisonous substances로 바뀌었습니다. A는 cadmium을 그대로 썼지만 방향이 반대이고, B는 lead와 셋째 문단의 living organisms를 섞어 만든 함정입니다.
+
+@Q 1y7zqri
+[보기별]
+A (오답): 정밀함 때문에 환경 영향이 커진다는 말은 없습니다.
+B (오답): 제조하는 사람들의 노력을 칭찬하려는 문장이 아닙니다.
+C (오답): 바로 뒤에서 그래도 해 볼 가치가 있는 일(worthwhile endeavor)이라고 했으므로 반대입니다.
+D (정답): 극도의 정밀함이 필요해서 그 결과 생산 규모를 늘리기 어렵다고 설명합니다.
+[근거]
+근거 문장: The manufacture of quantum dots requires extreme precision. As a result, challenges remain in scaling up production.
+구조: 주어 The manufacture of quantum dots / 동사 requires / 목적어 extreme precision · 연결어 As a result / 주어 challenges / 동사 remain / 수식어 in scaling up production (scale up = 규모를 키우다)
+해석: 양자점을 만드는 데는 극도의 정밀함이 필요합니다. 그래서 생산 규모를 늘리는 데 여전히 어려움이 있습니다.
+[메모]
+바로 다음 문장이 As a result로 시작하므로 정밀함이 필요하다는 말은 생산을 늘리기 어려운 원인입니다. scaling up production이 보기 D의 increase the production으로 바뀌었습니다. C는 However 이하를 놓치면 고르기 쉬운 함정입니다.
+
+@Q 9gsxf7
+[보기별]
+A (오답): small은 양자점의 크기를 말한 것이지 연구 대상 생물이 아주 작다는 뜻이 아닙니다.
+B (정답): 살아 있는 생물 속 분자에 표지를 붙이고 추적하는 데 알맞다고 했으므로 분자의 움직임을 관찰할 수 있습니다.
+C (오답): 연구에 전자 장비를 넣는다는 말은 없습니다.
+D (오답): 생물학적 과정을 더 역동적으로 만드는 것이 아니라 이미 역동적인 과정을 관찰하는 것입니다.
+[근거]
+근거 문장: Their small size and bright emission are ideal for tagging and tracking molecules in living organisms.
+구조: 주어 Their small size and bright emission / 동사 are / 보어 ideal / 수식어 for tagging and tracking molecules in living organisms
+해석: 작은 크기와 밝은 빛 덕분에 양자점은 살아 있는 생물 속 분자에 표지를 붙이고 추적하는 데 아주 알맞습니다.
+[메모]
+tracking molecules(분자를 추적하다)가 보기 B의 observing the movement of molecules로 바뀌었습니다. D는 마지막 문장의 dynamic biological processes를 "더 역동적으로 만든다"로 비튼 함정이고, A는 small이 꾸미는 대상을 바꾼 함정입니다.

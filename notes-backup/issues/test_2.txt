@@ -1,0 +1,1 @@
+test:2 Listening #33-37 (1w2lu7z, ea3psk, p5hkci, k6hmds, 15jsb14): no script and no audioUrl in the stored test data (listening-2-q1..q5), so notes could not quote the prompt/conversation; 근거 uses the correct option sentence and the memo says the script is missing. Replace these notes once scripts exist.

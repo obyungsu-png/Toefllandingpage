@@ -1,0 +1,428 @@
+@Q 17k6z46
+[보기별]
+A (오답): 장점만 소개하고 채택을 주장하는 글이 아닙니다. 셋째 문단에서 비판도 자세히 다룹니다.
+B (오답): 너무 위험해 중단해야 한다는 주장은 없고, 과학계는 GM 식품이 안전하다고 본다는 말도 나옵니다.
+C (정답): 둘째 문단은 GM 기술의 장점, 셋째 문단은 걱정거리를 정리하므로 장점과 단점을 함께 요약하는 글입니다.
+D (오답): 마지막 문장에서 규제, 소통, 연구가 필요하다고 짧게 말할 뿐, 논쟁 해결 단계를 제안하는 것이 목적은 아닙니다.
+[근거]
+근거 문장: The use of genetically modified organisms (GMOs) in foods has raised a number of concerns, yet genetic modification (GM) technology can provide solutions to many persistent problems facing humanity.
+구조: 절1 주어 The use of genetically modified organisms (GMOs) in foods / 동사 has raised / 목적어 a number of concerns + yet(역접) + 절2 주어 genetic modification (GM) technology / 동사 can provide / 목적어 solutions (to many persistent problems facing humanity가 수식)
+해석: 식품에 유전자 변형 생물(GMO)을 쓰는 것은 여러 걱정을 불러일으켰지만, 유전자 변형(GM) 기술은 인류가 마주한 많은 오래된 문제에 해결책을 줄 수 있습니다.
+[메모]
+첫 문장에 걱정(concerns)과 해결책(solutions)이 함께 나오고, 이어지는 두 문단이 각각을 자세히 설명합니다. 그래서 benefits and drawbacks를 요약한다는 C가 맞습니다. D는 마지막 문장만 보고 고르게 만드는 함정입니다.
+
+@V 17k6z46
+genetically modified organism: 유전자 변형 생물
+advocate for: ~을 지지하다
+drawback: 단점
+discontinue: 중단하다
+adoption: 채택, 도입
+
+@Q zstfqa
+[보기별]
+A (오답): disastrous는 "재앙적인"으로, problems와 잘 어울려 보이지만 심각성을 말하는 단어입니다.
+B (정답): 인류가 오랫동안 겪어 온 문제라는 뜻이므로 long-lasting(오래 계속되는)과 같습니다.
+C (오답): inconvenient는 "불편한"으로 뜻이 다릅니다.
+D (오답): technical은 "기술적인"으로 뜻이 다릅니다.
+[근거]
+근거 문장: The use of genetically modified organisms (GMOs) in foods has raised a number of concerns, yet genetic modification (GM) technology can provide solutions to many persistent problems facing humanity.
+구조: 절1 주어 The use of GMOs in foods / 동사 has raised / 목적어 a number of concerns + yet + 절2 주어 GM technology / 동사 can provide / 목적어 solutions (to many persistent problems facing humanity가 수식)
+해석: 식품에 유전자 변형 생물(GMO)을 쓰는 것은 여러 걱정을 불러일으켰지만, 유전자 변형(GM) 기술은 인류가 마주한 많은 오래된 문제에 해결책을 줄 수 있습니다.
+[메모]
+persistent는 "끈질기게 계속되는"이라는 뜻으로, 뒤에 예로 나오는 식량 불안과 영양실조처럼 오래 이어진 문제를 가리킵니다. A disastrous는 problems와 자연스럽게 어울려 끌리지만, 심각성이 아니라 지속성을 말하는 단어라 다릅니다.
+
+@V zstfqa
+persistent: 끈질긴, 오래 계속되는
+humanity: 인류
+food insecurity: 식량 불안
+malnutrition: 영양실조
+harsh: 혹독한
+
+@Q j97d9g
+[보기별]
+A (정답): 작물을 영양분이 적은 흙에서도 자라게 바꾼다고 했을 뿐, 흙 자체를 기름지게 만든다는 말은 없습니다.
+B (오답): 더 적은 자원으로 더 많은 식량을 생산한다고 했으므로 생산성 향상이 나옵니다.
+C (오답): 쌀에 비타민 A를 강화해 영양실조와 싸운다고 했습니다.
+D (오답): 화학 농약을 덜 쓰면 농장 노동자에게 이롭다고 했습니다.
+[근거]
+근거 문장: For instance, by engineering crops to resist pests, tolerate drought, or grow in nutrient-poor soil, farmers can produce more food with fewer resources.
+구조: 연결어 For instance / 방법 by engineering crops to resist pests, tolerate drought, or grow in nutrient-poor soil (engineer A to do: A가 ~하도록 개량하다) / 주어 farmers / 동사 can produce / 목적어 more food / 수식어 with fewer resources
+해석: 예를 들어 작물이 해충에 견디고, 가뭄을 버티고, 영양분이 적은 흙에서도 자라도록 개량하면 농부들은 더 적은 자원으로 더 많은 식량을 생산할 수 있습니다.
+[메모]
+grow in nutrient-poor soil은 바뀌는 대상이 작물이지 흙이 아닙니다. 이 차이를 놓치면 A가 지문에 있다고 착각하기 쉽습니다. B는 이 문장, C는 비타민 A 문장, D는 둘째 문단 마지막 문장에서 확인됩니다.
+
+@V j97d9g
+engineer: (유전적으로) 개량하다
+tolerate: 견디다
+drought: 가뭄
+fertility: 비옥함
+pesticide: 농약, 살충제
+enrich: (영양을) 강화하다
+
+@Q 1q2hq70
+[보기별]
+A (오답): 건강 걱정은 따로 나오며, 특허 종자가 영양소를 해롭게 바꾼다는 말은 없습니다.
+B (오답): 생명 공학 기업이 이익을 나눈다는 내용은 없습니다.
+C (정답): 특허 종자가 농부의 기업 의존을 높여 공정성과 통제에 대한 의문을 낳는다고 했으므로, 기업의 불공정한 통제를 받을 수 있다는 뜻입니다.
+D (오답): GM 식물이 생물 다양성을 오히려 줄일 수 있다는 걱정이 나오므로 반대입니다.
+[근거]
+근거 문장: Additionally, GM technology has economic effects: Patented GM seeds can increase farmers' dependence on large biotech companies, raising questions about fairness and control within the food system.
+구조: 연결어 Additionally / 주어 GM technology / 동사 has / 목적어 economic effects / 콜론 뒤 설명(주어 Patented GM seeds / 동사 can increase / 목적어 farmers' dependence on large biotech companies / 분사구문 raising questions about fairness and control within the food system)
+해석: 게다가 GM 기술은 경제적인 영향도 있습니다. 특허받은 GM 종자는 농부들이 거대 생명 공학 기업에 더 의존하게 만들어, 식량 체계 안에서의 공정성과 통제에 대한 의문을 낳을 수 있습니다.
+[메모]
+dependence on large biotech companies와 questions about fairness and control이 보기 C의 unfair control by businesses로 합쳐졌습니다. 셋째 문단의 경제적 영향 부분입니다. D는 생태 영향 문장의 reducing biodiversity를 거꾸로 뒤집은 함정입니다.
+
+@V 1q2hq70
+patented: 특허받은
+dependence: 의존
+biotech company: 생명 공학 기업
+subject A to B: A를 B에 놓이게 하다
+fairness: 공정성
+
+@Q 1juzrst
+[보기별]
+A (오답): 기술의 빠른 변화는 장점이 아니라 대중의 의심을 부추기는 요인으로 나옵니다.
+B (오답): 건강 영향 연구가 늦어졌다는 말은 없습니다.
+C (오답): GM 기술을 옹호하는 주장을 반박하려는 것이 아닙니다.
+D (정답): 투명성 부족과 빠른 기술 변화가 대중의 강한 의심을 부추긴다고 했으므로, GM 기술 도입에 대한 반발을 설명합니다.
+[근거]
+근거 문장: Public skepticism remains strong, fueled by limited transparency and the rapid pace of technological change.
+구조: 주어 Public skepticism / 동사 remains / 보어 strong / 분사구 fueled by limited transparency and the rapid pace of technological change (fuel: 부채질하다, 수동의 의미)
+해석: 대중의 의심은 여전히 강한데, 투명성이 부족하고 기술 변화의 속도가 빠르다는 점이 이를 부추깁니다.
+[메모]
+fueled by 뒤에 나오는 것이 의심의 원인입니다. public skepticism이 보기 D의 resistance to implementation으로 바뀌었습니다. B는 앞 문장의 long-term health effects와 섞어 만든 함정입니다.
+
+@V 1juzrst
+skepticism: 의심, 회의
+transparency: 투명성
+fuel: 부채질하다, 부추기다
+resistance: 반발, 저항
+candid: 솔직한
+regulation: 규제
+
+@T gvb286
+식품에 유전자 변형 생물(GMO)을 쓰는 것은 여러 걱정을 불러일으켰지만, 유전자 변형(GM) 기술은 인류가 마주한 많은 오래된 문제에 해결책을 줄 수 있습니다.
+
+예를 들어 작물이 해충에 견디고, 가뭄을 버티고, 영양분이 적은 흙에서도 자라도록 개량하면 농부들은 더 적은 자원으로 더 많은 식량을 생산할 수 있습니다. 이는 식량 불안이나 혹독한 환경을 겪는 지역에서 특히 가치가 클 수 있습니다. GM 기술은 영양 성분을 높일 수도 있습니다. 예를 들어 쌀에 비타민 A를 강화해 영양실조와 싸울 수 있습니다. 게다가 화학 농약에 덜 의존하게 되면 환경과 농장 노동자 모두에게 이롭습니다.
+
+하지만 일부 비판자들은 GMO가 해를 끼칠 것이라고 예상합니다. 한 가지 큰 문제는 생태계에 미치는 영향입니다. 유전자 변형 식물이 야생종과 교배해 생태계를 어지럽히거나 생물 다양성을 줄일 수 있습니다. GM 비판자들은 현재 과학계의 합의가 GM 식품을 먹어도 안전하다고 보는데도 장기적인 건강 영향을 걱정합니다. 게다가 GM 기술은 경제적인 영향도 있습니다. 특허받은 GM 종자는 농부들이 거대 생명 공학 기업에 더 의존하게 만들어, 식량 체계 안에서의 공정성과 통제에 대한 의문을 낳을 수 있습니다. 대중의 의심은 여전히 강한데, 투명성이 부족하고 기술 변화의 속도가 빠르다는 점이 이를 부추깁니다. GM 식품이 공공의 이익에 이바지하려면 사려 깊은 규제, 솔직한 소통, 꾸준한 연구가 꼭 필요할 것입니다.
+
+@Q 1spxqm1
+[보기별]
+A (오답): 원격 조종으로 쉽게 조정한다는 말은 없습니다.
+B (정답): 이런 시스템은 자신의 출력을 살피고 그에 맞춰 입력을 조정한다고 했으므로 스스로 성능을 계속 점검합니다.
+C (오답): 다른 피드백 시스템보다 덜 복잡하다는 비교는 없고, 오히려 예상치 못한 문제를 일으킬 수 있다고 했습니다.
+D (오답): 안정성을 유지하는 주체는 시스템 자신이고, 엔지니어의 설계를 돕는다는 말은 없습니다.
+[근거]
+근거 문장: These systems monitor their output and adjust their input accordingly, forming closed-loop mechanisms that maintain stability and performance.
+구조: 주어 These systems / 동사 monitor · adjust 병렬 / 목적어 their output · their input / 부사 accordingly / 분사구문 forming closed-loop mechanisms (that maintain stability and performance가 수식)
+해석: 이런 시스템은 자신의 출력을 살피고 그에 맞춰 입력을 조정해, 안정성과 성능을 유지하는 폐쇄 루프 구조를 이룹니다.
+[메모]
+첫 문단 둘째 문장이 근거입니다. monitor their output이 보기 B의 monitor their own performance로 바뀌었습니다. D는 stability라는 단어 때문에 끌리지만 엔지니어를 돕는다는 내용은 지문에 없습니다.
+
+@V 1spxqm1
+closed-loop: 폐쇄 루프(결과를 다시 입력에 반영하는)
+regulate: 조절하다
+output: 출력
+accordingly: 그에 맞춰
+feedback mechanism: 피드백 장치
+
+@Q er6s2w
+[보기별]
+A (정답): 정밀하게 조정되지 않으면 시스템이 계속 오르내리며 안정되지 못한다고 했으므로 온도가 일정하지 않고 오르락내리락합니다.
+B (오답): 온도가 설정값보다 계속 낮게 머문다는 말은 없습니다.
+C (오답): 온도 조절기는 현재 온도를 설정값과 비교한다고 했고, 측정을 못한다는 내용은 없습니다.
+D (오답): oscillations 때문에 고장이 난다는 말은 없습니다.
+[근거]
+근거 문장: If the feedback response is not precisely calibrated, the system may oscillate continuously, failing to stabilize.
+구조: 조건 If the feedback response is not precisely calibrated (수동태) / 주어 the system / 동사 may oscillate / 부사 continuously / 분사구문 failing to stabilize
+해석: 피드백 반응이 정밀하게 조정되지 않으면 시스템이 계속 오르내리며 안정되지 못할 수 있습니다.
+[메모]
+oscillate(오르내리다)와 앞 문장의 temperature fluctuations가 보기 A의 goes up and down으로 바뀌었습니다. failing to stabilize가 rather than remaining at a constant level과 같습니다. D는 진동이 기계를 망가뜨린다고 상상하게 만드는 함정입니다.
+
+@V er6s2w
+calibrate: (정밀하게) 조정하다
+oscillate: 오르내리다, 진동하다
+thermostat: 온도 조절기
+set point: 설정값
+overcorrection: 지나친 수정
+
+@Q 17f6hmn
+[보기별]
+A (오답): 드론이 대중에게 위험하다고 주장하지 않습니다.
+B (오답): 드론과 로봇 중 어느 쪽이 제어하기 쉬운지 비교하지 않습니다.
+C (정답): 드론이 작은 교란에 과잉 반응하는 예를 든 뒤 바로 이 현상을 chaotic behavior라고 부르므로, 혼돈 행동의 예입니다.
+D (오답): 비행 중 센서가 작동하는 원리를 설명하지 않습니다.
+[근거]
+근거 문장: This phenomenon, known as chaotic behavior, reveals that feedback is not inherently stabilizing.
+구조: 주어 This phenomenon (known as chaotic behavior가 삽입 수식) / 동사 reveals / 목적어 that절(주어 feedback / 동사 is not / 보어 inherently stabilizing)
+해석: 혼돈 행동이라고 알려진 이 현상은 피드백이 본래부터 안정을 가져다주는 것은 아니라는 점을 보여 줍니다.
+[메모]
+드론 문장은 For example로 시작하고, 바로 뒤의 This phenomenon, known as chaotic behavior가 그 드론 사례를 가리킵니다. 그래서 드론은 혼돈 행동의 예입니다. A는 erratic flight patterns를 공공 안전 문제로 과장한 함정입니다.
+
+@V 17f6hmn
+erratic: 불규칙한, 종잡을 수 없는
+disturbance: 교란, 방해
+overreact: 과잉 반응하다
+chaotic: 혼돈의
+inherently: 본래, 본질적으로
+
+@Q 17h6no6
+[보기별]
+A (오답): preventing은 아예 일어나지 않게 막는 것이라, 정도를 줄인다는 mitigate보다 강합니다.
+B (오답): monitoring은 "지켜보다"로 뜻이 다릅니다.
+C (정답): 예측 불가능성을 "줄이는" 것이므로 decreasing과 같습니다.
+D (오답): analyzing은 앞의 understanding과 비슷한 뜻이라 끌리지만 mitigating의 뜻은 아닙니다.
+[근거]
+근거 문장: As control engineering advances, understanding and mitigating this unpredictability will be essential for ensuring reliability and precision, especially in high-stakes fields like aerospace and robotics.
+구조: 부사절 As control engineering advances / 주어 understanding and mitigating this unpredictability (동명사 두 개) / 동사 will be / 보어 essential / 목적 for ensuring reliability and precision / 수식어 especially in high-stakes fields like aerospace and robotics
+해석: 제어 공학이 발전함에 따라 이런 예측 불가능성을 이해하고 줄이는 일은 특히 항공 우주와 로봇 공학처럼 중요도가 높은 분야에서 신뢰성과 정밀성을 확보하는 데 꼭 필요할 것입니다.
+[메모]
+mitigate는 나쁜 것의 정도를 "완화하다, 줄이다"라는 뜻입니다. A preventing은 완전히 막는다는 뜻이라 강도가 다르고, D analyzing은 앞의 understanding과 뜻이 겹칩니다. and로 이어진 두 동명사는 서로 다른 일을 말한다는 점도 단서입니다.
+
+@V 17h6no6
+mitigate: 완화하다, 줄이다
+unpredictability: 예측 불가능성
+reliability: 신뢰성
+precision: 정밀성
+high-stakes: 중요도가 높은, 위험 부담이 큰
+
+@Q 1gjc929
+[보기별]
+A (오답): 드론이 나오기 전이라 삽입 문장의 the drone이 가리킬 대상이 없습니다.
+B (오답): 드론 예시 바로 앞이라 아직 a drone이 소개되지 않았습니다.
+C (정답): 드론이 작은 교란에 과잉 반응한다는 문장 뒤에 돌풍이라는 구체적인 예가 오고, 이어서 This phenomenon으로 정리되는 흐름이 자연스럽습니다.
+D (오답): 피드백이 본래 안정적이지 않다는 문장과 Instead로 이어지는 대조를 끊어 버립니다.
+[근거]
+근거 문장: For example, small timing mismatches or overly sensitive sensors may cause a drone to overreact to minor disturbances, leading to erratic flight patterns.
+구조: 연결어 For example / 주어 small timing mismatches or overly sensitive sensors / 동사 may cause / 목적어 a drone / 목적격 보어 to overreact to minor disturbances / 분사구문 leading to erratic flight patterns
+해석: 예를 들어 타이밍이 조금 어긋나거나 센서가 지나치게 민감하면 드론이 작은 교란에도 과잉 반응해 불규칙한 비행을 할 수 있습니다.
+[메모]
+삽입 문장의 a sudden gust of wind는 minor disturbances의 구체적인 예이고, exaggerated correction은 overreact를 바꿔 말한 것입니다. the drone이라는 정관사도 앞에 a drone이 이미 나왔다는 신호입니다. D는 not inherently stabilizing과 Instead 사이의 연결을 끊는 자리입니다.
+
+@V 1gjc929
+gust of wind: 돌풍
+exaggerated: 지나친, 과장된
+veer: 방향을 홱 틀다
+wobble: 흔들리다, 비틀거리다
+midair: 공중에서
+mismatch: 어긋남, 불일치
+
+@T 18duqir
+제어 공학은 원하는 동작을 이루도록 스스로 조절하는 시스템을 설계하는 공학 분야로, 흔히 피드백 장치를 이용합니다. 이런 시스템은 자신의 출력을 살피고 그에 맞춰 입력을 조정해, 안정성과 성능을 유지하는 폐쇄 루프 구조를 이룹니다. 이렇게 스스로 조절하는 성질이 핵심 강점이지만, 피드백 루프는 예상하지 못한 문제를 일으킬 수도 있습니다.
+
+가정용 난방 시스템에서 피드백이 온도를 어떻게 조절하는지 생각해 봅시다. 온도 조절기는 현재 온도를 설정 온도와 비교하고 그 차이에 따라 난방 출력을 바꿉니다. 하지만 이 루프에 시간 지연이 생기면 지나치게 수정하게 되어 온도가 오르내릴 수 있습니다. 피드백 반응이 정밀하게 조정되지 않으면 시스템이 계속 오르내리며 안정되지 못할 수 있습니다.
+
+[A] 자동 비행 제어나 로봇 동작 같은 더 복잡한 시스템에서는 특정 조건에서 피드백 장치가 예측할 수 없게 작동할 수 있습니다. [B] 예를 들어 타이밍이 조금 어긋나거나 센서가 지나치게 민감하면 드론이 작은 교란에도 과잉 반응해 불규칙한 비행을 할 수 있습니다. [C] 혼돈 행동이라고 알려진 이 현상은 피드백이 본래부터 안정을 가져다주는 것은 아니라는 점을 보여 줍니다. [D] 오히려 피드백에는 세심한 조정과 예측 모델링이 필요합니다. 제어 공학이 발전함에 따라 이런 예측 불가능성을 이해하고 줄이는 일은 특히 항공 우주와 로봇 공학처럼 중요도가 높은 분야에서 신뢰성과 정밀성을 확보하는 데 꼭 필요할 것입니다.
+
+@Q 271zl2
+[보기별]
+A (오답): 군인의 인지 기능을 높이려던 것이 아니라 트라우마를 겪는 참전 용사를 위한 연주였습니다.
+B (오답): 고대 치유 의식은 뿌리일 뿐, 그것을 연구한 결과로 현대 음악 치료가 생긴 것은 아닙니다.
+C (오답): 알츠하이머 환자 이야기는 나중에 나오는 연구 결과입니다.
+D (정답): 제2차 세계 대전 후 음악가들이 트라우마에 시달리는 참전 용사들을 위해 연주하면서 현대적인 형태가 생겼다고 했습니다.
+[근거]
+근거 문장: The roots of music therapy trace back to ancient healing rituals, but its modern form appeared after World War II, when musicians played for veterans suffering from trauma.
+구조: 절1 주어 The roots of music therapy / 동사 trace back to / 목적어 ancient healing rituals + but + 절2 주어 its modern form / 동사 appeared / 시간 after World War II / 관계부사절 , when musicians played for veterans (suffering from trauma가 수식)
+해석: 음악 치료의 뿌리는 고대의 치유 의식으로 거슬러 올라가지만, 현대적인 형태는 제2차 세계 대전 이후 음악가들이 트라우마에 시달리는 참전 용사들을 위해 연주하면서 나타났습니다.
+[메모]
+but 뒤가 질문의 modern form에 대한 답입니다. veterans suffering from trauma가 보기 D의 help veterans cope with the effects of the war로 바뀌었습니다. B는 but 앞의 ancient healing rituals를 가져온 함정입니다.
+
+@V 271zl2
+veteran: 참전 용사
+trauma: 정신적 외상, 트라우마
+trace back to: ~로 거슬러 올라가다
+ritual: 의식
+cope with: ~에 대처하다, 이겨 내다
+
+@Q 1un9l5d
+[보기별]
+A (정답): 익숙한 음악이 즐거운 기억을 "불러온다"는 뜻이므로 bring과 같습니다.
+B (오답): shoot은 trigger의 명사 뜻(방아쇠)에서 떠오르는 함정입니다.
+C (오답): heal은 "치유하다"로, 치료 이야기라 끌리지만 기억을 치유한다는 뜻은 맞지 않습니다.
+D (오답): enjoy는 "즐기다"로 뜻이 다릅니다.
+[근거]
+근거 문장: Engaging with familiar music can also trigger pleasant memories and improve mood.
+구조: 주어 Engaging with familiar music (동명사구) / 동사 can trigger · improve 병렬 / 목적어 pleasant memories · mood
+해석: 익숙한 음악을 접하면 즐거운 기억이 떠오르고 기분이 좋아질 수도 있습니다.
+[메모]
+trigger memories는 "기억을 불러일으키다"라는 뜻으로, bring back memories와 같은 의미입니다. B shoot은 총의 방아쇠라는 명사 뜻에 끌린 함정입니다. 동사 trigger는 "어떤 반응이나 일을 일으키다"로 기억해 두세요.
+
+@V 1un9l5d
+trigger: 불러일으키다, 촉발하다
+engage with: ~을 접하다, ~에 참여하다
+familiar: 익숙한
+mood: 기분
+recall: 떠올림, 회상
+
+@Q rj2mpz
+[보기별]
+A (오답): 치료 시간이 얼마나 되어야 하는지 알려 주려는 것이 아닙니다.
+B (정답): 음악 치료가 불안과 스트레스를 줄인다는 주장을 연구 결과로 뒷받침하려는 것입니다.
+C (오답): 연구를 병원에서 한 이유를 설명하지 않습니다.
+D (오답): 집에서 하라는 말은 없습니다.
+[근거]
+근거 문장: A study found that patients who listened to 30 minutes of music daily experienced significant reductions in anxiety.
+구조: 주어 A study / 동사 found / 목적어 that절(주어 patients, who listened to 30 minutes of music daily가 수식 / 동사 experienced / 목적어 significant reductions in anxiety)
+해석: 한 연구에서는 매일 30분씩 음악을 들은 환자들의 불안이 크게 줄었다는 것을 발견했습니다.
+[메모]
+앞의 Research shows that music therapy can reduce anxiety and stress가 주장이고, A study found가 그 증거입니다. significant reductions in anxiety가 효과를 보여 주므로 B가 맞습니다. A는 30 minutes라는 숫자에만 끌린 함정입니다.
+
+@V rj2mpz
+anxiety: 불안
+significant: 상당한, 뚜렷한
+reduction: 감소
+cortisol: 코르티솔(스트레스 호르몬)
+effectiveness: 효과
+
+@Q tr2sbx
+[보기별]
+A (오답): 개인의 음악 취향(personal musical preferences)은 성공에 결정적이라고 했습니다.
+B (오답): 문화적 배경(cultural background)도 나옵니다.
+C (오답): 음악이 연주되는 상황(context)도 나옵니다.
+D (정답): 환자가 음악을 얼마나 잘 아는지는 언급되지 않습니다.
+[근거]
+근거 문장: Personal musical preferences, cultural background, and the context in which the music is played are crucial to the therapy's success.
+구조: 주어 Personal musical preferences, cultural background, and the context (in which the music is played가 수식) / 동사 are / 보어 crucial / 수식어 to the therapy's success
+해석: 개인의 음악 취향, 문화적 배경, 음악이 연주되는 상황이 치료의 성공에 결정적입니다.
+[메모]
+마지막 문장의 세 요소가 A, B, C와 차례로 짝을 이룹니다. 첫 문단의 familiar music(익숙한 음악)을 음악 지식으로 착각하면 D를 지울 수 있습니다. 익숙함과 지식은 다른 개념입니다.
+
+@V tr2sbx
+preference: 취향, 선호
+cultural background: 문화적 배경
+one-size-fits-all: 모두에게 똑같이 맞는
+crucial: 결정적인
+knowledgeable: 잘 아는
+
+@Q 18p9pn3
+[보기별]
+A (오답): 심박수 이야기 뒤라 인지적, 사회적 효과가 아직 나오지 않았습니다.
+B (오답): 불안 감소 연구 뒤라 Both cognitive and social benefits가 가리킬 내용이 없습니다.
+C (정답): 기억력 향상(인지)과 사회적 교류 증가(사회)를 말한 문장 바로 뒤라 Both cognitive and social benefits가 그 두 효과를 가리킵니다.
+D (오답): 음악 치료의 한계를 말하는 마지막 문단이라 효과가 오래갔다는 말이 어울리지 않습니다.
+[근거]
+근거 문장: Patients who participated in music therapy showed better memory recall and increased social interaction.
+구조: 주어 Patients (who participated in music therapy가 수식) / 동사 showed / 목적어 better memory recall and increased social interaction
+해석: 음악 치료에 참여한 환자들은 기억을 더 잘 떠올리고 사회적 교류도 늘었습니다.
+[메모]
+삽입 문장의 Both cognitive and social benefits는 memory recall(인지)과 social interaction(사회)을 한꺼번에 받는 말입니다. 그래서 이 문장 바로 뒤인 [C]가 맞습니다. Both처럼 둘을 묶는 말이 나오면 앞에 두 가지가 함께 나온 문장을 찾으세요.
+
+@V 18p9pn3
+persist: 계속되다, 지속되다
+cognitive: 인지의
+social interaction: 사회적 교류
+treatment session: 치료 시간
+demonstrate: 보여 주다, 입증하다
+
+@T 12uyz1v
+음악 치료는 정신 건강에 강력한 효과가 있는 것으로 알려져 있습니다. 치료사들은 음악을 활용한 개입으로 사람들의 정서적 안녕과 인지 기능을 높이려고 합니다. 음악 치료의 뿌리는 고대의 치유 의식으로 거슬러 올라가지만, 현대적인 형태는 제2차 세계 대전 이후 음악가들이 트라우마에 시달리는 참전 용사들을 위해 연주하면서 나타났습니다. 연구에 따르면 음악 치료는 불안과 스트레스를 줄일 수 있습니다. 차분한 음악을 들으면 심박수와 코르티솔 수치가 낮아질 수 있습니다. [A] 그래서 음악 치료는 병원에서 자주 쓰입니다. 한 연구에서는 매일 30분씩 음악을 들은 환자들의 불안이 크게 줄었다는 것을 발견했습니다. [B] 익숙한 음악을 접하면 즐거운 기억이 떠오르고 기분이 좋아질 수도 있습니다. 음악 치료에 참여한 환자들은 기억을 더 잘 떠올리고 사회적 교류도 늘었습니다. [C] 한 연구는 젊은 시절의 음악을 들은 알츠하이머 환자들의 인지 기능이 좋아졌다는 것을 보여 주었습니다.
+
+이런 장점에도 불구하고 음악 치료가 모든 사람에게 똑같이 맞는 해결책은 아닙니다. 그 효과는 사람과 사용하는 음악의 종류에 따라 달라집니다. [D] 개인의 음악 취향, 문화적 배경, 음악이 연주되는 상황이 치료의 성공에 결정적입니다.
+
+@Q 1r07fqw
+[보기별]
+A (오답): simplify는 "단순하게 하다"로, 기술을 근본적으로 바꾼다는 뜻과 다릅니다.
+B (정답): 전례 없는 계산 능력으로 기술을 "완전히 바꾼다"는 뜻이므로 transform과 같습니다.
+C (오답): study는 "연구하다"로 뜻이 다릅니다.
+D (오답): use는 "사용하다"로 뜻이 다릅니다.
+[근거]
+근거 문장: Quantum computing promises to revolutionize technology by delivering unprecedented computational power.
+구조: 주어 Quantum computing / 동사 promises / to부정사 to revolutionize technology / 방법 by delivering unprecedented computational power
+해석: 양자 컴퓨팅은 전례 없는 계산 능력을 제공해 기술을 근본적으로 바꿀 것으로 기대됩니다.
+[메모]
+revolutionize는 revolution(혁명)의 동사형으로 "근본적으로 바꾸다"라는 뜻입니다. unprecedented(전례 없는)도 큰 변화를 뒷받침합니다. A simplify는 기술이 쉬워진다는 느낌으로 끌리지만 뜻이 다릅니다.
+
+@V 1r07fqw
+revolutionize: 혁신하다, 근본적으로 바꾸다
+unprecedented: 전례 없는
+computational power: 계산 능력
+promise to: ~할 것으로 기대되다
+transform: 완전히 바꾸다
+
+@Q a7tsgx
+[보기별]
+A (정답): 0 또는 1만 나타내는 비트와 둘 다를 동시에 나타내는 큐비트를 대조해, 양자 컴퓨터가 왜 훨씬 빠른지 설명합니다.
+B (오답): 이진 비트는 기존 컴퓨터의 방식이므로 양자 컴퓨터의 두 가지 저장 방식이 아닙니다.
+C (오답): 기술 발전 속도를 강조하는 내용은 없습니다.
+D (오답): 중첩이 무엇인지 말할 뿐, 무엇이 중첩을 일으키는지는 설명하지 않습니다.
+[근거]
+근거 문장: This allows quantum computers to process vast amounts of data simultaneously, solving complex problems much faster than classical computers.
+구조: 주어 This (= 큐비트가 0과 1을 동시에 나타내는 것) / 동사 allows / 목적어 quantum computers / 목적격 보어 to process vast amounts of data simultaneously / 분사구문 solving complex problems much faster than classical computers
+해석: 이 덕분에 양자 컴퓨터는 방대한 데이터를 동시에 처리해 기존 컴퓨터보다 훨씬 빠르게 복잡한 문제를 풀 수 있습니다.
+[메모]
+비트와 큐비트의 차이를 설명한 뒤 This allows ... much faster than classical computers로 결론을 냅니다. 그래서 성능 차이를 설명하려는 A가 맞습니다. B는 비트를 양자 컴퓨터의 방식으로 착각하게 만드는 함정입니다.
+
+@V a7tsgx
+binary bit: 이진 비트
+qubit: 큐비트(양자 비트)
+superposition: 중첩
+vast: 방대한
+classical computer: 기존(고전) 컴퓨터
+
+@Q 1muci11
+[보기별]
+A (오답): 양자 컴퓨터 자체가 덜 안전하다는 말은 없습니다.
+B (오답): 양자 컴퓨터가 더 귀중한 데이터를 저장한다는 내용은 없습니다.
+C (정답): 양자 컴퓨터가 지금의 암호화 알고리즘을 쉽게 깰 수 있어서 새로운 기법이 필요하다고 했습니다.
+D (오답): 처리하지 못하는 것이 아니라 오히려 너무 쉽게 깰 수 있다는 것이므로 반대입니다.
+[근거]
+근거 문장: Quantum computers could potentially break these encryption algorithms with ease, requiring new, quantum-resistant techniques.
+구조: 주어 Quantum computers / 동사 could break / 목적어 these encryption algorithms / 수식어 with ease / 분사구문 requiring new, quantum-resistant techniques
+해석: 양자 컴퓨터는 이런 암호화 알고리즘을 쉽게 깰 수 있어서, 양자 컴퓨터에도 견디는 새로운 기법이 필요해질 수 있습니다.
+[메모]
+둘째 문단 셋째 문장이 근거입니다. break these encryption algorithms가 보기 C의 break existing encryption으로 바뀌었고, requiring이 그 결과를 말합니다. D는 정반대 방향으로 뒤집은 함정입니다.
+
+@V 1muci11
+cryptography: 암호학
+encryption: 암호화
+quantum-resistant: 양자 컴퓨터에 견디는
+with ease: 쉽게
+post-quantum: 양자 컴퓨터 이후의
+
+@Q halt3m
+[보기별]
+A (정답): 외부 교란에 민감해서 극도로 낮은 온도와 잡음 차단 같은 특정 조건이 있어야 큐비트가 작동한다는 점을 말하려는 것입니다.
+B (오답): 기존 컴퓨터와의 비슷한 점을 소개하지 않습니다.
+C (오답): 자기장, 전기장 변동은 큐비트를 방해하는 외부 요인이지 양자 컴퓨팅이 만들어 내는 것이 아닙니다.
+D (오답): 비용이 지나치게 비싸다는 말은 없습니다.
+[근거]
+근거 문장: Maintaining coherence, the state needed by qubits to perform calculations, requires extremely low temperatures and isolation from environmental noise, such as magnetic or electric field fluctuations.
+구조: 주어 Maintaining coherence (동명사구, the state needed by qubits to perform calculations는 동격) / 동사 requires / 목적어 extremely low temperatures and isolation from environmental noise / 예시 such as magnetic or electric field fluctuations
+해석: 큐비트가 계산을 하는 데 필요한 상태인 결맞음을 유지하려면 극도로 낮은 온도와 자기장이나 전기장의 변동 같은 환경 잡음으로부터의 차단이 필요합니다.
+[메모]
+external disturbances를 말한 문장 바로 뒤에 필요한 조건(낮은 온도, 잡음 차단)이 나옵니다. 이것이 보기 A의 certain environmental conditions입니다. C는 원인과 결과를 뒤집은 함정입니다.
+
+@V halt3m
+external disturbance: 외부 교란
+coherence: 결맞음(양자 상태가 유지되는 것)
+isolation: 차단, 격리
+environmental noise: 환경 잡음
+prohibitively: 엄두를 못 낼 만큼
+
+@Q shmii4
+[보기별]
+A (오답): 어려움을 소개한 직후라 아직 발전(progress)에 대한 말이 나오지 않았습니다.
+B (오답): Despite 문장 앞이라 Seeing progress가 받을 내용이 없습니다.
+C (정답): 발전이 빨라지고 있다는 문장 바로 뒤라 Seeing progress가 자연스럽게 이어지고, 투자 이야기 다음에 과학자들의 구체적인 연구가 나옵니다.
+D (오답): 과학자들의 연구 이야기 뒤라 progress is accelerating과 멀어져 연결이 약합니다.
+[근거]
+근거 문장: Despite the challenges, progress is accelerating.
+구조: 양보 Despite the challenges / 주어 progress / 동사 is accelerating (현재진행)
+해석: 이런 어려움에도 불구하고 발전은 빨라지고 있습니다.
+[메모]
+삽입 문장의 Seeing progress는 바로 앞 문장의 progress is accelerating을 받는 말입니다. 발전을 보고 투자가 늘었다는 흐름이므로 [C]가 맞습니다. 삽입 문장 첫머리의 분사구문이 앞 문장의 단어를 반복하는지 확인하세요.
+
+@V shmii4
+invest heavily: 많이 투자하다
+unlock: (잠재력을) 끌어내다
+potential: 잠재력
+error-correcting code: 오류 정정 코드
+stable: 안정적인
+
+@T 1ny08s7
+양자 컴퓨팅은 전례 없는 계산 능력을 제공해 기술을 근본적으로 바꿀 것으로 기대됩니다. 기존 컴퓨터는 데이터를 0 또는 1을 나타내는 이진 비트로 저장합니다. 양자 컴퓨터는 큐비트를 사용하는데, 큐비트는 0이나 1, 또는 둘 다를 동시에 나타낼 수 있습니다(이를 중첩 상태라고 합니다). 이 덕분에 양자 컴퓨터는 방대한 데이터를 동시에 처리해 기존 컴퓨터보다 훨씬 빠르게 복잡한 문제를 풀 수 있습니다.
+
+양자 컴퓨팅은 메시지를 암호화하고 해독하는 기술인 암호학에서 유망하게 쓰일 수 있습니다. 현재의 암호화 방식은 기존 컴퓨터가 깨기 어려운 복잡한 알고리즘에 의존합니다. 양자 컴퓨터는 이런 암호화 알고리즘을 쉽게 깰 수 있어서, 양자 컴퓨터에도 견디는 새로운 기법이 필요해질 수 있습니다. 연구자들은 양자 컴퓨터 이후의 세상에서 데이터를 지키기 위해 이런 방법을 연구하고 있습니다.
+
+양자 컴퓨팅을 완전히 실현하는 데 걸림돌 하나는 큐비트가 외부 교란에 매우 민감하다는 점입니다. [A] 큐비트가 계산을 하는 데 필요한 상태인 결맞음을 유지하려면 극도로 낮은 온도와 자기장이나 전기장의 변동 같은 환경 잡음으로부터의 차단이 필요합니다. [B] 이런 어려움에도 불구하고 발전은 빨라지고 있습니다. [C] 과학자들은 이런 문제를 해결하기 위해 오류 정정 코드와 안정적인 큐비트 설계를 개발하고 있습니다. [D] 양자 컴퓨팅은 의학, 금융, 인공지능 같은 분야의 발전에 큰 가능성을 품고 있습니다.

@@ -1,0 +1,3 @@
+tpo:27 1xko0xn (Listening L&R #8, "What did you think of the recent seminar?"): key B is fine, but C "The speaker was informative." is also a natural reply, so the item is ambiguous.
+tpo:27 1lfnqxz (Build a Sentence #7): answer sentence "Have nothing prepared for class." has no subject; it should be "I have nothing prepared for class."
+tpo:27 b6a6z0 (Build a Sentence #6): answer sentence "No she wasn’t able to make it." is missing the comma after No ("No, she wasn’t able to make it.").

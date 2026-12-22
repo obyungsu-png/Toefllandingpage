@@ -1,0 +1,734 @@
+@Q 9703ip
+[보기별]
+A (정답): 설치 시점을 묻는 When 질문에 "다음 주인 것 같아요"라고 시점을 답합니다.
+B (오답): 시간이 있느냐는 질문에 어울리는 답이고, When 질문에 Yes로 답할 수 없습니다.
+C (오답): No로 시작하는 응답이라 맞지 않고, coming over(놀러 오다)도 질문과 관계없습니다.
+D (오답): 위치를 알려 주는 말이라 Where 질문에 어울립니다.
+[근거]
+근거 문장: When will the new dorm showers be installed?
+구조: 의문사 When(시점) / 조동사 will / 주어 the new dorm showers / 동사 be installed (미래 수동태: 설치될 것이다)
+해석: 새 기숙사 샤워기는 언제 설치되나요?
+[메모]
+When은 시점을 물으므로 next week 같은 시간 표현이 답입니다. I believe(~인 것 같아요)처럼 확신을 낮춘 답도 자연스러운 응답입니다. B와 C처럼 Yes나 No로 시작하는 보기는 의문사 질문에서 먼저 지우세요.
+
+@Q lwuox3
+[보기별]
+A (정답): 회의록이 언제 준비되느냐는 질문에 "오늘 오후 늦게요"라고 시점을 답합니다.
+B (오답): 공부방이 예약되었다는 말은 질문과 관계없습니다. meeting과 관련된 장소로 유도합니다.
+C (오답): When 질문에 No로 답할 수 없습니다.
+D (오답): Yes로 시작해 맞지 않고, 이미 책상에 두었다는 말은 언제 준비되느냐는 질문과도 어긋납니다.
+[근거]
+근거 문장: When will the club meeting minutes be ready?
+구조: 의문사 When / 조동사 will / 주어 the club meeting minutes (minutes = 회의록) / 동사 be / 보어 ready
+해석: 동아리 회의록은 언제 준비되나요?
+[메모]
+minutes가 "분"이 아니라 "회의록"이라는 것을 알아야 질문이 이해됩니다. When 질문이므로 시간 표현이 들어간 A가 답입니다. D는 회의록을 가리키는 듯한 them 때문에 그럴듯하지만 Yes로 시작하는 순간 오답입니다.
+
+@Q 1d5wywj
+[보기별]
+A (오답): 캠퍼스 어린이집 칭찬이라 워크숍이 도움이 됐는지에 대한 답이 아닙니다. parenting과 관련된 daycare로 유도합니다.
+B (오답): 참석한 사람 수와 방식에 대한 말이라 내 소감을 묻는 질문과 맞지 않습니다.
+C (정답): 전에 생각하지 못한 아이디어를 몇 가지 얻었다고 해서 도움이 되었다는 뜻을 돌려 전합니다.
+D (오답): 녹화본이 언제 올라오는지에 대한 말이라 질문과 이어지지 않습니다.
+[근거]
+근거 문장: Did you find the parenting workshop helpful?
+구조: 조동사 Did / 주어 you / 동사 find / 목적어 the parenting workshop / 목적격 보어 helpful (find + 목적어 + 형용사: ~가 ...하다고 느끼다)
+해석: 육아 워크숍이 도움이 됐어요?
+[메모]
+find + 목적어 + 형용사는 "~를 ...하다고 느끼다"라는 뜻으로 상대의 소감을 묻습니다. 정답은 Yes라고 하지 않고 구체적인 경험으로 "도움이 됐다"는 뜻을 전합니다. A와 D는 워크숍이나 육아와 관련된 말을 쓴 연상 함정입니다.
+
+@Q baomkw
+[보기별]
+A (정답): 등록 방법을 묻자 이메일에 링크가 있을 거라고 방법을 알려 줍니다.
+B (오답): 수업 종류가 많다는 말이라 등록 방법이 아닙니다. course와 관련된 classes로 유도합니다.
+C (오답): 취소와 환불 기간에 대한 말이라 등록 방법과 방향이 반대입니다.
+D (오답): 입사 지원 마감 이야기라 관계없습니다.
+[근거]
+근거 문장: How can I enroll in the online course?
+구조: 의문사 How(방법) / 조동사 can / 주어 I / 동사 enroll in (~에 등록하다) / 목적어 the online course
+해석: 온라인 강좌에 어떻게 등록할 수 있나요?
+[메모]
+How는 방법을 묻습니다. 정답은 "이메일 속 링크로 하면 된다"는 방법을 There should be(~이 있을 거예요)로 돌려 말했습니다. C는 enroll과 짝을 이루는 cancel, refund를 이용한 함정입니다.
+
+@Q 1by9c6a
+[보기별]
+A (오답): 내가 발표자였다는 과거 이야기라 앞으로 열릴 세미나 시간 안내와 맞지 않습니다.
+B (오답): 내 생물학 수업 이야기라 관계없습니다.
+C (오답): commencement(졸업식)는 commence와 소리가 비슷한 단어를 이용한 함정입니다.
+D (정답): 정오에 시작한다는 말에 "더 일찍 시작하는 줄 알았어요"라고 놀라움을 나타내는 자연스러운 반응입니다.
+[근거]
+근거 문장: The seminar will commence at noon.
+구조: 주어 The seminar / 동사 will commence (= will begin) / 수식어 at noon
+해석: 세미나는 정오에 시작합니다.
+[메모]
+평서문에는 그 정보에 대한 반응(놀람, 확인, 질문)이 답이 됩니다. 정답 D의 started는 commence를 쉬운 말로 바꾼 것입니다. C처럼 들은 단어와 소리가 비슷한 보기는 대표적인 오답입니다.
+
+@Q 96x45t
+[보기별]
+A (오답): Yesterday는 과거라 다음 주 화요일에 열릴 세미나와 맞지 않습니다.
+B (오답): she가 가리키는 사람이 없고 내용도 관계없습니다.
+C (정답): 세미나 일정을 듣고 등록이 필요한지 되묻는 것은 자연스러운 반응입니다.
+D (오답): 사람을 말하는 답이라 Who 질문에 어울립니다.
+[근거]
+근거 문장: The seminar will be held next Tuesday.
+구조: 주어 The seminar / 동사 will be held (미래 수동태: 열릴 것이다) / 때 next Tuesday
+해석: 세미나는 다음 주 화요일에 열립니다.
+[메모]
+평서문 응답 문제에서는 관련 정보를 되묻는 질문이 정답이 되는 경우가 많습니다. 정답의 it은 the seminar를 가리킵니다. A는 시간 표현이라 끌릴 수 있지만 시제가 맞지 않습니다.
+
+@Q 1kno9m7
+[보기별]
+A (오답): Where 질문에 No로 답할 수 없고, 이미 샀다는 말도 위치와 관계없습니다.
+B (정답): 위치를 묻는 Where 질문에 "서쪽 캠퍼스에 있어요"라고 장소를 답합니다.
+C (오답): 찬장이 비었다는 말은 가게에 갈 이유처럼 들리지만 위치를 알려 주지 않습니다.
+D (오답): 시점을 말하는 답이라 When 질문에 어울립니다.
+[근거]
+근거 문장: Where is the campus convenience store?
+구조: 의문사 Where(장소) / be동사 is / 주어 the campus convenience store
+해석: 캠퍼스 편의점이 어디에 있어요?
+[메모]
+Where 질문에는 On, At, In으로 시작하는 장소 표현이 답입니다. C는 편의점과 관련된 상황(먹을 것이 없음)을 떠올리게 하는 연상 함정이고, D의 Whenever는 When 질문에 어울리는 답입니다.
+
+@Q s7br7l
+[보기별]
+A (오답): 이미 끝난 모임에 대한 소감이라 다음 회의 시간과 맞지 않습니다.
+B (정답): 몇 시냐는 질문에 정오 정각에 시작한다고 시간을 답합니다.
+C (오답): she가 누구인지 알 수 없고 수업에 늦었다는 말은 관계없습니다.
+D (오답): What time 질문에 Yes로 답할 수 없습니다. business와 관련된 council로 유도합니다.
+[근거]
+근거 문장: What time is the next online sales meeting?
+구조: 의문사 What time(시각) / be동사 is / 주어 the next online sales meeting
+해석: 다음 온라인 영업 회의는 몇 시예요?
+[메모]
+What time은 구체적인 시각을 묻습니다. promptly at noon은 "정오 정각에"라는 뜻입니다. A는 meeting과 어울리는 session을 썼지만 과거 시제(was)라 앞으로 있을 회의와 맞지 않습니다.
+
+@Q nomqez
+[보기별]
+A (정답): How come(왜)으로 이유를 묻자 "대학교에서 가까워서요"라고 이유를 답합니다.
+B (오답): 동의하는 말이라 이유를 알려 주지 않습니다.
+C (오답): 헤어질 때 하는 인사라 관계없습니다.
+D (오답): 이웃이 누구냐고 되묻는 말로, neighborhood와 비슷한 neighbor를 이용한 함정입니다.
+[근거]
+근거 문장: How come you chose this neighborhood?
+구조: 의문사 How come(= Why) / 주어 you / 동사 chose / 목적어 this neighborhood (How come 뒤는 평서문 어순)
+해석: 왜 이 동네를 골랐어요?
+[메모]
+How come은 방법이 아니라 이유를 묻는 말이고, 뒤에 주어와 동사가 평서문 순서로 옵니다. 정답은 because 없이 이유가 되는 사실을 말했습니다. How를 방법으로 오해하면 엉뚱한 답을 찾게 되니 주의하세요.
+
+@Q qipmj4
+[보기별]
+A (정답): Leon Lake에서 노 젓는 것을 봤다는 말에 "우리는 거기서 항상 연습해요"라고 자연스럽게 이어 갑니다.
+B (오답): 가게 세일 이야기라 관계없습니다.
+C (오답): 본 것을 말한 평서문에 No로 부정할 내용이 없고, boat는 rowing에서 연상되는 단어 함정입니다.
+D (오답): 종이비행기 이야기라 관계없습니다.
+[근거]
+근거 문장: I saw you rowing with the varsity crew team at Leon Lake.
+구조: 주어 I / 동사 saw / 목적어 you / 목적격 보어 rowing (지각동사 see + 사람 + -ing) / 수식어 with the varsity crew team / 장소 at Leon Lake
+해석: Leon Lake에서 네가 대학 대표 조정팀이랑 노 젓는 걸 봤어.
+[메모]
+정답의 there는 Leon Lake를 가리키고, practice는 rowing을 받습니다. varsity(대학 대표팀)와 crew(조정팀)는 캠퍼스 대화에 자주 나오는 단어입니다. C는 노 젓기에서 떠올리기 쉬운 boat를 넣은 연상 함정입니다.
+
+@Q 18ql2ct
+[보기별]
+A (오답): 주말에 일해야 한다는 내 사정이라 워크숍 정보가 아닙니다. workshop의 work를 이용한 함정입니다.
+B (오답): 음식에 감자튀김이 곁들여 나온다는 말이라 관계없습니다.
+C (정답): 워크숍 장소가 캠퍼스 밖으로 옮겨졌다는 새로운 세부 정보를 알려 줍니다.
+D (오답): 요리를 좋아한다는 취향이라 질문과 이어지지 않습니다.
+[근거]
+근거 문장: Can you give me more details about the workshop?
+구조: 조동사 Can / 주어 you / 동사 give / 간접목적어 me / 직접목적어 more details / 수식어 about the workshop (give + 사람 + 물건)
+해석: 워크숍에 대해 좀 더 자세히 알려 줄 수 있어요?
+[메모]
+자세한 정보를 부탁했으므로 장소, 시간 같은 구체적인 정보를 주는 보기가 답입니다. 정답의 it은 the workshop을 가리킵니다. A는 workshop과 소리가 겹치는 work를 넣은 함정입니다.
+
+@Q 1r3xpew
+[보기별]
+A (오답): there가 가리키는 장소가 없고 공부 이야기라 맞지 않습니다.
+B (오답): It이 무엇인지 알 수 없고 물건을 사는 곳에 대한 말입니다.
+C (오답): 특정 책이 인기 있다는 말이라 관계없습니다.
+D (정답): 새 취미를 배우고 싶다는 말에 온라인 강좌를 추천하는 것은 자연스러운 조언입니다.
+[근거]
+근거 문장: I'd like to learn a new hobby.
+구조: 주어 I / 동사 would like (= want) / 목적어 to learn a new hobby
+해석: 새로운 취미를 배워 보고 싶어요.
+[메모]
+바람이나 계획을 말하는 평서문에는 조언이나 추천이 자연스러운 응답입니다. I recommend ~는 대표적인 추천 표현입니다. A, B, C는 there, It, That book처럼 가리키는 대상이 없는 말이 들어 있어 쉽게 지울 수 있습니다.
+
+@Q 785ckc
+[보기별]
+A (오답): 열광한 대상은 음식이지 서비스가 아닙니다.
+B (오답): 감탄한 것은 신선하고 맛있는 스시입니다.
+C (오답): 서비스가 아쉬웠다고 분명히 말했으므로 무관심한 것이 아닙니다.
+D (정답): The service left a lot to be desired(아쉬운 점이 많았다)는 서비스가 불만족스러웠다는 뜻입니다.
+[근거]
+근거 문장: The service left a lot to be desired, but the food is definitely worth it.
+구조: 주어 The service / 동사 left / 목적어 a lot to be desired (leave a lot to be desired: 부족한 점이 많다) + but + 주어 the food / 동사 is / 보어 definitely worth it
+해석: 서비스는 아쉬운 점이 많았지만 음식은 확실히 그럴 만한 가치가 있어.
+[메모]
+leave a lot to be desired는 "바랄 것이 많이 남는다", 즉 부족하다는 관용 표현입니다. 여자가 음식에는 incredibly fresh and tasty라며 감탄해서 A와 B가 끌리지만, 질문은 서비스에 대한 생각을 묻습니다. 대상(음식, 서비스)을 나눠서 들어야 합니다.
+
+@Q f0guk6
+[보기별]
+A (오답): 스시를 가져다준다는 말은 없습니다.
+B (정답): 여자가 어땠는지 알려 달라고 하자 남자가 "꼭 그럴게"라고 했으므로 점심 경험을 이야기해 줄 것입니다.
+C (오답): 서비스가 좋은 식당을 찾는다는 말은 없습니다. 남자는 그대로 새 스시 식당에 갑니다.
+D (오답): 예약 이야기는 없습니다. 남자는 지금 바로 점심을 먹으러 갑니다.
+[근거]
+근거 문장: Tell me what you think about it.
+구조: 명령문 동사 Tell / 간접목적어 me / 직접목적어 what you think about it (what 간접의문문, 평서문 어순) / it = the restaurant
+해석: 어땠는지 나한테 말해 줘.
+[메모]
+남자의 마지막 말 "I sure will."은 바로 앞 여자의 부탁 "Tell me what you think about it."을 받는 말이라 근거는 여자의 말에 있습니다. 짧은 대답 뒤에 생략된 말(will tell you)을 앞 문장에서 찾아 연결하는 연습을 하세요. what you think about it이 보기 B의 his lunch experience로 바뀌었습니다.
+
+@Q 1ci0srr
+[보기별]
+A (오답): 남자가 직접 읽으려는 것이 아니라 룸메이트가 다음에 빌리고 싶어 합니다.
+B (오답): 여자는 책 내용에 대해 질문하지 않고 재미있었다고 감상을 말했습니다.
+C (오답): 여자가 온라인에서 책을 찾겠다고 한 것은 잃어버린 책을 대신 돌려주려는 것이지 자기가 가지려는 것이 아닙니다.
+D (정답): 남자가 책을 다 읽었냐며 룸메이트가 다음에 빌리고 싶어 한다고 했으므로 책을 돌려받으려는 것입니다.
+[근거]
+근거 문장: So, have you finished the gardening book? My roommate wants to borrow it next.
+구조: 현재완료 의문문 have you finished + 목적어 the gardening book · 주어 My roommate / 동사 wants / 목적어 to borrow it next
+해석: 그래서, 원예 책 다 읽었어? 내 룸메이트가 다음에 빌리고 싶어 해.
+[메모]
+대화를 시작한 이유는 첫 두 문장에 있습니다. 직접 "돌려줘"라고 하지 않았지만 다 읽었는지 묻고 다음 사람이 기다린다고 말해 돌려받고 싶다는 뜻을 전합니다. A는 빌리려는 사람이 남자가 아니라 룸메이트라는 점에서 틀린 함정입니다.
+
+@Q w0wj2z
+[보기별]
+A (정답): 책이 정말 재미있어서 허브 정원을 시작해 볼까 한다고 했습니다.
+B (오답): 자기 책을 쓴다는 말은 없습니다.
+C (오답): 남자의 정원을 돕는다는 말은 없습니다.
+D (오답): 온라인으로 찾겠다고 한 것은 정원 조언이 아니라 잃어버린 책을 대신할 한 권입니다.
+[근거]
+근거 문장: In fact, I think I may start an herb garden.
+구조: 연결어 In fact (사실은, 앞말을 강조) / 주어 I / 동사 think / 목적어 (that) I may start an herb garden
+해석: 사실 허브 정원을 시작해 볼까 해.
+[메모]
+질문의 inspired가 남자의 마지막 말 "it's inspired you to give it a try yourself"와 이어지고, 여자가 직접 해 보기로 한 일이 바로 허브 정원입니다. D는 "I'll see if I can find a copy online"의 online을 가져온 함정입니다.
+
+@Q 1wmo9kp
+[보기별]
+A (오답): 여자는 지금 표를 알아보는 중이고 가기 싫어졌다는 말은 없습니다.
+B (오답): 웹사이트 접속 문제는 언급되지 않았습니다.
+C (정답): 무료 입장일이 있는지 알아보고 있다고 했으므로 가격 정보를 더 확인하려는 것입니다.
+D (오답): 남자의 지시를 기다린 것이 아니라 스스로 알아보고 있습니다.
+[근거]
+근거 문장: I'm trying to find out if there's a day when admission is free.
+구조: 주어 I / 동사 am trying / 목적어 to find out + if절(~인지: there's a day) / 관계부사절 when admission is free (a day 수식)
+해석: 입장이 무료인 날이 있는지 알아보는 중이야.
+[메모]
+admission is free(무료 입장)는 가격에 관한 정보라서 보기 C의 more information about prices로 넓게 바뀌었습니다. "I'm working on it now"는 아직 표를 사지 않은 상태를 보여 주고, 그 이유가 바로 다음 문장에 나옵니다.
+
+@Q bsm7g2
+[보기별]
+A (오답): 표 구매는 아직 하지 않았고 다음 행동으로 말하지도 않았습니다.
+B (오답): 날짜는 이미 다음 주말로 정했고 달력을 확인한다는 말은 없습니다.
+C (정답): 미술 수업 사람들에게 연락해 보라는 제안에 지금 바로 모두에게 메시지를 보내겠다고 했습니다.
+D (오답): 운영 시간을 확인하겠다고는 했지만 전화한다는 말은 없고, 마지막에 바로 하겠다고 한 일은 메시지 보내기입니다.
+[근거]
+근거 문장: I'll send a message to everybody right now.
+구조: 주어 I / 동사 will send / 목적어 a message / 수식어 to everybody (= others in our art class) / 때 right now
+해석: 지금 바로 모두에게 메시지 보낼게.
+[메모]
+다음 행동 문제는 대화 마지막 말에 답이 있습니다. everybody가 앞 문장의 others in our art class를 가리키므로 보기 C의 classmates로 바뀌었습니다. D는 "I'll check the hours"를 전화로 바꾼 함정입니다.
+
+@Q dd9kd2
+[보기별]
+A (오답): 관리 직원과의 소통이 계기로 나오지만, 최근에 본 일을 설명하는 것이 공지의 목적은 아닙니다.
+B (오답): refresher(다시 알려 줌)라는 말과 겹쳐 가장 헷갈리는 보기이지만, 이 문항은 공지가 기숙사 규정(policies) 자체를 설명한다는 점을 답으로 잡고 있습니다.
+C (오답): 목록을 각 층에 붙였다는 것은 공지 끝의 세부 정보일 뿐 목적이 아닙니다.
+D (정답): 분리 배출, 상자 접기, 재활용 불가 품목 등 쓰레기와 재활용에 관한 기숙사 규정을 설명하는 공지이므로 정답 키는 이것을 목적으로 봅니다.
+[근거]
+근거 문장: Based on communications with the custodial staff, we felt it was necessary to provide a refresher on policies for trash and recycling.
+구조: 분사구 Based on communications with the custodial staff (판단의 근거) / 주어 we / 동사 felt / 가목적어 it + 보어 necessary / 진목적어 to provide a refresher on policies for trash and recycling
+해석: 관리 직원들과 이야기를 나눈 결과, 쓰레기와 재활용 규정을 다시 한번 알려 드릴 필요가 있다고 판단했습니다.
+[메모]
+목적은 둘째 문장에 나오며, policies for trash and recycling이 보기 D의 dormitory policy와 연결됩니다. 다만 공지에 "바뀌었다(change)"는 말은 직접 나오지 않고 refresher는 원래 "다시 알려 줌"이라는 뜻이라 B와 매우 헷갈리는 문항입니다. 실제 시험에서는 refresher, reminder 같은 말이 나오면 상기시키기가 목적인 경우가 많다는 점도 기억해 두세요.
+
+@Q rmurw3
+[보기별]
+A (오답): 상자를 나눠 준다는 말은 없습니다. 상자는 납작하게 접어 벽에 세워 두라고 했습니다.
+B (정답): 관리 직원들과 이야기한 뒤 규정을 다시 알릴 필요를 느꼈다고 했으므로, 직원들이 쓰레기가 잘못 버려지는 것을 봤다는 뜻입니다.
+C (오답): 재활용 불가 품목 목록을 누가 만들었는지는 말하지 않았습니다.
+D (오답): 직원이 분리를 도와준다는 말은 없습니다. 분리는 거주자가 버리기 전에 해야 합니다.
+[근거]
+근거 문장: Based on communications with the custodial staff, we felt it was necessary to provide a refresher on policies for trash and recycling.
+구조: 분사구 Based on communications with the custodial staff (판단의 근거) / 주절 we felt it was necessary (가목적어 it) / 진목적어 to provide a refresher on policies for trash and recycling
+해석: 관리 직원들과 이야기를 나눈 결과, 쓰레기와 재활용 규정을 다시 한번 알려 드릴 필요가 있다고 판단했습니다.
+[메모]
+함축 문제라 두 정보를 이어야 합니다. 직원들의 이야기 때문에 규정을 다시 알려야 했다면, 직원들이 규정이 지켜지지 않는 것을 봤다고 추론할 수 있습니다. C는 마지막 문장의 Lists ... have been posted를 가져와 만든 사람을 직원으로 바꾼 함정입니다.
+
+@Q vzckjx
+[보기별]
+A (정답): 보고서 마감이 다음 주 금요일로 연장되었다고 했으므로 그때까지 제출해야 합니다.
+B (오답): 조별 발표는 그다음 월요일(the following Monday)로 옮겨졌습니다.
+C (오답): 세미나 이야기는 없습니다.
+D (오답): 개요(outline)는 이미 내서 교수의 피드백을 받은 상태이고, 그 피드백을 보고서에 반영해야 합니다.
+[근거]
+근거 문장: The deadline for your paper has been extended to next Friday, giving you an extra week to incorporate my feedback on your outline.
+구조: 주어 The deadline (for your paper가 수식) / 동사 has been extended (현재완료 수동태) / 수식어 to next Friday / 분사구 giving you an extra week (to incorporate my feedback on your outline이 week 수식)
+해석: 여러분의 보고서 마감이 다음 주 금요일로 연장되어, 개요에 대한 제 피드백을 반영할 시간이 일주일 더 생겼습니다.
+[메모]
+질문의 next Friday가 그대로 들리는 문장이 근거이고, paper가 보기 A의 research paper로 바뀌었습니다. 날짜가 두 개(금요일, 월요일) 나오므로 각각 무엇의 날짜인지 짝지어 들어야 B를 피할 수 있습니다. D는 같은 문장의 outline을 가져온 함정입니다.
+
+@Q cgrj4p
+[보기별]
+A (정답): 학기 중 바쁜 시기(a busy part of the semester)라고 했으므로 이 무렵 과제가 많이 몰려 있다는 뜻입니다.
+B (오답): 여가 시간을 더 가지라는 말은 없습니다. 늘어난 시간은 피드백 반영과 발표 연습에 쓰라고 했습니다.
+C (오답): 과제를 너무 많이 내서 미안하다는 말은 없습니다.
+D (오답): 마감과 발표 날짜를 미뤘을 뿐 과제를 선택 사항으로 바꾸지 않았습니다.
+[근거]
+근거 문장: These changes are intended to help reduce stress during a busy part of the semester.
+구조: 주어 These changes / 동사 are intended (수동태: ~하려는 의도이다) / to help reduce stress (help + 동사원형) / 때 during a busy part of the semester
+해석: 이번 변경은 학기 중 바쁜 시기에 스트레스를 줄이는 데 도움을 드리려는 것입니다.
+[메모]
+a busy part of the semester가 보기 A의 many projects due at this time of year로 바뀌었습니다. 함축 문제라 "왜 이 시기가 바쁜가"를 생각하면 여러 과목의 과제가 겹치기 때문이라는 결론이 나옵니다. C는 교수가 사과하는 것처럼 들리게 만든 보기인데, 실제로 사과의 말은 없습니다.
+
+@Q 163ky94
+[보기별]
+A (오답): 새 기술을 광고하는 것이 아닙니다. technology는 에세이 주제일 뿐입니다.
+B (정답): 주제, 분량, 제출 방법과 마감을 차례로 알려 주므로 대회 참가 방법을 안내하는 공지입니다.
+C (오답): innovation도 에세이 주제로 나온 단어일 뿐, 혁신을 지원하는 것이 목적은 아닙니다.
+D (오답): 일정이 바뀌었다는 말은 없습니다.
+[근거]
+근거 문장: Some notes for the upcoming essay contest.
+구조: 명사구 Some notes (안내 사항) / 수식어 for the upcoming essay contest (동사 없이 명사구로 된 문장)
+해석: 다가오는 에세이 대회에 관한 몇 가지 안내 사항입니다.
+[메모]
+공지의 둘째 문장에서 안내 사항(notes)을 알리겠다고 하고, 이어서 주제, 1,500~2,000단어, 이메일 제출, 다음 주 금요일 마감을 말합니다. 이런 내용을 한데 묶으면 instructions가 됩니다. A와 C는 에세이 주제 innovation and technology를 목적처럼 보이게 만든 함정입니다.
+
+@Q kwicy
+[보기별]
+A (오답): 기술에 관한 글이 아니라 작년 "자연 속 예술" 주제의 수상작입니다.
+B (오답): 직접 만든 예술 작품을 올린다는 말은 없습니다. art는 작년 주제에 나온 단어입니다.
+C (오답): 올해 수상자는 아직 정해지지 않았고, 웹사이트에 있는 것은 작년 수상작입니다.
+D (정답): 영감이 필요하면 웹사이트에서 작년 수상작을 읽어 보라고 했으므로 훌륭한 에세이의 예를 보라는 것입니다.
+[근거]
+근거 문장: If you need inspiration, you can read last year's winners written about the theme "art in nature" on the university website.
+구조: 조건 If you need inspiration / 주어 you / 동사 can read / 목적어 last year's winners (written about the theme "art in nature"가 winners 수식) / 장소 on the university website
+해석: 영감이 필요하면 대학 웹사이트에서 "자연 속 예술"이라는 주제로 쓴 작년 수상작을 읽어 볼 수 있습니다.
+[메모]
+last year's winners(작년 수상작)가 보기 D의 examples of great essays로 바뀌었고, If you need inspiration이 왜 보라고 하는지를 알려 줍니다. C는 winners라는 단어를 올해 수상자로 바꾼 함정이니 last year를 놓치지 마세요.
+
+@Q cs79ek
+[보기별]
+A (오답): 자기가 좋아하는 장르를 소개하지 않았습니다.
+B (오답): 현지 음악을 직접 듣는 장점에 대한 말은 없습니다.
+C (정답): 음악을 듣다가 갑자기 다른 곳에 와 있는 느낌을 받은 적이 있냐고 물으며 음악을 들을 때 생길 수 있는 반응을 묘사합니다.
+D (오답): 브라질 시장이나 중국의 산길은 음악이 떠올리게 하는 장면이지 가 보라고 권하는 곳이 아닙니다.
+[근거]
+근거 문장: Have you ever listened to a piece of music and felt like you were suddenly somewhere else?
+구조: 현재완료 의문문 Have you ever + listened to a piece of music and felt (과거분사 두 개 병렬) / felt like + 절 (you were suddenly somewhere else)
+해석: 어떤 음악을 듣다가 갑자기 다른 곳에 와 있는 것 같은 느낌을 받은 적이 있나요?
+[메모]
+강의의 첫 질문과 이어지는 예(브라질 거리 시장, 중국의 안개 낀 산길)가 근거입니다. felt like you were somewhere else가 보기 C의 possible reactions로 묶였습니다. D는 장소 이름이 나온다는 점을 이용한 함정입니다.
+
+@Q 1tpshc
+[보기별]
+A (오답): rhythmic pulse는 삼바를 설명하는 말일 뿐, 리듬의 중요성을 강조하려는 것이 아닙니다.
+B (정답): 미국 재즈와 브라질 삼바를 합친 장르라며 음악적 차용(musical borrowing)의 예로 들었습니다.
+C (오답): 보사노바가 재즈에 영향을 준 것이 아니라 재즈의 요소를 가져와 만든 장르입니다.
+D (오답): 브라질 음악의 인기를 설명하는 말은 없습니다.
+[근거]
+근거 문장: It's a genre that merges the laid back swing of United States jazz music with the rhythmic pulse of Brazilian samba.
+구조: 주어 It (= Bossa Nova) / 동사 is / 보어 a genre + 관계절 that merges A with B (A = the laid back swing of United States jazz music, B = the rhythmic pulse of Brazilian samba)
+해석: 보사노바는 미국 재즈 음악의 느긋한 스윙과 브라질 삼바의 리드미컬한 박동을 합친 장르입니다.
+[메모]
+바로 앞의 "Take Bossa Nova, for example."이 예시 신호입니다. 앞에서 정의한 musical borrowing(여러 나라의 전통을 섞는 것)의 예이므로 보기 B와 맞습니다. C는 재즈와 보사노바의 관계를 거꾸로 만든 함정입니다.
+
+@Q 121l9nl
+[보기별]
+A (오답): 작곡가 개인의 감정 경험이 아니라 수백 년 이어진 중국 음악의 이야기 전통을 반영한다고 했습니다.
+B (오답): 서양 관객과 중국 관객 사이의 인기를 비교하지 않았습니다.
+C (오답): 중국 소설에서 영감을 받았다는 말은 없습니다. 영화 음악으로만 소개되었습니다.
+D (정답): Tan Dun은 그저 빌려 오지 않고 그 문화를 존중해 감정의 깊이를 살렸다고 강조했습니다.
+[근거]
+근거 문장: Tan Dun doesn't just borrow. He honors the culture, letting its emotional depth shine.
+구조: 주어 Tan Dun / 동사 doesn't just borrow (그저 ~만 하지 않다) · 주어 He / 동사 honors / 목적어 the culture / 분사구 letting its emotional depth shine (let + 목적어 + 동사원형)
+해석: Tan Dun은 그저 빌려 오기만 하지 않습니다. 그는 그 문화를 존중하며 그 감정의 깊이가 빛나게 합니다.
+[메모]
+교수는 성공적인 차용의 조건으로 respect와 "understand the meanings behind the music"을 말한 뒤 Tan Dun을 그 예로 듭니다. honors the culture와 understand the meanings가 보기 D의 deep understanding of Chinese culture로 이어집니다. A는 emotional depth의 emotional을 작곡가 개인의 감정으로 바꾼 함정입니다.
+
+@Q 1plffgy
+[보기별]
+A (정답): 융합이 늘 매끄럽지는 않아서 억지스럽게 느껴지거나 원래 의미가 사라질 수 있다고 했으므로 잘 섞는 것이 어렵다는 뜻입니다.
+B (오답): 전통 악기를 쓰는 비용은 언급되지 않았습니다.
+C (오답): 해외 관객의 관심이 적다는 말은 없습니다.
+D (오답): 작곡가가 쓸 자료가 부족하다는 말은 없습니다.
+[근거]
+근거 문장: Of course, fusion isn't always seamless.
+구조: 연결어 Of course / 주어 fusion / 동사 isn't / 빈도 always (부분 부정: 항상 ~한 것은 아니다) / 보어 seamless
+해석: 물론 융합이 늘 매끄러운 것은 아닙니다.
+[메모]
+Of course 뒤에 어려운 점이 나옵니다. isn't always seamless와 이어지는 "the mix feels forced"가 보기 A의 difficulty of combining different types of music well로 바뀌었습니다. 나머지 보기는 모두 강의에 나오지 않는 내용입니다.
+
+@Q jty9as
+[보기별]
+A (오답): 다른 해양 포유류는 해달과 비교하려고 잠깐 나올 뿐입니다.
+B (오답): 켈프 숲의 장점은 해달이 왜 중요한지 설명하려고 나온 내용입니다.
+C (정답): 해달과, 해달이 자기 생태계와 다른 생태계에서 갖는 중요성을 이야기하겠다고 처음에 밝혔습니다.
+D (오답): 털과 폐 같은 적응은 기본 정보로 소개된 일부분일 뿐 주제가 아닙니다.
+[근거]
+근거 문장: Let's talk a little about sea otters and their importance to their own and indeed other ecosystems.
+구조: 제안 Let's talk / 수식어 a little / 대상 about sea otters and their importance (to their own and indeed other ecosystems가 importance 수식)
+해석: 해달과, 해달이 자기 생태계는 물론 다른 생태계에서도 얼마나 중요한지 조금 이야기해 봅시다.
+[메모]
+강의 첫 문장이 주제를 알려 줍니다. their importance to ecosystems가 보기 C의 ecological role로 바뀌었습니다. 강의 후반이 켈프 이야기로 가득해서 B가 끌리지만, 켈프는 해달의 역할을 설명하기 위한 내용입니다.
+
+@Q 1gdb926
+[보기별]
+A (오답): 켈프를 먹는 것은 해달이 아니라 성게입니다.
+B (오답): 물속에서 숨을 쉰다는 말은 없습니다. 큰 폐는 물에 뜨고 잠수하는 데 도움을 줍니다.
+C (오답): 해달은 다른 해양 포유류와 달리 지방층(blubber)이 없다고 했습니다.
+D (정답): 해달은 도구를 쓰는 몇 안 되는 동물 중 하나라고 했습니다.
+[근거]
+근거 문장: Sea otters are one of the few animals that use tools, using clamshells for digging and rocks to open clamshells.
+구조: 주어 Sea otters / 동사 are / 보어 one of the few animals (that use tools가 animals 수식) / 분사구 using clamshells for digging and rocks to open clamshells (도구의 예)
+해석: 해달은 도구를 쓰는 몇 안 되는 동물 중 하나로, 땅을 팔 때는 조개껍데기를, 조개껍데기를 열 때는 돌을 씁니다.
+[메모]
+one of the few animals(몇 안 되는 동물 중 하나)가 질문의 distinguishes from most other animals와 연결됩니다. 교수가 "That's right. Tools."라고 반복해 강조한 부분이기도 합니다. C는 lacks the blubber(지방층이 없다)를 반대로 바꾼 함정입니다.
+
+@Q 10w1gu3
+[보기별]
+A (정답): 해달이 성게를 먹고 성게가 켈프를 먹으므로, 해달은 성게를 줄여 켈프 숲을 지켜 줍니다.
+B (오답): 조개를 먹거나 도구로 쓰기는 하지만 침입종을 없앤다는 말은 없습니다.
+C (오답): 고래와 물범은 지방층이 있는 다른 해양 포유류의 예일 뿐, 해달의 포식자로 나오지 않았습니다.
+D (오답): 폭풍 피해를 막는 완충 역할은 해달이 아니라 켈프가 합니다.
+[근거]
+근거 문장: Because sea otters eat sea urchins, and sea urchins eat kelp.
+구조: 이유 접속사 Because + 절 두 개가 and로 연결 (① sea otters eat sea urchins ② sea urchins eat kelp) → 먹이 사슬 관계
+해석: 해달은 성게를 먹고, 성게는 켈프를 먹기 때문입니다.
+[메모]
+"why care about sea otters?"라는 질문 바로 뒤의 답이 근거입니다. 강의는 먹이 사슬만 말하고 결론(성게가 줄어 켈프가 보호된다)은 직접 말하지 않으므로 두 절을 이어서 추론해야 합니다. D는 켈프의 역할(natural buffer)을 해달의 역할로 바꾼 함정입니다.
+
+@Q h4k4ex
+[보기별]
+A (오답): 퇴적물을 모아 새 땅을 만든다는 말은 없습니다. 켈프는 해안선을 폭풍에서 보호한다고 했습니다.
+B (정답): 켈프 숲은 다른 거의 어떤 바다 서식지보다 더 다양한 해양 생물을 먹여 살린다고 했습니다.
+C (오답): 바닷물을 마실 수 있게 정화한다는 말은 없습니다.
+D (오답): 성게 수를 조절하는 것은 켈프가 아니라 해달입니다.
+[근거]
+근거 문장: Kelp forests support a greater variety of marine life than almost any other ocean habitat.
+구조: 주어 Kelp forests / 동사 support / 목적어 a greater variety of marine life / 비교 than almost any other ocean habitat (비교급 + than any other: 사실상 최고라는 뜻)
+해석: 켈프 숲은 다른 거의 어떤 바다 서식지보다 더 다양한 해양 생물을 먹여 살립니다.
+[메모]
+a greater variety of marine life가 보기 B의 a great diversity of marine life로 바뀌었고, 앞 문장의 food and shelter도 서식지라는 말을 뒷받침합니다. A는 protecting shorelines의 shorelines를 가져온 함정이고, D는 해달의 역할을 켈프에게 넘긴 함정입니다.
+
+@Q 1k2wx4l
+[보기별]
+A (정답): 표를 어디서 사느냐는 Where 질문에 "음악관에서요"라고 장소를 답합니다.
+B (오답): she가 누구인지 알 수 없고 마음에 들 거라는 말은 관계없습니다.
+C (오답): 시점을 말하는 답이라 When 질문에 어울립니다.
+D (오답): 비싸다는 말은 가격에 대한 답이라 장소를 알려 주지 않습니다. ticket과 관련된 가격으로 유도합니다.
+[근거]
+근거 문장: Where can I buy a ticket to the choir concert?
+구조: 의문사 Where(장소) / 조동사 can / 주어 I / 동사 buy / 목적어 a ticket (to the choir concert가 수식)
+해석: 합창단 공연 표는 어디서 살 수 있나요?
+[메모]
+Where에는 At, In, On으로 시작하는 장소 표현이 답입니다. D는 표를 사는 상황과 어울리는 말이라 그럴듯하지만 How much 질문에 맞는 답입니다. 의문사에 맞는 정보 종류부터 확인하세요.
+
+@Q 1jqz3cy
+[보기별]
+A (오답): 공연이 좋았다는 과거의 감상이라 앞으로 시작할 세미나와 맞지 않습니다.
+B (오답): 이미 쇼핑했다는 말은 무언가를 권유받았을 때 거절하는 답이라 맞지 않습니다.
+C (오답): 이미 먹었다는 말도 식사 권유에 대한 답입니다.
+D (정답): 2시에 시작한다는 안내에 "늦지 않게 갈게요"라고 답하는 자연스러운 반응입니다.
+[근거]
+근거 문장: The seminar starts at 2 p.m.
+구조: 주어 The seminar / 동사 starts (정해진 일정은 현재시제로 미래를 나타냄) / 수식어 at 2 p.m.
+해석: 세미나는 오후 2시에 시작해요.
+[메모]
+시작 시간을 알려 주는 평서문에는 "제시간에 갈게요", "알려 줘서 고마워요" 같은 반응이 자연스럽습니다. B와 C는 Thanks, No로 시작해 권유를 받은 상황에 어울리는 답이라 이 말과는 이어지지 않습니다.
+
+@Q 108oiv1
+[보기별]
+A (정답): 좋아하느냐는 질문에 "한 달에 두 번 가요!"라고 답해 아주 좋아한다는 뜻을 전합니다.
+B (오답): They가 가리키는 대상이 분명하지 않고 내 취향을 묻는 질문에 대한 답이 아닙니다.
+C (오답): 새 장소라는 말은 좋아하는지에 대한 답이 아닙니다. concerts와 관련된 venue로 유도합니다.
+D (오답): 그들이 원할 때마다라는 말은 질문과 이어지지 않습니다.
+[근거]
+근거 문장: Do you like going to campus concerts in the park?
+구조: 조동사 Do / 주어 you / 동사 like / 목적어 going to campus concerts (동명사) / 장소 in the park
+해석: 공원에서 열리는 캠퍼스 콘서트에 가는 거 좋아해요?
+[메모]
+Yes/No 질문이지만 정답은 Yes 대신 자주 간다는 사실로 좋아한다는 뜻을 전합니다. 이렇게 Yes를 생략하고 구체적인 정보로 답하는 형태가 자주 정답이 됩니다. B와 D는 대명사 they가 누구인지 알 수 없어 바로 지울 수 있습니다.
+
+@Q 6lbyrr
+[보기별]
+A (오답): 사진 워크숍을 소개한 사람은 남자가 아니라 여자입니다.
+B (오답): 사진을 찍는 모습을 본 것이 아니라 학생 잡지에 실린 사진을 봤습니다.
+C (오답): 여자는 남자에게 사진 동아리 가입을 권하고 있으므로 동아리 모임에서 만난 것이 아닙니다.
+D (정답): 학생 잡지에서 남자가 찍은 엄마 오리와 새끼들 사진을 봤다고 했습니다.
+[근거]
+근거 문장: I saw your photo of a mother duck with her chicks in the student magazine.
+구조: 주어 I / 동사 saw / 목적어 your photo (of a mother duck with her chicks가 photo 수식) / 장소 in the student magazine
+해석: 학생 잡지에서 네가 찍은 엄마 오리랑 새끼들 사진 봤어.
+[메모]
+대화 첫 문장이 근거이고, saw your photo ... in the student magazine이 보기 D의 noticed a photo he'd published in a magazine으로 바뀌었습니다. B는 오리 사진이라는 같은 소재를 써서 "찍는 모습을 봤다"로 바꾼 함정입니다.
+
+@Q 15wxtj3
+[보기별]
+A (정답): 남자가 동아리 웹사이트 링크를 보내 달라고 했으므로 동아리 가입 방법을 알아볼 것입니다.
+B (오답): 오리 사진은 여자가 이미 잡지에서 봤습니다.
+C (오답): 다른 동아리 이야기는 없습니다.
+D (오답): 사진을 온라인에 올린다는 말은 없습니다. website에서 온라인을 떠올리게 하는 함정입니다.
+[근거]
+근거 문장: Can you send me a link to the club's website?
+구조: 조동사 Can / 주어 you / 동사 send / 간접목적어 me / 직접목적어 a link (to the club's website가 수식)
+해석: 동아리 웹사이트 링크 좀 보내 줄 수 있어?
+[메모]
+다음 행동은 마지막 말에서 찾습니다. 여자가 동아리 가입을 권했고 남자가 웹사이트 링크를 부탁했으므로 가입 방법을 알아보려는 것입니다. "I prefer wildlife"만 듣고 관심이 없다고 판단하면 안 됩니다. 바로 뒤에 "that does sound like a lot of fun"이라고 했습니다.
+
+@Q 19u5qrv
+[보기별]
+A (정답): 하루 전에 표 사이트가 멈춰서 한 시간 넘게 줄을 서야 했고, 그래서 답답했다고 했습니다.
+B (오답): 여자는 사진을 찍었고, 남자가 그 사진을 봤습니다.
+C (오답): 길을 잃었다는 말은 없습니다.
+D (오답): 운영 시간 이야기는 없습니다. 몇 시간밖에 없었다는 것은 볼 것이 너무 많았다는 말입니다.
+[근거]
+근거 문장: We tried, but the ticket site crashed the day before. We ended up waiting in line for over an hour.
+구조: 주어 We / 동사 tried + but + 주어 the ticket site / 동사 crashed / 때 the day before · 주어 We / 동사 ended up (결국 ~하게 되다) + 동명사 waiting in line / 기간 for over an hour
+해석: 그러려고 했는데 하루 전에 표 사이트가 멈춰 버렸어. 결국 한 시간 넘게 줄을 서서 기다렸어.
+[메모]
+"It was frustrating"의 It은 바로 앞의 일, 즉 사이트가 멈춰 한 시간 넘게 줄을 선 일을 가리킵니다. 보기 A는 이것을 표를 빨리 사지 못했다고 바꿔 말했습니다. D는 "We only had a few hours"를 운영 시간으로 오해하게 만드는 함정입니다.
+
+@Q gqmqg1
+[보기별]
+A (오답): 여자는 온라인으로 사려다 사이트가 멈췄다고 했을 뿐, 온라인 구매를 권하지 않았습니다.
+B (오답): 이른 아침에 가라는 말은 없습니다.
+C (오답): 사진을 많이 찍으라는 말은 없습니다. photos는 대화 첫 문장에 나온 단어입니다.
+D (정답): 몇 구역에만 집중하라며 한 번에 다 보려는 것은 불가능하다고 조언했습니다.
+[근거]
+근거 문장: Just focus on a few sections only.
+구조: 명령문 동사 focus on (~에 집중하다) / 목적어 a few sections / 부사 Just, only (몇 곳만이라는 뜻을 강조)
+해석: 몇 구역에만 집중해.
+[메모]
+남자가 "Would you still recommend it?"이라고 묻자 나온 조언이 근거입니다. a few sections only가 보기 D의 only some parts로 바뀌었고, 다음 문장 "Trying to see everything in one go is impossible"이 같은 뜻을 다시 확인해 줍니다. A는 사이트 이야기에서 떠올리기 쉬운 함정입니다.
+
+@Q husz32
+[보기별]
+A (오답): 도자기가 처음 발명된 계기가 아니라 이미 있던 도자기가 어떻게 발전했는지를 다룹니다.
+B (정답): 물레, 가마, 상승식 가마, 고온 가마와 자기까지 도자기 기술의 발전을 차례로 설명합니다.
+C (오답): 문화적 의미는 지난 시간에 다룬 내용이라고 했습니다.
+D (오답): 메소포타미아와 중국이 나오지만 양식을 비교하는 것이 아니라 기술 발전의 예입니다.
+[근거]
+근거 문장: Today, we'll focus on the development of pottery over time.
+구조: 때 Today / 주어 we / 동사 will focus on / 목적어 the development of pottery / 수식어 over time (시간에 따라)
+해석: 오늘은 시간에 따른 도자기의 발전에 초점을 맞추겠습니다.
+[메모]
+"Previously, we discussed ~"와 "Today, we'll focus on ~"이 지난 시간과 오늘의 주제를 구분해 줍니다. C는 지난 시간에 다룬 내용(art form, trade)이라 오답이고, breakthrough, advanced 같은 말이 계속 나와 정답 B의 technological advancements를 뒷받침합니다.
+
+@Q 18qr4ac
+[보기별]
+A (오답): 장식을 쉽게 했다는 말은 없습니다.
+B (오답): 가볍다는 것은 나중에 나오는 자기(porcelain)의 특징입니다.
+C (정답): 물레 덕분에 흙을 더 빠르고 고르게 빚어 대칭을 이루는 그릇을 정밀하게 만들 수 있었다고 했습니다.
+D (오답): 굽는 과정은 여전히 필요했고, 굽는 기술도 따로 발전했습니다.
+[근거]
+근거 문장: The potter's wheel allowed artisans to spin and shape the clay more quickly and evenly, making it possible to create symmetrical vessels with greater precision and speed.
+구조: 주어 The potter's wheel / 동사 allowed / 목적어 artisans / 목적격 보어 to spin and shape the clay more quickly and evenly / 분사구 making it possible (가목적어 it) to create symmetrical vessels with greater precision and speed
+해석: 물레 덕분에 장인들은 흙을 더 빠르고 고르게 돌리며 빚을 수 있었고, 대칭을 이루는 그릇을 더 정밀하고 빠르게 만들 수 있게 되었습니다.
+[메모]
+shape the clay more evenly와 symmetrical vessels with greater precision이 보기 C의 control the shape of the pots better로 바뀌었습니다. 물레 이전에는 손으로 빚어 결과가 덜 고르게(less uniform) 나왔다는 앞 문장과 대비하면 더 분명해집니다. B는 강의 끝의 lightweight를 앞으로 끌어온 함정입니다.
+
+@Q z4i9ye
+[보기별]
+A (오답): 다른 가마보다 짓기 쉬웠다는 말은 없습니다.
+B (정답): 공기 흐름을 조절해 불에 닿는 산소 양을 바꾸면 빨간색이나 검은색처럼 원하는 색을 낼 수 있었다고 했으므로 완성품의 겉모습을 조절할 수 있었습니다.
+C (오답): 자기는 고대 중국의 고온 가마로 만들었다고 했습니다.
+D (오답): 온도를 고르게 유지하기 어려운 것은 노천 구덩이(open pits)에서 굽던 초기 방식의 문제입니다.
+[근거]
+근거 문장: This helped them produce pottery with specific colors like red or black, depending on how the clay reacted to the firing atmosphere.
+구조: 주어 This (= 산소 양 조절) / 동사 helped / 목적어 them / 목적격 보어 produce pottery with specific colors like red or black (help + 목적어 + 동사원형) / 조건 depending on how the clay reacted to the firing atmosphere
+해석: 이 덕분에 도공들은 흙이 가마 안의 분위기에 어떻게 반응하느냐에 따라 빨간색이나 검은색 같은 특정한 색의 도자기를 만들 수 있었습니다.
+[메모]
+함축 문제로, specific colors가 보기 B의 final appearance로 넓게 바뀌었습니다. 색을 고를 수 있다는 것은 완성품의 겉모습을 조절할 수 있다는 뜻입니다. D는 open pits의 limited temperature control을 다른 가마에 잘못 붙인 함정입니다.
+
+@Q pt53xp
+[보기별]
+A (오답): 굽기 전에 흙에 색을 칠한다는 말은 없습니다.
+B (정답): 자기는 섭씨 1,200도가 넘는 온도에서 구워야 한다고 했습니다.
+C (오답): 물레를 쓰지 않는다는 말은 없습니다.
+D (오답): 자기는 오히려 튼튼하고(strong) 더 오래간다(more durable)고 했습니다.
+[근거]
+근거 문장: Porcelain is made from a special mix of fine clay and minerals and must be fired at temperatures above 1,200 degrees Celsius.
+구조: 주어 Porcelain / 동사 is made from (a special mix of fine clay and minerals) and must be fired (at temperatures above 1,200 degrees Celsius) 수동태 두 개 병렬
+해석: 자기는 고운 흙과 광물을 특별하게 섞어 만들며 섭씨 1,200도가 넘는 온도에서 구워야 합니다.
+[메모]
+must be fired at temperatures above 1,200 degrees가 보기 B의 requires very high temperatures로 바뀌었습니다. 바로 앞 문장의 kilns that could reach very high temperatures도 같은 내용입니다. D는 slightly translucent(살짝 비친다)에서 연약함을 떠올리게 하는 함정이지만 강의는 strong, durable이라고 했습니다.
+
+@Q 1nqyor1
+[보기별]
+A (오답): 사회 전체에 미치는 영향이 아니라 인물이 겪는 고립을 다룹니다.
+B (정답): Frankenstein의 괴물, Holden, Ahab 선장, Jane Eyre처럼 소설 속 인물을 통해 고립이 어떻게 그려지는지 설명합니다.
+C (오답): 독자가 작품을 어떻게 받아들이는지는 다루지 않습니다.
+D (오답): 고립이 흔한 주제라고는 했지만 왜 자주 나오는지는 설명하지 않습니다.
+[근거]
+근거 문장: Isolation can be a powerful motif, reflecting the psychological effects of being separated from society.
+구조: 주어 Isolation / 동사 can be / 보어 a powerful motif / 분사구 reflecting the psychological effects (of being separated from society가 effects 수식)
+해석: 고립은 사회에서 떨어져 지내는 것이 마음에 미치는 영향을 보여 주는 강력한 모티프가 될 수 있습니다.
+[메모]
+강의는 고립을 모티프로 소개한 뒤 네 작품의 주인공이 각각 어떤 고립을 겪는지 차례로 설명합니다. 이렇게 인물별 예시가 이어지면 주제는 "인물을 통해 표현된 고립"입니다. D는 "A common theme in literature"라는 첫 말에서 나온 함정으로, 흔하다고만 했지 이유는 말하지 않았습니다.
+
+@Q avmw9j
+[보기별]
+A (오답): 자연에서 위안을 얻는다는 말은 없습니다.
+B (오답): 비극적 인물이라는 평가는 강의에 나오지 않습니다.
+C (정답): 괴물 같은 외모와 사람들에게 주는 두려움 때문에 깊은 고립을 겪는다고 했습니다.
+D (오답): 고립 연구에서 자주 다뤄진다는 말은 없습니다. classic example이라는 말을 바꿔 만든 보기입니다.
+[근거]
+근거 문장: In this novel, Victor Frankenstein's grotesque creation, the creature, experiences profound isolation due to his monstrous appearance and the fear he instills in people.
+구조: 수식어 In this novel / 주어 Victor Frankenstein's grotesque creation (동격 the creature) / 동사 experiences / 목적어 profound isolation / 이유 due to his monstrous appearance and the fear (he instills in people가 fear 수식)
+해석: 이 소설에서 Victor Frankenstein이 만든 기괴한 존재인 괴물은 괴물 같은 외모와 사람들에게 불러일으키는 두려움 때문에 깊은 고립을 겪습니다.
+[메모]
+due to his monstrous appearance가 보기 C의 because of his appearance로, profound isolation이 outcast(따돌림받는 사람)로 바뀌었습니다. 바로 뒤의 being ostracized(배척당함)도 outcast와 같은 뜻입니다. B는 분노와 복수로 이어진다는 내용에서 떠올리기 쉬운 평가이지만 강의에 직접 나오지 않습니다.
+
+@Q 1cvhnp5
+[보기별]
+A (정답): 나쁘게 끝나는 고립의 예라고 소개하며, Ahab의 집착과 고립이 그와 배를 파멸로 몰고 갔다고 했습니다.
+B (오답): 고립을 다르게 보는 관점은 Moby Dick 다음의 Jane Eyre에서 나옵니다.
+C (오답): 작가가 고립을 주제로 고르는 이유는 설명하지 않았습니다.
+D (오답): 인물의 생각을 통해 드러나는 고립은 Holden의 내적 갈등에 더 가까운 설명입니다.
+[근거]
+근거 문장: Yet another example of isolation in literature and one that ends badly is Herman Melville's Moby Dick.
+구조: 주어 Yet another example of isolation in literature and one (that ends badly가 one 수식) / 동사 is / 보어 Herman Melville's Moby Dick (주어가 길어 동사 is가 뒤에 옴)
+해석: 문학 속 고립의 또 다른 예이자 나쁘게 끝나는 예가 Herman Melville의 Moby Dick입니다.
+[메모]
+소개 문장의 one that ends badly(나쁘게 끝나는 예)와 마지막의 destructive end가 보기 A의 tragic consequences로 바뀌었습니다. B는 바로 뒤에 나오는 "However, ... not always negative"를 Moby Dick을 언급한 목적으로 착각하게 만드는 함정입니다.
+
+@Q 5tuhek
+[보기별]
+A (오답): Jane은 고립과 외로움을 겪었다고 했고, 그것을 모른다는 말은 없습니다.
+B (오답): 기숙 학교에서는 오히려 외로움을 겪었다고 했습니다.
+C (오답): 불친절한 친척에게 보내지는 등 Jane이 스스로 고른 고립이 아닙니다.
+D (정답): 고립 앞에서 꺾이지 않고 강하고 독립적인 사람이 되었다고 했으므로 고립을 오히려 성장의 기회로 삼았습니다.
+[근거]
+근거 문장: But Jane is resilient in the face of isolation, becoming strong and independent.
+구조: 연결어 But / 주어 Jane / 동사 is / 보어 resilient (잘 이겨 내는) / 수식어 in the face of isolation (고립에 맞서) / 분사구 becoming strong and independent (결과)
+해석: 하지만 Jane은 고립에 맞서 잘 이겨 내고 강하고 독립적인 사람이 됩니다.
+[메모]
+However로 시작하는 "not always negative"가 신호이고, becoming strong and independent가 보기 D의 to her advantage(자신에게 유리하게)로 바뀌었습니다. B는 boarding school이라는 같은 장소를 쓰고 내용을 뒤집은 함정입니다.
+
+@P rzzoko
+Topic: Trying a new sushi restaurant
+1. Man is going to lunch at the new sushi restaurant
+2. Woman ate there last night
+   - food: incredibly fresh and tasty
+   - service: "left a lot to be desired" → dissatisfied
+   → but the food is worth it
+3. Woman: tell me what you think → man: "I sure will"
+
+@P 6r2aag
+Topic: A misplaced gardening book
+1. Man asks if the woman finished the book
+   - his roommate wants to borrow it next
+2. Woman finished it but misplaced it
+3. Book was interesting → she may start an herb garden
+4. Woman offers to find a copy online
+   → man: forget about it; glad it inspired her
+
+@P 1jnu0sb
+Topic: Planning a visit to a sculpture garden
+1. Woman hasn't booked tickets yet
+   - checking for a day with free admission
+2. Free entry: first Saturday of the month → next weekend
+3. Woman will check the hours and send details
+4. Man: invite others in the art class
+   → woman will message everybody right now
+
+@P 1o61qhz
+Topic: Trash and recycling policies in the dorm
+1. Reason: communications with the custodial staff → a refresher is needed
+2. Separate bins: paper, plastic, glass, trash
+   - sort everything before throwing it away
+3. Cardboard boxes: break down, place against the wall
+4. Watch for materials that cannot be recycled
+   - lists of common items posted on each floor
+
+@P 1hnjsw9
+Topic: Changes to the assignment schedule
+1. Paper deadline → extended to next Friday
+   - extra week to use feedback on the outline
+2. Group presentations → moved to the following Monday
+   - more time to practice
+3. Purpose: reduce stress in a busy part of the semester
+4. Questions: office hours or email
+
+@P 196n08p
+Topic: Notes on the essay contest
+1. Theme: innovation and technology
+2. Length: 1,500–2,000 words
+3. Submit by email by next Friday
+4. Inspiration: last year's winners ("art in nature") on the university website
+
+@P xfdp30
+Topic: Musical borrowing
+1. Music can make us feel we are somewhere else
+   - e.g., a Brazilian street market, a misty mountain trail in China
+2. Definition: blending elements from different global traditions
+3. Example: Bossa Nova = US jazz swing + Brazilian samba rhythm
+   → feels familiar and new
+4. Key: respect; understand the meanings behind the music
+   - Tan Dun (Crouching Tiger, Hidden Dragon): erhu, pipa + Western orchestra
+   → honors Chinese musical storytelling
+5. Problem: fusion can feel forced; original meaning may be lost
+6. When it works → music as a universal language
+
+@P 1jl6r7d
+Topic: Sea otters and their ecological importance
+1. Basic facts: marine mammal, coastal Northern Pacific
+   - no blubber; densest fur of any animal → stays warm
+   - large lungs (2.5x) → buoyant, efficient diving
+   - skin pocket under each forearm → stores food and tools
+2. Tool use: clamshells for digging, rocks to open shells
+3. Why important: otters eat urchins, urchins eat kelp
+   → otters protect kelp forests
+4. Kelp forests
+   - food and shelter; greatest variety of marine life
+   - natural buffer against storm damage
+   - absorb CO2 → mitigate climate change, reduce acidification
+
+@P 1yn0ta1
+Topic: The man's photo and the photography club
+1. Woman saw his mother duck photo in the student magazine
+   - man: lucky to get that close
+2. Photography = free-time hobby, but he has little free time
+3. Woman: join the college photography club
+   - street photography workshop coming up
+4. Man prefers wildlife but is interested
+   → asks for a link to the club's website
+
+@P 1k7xd6z
+Topic: The woman's visit to the Louvre
+1. Amazing but overwhelming
+   - only a few hours; too much to see
+2. Ticket site crashed the day before
+   → waited in line over an hour → frustrating
+3. Still recommends it
+   - advice: focus on a few sections only
+
+@P bcow9e
+Topic: Technological development of pottery
+1. Last class: pottery as an art form and its role in trade
+2. Potter's wheel (c. 3500 BCE, Mesopotamia)
+   - before: shaped by hand → slow, less uniform
+   → faster, even, symmetrical vessels
+3. Firing: open pits (poor temperature control) → kilns (higher, steady heat)
+   → stronger, more durable pottery
+4. Updraft kiln: heat moves upward; airflow controls oxygen
+   → specific colors (red, black)
+5. Ancient China: very high-temperature kilns → stoneware, porcelain
+   - porcelain: fired above 1,200°C; white, strong, light, translucent
+
+@P 3rh65t
+Topic: Isolation as a theme in literature
+1. Isolation = motif showing psychological effects of separation from society
+2. Frankenstein: creature isolated because of his appearance
+   → anger, revenge (harm of being ostracized)
+3. The Catcher in the Rye: Holden feels disconnected
+   → alienation drives his actions and inner conflicts
+4. Moby Dick: Ahab's obsessive quest → isolation
+   → destructive end (ends badly)
+5. Not always negative: Jane Eyre
+   - unkind relatives, lonely boarding school
+   → resilient; becomes strong and independent

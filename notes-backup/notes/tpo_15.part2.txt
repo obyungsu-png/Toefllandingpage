@@ -1,0 +1,259 @@
+@Q idugs
+[보기별]
+A (오답): 심해 생물의 먹이가 되고 탄소를 옮기는 효과도 나오지만, 이 효과는 marine snow가 무엇이고 어떻게 생기는지 설명한 뒤에 이어지는 내용입니다.
+B (오답): 1800년대 중반의 발견은 심해 생물에 관한 것이지 marine snow를 발견한 과정이 아닙니다.
+C (정답): 표층 먹이 사슬에서 죽은 플랑크톤, 썩어 가는 생물 조각, 배설물 같은 유기물이 생겨 위에서 천천히 가라앉는 과정을 중심으로 marine snow를 설명합니다.
+D (오답): 지구 온난화는 탄소 이야기에서 나오지만, 온난화가 marine snow에 준 영향은 다루지 않습니다.
+[근거]
+근거 문장: This isn't frozen water, but a slow steady snowfall of organic particles.
+구조: 주어 This (= marine snow) / 동사 isn't / 보어 frozen water, but a slow steady snowfall of organic particles (not A but B 구조)
+해석: 이것은 얼어붙은 물이 아니라, 유기물 입자가 천천히 꾸준히 내리는 눈입니다.
+[메모]
+강의는 "심해 생물은 무엇을 먹을까?"라는 질문에서 출발해 표층 먹이 사슬을 설명하고, 그 찌꺼기가 위에서 가라앉아 marine snow가 된다고 이어 갑니다. 정답 C는 이렇게 marine snow가 만들어지는 과정을 강의의 중심으로 본 것입니다. A의 효과(먹이, 탄소 저장)도 길게 나와 매우 헷갈리는 보기이니, 강의가 marine snow를 처음 소개하는 부분을 주의 깊게 들으세요.
+
+@Q 5ux6gm
+[보기별]
+A (정답): 1800년대 중반에 생물이 발견되면서 "그런 환경에서는 생명이 살 수 없다"는 옛 믿음이 뒤집혔다고 했습니다.
+B (오답): 얼 듯이 차가운 물(near freezing water)이라고 했을 뿐, 바닷물이 언다고 믿었다는 말은 없습니다.
+C (오답): 단세포 생물만 살 수 있다고 믿었다는 말은 없습니다. 옛 믿음은 생명이 아예 없다는 것이었습니다.
+D (오답): 불가사리류와 산호는 1800년대 중반에 새로 발견된 생물이므로 그전의 믿음이 아닙니다.
+[근거]
+근거 문장: That discovery flipped the old belief that such conditions couldn't support life.
+구조: 주어 That discovery / 동사 flipped (뒤집었다) / 목적어 the old belief / 동격 that절(that such conditions couldn't support life: belief의 내용)
+해석: 그 발견은 그런 환경에서는 생명이 살 수 없다는 옛 믿음을 뒤집었습니다.
+[메모]
+the old belief 뒤의 that절이 믿음의 내용을 알려 주는 동격절입니다. couldn't support life가 보기 A의 no living organisms로 바뀌었습니다. D는 발견된 생물(brittlestars, corals)을 발견 전의 믿음으로 바꾼 시간 함정입니다.
+
+@Q 1xa8xtw
+[보기별]
+A (오답): 강의는 marine snow가 얼어붙은 물이 아니라고 분명히 말합니다.
+B (정답): 유기물 입자가 내리는 눈이라고 하며 죽은 플랑크톤, 썩어 가는 생물 조각, 동물 배설물을 예로 들었습니다.
+C (오답): 해저 근처에서 번성하는 미생물이 아니라 위에서 가라앉는 물질입니다.
+D (오답): 녹아 있는 기체는 나오지 않습니다. 이산화탄소는 대기 이야기에서 나옵니다.
+[근거]
+근거 문장: Dead plankton, bits of decaying creatures, and animal waste products all sinking from above.
+구조: 명사 세 개 나열 Dead plankton · bits of decaying creatures · animal waste products / 분사구 all sinking from above (동사가 없는 구어체 문장: "모두 위에서 가라앉는다")
+해석: 죽은 플랑크톤, 썩어 가는 생물의 조각, 동물의 배설물이 모두 위에서 가라앉아 내려옵니다.
+[메모]
+바로 앞 문장의 organic particles(유기물 입자)를 이 문장이 구체적인 예로 풀어 줍니다. 세 가지가 모두 생물에서 나온 것이라 보기 B의 Organic matter로 묶입니다. snow라는 이름 때문에 A의 Ice particles를 고르기 쉬운데, 강의는 바로 그 오해를 This isn't frozen water로 부정합니다.
+
+@Q vv6tez
+[보기별]
+A (오답): 바닷물의 흐름을 늦춘다는 말은 없습니다.
+B (오답): 심해 수온을 낮춘다는 말은 없습니다.
+C (정답): 표층의 탄소를 깊은 해저로 옮겨 수백 년, 수천 년 동안 가두어 둔다고 했습니다.
+D (오답): 식물성 플랑크톤이 햇빛으로 에너지를 만든다는 말은 있지만, marine snow가 산소를 만들게 한다는 말은 없습니다.
+[근거]
+근거 문장: It carries carbon from surface waters down to the deep sea floor, where some of it can stay locked away for centuries, even millennia.
+구조: 주어 It (= marine snow) / 동사 carries / 목적어 carbon / 수식어 from surface waters down to the deep sea floor / 관계부사절 , where some of it can stay locked away for centuries, even millennia (sea floor 보충 설명)
+해석: marine snow는 탄소를 표층 바닷물에서 깊은 해저로 옮기는데, 그곳에서 탄소의 일부는 수백 년, 길게는 수천 년 동안 갇혀 있을 수 있습니다.
+[메모]
+근거 문장 다음의 This process helps regulate Earth's climate가 질문과 이어지는 부분입니다. carries carbon ... to the deep sea floor가 보기 C의 transporting carbon to the seafloor로 바뀌었습니다. D는 강의 앞부분 표층 먹이 사슬의 phytoplankton을 끌어온 함정입니다.
+
+@Q g36qds
+[보기별]
+A (오답): 발레 무용수는 Degas 그림의 소재로 나올 뿐, 그에게 영감을 준 특정 무용수 이야기는 없습니다.
+B (오답): 인상주의 화가들이 서로 영향을 주고받은 이야기는 없습니다.
+C (정답): 흔히 인상주의의 핵심 인물로 여겨지지만 Degas는 야외 작업을 싫어하고 자신을 사실주의 화가로 보았다며 통념과 맞지 않는 점들을 설명합니다.
+D (오답): 빛의 효과는 인상주의 화가들의 관심사로 소개되었고, Degas의 기법으로 나오지 않았습니다.
+[근거]
+근거 문장: But Degas rejected the label of impressionist for himself and his art.
+구조: 연결어 But / 주어 Degas / 동사 rejected / 목적어 the label of impressionist / 수식어 for himself and his art
+해석: 하지만 Degas는 자신과 자기 작품에 인상주의라는 이름표를 붙이는 것을 거부했습니다.
+[메모]
+앞에서 many consider him a key figure in French impressionism이라고 통념을 소개한 뒤 But으로 뒤집습니다. 이어지는 야외 작업 거부, 사실주의, 사진 이야기가 모두 이 통념에 어긋나는 근거라 보기 C의 Factors that contradict a common belief가 답입니다. D는 인상주의의 특징을 Degas의 특징으로 착각하게 하는 함정입니다.
+
+@Q lhnc1q
+[보기별]
+A (오답): 밝은 색 사용은 인상주의의 특징으로 소개되었을 뿐 Degas가 싫어했다는 말은 없습니다.
+B (오답): 평범한 장면은 오히려 Degas가 추구한 사실주의의 특징입니다.
+C (오답): 불쾌한 풍경은 인상주의의 특징이 아닙니다. unpleasant는 사실주의를 설명할 때 나온 말입니다.
+D (정답): 야외에서 그린다는 생각을 정말 싫어해서 통제된 작업실을 더 좋아했다고 했습니다.
+[근거]
+근거 문장: For one thing, he actually hated the idea of painting in the open air.
+구조: 연결어 For one thing (우선 한 가지 이유로) / 주어 he / 부사 actually / 동사 hated / 목적어 the idea of painting in the open air (of + 동명사가 idea의 내용)
+해석: 우선, 그는 야외에서 그림을 그린다는 생각 자체를 정말 싫어했습니다.
+[메모]
+질문의 especially disliked가 강의의 actually hated로 이어집니다. painting in the open air가 보기 D의 painting outdoors로 바뀌었습니다. C는 사실주의 설명의 Unpleasant를 인상주의 풍경화와 섞은 함정입니다.
+
+@Q so51np
+[보기별]
+A (오답): 발레가 무용수에게 너무 힘들다고 비판하려는 것이 아닙니다.
+B (정답): Degas는 자신을 사실주의 화가로 보았고, 지치고 불편한 무용수 그림은 이상화하지 않는 사실주의의 예입니다.
+C (오답): 그림 모델을 서는 어려움 이야기는 없습니다.
+D (오답): 얼굴을 자주 그렸다는 점을 강조하려는 것이 아니라, 얼굴에 드러난 피로가 사실주의를 보여 준다는 것입니다.
+[근거]
+근거 문장: Realist art shows everyday people and things, but not in an idealized way.
+구조: 주어 Realist art / 동사 shows / 목적어 everyday people and things / 대조 but not in an idealized way (이상화하지 않고)
+해석: 사실주의 미술은 평범한 사람과 사물을 보여 주지만, 이상적으로 꾸며서 보여 주지는 않습니다.
+[메모]
+Degas saw himself as a realist 다음에 사실주의를 정의하고, So like the ballet dancers ...로 예를 듭니다. 지친 무용수는 "이상화하지 않은 모습"의 예이므로 보기 B의 support Degas's claim about the type of painter he was가 답입니다. D는 faces라는 단어만 보고 고르기 쉬운 함정입니다.
+
+@Q ij2f22
+[보기별]
+A (정답): 사진을 가까운 사람에게만 보여 주었고 50장도 안 남았다며 it's a bummer(아쉽다)라고 했습니다.
+B (오답): 사진이 사실주의를 새롭게 탐구했다는 평가는 없습니다. 선명함이 인상주의적이지 않다고 했을 뿐입니다.
+C (오답): 친구들이 사진을 버렸다는 말은 없습니다.
+D (오답): 사진이 그림과 비슷하다는 말은 없습니다.
+[근거]
+근거 문장: He only shared them with people closest to him, and it's a bummer that less than 50 of them are still in existence.
+구조: 앞 절 주어 He / 동사 only shared / 목적어 them (= photographs) / 수식어 with people closest to him + and / 뒤 절 가주어 it / 동사 is / 보어 a bummer / 진주어 that less than 50 of them are still in existence
+해석: 그는 사진을 가장 가까운 사람들에게만 보여 주었고, 지금 남아 있는 사진이 50장도 안 된다는 것이 아쉽습니다.
+[메모]
+bummer는 "실망스러운 일, 아쉬운 일"이라는 구어 표현입니다. 바로 앞의 I know I would have(저도 보고 싶었을 거예요)와 함께 보기 A의 Disappointed 태도를 보여 줍니다. 태도 문제는 화자가 쓰는 감정 표현(bummer, I would have)을 붙잡으세요.
+
+@Q 105qc91
+[보기별]
+A (오답): 동물의 목표 설정은 나오지 않습니다. 동물은 즉시 보상이 필요하다는 이야기가 나올 뿐입니다.
+B (오답): 동기는 강의 끝에 잠깐 나오는 주의점이고, 장기 행동과의 관계가 주제는 아닙니다.
+C (정답): 보상에 관한 심리학 개념인 긍정적 강화를 설명하고, 동물, 사람, 양육에 어떻게 적용되는지 다룹니다.
+D (오답): 문제 행동을 찾아내는 지침은 다루지 않습니다.
+[근거]
+근거 문장: Positive reinforcement is a powerful concept in psychology and behavior training.
+구조: 주어 Positive reinforcement / 동사 is / 보어 a powerful concept (in psychology and behavior training이 수식)
+해석: 긍정적 강화는 심리학과 행동 훈련에서 강력한 개념입니다.
+[메모]
+첫 문장에서 주제를 밝히고, 이어서 정의(giving a reward), 동물과 사람의 차이, 사용할 때의 주의점을 다룹니다. 보기 C의 a psychological theory about rewards가 positive reinforcement를 풀어 쓴 말이고, application은 개, 아이, 학위 같은 적용 예를 가리킵니다. B는 마지막의 internal motivation만 잡은 부분 보기입니다.
+
+@Q 13hugut
+[보기별]
+A (오답): 칭찬도 동기가 될 수 있다고 했을 뿐, 실제 보상보다 효과적이라는 비교는 없습니다.
+B (정답): 행동이 좋은 결과로 이어지면 반복될 가능성이 커진다는 것이 기본 생각이라고 했습니다.
+C (오답): 동물과 사람은 보상이 작동하는 방식이 다르다고 했으므로 반대입니다.
+D (오답): 경쟁 이야기는 없습니다.
+[근거]
+근거 문장: The basic idea is that when a behavior leads to a positive outcome, it's more likely to be repeated.
+구조: 주어 The basic idea / 동사 is / 보어 that절(때 when a behavior leads to a positive outcome / 주어 it / 동사 is / 보어 more likely to be repeated: be likely to = ~할 가능성이 있다, 수동태)
+해석: 기본 생각은 어떤 행동이 좋은 결과로 이어지면 그 행동이 반복될 가능성이 더 커진다는 것입니다.
+[메모]
+질문의 key assumption이 강의의 The basic idea와 같은 뜻입니다. more likely to be repeated가 보기 B의 strengthened(강화된다)로 바뀌었습니다. C는 뒤에 나오는 the way it works can differ를 거꾸로 읽은 함정입니다.
+
+@Q 6z2oku
+[보기별]
+A (정답): 동물은 원하는 행동 직후에 보상을 받아야 하고, 보상이 너무 늦으면 연결이 사라진다고 했습니다.
+B (오답): 관찰과 모방으로 배운다는 말은 없습니다.
+C (오답): 정서적 유대 이야기는 없습니다.
+D (오답): 무리로 훈련한다는 말은 없습니다.
+[근거]
+근거 문장: If the reward comes too late, the connection is lost.
+구조: 조건 If the reward comes too late / 주어 the connection / 동사 is lost (수동태)
+해석: 보상이 너무 늦게 오면 그 연결이 사라집니다.
+[메모]
+앞의 Animals need to receive rewards immediately와 이 문장이 짝을 이룹니다. comes too late와 the connection is lost가 보기 A의 Delayed rewards are ineffective로 바뀌었습니다. 바로 뒤의 Humans, however, can understand delayed rewards와 대조해 들으면 답이 분명해집니다.
+
+@Q 1wlo7j9
+[보기별]
+A (오답): 부드러운 양육법을 권하는 것이 아닙니다.
+B (정답): 칭얼대는 아이에게 사탕을 주면 칭얼거림이 보상받는다고 하며, 원치 않는 행동을 강화하지 말라는 경고로 잡초에 물 주기를 비유했습니다.
+C (오답): 작은 행동이 큰 변화를 낳는다는 이야기가 아닙니다.
+D (오답): 피드백이 일관되지 않은 경우가 아니라 잘못된 행동에 보상하는 경우입니다.
+[근거]
+근거 문장: It's like watering weeds instead of flowers.
+구조: 주어 It (= 칭얼대는 아이에게 사탕을 주는 것) / 동사 is / 보어 like watering weeds instead of flowers (like + 동명사구 = ~하는 것과 같다)
+해석: 그건 꽃 대신 잡초에 물을 주는 것과 같습니다.
+[메모]
+바로 뒤의 You're encouraging the wrong behavior가 비유의 뜻을 직접 풀어 줍니다. encouraging the wrong behavior가 보기 B의 reinforcing unwanted behavior로 바뀌었습니다. 비유 문제는 비유 앞뒤에서 화자가 하는 평범한 설명 문장을 찾으면 됩니다.
+
+@Q dnyzny
+[보기별]
+A (오답): 툰드라 식물은 나오지 않습니다.
+B (정답): 영구 동토가 녹으면 미생물이 깨어나 온실가스를 내놓고, 이것이 온난화를 더 키운다는 내용이 중심입니다.
+C (오답): 정교한 모델로 연구한다는 말은 잠깐 나올 뿐 주제가 아닙니다.
+D (오답): 이산화탄소와 메탄을 비교 분석하지 않습니다. 두 기체는 예로 함께 나옵니다.
+[근거]
+근거 문장: It's because when permafrost thaws, dormant microbes activate and decompose organic material, releasing greenhouse gases like carbon dioxide and methane.
+구조: It's because (그 이유는 ~이기 때문) + 때 when permafrost thaws / 주어 dormant microbes / 동사 activate and decompose 병렬 / 목적어 organic material / 분사구 releasing greenhouse gases like carbon dioxide and methane (결과)
+해석: 영구 동토가 녹으면 잠자던 미생물이 깨어나 유기물을 분해하면서 이산화탄소와 메탄 같은 온실가스를 내놓기 때문입니다.
+[메모]
+화자가 Microbes.라고 짧게 강조한 뒤 왜 중요한지 이 문장으로 설명합니다. 미생물이 온실가스를 내놓고 그것이 온난화를 키우는 feedback loop가 보기 B의 worsening climate change입니다. C는 중간에 나온 sophisticated models를 주제로 착각하게 하는 함정입니다.
+
+@Q 12xhx4p
+[보기별]
+A (정답): 영구 동토에 대기 전체의 두 배쯤 되는 탄소가 있다고 하며, 이것이 녹아 풀려나면 영향이 얼마나 클지 보여 줍니다.
+B (오답): 연구비를 늘려야 한다는 주장은 없습니다.
+C (오답): 영구 동토 지역의 넓이가 아니라 그 안에 든 탄소의 양을 말합니다.
+D (오답): 대기에 탄소가 부족하다는 뜻이 아니라, 동토의 탄소가 그만큼 많다는 것을 비교로 보여 준 것입니다.
+[근거]
+근거 문장: To put it into perspective, permafrost holds about double the carbon present in the entire atmosphere.
+구조: 도입 To put it into perspective (이해하기 쉽게 비교하면) / 주어 permafrost / 동사 holds / 목적어 about double the carbon (present in the entire atmosphere가 carbon 수식)
+해석: 감을 잡기 쉽게 말하면, 영구 동토에는 대기 전체에 있는 탄소의 약 두 배가 들어 있습니다.
+[메모]
+To put it into perspective는 "규모를 실감 나게 비교해 보면"이라는 뜻으로, 바로 앞에서 말한 영향(more influential than previously assumed)이 얼마나 큰지 보여 주는 신호입니다. 그래서 보기 A의 illustrate the potential impact가 답입니다. C는 scale이라는 말 때문에 끌리지만 넓이가 아니라 탄소의 양 이야기입니다.
+
+@Q 1cnrslk
+[보기별]
+A (오답): 기온이 내려간다는 것은 반대입니다. 배출된 가스는 온난화를 가속합니다.
+B (오답): 영구 동토를 안정시키는 것이 아니라 더 녹게 만듭니다.
+C (정답): 가스 배출이 온난화를 키우고 온난화가 다시 해빙을 부르는 순환이라, 지구 온난화 흐름에 영향을 줄 수 있습니다.
+D (오답): 미생물 다양성이 줄어든다는 말은 없습니다.
+[근거]
+근거 문장: The emission of gases accelerates warming, and that warming leads to further thawing of permafrost.
+구조: 앞 절 주어 The emission of gases / 동사 accelerates / 목적어 warming + and / 뒤 절 주어 that warming / 동사 leads to / 목적어 further thawing of permafrost
+해석: 가스 배출은 온난화를 가속하고, 그 온난화는 영구 동토를 더 녹게 합니다.
+[메모]
+feedback loop(되먹임 고리)는 결과가 다시 원인을 키우는 순환이라는 뜻입니다. accelerates warming이 보기 C의 affect global warming trends로 이어지고, 뒤의 intensifying global warming도 같은 내용을 확인해 줍니다. A와 B는 방향을 반대로 바꾼 보기입니다.
+
+@Q 1e6wx57
+[보기별]
+A (오답): 화자는 미생물 활동을 더 이해해야 미래 기후를 예측할 수 있다고 했으므로 이해가 충분하다는 말과 반대입니다.
+B (정답): 과학자들이 영구 동토 지역을 감시하고 영향을 줄일 전략을 세울 필요성을 강조한다고 했습니다.
+C (오답): 지역이 넓어서 감시가 어렵다는 말은 없습니다.
+D (오답): 이미 전 세계에서 시행되어 효과를 보고 있다는 말은 없습니다.
+[근거]
+근거 문장: That's why scientists emphasize the necessity of monitoring permafrost regions and coming up with strategies to mitigate these effects.
+구조: That's why (그래서) / 주어 scientists / 동사 emphasize / 목적어 the necessity of monitoring permafrost regions and coming up with strategies (of 뒤 동명사 두 개 병렬) / to mitigate these effects (strategies 수식)
+해석: 그래서 과학자들은 영구 동토 지역을 감시하고 이런 영향을 줄일 전략을 마련할 필요성을 강조합니다.
+[메모]
+the necessity of(~의 필요성)가 보기 B의 imperative(꼭 필요한)로, strategies to mitigate these effects가 creating strategies that address environmental issues로 바뀌었습니다. A는 we have to understand microbial activities(미생물 활동을 이해해야 한다)와 정반대입니다.
+
+@Q n32ie4
+[보기별]
+A (오답): 기억력을 잰 실험이 아닙니다.
+B (정답): 우리의 행동이 집단 압력에 따라 달라질 수 있다는 생각, 즉 사회적 영향을 시험하려고 실험했다고 했습니다.
+C (오답): 문화 비교는 1980년 재현 연구에서 드러난 결과이고, Asch 실험의 목적은 아닙니다.
+D (오답): 공부 습관 이야기는 없습니다.
+[근거]
+근거 문장: To test this idea, a psychologist named Solomon Asch conducted a famous study in the 1950s, which has become hugely influential in the field.
+구조: 목적 To test this idea (this idea = 집단 압력이 행동을 바꾼다는 생각) / 주어 a psychologist (named Solomon Asch가 수식) / 동사 conducted / 목적어 a famous study / 시간 in the 1950s / 관계절 , which has become hugely influential in the field
+해석: 이 생각을 시험하려고 Solomon Asch라는 심리학자가 1950년대에 유명한 연구를 했는데, 이 연구는 그 분야에 큰 영향을 미쳤습니다.
+[메모]
+To test this idea의 this idea가 바로 앞 문장의 our behavior can be shaped by group pressure를 가리킵니다. group pressure가 보기 B의 social pressure로 바뀌었습니다. C는 시각 판단(visual judgment)과 마지막의 문화 이야기를 섞은 함정입니다.
+
+@Q 1rdd8a2
+[보기별]
+A (정답): 기준 선과 길이가 같은 비교 선을 고르는, 즉 선의 길이를 비교하는 과제였습니다.
+B (오답): 선을 직접 그리지 않고 카드에 그려진 선을 보았습니다.
+C (오답): 집단 속에 있었지만 함께 문제를 푼 것이 아니라 각자 소리 내어 답했습니다.
+D (오답): 단어 목록 이야기는 없습니다.
+[근거]
+근거 문장: One comparison line matched the standard, while the other two were clearly different lengths.
+구조: 앞 절 주어 One comparison line / 동사 matched / 목적어 the standard + 대조 while / 뒤 절 주어 the other two / 동사 were / 보어 clearly different lengths
+해석: 비교 선 하나는 기준 선과 길이가 같았고, 나머지 두 개는 길이가 확연히 달랐습니다.
+[메모]
+카드 두 장(기준 선 하나, 비교 선 셋)을 보고 기준과 같은 선을 고르는 과제라 보기 A의 Compare the lengths of different lines가 됩니다. C는 참가자가 group에 들어갔다는 말 때문에 끌리지만, 그 집단은 협력이 아니라 압력을 주는 장치였습니다.
+
+@Q 1o69xiu
+[보기별]
+A (오답): 복잡한 문제가 아니라 답이 뻔한 단순한 과제였습니다.
+B (오답): 답하기 전에 오래 생각했다는 말은 없습니다.
+C (오답): 여러 전략을 썼다는 말은 없습니다.
+D (정답): 12번의 시도에서 참가자의 75퍼센트가 적어도 한 번은 앞사람들의 틀린 답을 따랐다고 했습니다.
+[근거]
+근거 문장: Across 12 trials, 75 percent of participants conformed with the incorrect answers that people in the group had given before them at least once.
+구조: 범위 Across 12 trials / 주어 75 percent of participants / 동사 conformed with / 목적어 the incorrect answers (that people in the group had given before them이 answers를 꾸미는 관계절, 과거완료) / 빈도 at least once
+해석: 12번의 시도에서 참가자의 75퍼센트가 적어도 한 번은 집단의 사람들이 먼저 말한 틀린 답을 따라 했습니다.
+[메모]
+질문의 the majority가 75 percent에, conformed with the incorrect answers가 보기 D의 gave incorrect answers to match the answers of others에 해당합니다. at least once(적어도 한 번)까지 보기에 그대로 들어 있습니다. A는 the correct choice was totally obvious와 반대로 문제를 어렵게 바꾼 보기입니다.
+
+@Q 1l15mlw
+[보기별]
+A (오답): 집단 인원 수가 달랐다는 말은 없습니다.
+B (오답): 대답 횟수의 차이는 언급되지 않았습니다.
+C (정답): 1980년 연구의 참가자는 영국 대학생이었고 동조가 훨씬 적었으며, 화자는 이를 문화와 자란 나라의 영향으로 해석했습니다.
+D (오답): 질문의 난이도 차이는 없습니다.
+[근거]
+근거 문장: This suggests that conformity may be influenced by culture and the country people grow up in.
+구조: 주어 This / 동사 suggests / 목적어 that절(주어 conformity / 동사 may be influenced (수동태) / 행위자 by culture and the country (people grow up in이 country를 꾸미는 관계절))
+해석: 이는 동조가 문화와 사람들이 자란 나라의 영향을 받을 수 있음을 보여 줍니다.
+[메모]
+원래 실험은 American university students, 재현 연구는 British university students였고, 화자는 이 차이를 culture로 연결합니다. 이것이 보기 C의 cultural background입니다. 두 연구 사이에 30년이라는 시간 차이도 있지만 보기에는 없으니, 화자가 결론에서 강조한 차이를 고르세요.

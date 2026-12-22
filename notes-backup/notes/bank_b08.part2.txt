@@ -1,0 +1,343 @@
+@Q 1ci7swt
+[보기별]
+A (오답): 연구가 더 많이 이루어졌다는 말은 없습니다.
+B (오답): 정밀하다(precise)고 했을 뿐, 과학자가 쓰기 더 쉽다는 말은 없습니다.
+C (정답): 외래 DNA를 넣지 않고 형질을 바꾼다는 점이 기존 유전자 변형과 다르다고 했습니다.
+D (오답): 변형이 일시적이라는 말은 없습니다.
+[근거]
+근거 문장: This allows scientists to enhance crop traits such as drought tolerance, pest resistance, and nutritional content without introducing foreign DNA (DNA from another species), distinguishing it from traditional genetic modification.
+구조: 주어 This (= 유전체를 정밀하게 고칠 수 있는 것) / 동사 allows / 목적어 scientists / 목적격 보어 to enhance crop traits (such as ~ 는 예시) / 수식어 without introducing foreign DNA / 분사구 distinguishing it from traditional genetic modification (distinguish A from B: A를 B와 구별하다)
+해석: 이 덕분에 과학자들은 외래 DNA(다른 종의 DNA)를 넣지 않고도 가뭄 내성, 해충 저항성, 영양 성분 같은 작물의 형질을 향상시킬 수 있는데, 바로 이 점이 기존의 유전자 변형과 구별되는 점입니다.
+[메모]
+둘째 문장 끝의 distinguishing it from traditional genetic modification이 차이점을 알려 주는 신호이고, 바로 앞의 without introducing foreign DNA가 보기 C로 바뀌었습니다. B는 precise modifications(정밀한 변형)를 "쉽다"로 착각하게 만드는 함정입니다.
+
+@V 1ci7swt
+genome: 유전체
+trait: 형질, 특성
+drought tolerance: 가뭄 내성
+pest resistance: 해충 저항성
+foreign DNA: 외래 DNA (다른 종의 DNA)
+genetic modification: 유전자 변형
+
+@Q 24r1bk
+[보기별]
+A (정답): 포화 지방을 줄이고 올레산을 늘린 콩기름은 작물의 영양 성분을 개선한 예입니다.
+B (오답): 콩과 쌀에서 효과를 비교하지 않았습니다. 두 작물은 서로 다른 예일 뿐입니다.
+C (오답): 식품 제조업체는 콩기름을 반기는 쪽으로 한 번 나올 뿐, 그 역할을 강조하지 않습니다.
+D (오답): 심장 건강은 올레산을 설명하는 세부 정보이고, 콩을 언급한 목적이 아닙니다.
+[근거]
+근거 문장: In another case, gene-edited soybeans have been engineered to produce oil with reduced saturated fat and increased oleic acid-an unsaturated fat associated with heart health-making them more appealing for both consumers and food manufacturers.
+구조: 수식어 In another case / 주어 gene-edited soybeans / 동사 have been engineered (현재완료 수동태) / 목적 to produce oil with reduced saturated fat and increased oleic acid / 삽입 an unsaturated fat associated with heart health (oleic acid 설명) / 분사구 making them more appealing for both consumers and food manufacturers (결과)
+해석: 또 다른 사례로, 유전자 편집 콩은 포화 지방은 줄이고 올레산(심장 건강과 관련된 불포화 지방)은 늘린 기름을 만들도록 개량되어 소비자와 식품 제조업체 모두에게 더 매력적인 작물이 되었습니다.
+[메모]
+둘째 문장에서 개선할 수 있는 형질로 nutritional content를 미리 말하고, 쌀(수확량과 병 저항성)에 이어 In another case로 콩(기름 성분)을 두 번째 예로 듭니다. 기름의 지방 성분이 좋아진 것이 곧 영양 개선이므로 A입니다. D는 heart health라는 세부 표현에 끌리게 하는 함정입니다.
+
+@V 24r1bk
+saturated fat: 포화 지방
+unsaturated fat: 불포화 지방
+oleic acid: 올레산
+engineer: (유전적으로) 개량하다
+appealing: 매력적인
+nutritional content: 영양 성분
+
+@Q 9x0pzz
+[보기별]
+A (오답): 환경 스트레스를 견디는 힘이 떨어질 수 있다(reduce resilience to environmental stress)고 했습니다.
+B (오답): 앞으로 해충에 더 취약해질 수 있다(more vulnerable to future pests)고 했습니다.
+C (오답): 병에도 더 취약해질 수 있다(or diseases)고 했습니다.
+D (정답): 작물이 주변 환경에 해를 끼친다는 말은 없습니다. 환경은 작물이 견뎌야 할 스트레스로만 나옵니다.
+[근거]
+근거 문장: Unintended offtarget effects, where edits occur in nontarget regions of the genome, could potentially alter plant metabolism or reduce resilience to environmental stress.
+구조: 주어 Unintended offtarget effects / 관계부사절 , where edits occur in nontarget regions of the genome (effects 설명) / 동사 could alter or reduce (potentially가 수식) / 목적어 plant metabolism · resilience to environmental stress
+해석: 의도하지 않은 표적 이탈 효과, 즉 유전체에서 표적이 아닌 부분이 편집되는 현상은 식물의 대사를 바꾸거나 환경 스트레스를 견디는 힘을 떨어뜨릴 수 있습니다.
+[메모]
+부정적 영향은 이 문장과 바로 다음 Additionally 문장에 모여 있습니다. A는 reduce resilience to environmental stress를, B와 C는 다음 문장의 more vulnerable to future pests or diseases를 바꿔 말한 것입니다. D는 environmental이라는 단어 때문에 끌리지만, 작물이 환경 때문에 약해지는 것과 작물이 환경에 해를 주는 것은 방향이 반대입니다.
+
+@V 9x0pzz
+off-target effect: 표적 이탈 효과 (의도하지 않은 곳이 편집되는 것)
+metabolism: 대사
+resilience: 회복력, 견디는 힘
+genetic diversity: 유전적 다양성
+vulnerable to: ~에 취약한
+harsh: 혹독한
+
+@Q 1gnx9dt
+[보기별]
+A (오답): determine은 "결정하다, 알아내다"라서 위험을 줄인다는 뜻이 되지 않습니다.
+B (정답): mitigate는 "완화하다, 줄이다"라는 뜻이라 lessen과 같습니다.
+C (오답): describe는 "묘사하다"로 뜻이 다릅니다.
+D (오답): warn about은 "~에 대해 경고하다"로, risks와 어울려 보이지만 위험의 크기를 줄인다는 뜻이 없습니다.
+[근거]
+근거 문장: Such outcomes highlight the need for comprehensive field testing and multi-season trials to mitigate risks before commercial release.
+구조: 주어 Such outcomes / 동사 highlight / 목적어 the need for comprehensive field testing and multi-season trials / 목적 to mitigate risks / 시점 before commercial release
+해석: 이런 결과는 상업적으로 출시하기 전에 위험을 줄이기 위해 포괄적인 현장 시험과 여러 계절에 걸친 시험이 필요하다는 점을 보여 줍니다.
+[메모]
+mitigate의 목적어가 risks이고, 시험을 충분히 거쳐 출시 전에 위험을 처리한다는 문맥이므로 "줄이다"가 맞습니다. D는 risks와 자주 함께 쓰이는 표현이라 그럴듯하지만, 시험을 하는 목적은 경고가 아니라 위험을 낮추는 것입니다.
+
+@V 1gnx9dt
+mitigate: 완화하다, 줄이다
+comprehensive: 포괄적인, 종합적인
+field testing: 현장 시험
+multi-season trial: 여러 계절에 걸친 시험
+commercial release: 상업적 출시
+
+@Q 95rb6t
+[보기별]
+A (오답): [A] 앞 문장은 우려가 있다는 일반적인 말뿐이라 this danger가 가리킬 구체적인 위험이 아직 없습니다.
+B (오답): [B] 앞 문장은 표적 이탈로 대사가 바뀐다는 내용이라 유전적으로 비슷한 품종 이야기와 이어지지 않습니다.
+C (정답): 유전적 다양성이 줄어 병에 취약해진다는 위험 바로 뒤라, 비슷한 품종이 모두 역병에 걸린 감자 기근이 그 실제 사례가 됩니다.
+D (오답): [D] 앞에서는 이미 시험의 필요성이라는 결론이 나왔으므로 위험 사례가 다시 나오면 흐름이 끊깁니다.
+[근거]
+근거 문장: Additionally, widespread adoption of uniform edited traits may diminish genetic diversity, making crops more vulnerable to future pests or diseases.
+구조: 연결어 Additionally / 주어 widespread adoption of uniform edited traits / 동사 may diminish / 목적어 genetic diversity / 분사구 making crops more vulnerable to future pests or diseases (make + 목적어 + 형용사)
+해석: 게다가 똑같이 편집된 형질이 널리 퍼지면 유전적 다양성이 줄어 작물이 앞으로 해충이나 병에 더 취약해질 수 있습니다.
+[메모]
+삽입 문장의 this danger와 genetically similar varieties가 단서입니다. 바로 앞에 uniform edited traits(똑같은 형질)와 diseases에 대한 취약성이 나와야 감자 기근이라는 예가 맞아떨어집니다. B도 위험을 말하는 문장 뒤라 헷갈리지만, 그 위험은 유전적 획일성이 아니라 표적 이탈입니다.
+
+@V 95rb6t
+susceptible to: ~에 걸리기 쉬운
+late blight: (감자) 역병
+famine: 기근
+catastrophe: 큰 재앙
+variety: 품종
+uniform: 똑같은, 획일적인
+
+@Q 1ck2kvu
+[보기별]
+A (오답): 제베크 효과는 온도 차로 전류가 생기는 현상이고, 폐열을 만드는 것이 아닙니다.
+B (오답): 폐열은 열전 발전의 결과가 아니라 열전 발전에 쓰이는 원료입니다.
+C (정답): waste(버려지는)라는 말과 산업 배기, 체온 같은 여러 출처를 보면 여러 과정에서 생겨 보통 쓰이지 않는 부산물임을 알 수 있습니다.
+D (오답): 폐열의 양이 너무 적다는 말은 없습니다. 적다고 한 것은 열로 만들어지는 전기의 양입니다.
+[근거]
+근거 문장: Thermoelectric materials offer a promising solution for converting waste heat into usable electrical energy, making them a valuable option for sustainable energy generation.
+구조: 주어 Thermoelectric materials / 동사 offer / 목적어 a promising solution / 수식어 for converting waste heat into usable electrical energy (convert A into B) / 분사구 making them a valuable option for sustainable energy generation (결과)
+해석: 열전 재료는 버려지는 열을 쓸 수 있는 전기 에너지로 바꾸는 유망한 해결책이어서, 지속 가능한 에너지 생산의 가치 있는 선택지가 됩니다.
+[메모]
+첫 문장의 waste heat와 usable electrical energy가 대비되어, 원래는 쓰이지 않고 버려지던 열이라는 것을 추론할 수 있습니다. 셋째 문장의 industrial exhaust or even body heat가 보기 C의 various processes에 해당합니다. D는 뒤쪽의 relatively low(전기 생산량이 적음)를 폐열의 양으로 바꾼 함정입니다.
+
+@V 1ck2kvu
+waste heat: 폐열, 버려지는 열
+convert A into B: A를 B로 바꾸다
+sustainable: 지속 가능한
+byproduct: 부산물
+exhaust: 배기가스
+
+@Q 1s6peg4
+[보기별]
+A (정답): ensuing은 "뒤따라 생기는, 그 결과로 생긴"이라는 뜻이라 resulting과 같습니다.
+B (오답): instant는 "즉각적인"으로 시간의 빠르기를 말해 뜻이 다릅니다.
+C (오답): large는 "큰"으로 크기를 말합니다.
+D (오답): weakening은 "약해지는"이라 문맥과 관계가 없습니다.
+[근거]
+근거 문장: Thermoelectric devices consist of thermoelectric materials arranged so that one side is heated while the other is cooled; the ensuing temperature difference generates an electric current (the Seebeck effect).
+구조: 절1 주어 Thermoelectric devices / 동사 consist of / 목적어 thermoelectric materials (arranged so that one side is heated while the other is cooled가 수식) ; 절2 주어 the ensuing temperature difference / 동사 generates / 목적어 an electric current (the Seebeck effect)
+해석: 열전 장치는 한쪽은 가열되고 다른 쪽은 냉각되도록 배열된 열전 재료로 이루어지며, 그 결과 생긴 온도 차가 전류를 만들어 냅니다(제베크 효과).
+[메모]
+세미콜론 앞에서 한쪽을 데우고 다른 쪽을 식힌다고 했으므로 뒤의 온도 차는 그 결과입니다. 동사 ensue는 "뒤따라 일어나다"라는 뜻입니다. B는 "곧바로 뒤따른다"는 느낌 때문에 끌리지만, ensuing의 핵심은 속도가 아니라 원인과 결과입니다.
+
+@V 1s6peg4
+ensuing: 그 결과로 생긴, 뒤따르는
+consist of: ~로 이루어지다
+arrange: 배열하다
+electric current: 전류
+Seebeck effect: 제베크 효과
+
+@Q oo0tsl
+[보기별]
+A (오답): 배기 열이 부족하다는 말은 없고, 오히려 그 열을 회수해 전기로 쓴다고 했습니다.
+B (오답): 하이브리드차와 전기차를 대조하지 않고 and로 함께 묶었습니다.
+C (정답): 열전 발전기가 실제 차량에 탑재되어 배터리를 충전하고 효율을 높이므로 성공적인 활용 사례입니다.
+D (오답): 어려움은 however 뒤에 나오는 재료와 생산량 문제이고, 자동차 예와는 별개입니다.
+[근거]
+근거 문장: In the automotive industry, thermoelectric generators have been integrated into hybrid and electric vehicles to recover heat from exhaust systems and convert it into electricity.
+구조: 수식어 In the automotive industry / 주어 thermoelectric generators / 동사 have been integrated (현재완료 수동태) / 수식어 into hybrid and electric vehicles / 목적 to recover heat from exhaust systems and convert it into electricity
+해석: 자동차 산업에서는 열전 발전기가 하이브리드차와 전기차에 탑재되어 배기 장치의 열을 회수해 전기로 바꾸고 있습니다.
+[메모]
+have been integrated(이미 탑재되었다)와 다음 문장의 improving the car's efficiency가 성공적인 결과를 보여 줍니다. 이것이 보기 C의 a successful application입니다. D는 바로 뒤 however 문장의 한계를 자동차 예와 섞어 놓은 함정입니다.
+
+@V oo0tsl
+automotive industry: 자동차 산업
+integrate into: ~에 통합하다, 탑재하다
+recover: 회수하다
+onboard electronics: 차량 안의 전자 장치
+efficiency: 효율
+
+@Q 2xkdpb
+[보기별]
+A (오답): 희귀한(rare) 원소에 의존한다고 했으므로 재료를 구하기 어렵다는 단점이 언급되었습니다.
+B (정답): 기존 기반 시설을 바꾸는 비용에 대한 말은 지문에 없습니다.
+C (오답): 납 같은 환경에 해로운(environmentally harmful) 원소가 들어 있다고 했습니다.
+D (오답): 열로 만드는 전기의 양이 비교적 적다(relatively low)고 했습니다.
+[근거]
+근거 문장: Many of the most effective thermoelectric material types, however, rely on rare or environmentally harmful elements, such as lead and tellurium, which limits their practicality for large-scale use.
+구조: 주어 Many of the most effective thermoelectric material types / 삽입 however / 동사 rely on / 목적어 rare or environmentally harmful elements (such as lead and tellurium은 예시) / 관계절 , which limits their practicality for large-scale use (앞 내용 전체를 받음)
+해석: 그러나 가장 효과적인 열전 재료 가운데 상당수는 납과 텔루륨처럼 희귀하거나 환경에 해로운 원소에 의존하기 때문에 대규모로 쓰기에는 실용성이 떨어집니다.
+[메모]
+단점은 [A]와 [C] 사이의 두 문장에 있습니다. rare가 A의 difficult to source로, environmentally harmful이 C의 toxic으로, relatively low가 D로 바뀌었습니다. B는 large-scale use라는 표현 때문에 대규모 전환 비용처럼 보이지만 비용 이야기는 전혀 없습니다.
+
+@V 2xkdpb
+drawback: 단점
+rare element: 희귀 원소
+lead: 납
+practicality: 실용성
+source: (재료를) 구하다, 조달하다
+infrastructure: 기반 시설
+
+@Q 154ll4l
+[보기별]
+A (오답): [A] 앞 문장은 자동차의 효율이 좋아진다는 장점이라 낮은 효율 수치와 맞지 않습니다.
+B (오답): [B] 앞 문장은 희귀하고 해로운 원소 문제라 다른 기술과의 효율 비교와 직접 이어지지 않습니다.
+C (정답): 다른 에너지 기술보다 전기가 적게 나온다는 문장 바로 뒤라 5~8%와 15~22%, 45~50%라는 수치가 그 주장을 뒷받침합니다.
+D (오답): [D] 앞은 연구자들의 해결 노력이라 문제를 보여 주는 수치가 그 뒤에 오면 흐름이 거꾸로 됩니다.
+[근거]
+근거 문장: Additionally, the amount of electricity that can be produced from heat is still relatively low compared to other energy technologies.
+구조: 연결어 Additionally / 주어 the amount of electricity (that can be produced from heat가 수식) / 동사 is / 보어 relatively low (still이 수식) / 비교 compared to other energy technologies
+해석: 게다가 열로 만들 수 있는 전기의 양은 다른 에너지 기술에 비해 아직 비교적 적습니다.
+[메모]
+삽입 문장은 열전 장치와 태양광, 천연가스 발전의 효율을 숫자로 비교합니다. 이는 compared to other energy technologies를 구체화한 것이므로 [C]가 맞습니다. [D]는 바로 앞에 conversion efficiency라는 단어가 있어 끌리지만, 해결책 다음에 문제 수치가 다시 나오면 어색합니다.
+
+@V 154ll4l
+conversion efficiency: 변환 효율
+attain: 도달하다, 이루다
+whereas: 반면에
+relatively: 비교적
+compared to: ~에 비해
+
+@Q zzncvy
+[보기별]
+A (오답): ■1 앞은 전기가 차의 효율을 높인다는 장점이라 효율이 낮다는 수치가 오면 앞뒤가 맞지 않습니다.
+B (오답): ■2 앞은 재료가 희귀하고 해롭다는 문제라 발전 효율 비교와 주제가 다릅니다.
+C (정답): ■3 앞 문장이 열로 만드는 전기가 다른 기술보다 적다고 하므로, 태양광과 천연가스보다 낮은 효율 수치가 바로 그 근거가 됩니다.
+D (오답): ■4 앞은 더 안전한 재료와 구조 개선이라는 해결책이라 문제를 다시 보여 주는 수치가 들어갈 자리가 아닙니다.
+[근거]
+근거 문장: Additionally, the amount of electricity that can be produced from heat is still relatively low compared to other energy technologies.
+구조: 연결어 Additionally (추가) / 주어 the amount of electricity (관계절 that can be produced from heat가 수식) / 동사 is / 보어 still relatively low / 비교 compared to other energy technologies
+해석: 또한 열로 얻을 수 있는 전기의 양은 다른 에너지 기술과 비교하면 아직 꽤 적습니다.
+[메모]
+일반적인 주장(relatively low compared to other energy technologies) 뒤에 구체적인 숫자(5~8% vs. 15~22%, 45~50%)가 오는 것이 자연스러운 순서입니다. 삽입 문장의 solar panels와 natural gas power plants가 other energy technologies를 풀어 쓴 말입니다. ■4는 efficiency라는 같은 단어가 가까이 있어 고르기 쉬운 함정입니다.
+
+@V zzncvy
+solar panel: 태양 전지판
+natural gas power plant: 천연가스 발전소
+optimize: 최적화하다
+device architecture: 장치 구조
+scalability: 확장성
+
+@Q y20k9x
+[보기별]
+A (오답): 이산 기하학 하나만 소개하는 문장이라 대조가 없습니다.
+B (정답): Unlike로 연속 기하학과 이산 기하학이라는 두 갈래를 대조합니다.
+C (오답): 이산적인 요소가 드러내는 구조를 말할 뿐, 두 분야를 비교하지 않습니다.
+D (오답): packing과 tiling은 수학의 갈래가 아니라 이산 기하학 안의 문제 유형이고, 대조가 아니라 나열입니다.
+[근거]
+근거 문장: Unlike continuous geometry—which deals with shapes and structures that are smooth and unbroken, like curves and surfaces—discrete geometry focuses on objects that are finite or countable like points, lines, and polygons.
+구조: 대조 Unlike continuous geometry (삽입 which deals with shapes and structures that are smooth and unbroken, like curves and surfaces) / 주어 discrete geometry / 동사 focuses on / 목적어 objects (that are finite or countable like points, lines, and polygons가 수식)
+해석: 곡선이나 곡면처럼 매끄럽고 끊김 없는 모양과 구조를 다루는 연속 기하학과 달리, 이산 기하학은 점, 선, 다각형처럼 유한하거나 셀 수 있는 대상에 집중합니다.
+[메모]
+대조 문장을 찾을 때는 Unlike, while, whereas 같은 신호어를 먼저 찾으면 빠릅니다. 이 문장 하나에 continuous와 discrete라는 두 갈래가 모두 나옵니다. D는 두 가지 문제가 나와 대조처럼 보이지만 둘을 나란히 나열한 것입니다.
+
+@V y20k9x
+discrete geometry: 이산 기하학
+continuous: 연속적인
+finite: 유한한
+countable: 셀 수 있는
+polygon: 다각형
+
+@Q cs6t0d
+[보기별]
+A (오답): 채우기 문제의 역사적 발전은 나오지 않습니다.
+B (정답): 간단한 문제처럼 들릴 수 있지만 실제로는 폭넓게 응용된다고 하므로, 보이는 것만큼 단순하지 않다는 점을 전하려는 예입니다.
+C (오답): 이산 기하학 전체의 기본 원리가 아니라 채우기 문제 하나에 대한 예입니다.
+D (오답): 연구자가 겪는 어려움이 아니라 문제의 겉보기 단순함을 보여 주는 예입니다.
+[근거]
+근거 문장: While this might sound like a simple exercise—such as fitting oranges into boxes—it has farreaching applications in fields like computer-chip design, where components must be arranged to maximize performance and minimize space, and in data storage, where digital information is packed efficiently to save memory and speed up access.
+구조: 양보 While this might sound like a simple exercise (such as fitting oranges into boxes는 예시) / 주어 it / 동사 has / 목적어 farreaching applications / 수식어 in fields like computer-chip design (where절이 설명) and in data storage (where절이 설명)
+해석: 이것은 상자에 오렌지를 채워 넣는 것 같은 간단한 문제처럼 들릴 수 있지만, 성능은 최대로 높이고 공간은 최소로 줄이도록 부품을 배치해야 하는 컴퓨터 칩 설계, 그리고 메모리를 아끼고 접근 속도를 높이도록 디지털 정보를 효율적으로 채워 넣는 데이터 저장 같은 분야에 폭넓게 응용됩니다.
+[메모]
+While(~이지만)이 이끄는 양보절 안에 오렌지 예가 들어 있습니다. "간단해 보인다 → 하지만 응용 범위가 넓다"라는 구조가 보기 B의 not as simple as they sound로 바뀌었습니다. C는 일상적인 예라서 비전문가를 위한 설명처럼 보이지만, 설명 대상이 이산 기하학 전체가 아닙니다.
+
+@V cs6t0d
+packing problem: 채우기 문제 (공간에 물건을 가장 효율적으로 넣는 문제)
+far-reaching: 폭넓은, 광범위한
+arrangement: 배치, 배열
+maximize: 최대화하다
+nonspecialist: 비전문가
+
+@Q 146bunq
+[보기별]
+A (오답): 효율에 관한 가정에 의문을 던진다(challenging)고 했으므로 여전히 유효하다는 것은 반대입니다.
+B (오답): 연속 기하학은 첫 문단에서 대조 대상으로만 나옵니다.
+C (정답): 도형의 배치와 공간 활용 사이에 흥미로운 연관성을 발견했다고 했습니다.
+D (오답): 보안 이야기는 없습니다. 데이터 저장에서는 메모리 절약과 접근 속도만 나옵니다.
+[근거]
+근거 문장: Researchers have discovered intriguing connections between the arrangement of shapes and space utilization, challenging assumptions about efficiency.
+구조: 주어 Researchers / 동사 have discovered (현재완료) / 목적어 intriguing connections (between the arrangement of shapes and space utilization) / 분사구 challenging assumptions about efficiency (결과)
+해석: 연구자들은 도형의 배치와 공간 활용 사이에 흥미로운 연관성이 있다는 것을 발견했고, 이는 효율에 관한 기존의 가정에 의문을 던집니다.
+[메모]
+둘째 문단 마지막 문장이 근거입니다. intriguing connections between the arrangement of shapes and space utilization이 보기 C에서 how shapes are arranged and how spaces are used로 풀어 쓰였습니다. A는 challenging(의문을 제기하다)을 반대로 읽게 만드는 함정입니다.
+
+@V 146bunq
+intriguing: 흥미로운
+utilization: 활용
+assumption: 가정, 전제
+challenge: 의문을 제기하다
+valid: 유효한
+
+@Q o9ycky
+[보기별]
+A (정답): belie는 "실제 모습을 가리다, 잘못된 인상을 주다"라는 뜻이라 hide와 가깝습니다.
+B (오답): confirm은 "확인해 주다"로 정반대입니다.
+C (오답): enhance는 "높이다"라서 어렵고 추상적인 성격이 가치를 높인다는 엉뚱한 뜻이 됩니다.
+D (오답): undermine은 "약화시키다"인데, 실제 가치를 깎는 것이 아니라 가치가 잘 안 보이게 한다는 문맥이라 맞지 않습니다.
+[근거]
+근거 문장: The challenging, abstract nature of discrete geometry can all too easily belie its practical value.
+구조: 주어 The challenging, abstract nature of discrete geometry / 동사 can belie (all too easily가 수식) / 목적어 its practical value
+해석: 이산 기하학은 어렵고 추상적이어서 그 실용적인 가치가 너무도 쉽게 가려질 수 있습니다.
+[메모]
+마지막 문단은 어렵고 추상적인 성격 때문에 실용성이 잘 보이지 않지만, 수학자들이 그 숨은 구조의 가치를 계속 보여 준다는 흐름입니다. 다음 문장의 these hidden structures도 hide와 연결됩니다. D는 "가치에 나쁜 영향을 준다"는 느낌이 비슷해 가장 큰 함정입니다.
+
+@V o9ycky
+belie: 가리다, 잘못된 인상을 주다
+abstract: 추상적인
+all too easily: 너무나 쉽게
+practical value: 실용적 가치
+undermine: 약화시키다
+
+@Q wa61x6
+[보기별]
+A (오답): Location 1은 타일 깔기 문단의 첫 문장 앞이라 Penrose가 소개되기도 전입니다.
+B (오답): Location 2는 Penrose tiling을 소개하는 문장 앞이라 예가 소개보다 먼저 나오게 됩니다.
+C (오답): Location 3은 대칭 성질을 설명한 직후라 아직 건축과 예술 이야기가 나오지 않았습니다.
+D (정답): 건축 설계와 예술 작품에 영향을 주었다는 문장 뒤라 모자이크 미술과 바닥 디자인이라는 구체적인 예가 이어집니다.
+[근거]
+근거 문장: The insights gained from such tiling patterns have influenced architectural designs and artworks.
+구조: 주어 The insights (gained from such tiling patterns가 수식) / 동사 have influenced (현재완료) / 목적어 architectural designs and artworks
+해석: 이런 타일 깔기 패턴에서 얻은 통찰은 건축 설계와 예술 작품에 영향을 주었습니다.
+[메모]
+삽입 문장의 For example과 mosaic art and floor designs가 단서입니다. 앞 문장의 artworks와 architectural designs를 mosaic art(예술)와 floor designs(건축)로 구체화합니다. C는 Penrose tiling 바로 뒤라 끌리지만, 건축과 예술에 응용되었다는 일반적인 말이 먼저 나와야 For example이 성립합니다.
+
+@V wa61x6
+tiling: 타일 깔기, 평면 채우기
+non-repeating: 반복되지 않는
+symmetrical: 대칭의
+mosaic: 모자이크
+striking: 눈에 띄는, 인상적인
+evoke: 불러일으키다
+
+@T 1ve7sf0
+유전자 편집 기술, 특히 CRISPR-Cas9는 식물의 유전체(유전 물질)를 정밀하게 바꿀 수 있게 해 주어 농업 생명 공학을 크게 바꾸어 놓았습니다. 이 덕분에 과학자들은 외래 DNA(다른 종의 DNA)를 넣지 않고도 가뭄 내성, 해충 저항성, 영양 성분 같은 작물의 형질을 향상시킬 수 있는데, 바로 이 점이 기존의 유전자 변형과 구별되는 점입니다. 예를 들어 연구자들은 CRISPR를 이용해 수확량이 늘고, 세계 식량 안보를 크게 위협하는 식물 병인 흰잎마름병에 저항성을 가진 벼 품종을 개발했습니다. 또 다른 사례로, 유전자 편집 콩은 포화 지방은 줄이고 올레산(심장 건강과 관련된 불포화 지방)은 늘린 기름을 만들도록 개량되어 소비자와 식품 제조업체 모두에게 더 매력적인 작물이 되었습니다. 이런 가능성에도 불구하고 농업에서의 유전자 편집은 중요한 우려를 낳습니다. [A] 의도하지 않은 표적 이탈 효과, 즉 유전체에서 표적이 아닌 부분이 편집되는 현상은 식물의 대사를 바꾸거나 환경 스트레스를 견디는 힘을 떨어뜨릴 수 있습니다. [B] 게다가 똑같이 편집된 형질이 널리 퍼지면 유전적 다양성이 줄어 작물이 앞으로 해충이나 병에 더 취약해질 수 있습니다. [C] 이런 결과는 상업적으로 출시하기 전에 위험을 줄이기 위해 포괄적인 현장 시험과 여러 계절에 걸친 시험이 필요하다는 점을 보여 줍니다. 과학자들은 의도한 형질뿐 아니라 유전자 편집이 식물 전체의 건강과 적응력에 어떤 영향을 주는지도 평가해야 합니다. [D]
+
+@T 167ut0u
+열전 재료는 버려지는 열을 쓸 수 있는 전기 에너지로 바꾸는 유망한 해결책이어서, 지속 가능한 에너지 생산의 가치 있는 선택지가 됩니다. 열전 장치는 한쪽은 가열되고 다른 쪽은 냉각되도록 배열된 열전 재료로 이루어지며, 그 결과 생긴 온도 차가 전류를 만들어 냅니다(제베크 효과). 폐열의 출처로는 산업 배기가스나 심지어 체온도 있습니다. 자동차 산업에서는 열전 발전기가 하이브리드차와 전기차에 탑재되어 배기 장치의 열을 회수해 전기로 바꾸고 있습니다. 이 전기는 차량 안의 전자 장치를 작동시키거나 배터리를 충전하는 데 쓰여 차의 효율을 높여 줍니다. [A] 그러나 가장 효과적인 열전 재료 가운데 상당수는 납과 텔루륨처럼 희귀하거나 환경에 해로운 원소에 의존하기 때문에 대규모로 쓰기에는 실용성이 떨어집니다. [B] 게다가 열로 만들 수 있는 전기의 양은 다른 에너지 기술에 비해 아직 비교적 적습니다. [C] 연구자들은 열전 성질을 띠도록 개량할 수 있는 변형 실리콘 같은 더 안전하고 풍부한 재료를 개발하고, 장치 구조를 최적화해 에너지 변환 효율과 확장성을 높임으로써 이런 문제를 극복하려 하고 있습니다. [D]
+
+@T 1fmvfr0
+열전 재료는 버려지는 열을 쓸 수 있는 전기 에너지로 바꾸는 유망한 해결책이어서, 지속 가능한 에너지 생산의 가치 있는 선택지가 됩니다. 열전 장치는 한쪽은 가열되고 다른 쪽은 냉각되도록 배열된 열전 재료로 이루어지며, 그 결과 생긴 온도 차가 전류를 만들어 냅니다(제베크 효과). 폐열의 출처로는 산업 배기가스나 심지어 체온도 있습니다. 자동차 산업에서는 열전 발전기가 하이브리드차와 전기차에 탑재되어 배기 장치의 열을 회수해 전기로 바꾸고 있습니다. 이 전기는 차량 안의 전자 장치를 작동시키거나 배터리를 충전하는 데 쓰여 차의 효율을 높여 줍니다. [A] 그러나 가장 효과적인 열전 재료 가운데 상당수는 납과 텔루륨처럼 희귀하거나 환경에 해로운 원소에 의존하기 때문에 대규모로 쓰기에는 실용성이 떨어집니다. [B] 게다가 열로 만들 수 있는 전기의 양은 다른 에너지 기술에 비해 아직 비교적 적습니다. [C] 연구자들은 열전 성질을 띠도록 개량할 수 있는 변형 실리콘 같은 더 안전하고 풍부한 재료를 개발하고, 장치 구조를 최적화해 에너지 변환 효율과 확장성을 높임으로써 이런 문제를 극복하려 하고 있습니다. [D]
+
+@T 18pmg2s
+이산 기하학은 서로 떨어진 기하학적 대상들이 만들어 내는 숨은 패턴을 탐구하는 흥미로운 수학 분야입니다. 곡선이나 곡면처럼 매끄럽고 끊김 없는 모양과 구조를 다루는 연속 기하학과 달리, 이산 기하학은 점, 선, 다각형처럼 유한하거나 셀 수 있는 대상에 집중합니다. 이런 개별 요소들은 뜻밖의 구조와 관계를 드러냅니다. 이런 발견은 특히 채우기 문제와 타일 깔기 문제에서 나타납니다.
+
+채우기 문제는 주어진 공간 안에 물체를 가장 효율적으로 배치하는 방법을 찾는 것입니다. 상자에 오렌지를 채워 넣는 것 같은 간단한 문제처럼 들릴 수 있지만, 성능은 최대로 높이고 공간은 최소로 줄이도록 부품을 배치해야 하는 컴퓨터 칩 설계, 그리고 메모리를 아끼고 접근 속도를 높이도록 디지털 정보를 효율적으로 채워 넣는 데이터 저장 같은 분야에 폭넓게 응용됩니다. 연구자들은 도형의 배치와 공간 활용 사이에 흥미로운 연관성이 있다는 것을 발견했고, 이는 효율에 관한 기존의 가정에 의문을 던집니다.
+
+[A] 타일 깔기 문제는 이산 기하학의 깊이를 더 잘 보여 줍니다. [B] 예를 들어 펜로즈 타일링은 반복되지 않는 도형들로 평면을 채우는 패턴을 만들어 그 밑에 숨은 대칭적 성질을 드러냅니다. [C] 이런 타일 깔기 패턴에서 얻은 통찰은 건축 설계와 예술 작품에 영향을 주었습니다. [D]
+
+이산 기하학은 어렵고 추상적이어서 그 실용적인 가치가 너무도 쉽게 가려질 수 있습니다. 수학자들은 이런 숨은 구조가 여러 분야에서 어떻게 혁신을 이끄는지 계속해서 보여 주고 있습니다.

@@ -1,0 +1,259 @@
+@Q l81dmn
+[보기별]
+A (오답): two business days는 카드가 늦을 때 연락하기 전에 기다리라는 기간입니다. 숫자 two를 이용한 함정입니다.
+B (오답): 3영업일이라는 숫자는 메일에 나오지 않습니다.
+C (정답): 새 회원 카드가 5영업일 안에 도착한다고 분명히 적혀 있습니다.
+D (오답): 7영업일은 메일에 없습니다. 5일과 2일을 더한 숫자로 헷갈리게 하는 보기입니다.
+[근거]
+근거 문장: Your new membership card will arrive within five business days.
+구조: 주어 Your new membership card / 동사 will arrive / 수식어 within five business days (within = ~ 이내에)
+해석: 새 회원 카드는 영업일 기준 5일 안에 도착합니다.
+[메모]
+메일 둘째 문장이 근거이고, 질문의 receive가 지문에서는 카드를 주어로 한 arrive로 바뀌었습니다. 바로 다음 문장의 "Wait two business days"는 카드가 늦을 때 연락 전에 기다리는 기간이라 A를 고르기 쉽습니다. 숫자 문제는 그 숫자가 무엇에 붙어 있는지 꼭 확인하세요.
+
+@Q azflu0
+[보기별]
+A (정답): 새 주간 행사를 알아보려면 모바일 앱을 내려받으라고 했습니다.
+B (오답): 체육관 웹사이트는 메일에 나오지 않습니다.
+C (오답): 연락(contact us)은 카드가 늦게 올 때 하라는 것이고, 행사 정보를 얻는 방법이 아닙니다.
+D (오답): 행사 안내를 우편으로 보낸다는 말은 없습니다. 도착하는 것은 회원 카드입니다.
+[근거]
+근거 문장: Download our mobile app to learn about new weekly promotions.
+구조: 명령문 동사 Download / 목적어 our mobile app / 목적 to learn about new weekly promotions (to부정사 = ~하기 위해)
+해석: 새 주간 행사를 알아보려면 저희 모바일 앱을 내려받으세요.
+[메모]
+마지막 문장이 근거입니다. 질문의 learn about new weekly promotions가 지문에 그대로 나오고, Download our mobile app이 보기 A의 using the mobile app으로 바뀌었습니다. C는 바로 앞 문장의 contact us를 가져온 함정인데, 그 연락은 카드가 늦을 때 하는 것입니다.
+
+@Q 1gk5nxw
+[보기별]
+A (오답): 대학원생이고 공학 전공이라 1학년도 미술 전공자도 아닙니다.
+B (오답): first-year는 대학 1학년을 뜻하므로 캠퍼스를 방문한 고등학생은 대상이 아닙니다.
+C (정답): 1학년이면서 미술 전공이므로 수강 대상인 "1학년 학생과 미술 전공자"에 딱 맞습니다.
+D (오답): 4학년(senior)이고 생물학 전공이라 어느 조건에도 맞지 않습니다.
+[근거]
+근거 문장: Who May Enroll: First-year students and art majors.
+구조: 항목 이름 Who May Enroll (수강할 수 있는 사람) / 내용 First-year students and art majors (명사 두 개가 and로 병렬)
+해석: 수강 대상: 1학년 학생과 미술 전공자.
+[메모]
+표의 Who May Enroll 줄이 근거입니다. 질문의 eligible to enroll이 표의 Who May Enroll과 같은 뜻이고, art majors가 보기 C의 majoring in art로 바뀌었습니다. D의 senior(4학년)처럼 학년을 나타내는 단어(freshman, sophomore, junior, senior)를 알아 두면 이런 함정을 바로 거를 수 있습니다.
+
+@Q 153arlx
+[보기별]
+A (오답): color theory(색채 이론)가 강좌 설명에 들어 있습니다.
+B (정답): 슬라이드에 애니메이션을 넣는 일은 강좌 설명 어디에도 없으므로 배우지 않는 내용입니다.
+C (오답): layout(배치)이 강좌 설명에 들어 있으므로 페이지 배치를 배웁니다.
+D (오답): industry-standard software(업계 표준 소프트웨어)가 들어 있으므로 디자인 소프트웨어 사용법을 배웁니다.
+[근거]
+근거 문장: An introduction to design principles, color theory, layout, and industry-standard software.
+구조: 명사구 An introduction (입문, 소개) / 전치사구 to design principles, color theory, layout, and industry-standard software (명사 네 개가 쉼표와 and로 병렬)
+해석: 디자인 원리, 색채 이론, 레이아웃, 업계 표준 소프트웨어를 배우는 입문 강좌입니다.
+[메모]
+EXCEPT 문제는 표의 Description에 나온 네 가지를 보기와 하나씩 짝지으면 풀립니다. color theory는 A, layout은 C, industry-standard software는 D와 연결되고 남는 B가 답입니다. software라는 말 때문에 슬라이드 프로그램을 떠올릴 수 있지만 animation이라는 단어는 어디에도 없습니다.
+
+@Q zn15pd
+[보기별]
+A (오답): 폭풍(storm)은 나오지 않습니다. 안전 수칙처럼 보이는 항목은 단수에 대비하는 요령입니다.
+B (정답): 수도관 정비 때문에 3월 15일에 물 공급이 끊긴다고 알리므로 서비스 중단 안내입니다.
+C (오답): 새 가전제품을 소개하지 않습니다. appliances는 쓰지 말라는 대상으로만 나옵니다.
+D (오답): 물놀이 공원(water park) 홍보와는 전혀 관계없습니다.
+[근거]
+근거 문장: Due to necessary maintenance on the main water line, water service will be interrupted on Monday, March 15, from 9:00 a.m. to 4:00 p.m.
+구조: 이유 Due to necessary maintenance on the main water line / 주어 water service / 동사 will be interrupted (미래 수동태) / 수식어 on Monday, March 15, from 9:00 a.m. to 4:00 p.m. (날짜·시간)
+해석: 주 수도관에 꼭 필요한 정비 작업이 있어서 3월 15일 월요일 오전 9시부터 오후 4시까지 물 공급이 중단됩니다.
+[메모]
+제목(Water Service Interruption)과 첫 문장에 목적이 다 나옵니다. will be interrupted가 보기 B의 a disruption to a service로 바뀌었습니다. C는 본문의 water-dependent appliances를 이용한 단어 함정입니다.
+
+@Q rxnu9w
+[보기별]
+A (오답): 주 수도관을 잠그라는 말은 없습니다. 수도관 작업은 관리부가 하는 일입니다.
+B (오답): 누수 신고는 물 공급이 다시 시작된 뒤(After service resumes)에 할 일이고, 신고 대상도 시가 아니라 관리부입니다.
+C (오답): 다른 기숙사로 옮기라는 말은 없습니다.
+D (정답): 단수 전에 마실 물과 요리할 물을 받아 두고, 위생에 쓸 물도 충분히 저장하라고 했습니다.
+[근거]
+근거 문장: Store enough water for personal hygiene needs.
+구조: 명령문 동사 Store / 목적어 enough water / 수식어 for personal hygiene needs (개인 위생에 필요한 만큼)
+해석: 개인 위생에 필요한 물을 충분히 받아 두세요.
+[메모]
+Before the interruption 항목의 두 줄이 근거입니다. Fill containers with water와 Store enough water가 보기 D로 이어지고, 단수가 오전 9시부터 오후 4시까지라서 "그날 하루 쓸 물"이 됩니다. B는 After service resumes 항목의 내용을 시점만 바꿔 놓은 함정입니다.
+
+@Q wo7h64
+[보기별]
+A (오답): necessary(꼭 필요한)라고 했으므로 선택 사항이라거나 취소될 수 있다는 말과 반대입니다.
+B (정답): 주 수도관에 necessary maintenance를 한다고 했으므로 시설을 손보기 위해 꼭 해야 하는 작업입니다.
+C (오답): 주 수도관(main water line) 작업이라 주민 한 명이 아니라 여러 주민이 영향을 받습니다.
+D (오답): 수압이 영원히 낮아진다는 말은 없습니다. 작업은 오후 4시에 끝납니다.
+[근거]
+근거 문장: Due to necessary maintenance on the main water line, water service will be interrupted on Monday, March 15, from 9:00 a.m. to 4:00 p.m.
+구조: 이유 Due to necessary maintenance (necessary가 maintenance 수식: 꼭 필요한 정비) on the main water line / 주어 water service / 동사 will be interrupted / 수식어 날짜·시간
+해석: 주 수도관에 꼭 필요한 정비 작업이 있어서 3월 15일 월요일 오전 9시부터 오후 4시까지 물 공급이 중단됩니다.
+[메모]
+첫 문장의 necessary maintenance가 보기 B의 required로 바뀌었고, main water line(주 수도관)이 infrastructure(기반 시설)에 해당합니다. 추론 문제지만 실제로는 형용사 하나(necessary)를 바꿔 말한 보기를 찾는 문제입니다. A는 necessary와 정반대인 optional을 쓴 보기입니다.
+
+@Q 1leg5fv
+[보기별]
+A (오답): 교수진(faculty)은 나오지 않고, 대상은 등록한 학생입니다.
+B (정답): 대상이 All registered students이고, 신청은 웹사이트 주소로 하게 되어 있습니다.
+C (오답): Jasper Hall은 워크숍 장소일 뿐, 그 건물 학생만 온다는 뜻이 아닙니다.
+D (오답): 튜터링 직원은 언급되지 않습니다.
+[근거]
+근거 문장: Who: All registered students
+구조: 항목 Who (참석 대상) / 내용 All registered students (registered가 students를 꾸밈)
+해석: 대상: 등록한 모든 학생
+[메모]
+전단 아래쪽 Who와 Register 두 줄을 합쳐야 답이 나옵니다. registered students가 보기에 그대로 나오고, Register 뒤의 웹 주소가 보기 B의 sign up online에 해당합니다. C는 장소(Where) 정보를 대상(Who)으로 착각하게 하는 함정입니다.
+
+@Q 16pzei4
+[보기별]
+A (오답): Time management(시간 관리)가 주제 목록 첫 줄에 있습니다.
+B (오답): Effective note-taking(효과적인 필기)이 목록에 있습니다.
+C (오답): Exam preparation(시험 준비)이 목록 마지막에 있습니다.
+D (정답): 비판적 사고 이론은 주제 목록에 없으므로 다루지 않는 내용입니다.
+[근거]
+근거 문장: Topics: Time management, Effective note-taking, Active recall, Interval study, Exam preparation
+구조: 항목 Topics (다루는 주제) / 명사구 다섯 개 나열 Time management · Effective note-taking · Active recall · Interval study · Exam preparation
+해석: 주제: 시간 관리, 효과적인 필기, 능동적 회상, 간격 학습, 시험 준비
+[메모]
+Topics 목록의 다섯 항목을 보기와 하나씩 지워 가며 확인합니다. A, B, C는 목록에 거의 그대로 있고, 남는 D가 답입니다. Active recall, Interval study처럼 낯선 공부법 이름 때문에 critical thinking도 들어 있다고 착각하기 쉬우니 실제 단어를 확인하세요.
+
+@Q 1n3bba7
+[보기별]
+A (오답): 학점(course credit)을 준다는 말은 없습니다.
+B (오답): 무료 교재는 나오지 않습니다.
+C (정답): 참가자는 주간 학습 계획(A weekly study plan)을 가지고 돌아간다고 했습니다.
+D (오답): 시험 점수를 보장한다는 말은 없습니다. 시험 준비(Exam preparation)는 다루는 주제일 뿐입니다.
+[근거]
+근거 문장: You will leave with: A weekly study plan, A prioritized assignment list, A list of campus resources
+구조: 주어 You / 동사 will leave / 수식어 with + 가지고 갈 것 세 가지 (A weekly study plan · A prioritized assignment list · A list of campus resources)
+해석: 이런 것을 가지고 돌아갑니다: 주간 학습 계획, 우선순위를 정한 과제 목록, 교내 지원 시설 목록
+[메모]
+You will leave with 항목이 질문의 take away와 같은 뜻입니다. A weekly study plan이 보기 C의 A personalized study plan으로 바뀌었는데, 워크숍에서 각자 만드는 계획이므로 "개인에게 맞춘" 계획이라고 볼 수 있습니다. D는 Exam preparation이라는 주제를 점수 보장으로 부풀린 함정입니다.
+
+@Q 1hepr0m
+[보기별]
+A (정답): 인쇄기가 대량 생산과 더 넓은 대중의 접근(wider public access)을 가능하게 했다고 했습니다.
+B (오답): 장식 그림 사용이 끝났다는 말은 없습니다. 장식 그림은 중세 필사본을 설명할 때 나온 말입니다.
+C (오답): 격자(grid)는 20세기 스위스 디자인 이야기로, 인쇄기와 관계없습니다.
+D (오답): 필사본이 비싸졌다는 말은 없습니다.
+[근거]
+근거 문장: During the Middle Ages, illuminated manuscripts combined text and decorative imagery, but the invention of the printing press enabled mass production and wider public access.
+구조: 시간 During the Middle Ages / 앞 절 주어 illuminated manuscripts / 동사 combined / 목적어 text and decorative imagery + 대조 but / 뒤 절 주어 the invention of the printing press / 동사 enabled / 목적어 mass production and wider public access
+해석: 중세에는 채식 필사본이 글과 장식 그림을 함께 담았지만, 인쇄기가 발명되면서 대량 생산이 가능해지고 더 많은 대중이 접할 수 있게 되었습니다.
+[메모]
+첫 문단 둘째 문장의 but 뒤가 근거입니다. wider public access가 보기 A의 available to a wider audience로 바뀌었습니다. B는 but 앞의 decorative imagery를 끌어와 뜻을 뒤집은 함정입니다.
+
+@Q 1ubkfto
+[보기별]
+A (오답): rejected(거부하다)는 반대 뜻입니다. 이 디자이너들은 단순함을 지지했습니다.
+B (정답): advocate for는 "~을 지지하고 널리 알리다"라는 뜻이라 promoted와 같습니다.
+C (오답): concealed(숨기다)는 뜻이 전혀 다릅니다.
+D (오답): questioned(의문을 제기하다)는 오히려 뒤에 나오는 비판자들의 태도에 가깝습니다.
+[근거]
+근거 문장: Influenced by the Bauhaus, designers such as Josef Müller-Brockmann advocated for simplicity and rationality.
+구조: 분사구 Influenced by the Bauhaus (바우하우스의 영향을 받아) / 주어 designers (such as Josef Müller-Brockmann은 예시) / 동사 advocated for / 목적어 simplicity and rationality
+해석: 바우하우스의 영향을 받은 Josef Müller-Brockmann 같은 디자이너들은 단순함과 합리성을 옹호했습니다.
+[메모]
+앞 문장에서 스위스 디자인이 minimalism and functionality를 강조했다고 했고, 다음 문장에서 격자 방식이 질서를 만들었다고 하므로 이 디자이너들이 단순함을 밀고 나간 쪽임을 알 수 있습니다. 보기를 넣어 읽으면 promoted simplicity만 자연스럽습니다. D는 넷째 문장의 critics를 떠올리게 하는 함정입니다.
+
+@Q 1nd0vra
+[보기별]
+A (오답): 인쇄기가 쓸모없어졌다는 말은 없습니다.
+B (오답): 중세 책 장식은 첫 문단의 이야기이고, 격자 방식은 20세기 스위스 디자인 이야기입니다.
+C (정답): 격자 방식이 질서를 만들고 가독성을 높였다고 하며 스위스 디자이너들이 쓴 방법을 보여 줍니다.
+D (오답): 모든 현대 디자인이 똑같아야 한다는 주장은 없습니다. 오히려 비판자들은 경직된 구조를 문제 삼았습니다.
+[근거]
+근거 문장: Their grid-based approach created order and improved readability.
+구조: 주어 Their grid-based approach (Their = 스위스 디자이너들의) / 동사 created · improved 병렬 / 목적어 order · readability
+해석: 그들의 격자 기반 방식은 질서를 만들고 가독성을 높였습니다.
+[메모]
+둘째 문단 셋째 문장이 근거이고, 주어의 Their는 앞 문장의 디자이너들을 가리킵니다. created order and improved readability가 보기 C에 거의 그대로 나옵니다. 글쓴이 의도 문제는 그 표현이 들어 있는 문장의 동사(created, improved)가 무엇을 설명하는지 보면 풀립니다.
+
+@Q uac7z0
+[보기별]
+A (오답): 비용 이야기는 나오지 않습니다.
+B (오답): 장식 필사본은 중세 이야기이고, 스위스 디자인은 오히려 단순함을 강조했습니다.
+C (오답): 격자 방식은 질서를 만들었다고 했으므로 정보를 정리하지 못했다는 것은 반대입니다.
+D (정답): 비판자들은 경직된 구조가 개인의 표현을 제한한다고 주장했습니다.
+[근거]
+근거 문장: However, critics argued that this rigid structure limited individual expression and emotional resonance.
+구조: 연결어 However / 주어 critics / 동사 argued / 목적어 that절(주어 this rigid structure / 동사 limited / 목적어 individual expression and emotional resonance)
+해석: 하지만 비판자들은 이런 경직된 구조가 개인의 표현과 정서적 울림을 제한한다고 주장했습니다.
+[메모]
+질문의 criticism이 지문의 critics argued로 이어집니다. limited가 보기 D의 restrict로, individual expression이 expression으로 바뀌었습니다. C는 바로 앞 문장의 created order를 뒤집어 놓은 반대 보기입니다.
+
+@Q 11ulsnc
+[보기별]
+A (오답): [A] 앞은 스위스 디자인이 등장했다는 문장이라 this clarity(이 명확성)가 가리킬 결과가 아직 나오지 않았습니다.
+B (오답): [B] 앞은 디자이너들이 단순함을 옹호했다는 내용이고, 명확성이라는 결과는 그다음 문장에 나옵니다.
+C (정답): [C] 바로 앞의 created order and improved readability를 this clarity가 받고, 창의성을 잃었다는 내용이 뒤의 비판으로 자연스럽게 이어집니다.
+D (오답): [D]는 비판이 이미 나온 뒤라, 같은 내용을 다시 However로 꺼내게 되어 흐름이 어색합니다.
+[근거]
+근거 문장: Their grid-based approach created order and improved readability.
+구조: 주어 Their grid-based approach / 동사 created · improved 병렬 / 목적어 order · readability (이 두 결과를 삽입 문장의 this clarity가 받음)
+해석: 그들의 격자 기반 방식은 질서를 만들고 가독성을 높였습니다.
+[메모]
+삽입 문장의 this clarity가 가리킬 말을 찾는 것이 핵심입니다. order와 readability가 clarity로 묶이고, came at the cost of creativity(창의성을 대가로 치렀다)는 다음 문장의 limited individual expression을 미리 보여 줍니다. 문장 삽입 문제는 지시어(this, these, such)와 연결어(However)를 먼저 표시해 두세요.
+
+@Q n1274
+[보기별]
+A (오답): 모든 철학적 진리가 보편적이라고 증명하지 않습니다. 오히려 그런 진리에 닿을 수 있는지 의문을 던집니다.
+B (오답): 메타철학은 문화 간 대화의 가능성을 부정하지 않는다(doesn't deny)고 했습니다.
+C (오답): 언어 이야기는 나오지만 철학과 언어학을 비교하는 글은 아닙니다.
+D (정답): 첫 문장에서 메타철학이 철학이 문화와 언어의 경계를 넘을 수 있는지 살펴본다고 했고, 글 전체가 이 질문을 다룹니다.
+[근거]
+근거 문장: Metaphilosophy is a field that looks critically at whether philosophical inquiry can truly transcend cultural and linguistic boundaries.
+구조: 주어 Metaphilosophy / 동사 is / 보어 a field (that looks critically at ...이 field를 꾸미는 관계절) / 전치사 at의 목적어 whether절(주어 philosophical inquiry / 동사 can transcend / 목적어 cultural and linguistic boundaries)
+해석: 메타철학은 철학적 탐구가 문화와 언어의 경계를 정말로 넘어설 수 있는지를 비판적으로 살펴보는 분야입니다.
+[메모]
+첫 문장이 글의 주제를 정의합니다. transcend cultural and linguistic boundaries가 보기 D의 cross cultural and linguistic boundaries로 바뀌었습니다. B는 둘째 문단의 doesn't deny ... cross-cultural dialogue를 거꾸로 읽은 사람이 고르는 함정입니다.
+
+@Q i9xbsj
+[보기별]
+A (오답): 철학 글이 길어진다는 말은 없습니다.
+B (오답): 외국어 학습 이야기는 나오지 않습니다.
+C (정답): 언어는 중립적인 그릇이 아니라 생각이 표현되고 이해되는 방식을 만들고 제한한다고 했습니다.
+D (오답): 한 문화에서 와닿는 개념이 다른 문화에서는 전혀 다른 뜻이 될 수 있다고 했으므로 반대입니다.
+[근거]
+근거 문장: Language, far from being a neutral vessel, shapes and limits how ideas are expressed and understood.
+구조: 주어 Language / 삽입 far from being a neutral vessel (결코 중립적인 그릇이 아닌) / 동사 shapes and limits / 목적어 how절(how + 주어 ideas + 동사 are expressed and understood: 간접의문문, 수동태)
+해석: 언어는 결코 중립적인 그릇이 아니며, 생각이 표현되고 이해되는 방식을 형성하고 제한합니다.
+[메모]
+첫 문단 셋째 문장이 근거이고, 보기 C는 그 문장의 동사와 목적어를 그대로 옮겼습니다. 주어와 동사 사이에 삽입구 far from being(전혀 ~이 아닌)이 끼어 있어 구조를 놓치기 쉽습니다. D는 바로 다음 문장의 내용과 정반대인 보기입니다.
+
+@Q 1i4gz08
+[보기별]
+A (정답): milieu는 사람이 살고 생각하는 "환경, 배경"이라는 뜻이라 environments와 같습니다.
+B (오답): arguments(주장)는 뜻이 다릅니다. 앞의 philosophical frameworks 때문에 끌릴 수 있습니다.
+C (오답): translations(번역)는 언어 이야기에서 떠올리기 쉬운 단어지만 뜻이 다릅니다.
+D (오답): institutions(기관, 제도)는 구체적인 조직을 뜻해 의미가 다릅니다.
+[근거]
+근거 문장: This raises concerns about the global applicability of philosophical frameworks developed in specific cultural milieus.
+구조: 주어 This / 동사 raises / 목적어 concerns (about the global applicability of philosophical frameworks가 수식) / 과거분사구 developed in specific cultural milieus (frameworks 수식)
+해석: 이는 특정한 문화적 환경에서 만들어진 철학적 틀을 전 세계에 적용할 수 있는지에 대한 우려를 낳습니다.
+[메모]
+cultural milieus는 앞 문장의 one culture ... another와 이어져 "각기 다른 문화권"을 뜻합니다. developed in(~ 속에서 만들어진) 뒤에 오므로 배경을 나타내는 말이 와야 하고, 보기 중 environments만 맞습니다. D의 institutions도 사회적인 단어라 헷갈리지만 "기관"이라는 조직을 가리킵니다.
+
+@Q xsffl0
+[보기별]
+A (오답): 1문단 첫 문장은 메타철학이 무엇인지 정의하는 문장입니다.
+B (정답): 고통, 정의, 죽음 같은 관심사는 여러 사회에 공유되어 보편성의 근거가 된다고 말합니다.
+C (오답): 2문단 마지막 문장은 방법과 가정이 다른 맥락에서도 통하는지 살펴보라는 내용입니다.
+D (오답): 3문단 첫 문장은 자기 성찰에 대한 비판과 옹호를 다룹니다.
+[근거]
+근거 문장: Some insist that despite linguistic and cultural variation, certain philosophical concerns—like suffering, justice, or mortality—are shared across societies, suggesting a basis for universality.
+구조: 주어 Some / 동사 insist / 목적어 that절(양보 despite linguistic and cultural variation / 주어 certain philosophical concerns (대시 안 like suffering, justice, or mortality는 예시) / 동사 are shared across societies) / 분사구 suggesting a basis for universality
+해석: 어떤 이들은 언어와 문화가 달라도 고통, 정의, 죽음 같은 특정한 철학적 관심사는 여러 사회에 공유되며, 이것이 보편성의 근거가 된다고 주장합니다.
+[메모]
+질문의 universal이 문장 끝의 universality로 이어집니다. 바로 다음 문장 Yet even these themes ...는 반론이라 보편성을 뒷받침하지 않으니 Yet 앞뒤를 구분해야 합니다. 대시(—) 사이의 예시를 빼고 읽으면 주어와 동사(concerns ... are shared)가 잘 보입니다.
+
+@Q li5ntl
+[보기별]
+A (오답): 철학을 대신한다는 말은 없습니다. 철학의 목표를 더 날카롭게 한다고 했습니다.
+B (정답): 마지막 문장에서 메타철학이 자기 인식과 방법론적 엄밀함으로 철학의 목표를 날카롭게 한다고 했습니다.
+C (오답): 진전을 막을 수 있다는 걱정은 비판자들(Critics)의 의견이고 글쓴이의 입장이 아닙니다.
+D (오답): 번역 연구에만 중요하다는 말은 없습니다.
+[근거]
+근거 문장: By foregrounding these tensions, metaphilosophy aims not to dilute philosophy's aims, but to sharpen them through greater self-awareness and methodological rigor.
+구조: 방법 By foregrounding these tensions / 주어 metaphilosophy / 동사 aims / 목적어 not to dilute philosophy's aims, but to sharpen them (not A but B, to부정사 병렬) / 수단 through greater self-awareness and methodological rigor
+해석: 이런 긴장을 앞으로 드러냄으로써 메타철학은 철학의 목표를 흐리는 것이 아니라, 더 큰 자기 인식과 방법론적 엄밀함을 통해 그 목표를 더 날카롭게 하려고 합니다.
+[메모]
+마지막 문장의 not A but B에서 글쓴이의 생각은 B(sharpen) 쪽에 있습니다. self-awareness and methodological rigor가 보기 B에 그대로 나옵니다. C는 Critics worry 부분을 글쓴이의 태도로 착각하게 하는 함정입니다.

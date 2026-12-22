@@ -1,0 +1,3 @@
+tpo:9 Listening 2nd module #4 (37qfjl), #5 (5edx2j): questions say "the woman's computer" / "What does the woman regret?", but in script 1qkf3q3 the Man has the virus problem and says "I should have backed them up". Speaker labels or question wording should be swapped. Notes explain the keyed answers (B, B).
+tpo:9 Reading #25 (s905us): option D "The cafe probably has vegetarian options." is also inferable from "If their menu hasn't changed, you'll be fine"; keyed answer A is the closer paraphrase, but the item may look like it has two answers.
+tpo:9 Listening #17-18 (1407nqz): the speaker addressed as "Megan" who buys a dress is labeled "Man" in the script; possibly a label error (not an answer-key problem).

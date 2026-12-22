@@ -1,0 +1,259 @@
+@Q 27gt64
+[보기별]
+A (오답): 영화 전공 학생들이 운영한다는 말은 없습니다. 영화학과와 관련된 사람은 토론을 이끄는 교수뿐입니다.
+B (오답): 최신 영화라는 말은 없고, 필름 누아르라는 특정 장르의 대표작을 상영한다고 했습니다.
+C (정답): 이번 학기 상영작을 필름 누아르라는 한 장르로 묶었으므로, 상영작을 주제나 장르별로 짤 때가 있다고 추론할 수 있습니다.
+D (오답): 상영일은 수요일과 일요일이라 연달아 있는 날이 아닙니다.
+[근거]
+근거 문장: This semester, the film society's offerings focus on film noir.
+구조: 때 This semester / 주어 the film society's offerings (영화 동아리의 상영작) / 동사 focus on / 목적어 film noir
+해석: 이번 학기 영화 동아리의 상영작은 필름 누아르에 초점을 맞춥니다.
+[메모]
+첫 문장이 근거입니다. focus on film noir가 보기 C의 organized by theme or genre로 바뀌었고, This semester라는 말에서 학기마다 주제가 달라질 수 있다는 sometimes를 추론할 수 있습니다. D는 수요일과 일요일이 이어진 날이 아니라는 것만 확인하면 바로 지울 수 있습니다.
+
+@Q xbxok6
+[보기별]
+A (오답): 일주일에 적어도 한 번은 와야 한다는 조건은 없습니다.
+B (오답): 정기 이용권(subscription)을 사야 한다는 말은 전혀 없습니다.
+C (오답): 관객이 영화 제작을 공부하는 학생이라는 정보는 없습니다. Film Department는 토론을 이끄는 교수의 소속입니다.
+D (정답): 상영이 끝날 때마다 교수가 관객과 토론을 이끈다고 했으므로 영화에 대한 생각을 나눌 기회가 있습니다.
+[근거]
+근거 문장: Following each screening, Film Department Professor Nina Brunn will lead a discussion with audience members.
+구조: 때 Following each screening (각 상영이 끝난 뒤) / 주어 Film Department Professor Nina Brunn / 동사 will lead / 목적어 a discussion / 수식어 with audience members
+해석: 매번 상영이 끝난 뒤 영화학과 Nina Brunn 교수가 관객들과 토론을 이끌 것입니다.
+[메모]
+마지막 문장이 근거입니다. a discussion with audience members가 보기 D의 share their views of films with others로 바뀌었습니다. C는 Film Department라는 말 때문에 끌리지만, 영화학과 소속은 관객이 아니라 토론을 이끄는 교수입니다.
+
+@Q uncsk
+[보기별]
+A (오답): 멋진 옷이나 유행하는 옷을 입으라는 말은 없습니다.
+B (오답): 행사를 위해 따로 만든 의상이 아니라 자신의 문화를 보여 주는 옷을 입으라고 했습니다.
+C (정답): wear clothing that represents your heritage를 "자신의 배경을 기리는 옷"으로 바꿔 말한 보기입니다.
+D (오답): celebrate라는 같은 동사를 썼지만 대학 소속을 나타내는 옷 이야기는 없습니다.
+[근거]
+근거 문장: Feel free to wear clothing that represents your heritage and get ready to move!
+구조: 명령문 동사 Feel free to wear (마음껏 ~하세요) / 목적어 clothing (that represents your heritage가 clothing을 꾸미는 관계절) + and + 명령문 get ready to move
+해석: 여러분의 문화적 뿌리를 보여 주는 옷을 마음껏 입고 와서 춤출 준비를 하세요!
+[메모]
+둘째 문단 마지막 문장이 근거입니다. heritage(물려받은 문화, 혈통)가 보기 C의 background(출신 배경)로 바뀌었습니다. 행사 내용 중 showcase of traditional dress가 나와 B의 costumes가 그럴듯해 보이지만, 행사용으로 만든 옷을 입으라는 말은 아닙니다.
+
+@Q kqx0wp
+[보기별]
+A (오답): 국기 행진과 전통 의상 쇼케이스는 행사 내용으로만 나오고, 공연 직전에 어떤 순서로 열린다는 정보는 없습니다.
+B (정답): 오후 7시에 문이 열리면서 DJ가 분위기를 띄우고, 공연은 그 직후에 시작된다고 했습니다.
+C (오답): 신청 명단은 입구 근처에 게시된다고만 했고, 공연 전에 신청을 받는다는 순서는 나오지 않습니다.
+D (오답): 문화 부스와 드럼 서클은 즐길 거리로 소개될 뿐 시간 순서가 없습니다.
+[근거]
+근거 문장: Doors open at 7:00 P.M. with a DJ warm-up; performances begin soon after.
+구조: 주어 Doors / 동사 open / 때 at 7:00 P.M. / 수식어 with a DJ warm-up (DJ의 분위기 띄우기와 함께) ; 주어 performances / 동사 begin / 때 soon after (그 직후에)
+해석: 오후 7시에 문이 열리면서 DJ가 분위기를 띄우고, 공연은 그 직후에 시작됩니다.
+[메모]
+셋째 문단의 시간 정보가 근거입니다. with a DJ warm-up이 보기 B의 a DJ will play music while people enter로 바뀌었고, soon after가 이것이 첫 공연 바로 앞의 순서임을 알려 줍니다. A와 D는 지문에 나오는 행사 이름이라 끌리지만 순서에 대한 정보가 전혀 없습니다.
+
+@Q 14gwqt3
+[보기별]
+A (정답): 앞줄 좌석이 한정되어 있으니 행사의 중심 가까운 자리를 잡으려면 일찍 오라고 했습니다.
+B (오답): 지역 주민 무대 신청 명단은 입구에 게시된다고만 했고, 일찍 와야 하는 이유로 나오지 않습니다.
+C (오답): 입장이 무료(Entry is free)라서 표를 살 필요가 없습니다.
+D (오답): 공연자를 만난다는 말은 없습니다.
+[근거]
+근거 문장: Entry is free, and there is limited front-row seating, so plan to arrive early to secure a spot near the heart of the action.
+구조: 주어 Entry / 동사 is / 보어 free + and + there is 주어 limited front-row seating + so + 명령문 plan to arrive early / 목적 to secure a spot near the heart of the action
+해석: 입장은 무료이고 앞줄 좌석이 한정되어 있으니, 행사의 중심 가까운 자리를 잡으려면 일찍 오세요.
+[메모]
+마지막 문단 첫 문장이 근거입니다. limited front-row seating과 a spot near the heart of the action이 보기 A의 seating near the stage로 바뀌었습니다. B는 바로 앞 문단의 sign-up list를 끌어온 함정이고, C는 같은 문장의 Entry is free로 지울 수 있습니다.
+
+@Q 1teengj
+[보기별]
+A (오답): 전통 연극의 영향이 아니라 전통적인 방식에 도전하는 새로운 기법이 주제입니다. 내용과 반대입니다.
+B (오답): 관객 참여는 둘째 문단의 내용일 뿐, 첫 문단의 비선형 서사까지 담지 못하는 좁은 보기입니다.
+C (정답): 이야기 전개 방식(비선형 서사)과 관객 참여(제4의 벽, 쌍방향 연극)에 관한 새로운 시도를 모두 담고 있습니다.
+D (오답): 비선형 서사는 여러 기법 중 하나이고, 해석의 어려움은 마지막 문단에서 짧게 언급될 뿐입니다.
+[근거]
+근거 문장: Innovative playwriting techniques have transformed the theatrical landscape by challenging linear storytelling and passive spectatorship.
+구조: 주어 Innovative playwriting techniques / 동사 have transformed (현재완료) / 목적어 the theatrical landscape / 방법 by challenging linear storytelling and passive spectatorship (두 목적어 병렬)
+해석: 혁신적인 극작 기법들은 직선적인 이야기 전개와 수동적인 관람 방식에 도전함으로써 연극계의 모습을 바꿔 놓았습니다.
+[메모]
+첫 문장이 주제문입니다. linear storytelling에 대한 도전이 보기 C의 storytelling으로, passive spectatorship에 대한 도전이 audience involvement로 이어져 두 축을 모두 담습니다. B는 둘째 문단만, D는 첫 문단 일부만 다루는 너무 좁은 보기라는 점이 함정입니다.
+
+@Q t7cagu
+[보기별]
+A (오답): 내용을 거꾸로 뒤집었습니다. Brecht의 기법은 오히려 관객이 환상에 빠지지 않게 하고, Sleep No More가 관객과 가장 직접적으로 어울립니다.
+B (정답): Mother Courage는 배우가 관객에게 말을 거는 정도이고, Sleep No More는 관객이 공연 공간을 직접 돌아다니며 참여합니다.
+C (오답): 조각난 서사는 Mother Courage가 아니라 Pinter의 Betrayal에 대한 설명입니다.
+D (오답): 실제 역사에 바탕을 두었는지에 대한 이야기는 없습니다.
+[근거]
+근거 문장: Fully interactive theater, exemplified by the British production Sleep No More, goes further by allowing viewers to physically move through the performance space, personalizing the experience and making each viewing unique.
+구조: 주어 Fully interactive theater (exemplified by the British production Sleep No More가 삽입되어 예시) / 동사 goes further / 방법 by allowing viewers to physically move through the performance space (allow + 사람 + to부정사) / 분사구 personalizing the experience and making each viewing unique (결과)
+해석: 영국 작품 Sleep No More로 대표되는 완전 쌍방향 연극은 관객이 공연 공간을 직접 돌아다니게 함으로써 한 걸음 더 나아가, 경험을 개인에 맞추고 관람할 때마다 다른 공연이 되게 합니다.
+[메모]
+둘째 문단에서 두 작품을 비교해야 합니다. Mother Courage는 등장인물이 관객에게 말을 거는(directly address) 수준이고, Sleep No More는 goes further라는 표현대로 관객이 몸소 움직이며(physically move) 참여합니다. A는 몰입(immersion)에 관한 내용을 정반대로 바꾼 함정이니 encourages viewers to reflect critically rather than become absorbed in illusion을 꼭 확인하세요.
+
+@Q gm623
+[보기별]
+A (정답): 셋째 문단은 앞의 기법들이 연극에 주는 의미를 broader hypothesis(더 넓은 가설)로 제시합니다. conjecture는 가설, 추측이라는 뜻입니다.
+B (오답): 실험 연극 기법의 역사적 발전 과정을 정리하는 문단이 아닙니다.
+C (오답): 기법의 한계를 지적하는 것은 Of course로 시작하는 넷째 문단입니다.
+D (오답): 반론을 꺼내는 것도 넷째 문단의 역할이고, 셋째 문단은 기법을 긍정적으로 해석합니다.
+[근거]
+근거 문장: These techniques suggest a broader hypothesis: that theatrical form is not merely a container for content but a vital part of creating meaning.
+구조: 주어 These techniques / 동사 suggest / 목적어 a broader hypothesis + 콜론 뒤 that절로 가설 내용 설명 (not merely A but B: 단순히 A가 아니라 B)
+해석: 이러한 기법들은 더 넓은 가설 하나를 시사합니다. 연극의 형식은 내용을 담는 그릇에 그치지 않고 의미를 만들어 내는 핵심 요소라는 것입니다.
+[메모]
+셋째 문단 첫 문장의 hypothesis가 보기 A의 conjecture로 바뀌었습니다. 앞 두 문단의 구체적인 기법들을 한데 묶어 연극 전체에 주는 의미를 말하는 문단입니다. C와 D의 비판과 반론은 넷째 문단의 역할이므로 문단을 헷갈리지 않도록 연결어(Of course, Thus)를 표시해 두세요.
+
+@Q 1i0r3qf
+[보기별]
+A (오답): measure는 "측정하다"라서 반응을 불러일으킨다는 문맥과 맞지 않습니다.
+B (정답): evoke는 감정이나 반응을 "불러일으키다"라는 뜻이고, produce new responses(새로운 반응을 만들어 내다)가 같은 뜻입니다.
+C (오답): compare는 "비교하다"로 뜻이 다릅니다.
+D (오답): anticipate는 "예상하다"라서 반응을 미리 짐작한다는 뜻이 됩니다.
+[근거]
+근거 문장: By reshaping narrative structure and audience dynamics, playwrights can evoke new emotional and intellectual responses, revealing complex aspects of the human condition.
+구조: 방법 By reshaping narrative structure and audience dynamics / 주어 playwrights / 동사 can evoke / 목적어 new emotional and intellectual responses / 분사구 revealing complex aspects of the human condition (결과)
+해석: 이야기 구조와 관객과의 관계를 새롭게 짜서 극작가는 새로운 감정적·지적 반응을 불러일으키고 인간 삶의 복잡한 면을 드러낼 수 있습니다.
+[메모]
+evoke의 목적어가 responses(반응)이므로 "반응을 일으키다"가 되는 produce가 맞습니다. 보기를 넣어 읽어 보면 "produce new responses"만 자연스럽습니다. D는 반응과 함께 쓰일 수 있는 동사라 헷갈리지만, 극작가가 반응을 만들어 낸다는 문맥과 다릅니다.
+
+@Q 1jbyx1t
+[보기별]
+A (오답): 첫 문단의 비선형 서사(disrupt chronological order)가 사건을 순서 없이 보여 주는 방식입니다.
+B (오답): 둘째 문단의 제4의 벽 허물기(characters directly address the audience)에 해당합니다.
+C (오답): Sleep No More에서 관객이 공연 공간을 직접 돌아다니는 것(physically move through the performance space)에 해당합니다.
+D (정답): 극작가가 직접 배역을 맡는다는 내용은 지문 어디에도 없습니다.
+[근거]
+근거 문장: Another innovation is the so-called breaking of the fourth wall, where characters directly address the audience.
+구조: 주어 Another innovation / 동사 is / 보어 the so-called breaking of the fourth wall (이른바 제4의 벽 허물기) / 관계부사절 where characters directly address the audience (앞의 기법을 설명)
+해석: 또 다른 혁신은 이른바 제4의 벽 허물기로, 등장인물이 관객에게 직접 말을 거는 것입니다.
+[메모]
+EXCEPT 문제는 보기를 하나씩 지문과 맞춰 지웁니다. 관객에게 말을 거는 주체는 극작가(playwrights)가 아니라 등장인물(characters)이므로, B를 비틀어 만든 D가 지문에 없는 내용입니다. C의 walking onto the stage는 지문의 move through the performance space를 바꿔 말한 것이라 지문에 있는 내용입니다.
+
+@Q 1vweq5y
+[보기별]
+A (정답): subtle은 "미묘한, 알아채기 어려운"이라는 뜻으로 faint(희미한, 약한)와 가깝습니다.
+B (오답): quick은 "빠른"이라 진동의 세기를 말하는 문맥과 맞지 않습니다.
+C (오답): strong은 "강한"이라 subtle과 거의 반대입니다.
+D (오답): constant는 "끊임없는"이라는 뜻으로, 첫 문장의 constantly에서 끌어온 함정입니다.
+[근거]
+근거 문장: These subtle vibrations, known as microseisms, are typically caused by ocean waves.
+구조: 주어 These subtle vibrations (known as microseisms가 삽입되어 수식) / 동사 are caused (수동태) / 수식어 typically / 행위자 by ocean waves
+해석: 미세 지진동이라고 불리는 이 미묘한 진동은 대개 바다의 파도 때문에 생깁니다.
+[메모]
+subtle은 눈에 잘 띄지 않을 만큼 약하다는 뜻이고, 셋째 문단의 The mild signals are easily masked도 이 진동이 약하다는 것을 뒷받침합니다. 첫 문장의 constantly vibrating 때문에 D를 고르기 쉬우니, 주변 단어가 아니라 단어 자체의 뜻으로 판단하세요.
+
+@Q 19mbzs7
+[보기별]
+A (오답): 폭풍 때 지각과 맨틀이 더 활발해진다는 말은 없습니다.
+B (정답): 진동은 파도가 부딪칠 때 생기고 폭풍 때는 파도가 더 강하므로, 파도가 더 크고 세게 부딪치기 때문이라고 추론할 수 있습니다.
+C (오답): 지진계가 폭풍 때 가장 잘 작동하도록 만들어졌다는 말은 없습니다.
+D (오답): 지질 구조에 대한 정보는 둘째 문단의 내용이고 폭풍과 연결되지 않습니다.
+[근거]
+근거 문장: Interestingly, microseisms are strongest during storms when ocean waves are more powerful.
+구조: 수식어 Interestingly / 주어 microseisms / 동사 are / 보어 strongest (최상급) / 때 during storms (when ocean waves are more powerful이 storms를 설명)
+해석: 흥미롭게도 미세 지진동은 파도가 더 강해지는 폭풍 때 가장 강합니다.
+[메모]
+첫 문단 셋째 문장의 When waves collide와 마지막 문장의 waves are more powerful을 합치면 보기 B가 나옵니다. more powerful이 보기의 larger and collide more vigorously로 바뀌었습니다. D는 같은 지문에 나오는 내용이지만 폭풍과의 인과 관계가 없어 함정입니다.
+
+@Q hmltjl
+[보기별]
+A (오답): 미세 지진동과 지진의 관계에 대해 연구가 더 필요하다는 말은 없습니다.
+B (오답): 지각과 맨틀의 가장 중요한 특징을 꼽는 것이 아니라, 미세 지진동이 알려 주는 정보의 예를 든 것입니다.
+C (오답): 미세 지진동이 지질 구조를 바꾼다는 것이 아니라 드러낸다(revealing)는 것입니다.
+D (정답): including 뒤의 내용은 미세 지진동이 지구 내부에 대해 알려 주는 정보의 구체적인 예입니다.
+[근거]
+근거 문장: Microseisms travel through the Earth's crust and mantle, revealing details about the geological structures they pass through, including variations in rock density and the presence of faults or fractures.
+구조: 주어 Microseisms / 동사 travel / 수식어 through the Earth's crust and mantle / 분사구 revealing details about the geological structures (they pass through가 structures를 수식) / 예시 including variations in rock density and the presence of faults or fractures
+해석: 미세 지진동은 지구의 지각과 맨틀을 지나가면서, 통과하는 지질 구조에 관한 세부 정보, 예를 들어 암석 밀도의 차이와 단층이나 균열의 존재를 드러냅니다.
+[메모]
+바로 앞 문장의 important information about the Earth's interior가 큰 주장이고, including 뒤는 그 정보의 예입니다. 이것을 보기 D가 kinds of information으로 바꿔 말했습니다. C는 revealing(드러내다)을 alter(바꾸다)로 비튼 함정입니다.
+
+@Q 14sshzk
+[보기별]
+A (오답): 과거 바다 상태에 관한 자료는 기후 연구에 쓰이는 방식입니다.
+B (정답): 지하 구조를 드러내 시추 후보지를 찾아낸다(identify potential drilling sites)고 했습니다.
+C (오답): 지진파의 세기를 잰다는 말은 없습니다.
+D (오답): 지진계가 덜 필요해진다는 말은 없습니다. 줄어드는 것은 땅을 파헤치는 방법입니다.
+[근거]
+근거 문장: They identify potential drilling sites by highlighting subsurface structures without more invasive techniques.
+구조: 주어 They (= microseisms) / 동사 identify / 목적어 potential drilling sites / 방법 by highlighting subsurface structures / 수식어 without more invasive techniques
+해석: 미세 지진동은 땅을 더 많이 파헤치는 방법을 쓰지 않고도 지하 구조를 드러내 시추 후보지를 찾아냅니다.
+[메모]
+둘째 문단 마지막 문장이 근거입니다. identify가 보기 B의 pinpointing(정확히 찾아내다)으로 바뀌었습니다. A는 바로 앞의 기후 연구(climate studies) 내용을 가져와 용도를 섞은 함정입니다.
+
+@Q 1621ypy
+[보기별]
+A (정답): 미세 지진동 연구가 어렵다고 한 뒤, 이를 해결하려고 연구자들이 쓰는 방법으로 소개되었습니다.
+B (오답): 오히려 최첨단 장비(state-of-the-art equipment)가 필요하다고 했고, 지진계가 낡았다는 말은 없습니다.
+C (오답): 여러 지진 잡음을 연구하는 방법이 아니라, 잡음 속에서 미세 지진동을 가려내는 방법입니다.
+D (오답): 현재 연구 방법의 결함을 보여 준다는 말은 없습니다.
+[근거]
+근거 문장: Researchers often employ filtering methods and cross-referencing data from multiple seismometers.
+구조: 주어 Researchers / 빈도 often / 동사 employ (사용하다) / 목적어 filtering methods and cross-referencing data from multiple seismometers (두 방법 병렬)
+해석: 연구자들은 흔히 걸러 내는 방법과 여러 지진계의 자료를 서로 대조하는 방법을 씁니다.
+[메모]
+셋째 문단은 연구의 어려움(Studying microseisms is challenging)을 말한 뒤 그 해결 방법을 소개합니다. employ가 보기 A의 techniques used to study로 바뀌었습니다. C는 seismic noises라는 단어를 빌려 왔지만, 소음은 걸러 내야 할 대상이지 연구 대상이 아닙니다.
+
+@Q dbkp2q
+[보기별]
+A (오답): recommended는 "추천되는"이라 가치나 쓸모를 나타내지 않습니다.
+B (오답): convenient는 "편리한"으로, 꼭 필요할 만큼 귀중하다는 뜻이 아닙니다.
+C (정답): invaluable은 "값을 매길 수 없을 만큼 귀중한"이라는 뜻으로 extremely useful과 같습니다.
+D (오답): value를 가격으로 생각하면 고르기 쉬운 함정이지만 비싸다는 뜻이 아닙니다.
+[근거]
+근거 문장: In certain scientific fields, it is invaluable for revealing hidden properties of materials.
+구조: 수식어 In certain scientific fields / 주어 it (= polarized light) / 동사 is / 보어 invaluable / 수식어 for revealing hidden properties of materials
+해석: 특정 과학 분야에서 편광은 물질의 숨겨진 성질을 드러내는 데 매우 귀중합니다.
+[메모]
+invaluable은 in-이 붙었지만 "가치 없는"이 아니라 "매우 귀중한"이라는 뜻이니 꼭 외워 두세요. 바로 뒤 결정 예시에서 보통 빛으로는 얻을 수 없는 정보를 준다고 하므로 문맥으로도 extremely useful이 맞습니다.
+
+@Q dg8r5h
+[보기별]
+A (오답): 첫 문장에 선글라스로 눈부심을 줄인다는 내용이 있습니다.
+B (오답): 첫 문단에서 결정의 내부 구조처럼 숨겨진 성질을 드러낸다고 했습니다.
+C (정답): 편광은 세포 구조를 드러낼(uncover) 뿐 바꾼다는 말은 없습니다. 지문의 alter는 복굴절 물질이 빛의 편광을 바꾼다는 뜻입니다.
+D (오답): 세포의 밀도와 구성의 차이를 평가하도록 돕는다(assess variations in cell density and composition)고 했습니다.
+[근거]
+근거 문장: In biology, polarized light uncovers structural details of cells and tissues, facilitating breakthroughs in understanding cellular organization and disease mechanisms.
+구조: 수식어 In biology / 주어 polarized light / 동사 uncovers / 목적어 structural details of cells and tissues / 분사구 facilitating breakthroughs in understanding cellular organization and disease mechanisms (결과)
+해석: 생물학에서 편광은 세포와 조직의 구조를 자세히 드러내어, 세포의 짜임과 질병의 원리를 이해하는 데 큰 진전을 가져옵니다.
+[메모]
+둘째 문단의 uncovers와 reveal이 핵심입니다. 같은 문단에 나오는 alter the polarization of light를 세포에 붙여 "세포 구조를 바꾼다"로 만든 것이 C의 함정입니다. EXCEPT 문제에서는 동사의 대상이 무엇인지까지 정확히 확인해야 합니다.
+
+@Q slcss8
+[보기별]
+A (정답): 알츠하이머병의 징후인 아밀로이드 판을 찾아내는 데 쓰였으므로 의사가 병을 진단하는 데 도움이 됩니다.
+B (오답): 아직 초기 단계라는 말은 없고, 오히려 중요한 역할을 해 왔다(have been instrumental)고 했습니다.
+C (오답): 병의 징후를 찾아내는 것이지 치료하는 방법이 아닙니다.
+D (오답): 논란이 있다는 말은 없습니다. 단점은 의학이 아니라 항공 분야에서 나옵니다.
+[근거]
+근거 문장: Such techniques have been instrumental in identifying amyloid plaques in brain tissue, an indication of Alzheimer's disease.
+구조: 주어 Such techniques / 동사 have been (현재완료) / 보어 instrumental (큰 역할을 하는) / 수식어 in identifying amyloid plaques in brain tissue / 동격 an indication of Alzheimer's disease
+해석: 이런 기법은 알츠하이머병의 징후인 뇌 조직 속 아밀로이드 판을 찾아내는 데 중요한 역할을 해 왔습니다.
+[메모]
+병의 징후(indication)를 찾아낸다는 것은 곧 진단을 돕는다는 뜻이므로 identifying이 보기 A의 diagnose로 이어집니다. C는 Alzheimer's disease를 그대로 넣어 끌리지만, 진단(identify)과 치료(treat)는 다른 단계입니다.
+
+@Q 1slsd39
+[보기별]
+A (오답): 조종사가 근거 없는 자신감을 갖게 된다는 말은 없습니다.
+B (오답): 편광은 눈부심을 줄여 주는 것이므로 내용과 정반대입니다.
+C (오답): 높은 고도에서 렌즈에 김이 서린다는 말은 없습니다.
+D (정답): 편광 렌즈가 계기판 수치 같은 중요한 시각 정보를 가릴 수 있다고 했습니다.
+[근거]
+근거 문장: In aviation, pilots may avoid polarized lenses because they can obscure critical visual cues, such as instrument readings, that are essential for navigation.
+구조: 수식어 In aviation / 주어 pilots / 동사 may avoid / 목적어 polarized lenses / 이유 because they can obscure critical visual cues (such as instrument readings는 예시, that are essential for navigation이 cues를 수식)
+해석: 항공 분야에서는 조종사들이 편광 렌즈를 피하기도 하는데, 비행에 꼭 필요한 계기판 수치 같은 중요한 시각 정보를 가릴 수 있기 때문입니다.
+[메모]
+셋째 문단 However 바로 뒤 문장이 근거입니다. obscure(가리다)가 보기 D의 make it difficult to see로, instrument readings가 aircraft instruments로 바뀌었습니다. B는 첫 문단의 reduces glare를 뒤집은 정반대 함정입니다.
+
+@Q yc4845
+[보기별]
+A (오답): 이 자리에 넣으면 바로 뒤의 "특정 과학 분야" 이야기와 흐름이 끊기고, inorganic world가 가리킬 결정 예시도 아직 나오지 않았습니다.
+B (정답): 결정(무생물)의 예가 끝나고 생물학 이야기가 시작되기 직전이라, "무생물 세계에만 쓰이는 것이 아니다"가 다리 역할을 합니다.
+C (오답): 이미 생물학 이야기가 시작된 뒤라 쓰임새가 무생물에 그치지 않는다는 말을 새삼 할 필요가 없습니다.
+D (오답): However로 시작하는 문단은 단점을 다루므로, 쓰임새를 넓히는 문장이 앞에 오면 흐름이 어색합니다.
+[근거]
+근거 문장: For instance, when researchers study the internal structure of crystals, polarized light provides insights that normal light cannot, by interacting differently with the distinct optical paths within the crystal lattice.
+구조: 연결어 For instance / 때 when researchers study the internal structure of crystals / 주어 polarized light / 동사 provides / 목적어 insights (that normal light cannot가 수식, cannot 뒤에 provide 생략) / 방법 by interacting differently with the distinct optical paths within the crystal lattice
+해석: 예를 들어 연구자들이 결정의 내부 구조를 연구할 때, 편광은 결정 격자 안의 서로 다른 광학 경로와 다르게 상호작용하여 보통 빛으로는 얻을 수 없는 정보를 줍니다.
+[메모]
+넣을 문장의 inorganic world(무생물 세계)는 첫 문단 끝의 결정(crystals)을 가리키고, not limited to는 다른 분야로 넘어간다는 신호입니다. 그래서 결정 예시 뒤, In biology로 시작하는 문단 앞이 자연스럽습니다. 문장 삽입 문제는 넣을 문장의 앞뒤를 가리키는 단서(inorganic ↔ biology)를 먼저 찾으세요.

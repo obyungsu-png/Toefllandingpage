@@ -1,0 +1,259 @@
+@Q jt3hvv
+[보기별]
+A (정답): 다육식물은 관리할 일이 적다(low maintenance requirements)고 했으므로 취미에 쓸 시간이 적은 학생에게 잘 맞습니다.
+B (오답): 초보자에게 알맞을 만큼 쉬운 식물이라 도전을 즐기는 학생과는 반대입니다.
+C (오답): 다육식물은 건조한 기후(arid climates)에 알맞다고 했으므로 비가 많은 곳과는 반대입니다.
+D (오답): 조경 전공 학생에 관한 말은 없습니다. 오히려 초보 정원사(novice gardeners)에게 알맞다고 했습니다.
+[근거]
+근거 문장: Succulents' resilience derives from their ability to store water, making them ideal for arid climates and particularly suitable for novice gardeners due to their low maintenance requirements.
+구조: 주어 Succulents' resilience / 동사 derives from / 목적어 their ability to store water / 분사구 making them ideal for arid climates and particularly suitable for novice gardeners (make + 목적어 + 형용사) / 이유 due to their low maintenance requirements
+해석: 다육식물이 강인한 것은 물을 저장하는 능력 덕분인데, 그래서 건조한 기후에 알맞고 관리할 일이 적어 초보 정원사에게 특히 잘 맞습니다.
+[메모]
+첫 문장 끝의 low maintenance requirements(관리할 일이 적다)를 보기 A에서 "취미에 쓸 시간이 적은 학생"이라는 사람의 특징으로 바꿔 추론했습니다. C는 arid(건조한)의 반대인 rainy를 쓴 함정이고, B는 쉽게 기를 수 있다는 내용과 반대입니다.
+
+@Q 1rz6v7
+[보기별]
+A (오답): 건조한 기후(arid climates)에 알맞다고 했으므로 습한 곳에서 잘 자란다는 것은 반대입니다.
+B (정답): 물을 너무 많이 주면 뿌리가 썩는다고 했으므로 지나친 관심이 오히려 해가 될 수 있습니다.
+C (오답): 비료를 자주 줘야 한다는 말은 없고, 관리가 적게 든다고 했습니다.
+D (오답): 다육식물은 강인하다(resilience)고 했으므로 작은 변화에 쉽게 영향을 받는다는 것은 반대입니다.
+[근거]
+근거 문장: Interestingly, a modicum of neglect may actually enhance their development, since enthusiasts must avoid overwatering to prevent root rot.
+구조: 연결어 Interestingly / 주어 a modicum of neglect (약간의 방치) / 동사 may enhance / 목적어 their development / 이유 since enthusiasts must avoid overwatering to prevent root rot
+해석: 흥미롭게도 약간 내버려 두는 것이 오히려 성장에 도움이 될 수 있는데, 뿌리가 썩지 않도록 물을 너무 많이 주지 않아야 하기 때문입니다.
+[메모]
+둘째 문장이 근거입니다. overwatering(물을 지나치게 주기)이 보기 B의 excessive attention으로, root rot(뿌리 썩음)이 harmed로 바뀌었습니다. D는 첫 문장의 resilience(강인함)와 정반대라서 지워야 합니다.
+
+@Q amc24y
+[보기별]
+A (오답): 폭풍 이야기는 없습니다. 물이 끊기는 이유는 수도관 정비입니다.
+B (정답): 수도관 정비로 물 공급이 잠시 끊긴다는 것을 알리는 안내문입니다.
+C (오답): appliances라는 말이 나오지만 새 가전제품 설치 뒤의 안내가 아니라 단수 뒤의 안내입니다.
+D (오답): 물놀이 공원 개장과는 관계없습니다. water라는 단어를 이용한 함정입니다.
+[근거]
+근거 문장: Due to necessary maintenance on the main water line, there will be a temporary interruption in water service for all residents in the Maplewood dormitory.
+구조: 이유 Due to necessary maintenance on the main water line / 유도부사 there + 동사 will be / 주어 a temporary interruption in water service / 수식어 for all residents in the Maplewood dormitory
+해석: 주 수도관의 필수 정비로 인해 Maplewood 기숙사의 모든 거주자에게 물 공급이 일시적으로 중단됩니다.
+[메모]
+안내문의 목적은 첫 문장에 나옵니다. temporary interruption in water service가 보기 B의 a disruption to a service로 바뀌었습니다. C는 appliances와 After Service Resumes라는 말 때문에 끌리지만, 설치 안내가 아니라 물이 다시 나온 뒤에 할 일입니다.
+
+@Q xcy7sl
+[보기별]
+A (오답): 정전이 아니라 단수에 대비해야 합니다.
+B (오답): 단수 중에 물을 쓰는 기기를 쓰지 말라고 했을 뿐, 미리 연결을 끊으라는 말은 없습니다.
+C (오답): 누수 점검은 물이 다시 나온 뒤(After Service Resumes)에 할 일입니다.
+D (정답): 단수 전에 마실 물과 요리할 물, 위생에 쓸 물을 충분히 받아 두라고 했습니다. 단수는 하루 동안입니다.
+[근거]
+근거 문장: Fill containers with water for drinking and cooking before the interruption.
+구조: 명령문 동사 Fill / 목적어 containers / 수식어 with water (for drinking and cooking이 수식) / 때 before the interruption
+해석: 단수 전에 마시고 요리할 물을 용기에 채워 두세요.
+[메모]
+1. Preparation 항목이 근거이고, 지문의 before the interruption이 질문의 beforehand와 이어집니다. 단수 시간이 하루(오전 9시~오후 4시)이므로 "하루 쓸 물을 받아 둔다"는 보기 D가 맞습니다. C는 3번 항목의 내용이라 시점이 다른 함정입니다.
+
+@Q 1veaznu
+[보기별]
+A (오답): 전화번호는 문의용으로 안내되었을 뿐, 전화하면 날짜를 미룰 수 있다는 말은 없습니다.
+B (정답): 필요한 정비(necessary maintenance)이고 수도 기반 시설을 개선하려는 작업이라고 했습니다.
+C (오답): 3월 15일 하루의 일정만 나오고 매주 한다는 말은 없습니다.
+D (오답): 자연재해가 아니라 계획된 수도관 정비 때문입니다.
+[근거]
+근거 문장: We apologize for the inconvenience and appreciate your understanding as we work to improve our community's water infrastructure.
+구조: 주어 We / 동사 apologize (for the inconvenience) and appreciate (your understanding) 병렬 / 때 as we work to improve our community's water infrastructure
+해석: 불편을 드려 죄송하며, 저희가 지역의 수도 기반 시설을 개선하는 동안 양해해 주셔서 감사합니다.
+[메모]
+첫 문장의 necessary maintenance와 마지막 문장의 improve our community's water infrastructure를 합치면 보기 B가 됩니다. necessary가 required로, improve가 upgrades로 바뀌었습니다. A는 연락처가 있어서 끌리지만 일정을 바꿀 수 있다는 정보는 없습니다.
+
+@Q cq7ufv
+[보기별]
+A (오답): delay는 "늦추다"라서 빠른 사회 변화로 이어진다는 문맥과 맞지 않습니다.
+B (정답): amplify changes는 변화를 키운다는 뜻이고, increase가 "늘리다"로 같은 뜻입니다.
+C (오답): simplify는 "단순하게 하다"로 뜻이 다릅니다.
+D (오답): suggest는 "제안하다, 암시하다"로 뜻이 다릅니다.
+[근거]
+근거 문장: Positive feedback amplifies changes, leading to rapid social transformations.
+구조: 주어 Positive feedback / 동사 amplifies / 목적어 changes / 분사구 leading to rapid social transformations (결과)
+해석: 양성 피드백은 변화를 키워 빠른 사회 변화로 이어집니다.
+[메모]
+뒤에 오는 결과 rapid social transformations(빠른 사회 변화)를 보면 변화를 "키운다"는 뜻임을 알 수 있습니다. 바로 다음 문장의 stabilizes(안정시키다)와 대조되는 것도 단서입니다. 보기를 넣어 읽으면 increases changes만 자연스럽습니다.
+
+@Q 13j9rtv
+[보기별]
+A (오답): 어느 피드백이 더 이롭다고 비교한 말은 없습니다. 두 피드백 모두 좋은 결과를 낼 수 있다고 했습니다.
+B (오답): 어느 쪽이 더 알아보기 쉬운지는 나오지 않습니다.
+C (정답): 양성 피드백은 시장 호황을, 음성 피드백은 금융 위기 예방을 가져올 수 있다고 했으므로 둘 다 체계에 유익합니다.
+D (오답): 진보적인 사회 체계에서 어느 쪽이 더 흔한지는 언급되지 않았습니다.
+[근거]
+근거 문장: In economic systems, positive feedback can result in booming markets, while negative feedback can prevent financial crises.
+구조: 수식어 In economic systems / 주어 positive feedback / 동사 can result in / 목적어 booming markets + 대조 while negative feedback can prevent financial crises
+해석: 경제 체계에서 양성 피드백은 시장 호황을 낳을 수 있고, 음성 피드백은 금융 위기를 막을 수 있습니다.
+[메모]
+둘째 문단의 경제 예시에서 두 피드백이 모두 좋은 결과(호황, 위기 예방)를 낸다는 것을 보여 주고, 마지막 문장은 이 원리를 알면 사회 변화를 예측하는 데 도움이 된다고 합니다. 그래서 둘 다 유익하다는 보기 C를 추론할 수 있습니다. A는 positive라는 말 때문에 "더 좋다"고 착각하게 만드는 함정입니다.
+
+@Q k7h7d7
+[보기별]
+A (오답): 잘못된 정보는 결속을 깨뜨리는 원인으로 나왔을 뿐, 효과적인 소통이 중요한 이유로 제시된 것은 아닙니다.
+B (정답): 소통이 무너지면 사회적 결속이 깨진다고 했으므로, 효과적인 소통은 결속을 지키는 데 중요합니다.
+C (오답): 투명한 정보 흐름은 효과적인 소통의 모습 자체이지 그 목적이 아닙니다.
+D (오답): 디지털 기술이 소통 방식에 주는 영향을 살핀다고 했을 뿐, 성공적인 기술을 만든다는 말은 없습니다.
+[근거]
+근거 문장: Misinformation or communication breakdowns can disrupt social cohesion and lead to chaos.
+구조: 주어 Misinformation or communication breakdowns / 동사 can disrupt (social cohesion) and lead to (chaos) 병렬
+해석: 잘못된 정보나 의사소통 단절은 사회적 결속을 깨뜨리고 혼란을 낳을 수 있습니다.
+[메모]
+셋째 문단에서 소통이 무너지면 결속이 깨진다고 했으므로, 반대로 좋은 소통은 결속을 유지하는 데 필요합니다. disrupt social cohesion을 뒤집어 보기 B의 maintenance of social cohesion으로 바꾼 것입니다. C는 지문 단어를 그대로 썼지만 소통의 목적이 아니라 방법에 해당합니다.
+
+@Q 6u5tp2
+[보기별]
+A (정답): 도시는 서로 작용하는 수많은 구성 요소로 이루어진 복잡한 체계라서 사회사이버네틱스로 연구하기에 알맞습니다.
+B (오답): 더 회복력 있는 도시를 만드는 것은 사회사이버네틱스를 적용한 결과이지, 도시가 연구 대상이 되는 이유가 아닙니다.
+C (오답): 교통 흐름을 모델로 만든다고 했을 뿐 도시의 교통이 이상적이라는 말은 없습니다.
+D (오답): 변화에 더 잘 대응하는 지속 가능한 도시는 이 접근법이 만들어 내는 결과입니다.
+[근거]
+근거 문장: Cities are complex systems with numerous interacting components.
+구조: 주어 Cities / 동사 are / 보어 complex systems (with numerous interacting components가 수식)
+해석: 도시는 서로 작용하는 수많은 구성 요소를 가진 복잡한 체계입니다.
+[메모]
+넷째 문단 둘째 문장이 근거이고, numerous가 보기 A의 many로 바뀌었습니다. 첫 문단에서 사회사이버네틱스를 복잡한 사회 체계를 분석하는 도구라고 소개했으므로, 복잡한 체계인 도시가 연구 대상으로 알맞습니다. B와 D는 지문에 나오는 내용이지만 원인이 아니라 결과라서 질문과 어긋납니다.
+
+@Q ie3ehy
+[보기별]
+A (오답): [A]도 첫 문단 안이고 cybernetics의 원리를 말한 문장 바로 뒤라 헷갈리는 자리입니다. 답안지는 [B]를 정답으로 봅니다.
+B (정답): 답안지가 정한 위치입니다. The latter(후자)는 첫 문장의 sociology and cybernetics 중 cybernetics를 가리키므로, 두 분야를 소개하는 첫 문단 안에 들어가야 합니다.
+C (오답): 셋째 문단은 의사소통을 다루는 곳이라 cybernetics의 정의가 들어갈 자리가 아닙니다.
+D (오답): 도시 계획을 다루는 마지막 문단 끝이라 The latter가 가리킬 두 대상이 없습니다.
+[근거]
+근거 문장: Sociocybernetics is a field that provides tools to analyze complex social systems, merging sociology and cybernetics.
+구조: 주어 Sociocybernetics / 동사 is / 보어 a field (that provides tools to analyze complex social systems가 수식) / 분사구 merging sociology and cybernetics (두 분야를 합침)
+해석: 사회사이버네틱스는 사회학과 사이버네틱스를 합쳐 복잡한 사회 체계를 분석하는 도구를 제공하는 분야입니다.
+[메모]
+The latter(후자)는 앞에 두 가지가 나란히 나온 뒤에만 쓸 수 있는 표현이라, sociology and cybernetics가 함께 나오는 첫 문단에서 자리를 찾아야 합니다. C와 D는 두 분야의 이름과 멀리 떨어진 문단이라 바로 지울 수 있습니다. 문장 삽입 문제는 the latter, this, such 같은 지시 표현이 무엇을 가리키는지부터 확인하세요.
+
+@Q 1y8o2p
+[보기별]
+A (정답): 누구나 아는 표현 "thinking outside the box"가 정말 그런 뜻인지 물으며 익숙한 생각을 다시 보게 합니다.
+B (오답): 표현을 너무 자주 쓰지 말라는 것이 아니라 표현의 뜻 자체를 의심해 보자는 것입니다.
+C (오답): instructs라는 단어가 나오지만 오래된 교육 방법에 대한 걱정은 아닙니다.
+D (오답): 창의적 사고의 중요성을 의심하는 것이 아니라, 틀이 창의적 사고를 막을 수 있다고 걱정하는 것입니다.
+[근거]
+근거 문장: Does the expression "thinking outside the box" mean what we think it does?
+구조: 조동사 Does / 주어 the expression "thinking outside the box" / 동사 mean / 목적어 what we think it does (what절: 우리가 생각하는 것, does = means)
+해석: "틀에서 벗어나 생각하라"는 표현이 정말 우리가 생각하는 그 뜻일까요?
+[메모]
+첫 문단은 질문 두 개로 이루어져 있고, 둘 다 익숙한 표현을 의심해 보게 만듭니다. 널리 쓰이는 표현을 보기 A에서 a popularly held belief로 바꿨습니다. C는 instructs를 가르치는 방법(instruction methods)으로 연결한 단어 함정입니다.
+
+@Q zub0xt
+[보기별]
+A (오답): 존경받는 스승이 아니라 문구를 가리킵니다.
+B (오답): 노래가 아니라 사람들이 자주 하는 말입니다.
+C (오답): 뒤에 instructs(지시하다)가 와서 규칙처럼 보이지만, mantra는 규칙이 아니라 반복되는 말입니다.
+D (정답): This mantra는 앞 문장의 "thinking outside the box"라는, 사람들이 자주 되풀이하는 문구를 가리킵니다.
+[근거]
+근거 문장: This mantra instructs us to consciously dispense with constraints, but what if the box itself prevents us from thinking creatively?
+구조: 주어 This mantra (= "thinking outside the box") / 동사 instructs / 목적어 us / 목적격 보어 to consciously dispense with constraints (dispense with = ~을 없애다) + but + what if 의문문
+해석: 이 문구는 우리에게 의식적으로 제약을 버리라고 말하지만, 만약 틀 자체가 우리의 창의적 사고를 막는다면 어떨까요?
+[메모]
+This mantra가 바로 앞 문장의 표현 "thinking outside the box"를 가리킨다는 것이 핵심입니다. 누구나 자주 하는 말이므로 보기 D가 맞습니다. 어휘 문제에서 this, these가 붙어 있으면 앞 문장에서 가리키는 대상을 찾아보세요.
+
+@Q xh32qb
+[보기별]
+A (오답): 인생의 성공에 꼭 필요하다는 말은 없습니다.
+B (정답): 창의적 사고는 타고난 재능이 아니라 기술(skill)이라고 했으므로 노력으로 기를 수 있습니다.
+C (오답): 드문 타고난 재능이 "아니라고(not)" 했으므로 반대입니다.
+D (오답): 가족에게서 배운다는 말은 없습니다.
+[근거]
+근거 문장: He asserts that creative thinking is not a rare biological gift but a skill that enables us to bring new ideas into the world.
+구조: 주어 He / 동사 asserts / 목적어 that절(주어 creative thinking / 동사 is / 보어 not a rare biological gift but a skill: not A but B 구문) / 관계절 that enables us to bring new ideas into the world (a skill 수식)
+해석: 그는 창의적 사고가 드문 타고난 재능이 아니라 새로운 생각을 세상에 내놓게 해 주는 기술이라고 주장합니다.
+[메모]
+not A but B 구문에서 글쓴이가 말하려는 것은 B(a skill)입니다. 기술은 연습으로 기를 수 있으므로 보기 B의 can be developed가 됩니다. C는 not 뒤에 부정된 A(a rare biological gift)를 그대로 가져온 함정입니다.
+
+@Q 1fx1on9
+[보기별]
+A (정답): 뇌는 새 정보를 기존 패턴에 연결해 받아들이고, 신경망이 머릿속의 스스로 짜이는 패턴과 이어진다고 했으므로 정보를 정리하는 방식을 좌우합니다.
+B (오답): 저장할 수 있는 정보의 양이 제한된다는 말은 없습니다.
+C (오답): 과학자들이 아직 이해하지 못한다는 말은 없습니다.
+D (오답): 우리가 사고 과정을 바꾸면 신경망이 작동하지 않게 막을 수 있다고 했습니다. 부정적인 생각에 관한 내용도 없습니다.
+[근거]
+근거 문장: By changing our thought processes, we can block these habitual neural networks from getting activated and alter the self-organizing patterns in our heads.
+구조: 방법 By changing our thought processes / 주어 we / 동사 can block (these habitual neural networks from getting activated: block A from -ing) and alter (the self-organizing patterns in our heads) 병렬
+해석: 사고 과정을 바꾸면 이런 습관적인 신경망이 작동하지 않게 막고, 머릿속에서 스스로 짜이는 패턴을 바꿀 수 있습니다.
+[메모]
+바로 앞 문장에서 뇌가 새 정보를 기존 패턴에 연결해 받아들인다고 했고, 이 문장에서 신경망이 self-organizing patterns와 함께 나옵니다. 두 문장을 이으면 신경망이 정보를 정리하는 방식을 결정한다는 보기 A를 추론할 수 있습니다. D는 block이라는 단어를 가져왔지만 막는 주체가 우리라서 내용이 뒤집혀 있습니다.
+
+@Q 2ibuju
+[보기별]
+A (오답): 새로운 과제에 도움을 청하라는 말은 없습니다.
+B (정답): 틀에 불을 지르라는 말은 습관적인 사고방식을 완전히 버리라는 뜻입니다.
+C (오답): 어려운 과제를 피하라는 것이 아니라 틀 없이 도전에 맞서라고 했습니다.
+D (오답): 새로운 생각이 떠오를 것이라고 했을 뿐 적어 두라는 말은 없습니다.
+[근거]
+근거 문장: Perhaps the best way to eliminate the box is to "set the box on fire."
+구조: 부사 Perhaps / 주어 the best way (to eliminate the box가 수식) / 동사 is / 보어 to "set the box on fire" (to부정사가 보어)
+해석: 아마 틀을 없애는 가장 좋은 방법은 "틀에 불을 지르는 것"일 것입니다.
+[메모]
+마지막 문단의 eliminate the box와 set the box on fire가 근거입니다. 지문 전체에서 box는 익숙한 사고 패턴을 뜻하므로 보기 B의 typical ways of thinking으로 바뀌었고, eliminate가 get rid of로 바뀌었습니다. D는 마지막 문장의 innovative ideas come to mind를 이용한 함정입니다.
+
+@Q dfa5jd
+[보기별]
+A (오답): combine with는 "~와 합쳐지다"로, 다음 문장의 binding을 떠올리게 하는 함정입니다.
+B (오답): heat는 "가열하다"로 뜻이 다릅니다. 열에 관한 말은 없습니다.
+C (정답): 위층의 무게가 눌러 부피를 줄이고 물을 내보내는 것이므로 eject는 force out(밀어내다)과 같습니다.
+D (오답): accumulate는 "쌓이다"로, 같은 문단의 accumulate를 이용한 함정입니다.
+[근거]
+근거 문장: As layers are deposited, the weight of the overlying layers exerts pressure on the sediments below, reducing their volume and ejecting water, a process known as compaction.
+구조: 때 As layers are deposited / 주어 the weight of the overlying layers / 동사 exerts / 목적어 pressure / 수식어 on the sediments below / 분사구 reducing their volume and ejecting water / 동격 a process known as compaction
+해석: 층이 쌓이면서 위에 놓인 층의 무게가 아래 퇴적물을 눌러 부피를 줄이고 물을 밀어내는데, 이 과정을 다짐 작용이라고 합니다.
+[메모]
+위에서 누르는 압력(pressure) 때문에 부피가 줄어드는 상황이므로 물은 "밀려 나가는" 것입니다. reducing their volume과 나란히 놓인 것도 단서입니다. 보기를 넣어 읽으면 forcing out water만 자연스럽습니다.
+
+@Q qit3af
+[보기별]
+A (오답): 침식(erosion)은 지문에 나오지 않습니다.
+B (정답): 다짐 작용과 교결 작용을 합친 석화 작용이 느슨한 퇴적물을 단단한 암석으로 바꾼다고 했습니다.
+C (오답): 쇄설성 암석 설명에 fragments(조각)가 나오지만 암석이 만들어지는 과정의 이름은 아닙니다.
+D (오답): 증발(evaporation)은 언급되지 않았습니다.
+[근거]
+근거 문장: This dual process is called lithification, transforming loose sediments into solid rock.
+구조: 주어 This dual process (= compaction + cementation) / 동사 is called (수동태) / 보어 lithification / 분사구 transforming loose sediments into solid rock (transform A into B)
+해석: 이 두 과정을 합쳐 석화 작용이라고 하며, 이를 통해 느슨한 퇴적물이 단단한 암석으로 바뀝니다.
+[메모]
+첫 문단 마지막 문장이 근거이고, 질문의 solid가 지문의 solid rock과 그대로 이어집니다. This dual process는 앞에서 설명한 compaction과 cementation 두 과정을 묶어 부르는 말입니다. C는 둘째 문단의 fragments에서 만든 함정입니다.
+
+@Q 1piouvv
+[보기별]
+A (오답): 다짐 작용은 지하수가 아니라 위에 쌓인 층의 무게가 하는 일입니다.
+B (오답): 지하수가 입자를 녹인다는 것이 아니라, 지하수에 녹아 있던 광물이 빠져나와 입자를 붙입니다.
+C (오답): 지하수가 퇴적물을 다른 곳으로 옮긴다는 말은 없습니다.
+D (정답): 지하수에 녹아 있던 광물이 빠져나와 입자 사이 틈을 채우고 서로 붙인다고 했습니다.
+[근거]
+근거 문장: Cementation occurs when dissolved minerals leave groundwater and fill the spaces between compacted particles, binding them together.
+구조: 주어 Cementation / 동사 occurs / 때 when절(주어 dissolved minerals / 동사 leave (groundwater) and fill (the spaces between compacted particles)) / 분사구 binding them together
+해석: 교결 작용은 녹아 있던 광물이 지하수에서 빠져나와 다져진 입자 사이의 틈을 채우고 입자들을 서로 붙일 때 일어납니다.
+[메모]
+첫 문단 넷째 문장이 근거입니다. 광물이 지하수에서 나와 틈을 채우고 붙인다는 내용이 보기 D의 deposits minerals that bind sediments together로 바뀌었습니다. B는 dissolved라는 단어를 가져와 "입자를 녹인다"로 뒤집은 함정입니다.
+
+@Q ynahvd
+[보기별]
+A (정답): 사암 같은 쇄설성 퇴적암은 이미 있던 암석의 조각으로 이루어진다고 했습니다.
+B (오답): 석회암은 물에 녹아 있던 광물로 만들어지는 화학적 퇴적암입니다.
+C (오답): 석탄은 식물과 동물의 잔해로 만들어지는 유기적 퇴적암입니다.
+D (오답): 화석은 고대 생물의 잔해이지 다른 암석의 조각이 아닙니다.
+[근거]
+근거 문장: Clastic sedimentary rocks, such as sandstone and shale, are composed of fragments of pre-existing rocks.
+구조: 주어 Clastic sedimentary rocks (such as sandstone and shale은 예시) / 동사 are composed of (~로 이루어지다) / 목적어 fragments of pre-existing rocks
+해석: 사암과 셰일 같은 쇄설성 퇴적암은 이미 있던 암석의 조각으로 이루어져 있습니다.
+[메모]
+질문의 Pieces of other types of rock이 지문의 fragments of pre-existing rocks를 바꿔 말한 것입니다. 둘째 문단의 세 종류(쇄설성, 화학적, 유기적)와 그 예시를 짝지어 두면 B와 C를 쉽게 지울 수 있습니다.
+
+@Q zdh6ve
+[보기별]
+A (오답): 화석이 무엇인지 짧게 정의했을 뿐, 보존 과정을 자세히 설명하지 않습니다.
+B (오답): 퇴적암을 이루는 물질의 종류는 둘째 문단에서 다뤘습니다.
+C (정답): 퇴적암 연구가 지구의 역사를 알려 준다는 주제문 뒤에 화석이 그 예로 나옵니다.
+D (오답): 과거의 기후는 화석이 알려 주는 여러 정보 중 하나일 뿐이라 언급 목적 전체가 아닙니다.
+[근거]
+근거 문장: The study of sedimentary rocks offers insights into Earth's history.
+구조: 주어 The study of sedimentary rocks / 동사 offers / 목적어 insights / 수식어 into Earth's history
+해석: 퇴적암 연구는 지구의 역사를 이해할 실마리를 줍니다.
+[메모]
+셋째 문단 첫 문장이 주제문이고, 바로 뒤의 화석은 이를 뒷받침하는 예입니다. insights into Earth's history가 보기 C의 understanding Earth's history로 바뀌었습니다. D의 climate conditions는 화석 설명 속 세부 내용이라 일부만 맞는 함정입니다.

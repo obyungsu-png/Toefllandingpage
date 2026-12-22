@@ -1,0 +1,259 @@
+@Q 1et1ylg
+[보기별]
+A (오답): 경쟁 대회가 아니라 "All experience levels welcome"인 매주 단체 라이딩입니다.
+B (정답): 제목이 "Join the Karleton Cycling Club!"이고 등록 전화번호까지 알려 주므로 동호회 회원 모집이 목적입니다.
+C (오답): 헬멧이 필요하다고만 했을 뿐 자전거 장비를 홍보하지 않습니다.
+D (오답): City Hall은 모이는 장소(주차장)일 뿐 시청 활동을 알리는 포스터가 아닙니다.
+[근거]
+근거 문장: Join the Karleton Cycling Club!
+구조: 명령문 동사 Join / 목적어 the Karleton Cycling Club
+해석: Karleton 자전거 동호회에 가입하세요!
+[메모]
+제목과 마지막 줄 "Call 555-0190 for details and registration."이 목적을 함께 보여 줍니다. 제목의 Join ... Club이 보기 B의 recruit members로 바뀌었습니다. D는 City Hall이라는 고유명사가 눈에 띄어 끌리지만 모임 장소일 뿐입니다.
+
+@Q iqrb16
+[보기별]
+A (오답): Explore scenic routes로 경치를 즐기는 것이 나옵니다.
+B (오답): boost your fitness로 체력을 기르는 것이 나옵니다.
+C (오답): enjoy the camaraderie of group rides로 다른 사람과 어울리는 것이 나옵니다.
+D (정답): Karleton의 역사를 배운다는 내용은 포스터 어디에도 없습니다.
+[근거]
+근거 문장: Explore scenic routes, boost your fitness, and enjoy the camaraderie of group rides for approximately 3 hours each Sunday.
+구조: 명령문 동사 세 개 병렬 Explore (scenic routes) / boost (your fitness) / enjoy (the camaraderie of group rides) / 수식어 for approximately 3 hours each Sunday
+해석: 매주 일요일 약 3시간 동안 경치 좋은 길을 달리고, 체력을 기르고, 단체 라이딩의 동료애를 즐겨 보세요.
+[메모]
+NOT 문제는 보기를 하나씩 지문과 맞춰 지우면 됩니다. 둘째 문장에 세 활동이 나란히 나오고 scenic routes는 Enjoying scenery, boost your fitness는 Improving fitness, camaraderie는 Bonding with other people로 바뀌었습니다. camaraderie(동료애)를 모르면 C를 답으로 고르기 쉬우니 꼭 외워 두세요.
+
+@Q 1298x9d
+[보기별]
+A (오답): 기기 종류(Device Type)를 적는 칸이 있을 뿐 승인된 기기 목록을 요청하지 않습니다.
+B (정답): 기술 문제가 생기면 이 양식을 내서 IT 팀의 도움을 받으라고 했으므로 기술 지원 요청서입니다.
+C (오답): 소프트웨어 다운로드는 웹사이트에서 제공한다는 안내일 뿐 무료 이용을 신청하는 양식이 아닙니다.
+D (오답): 새 컴퓨터 구매에 관한 조언은 나오지 않습니다.
+[근거]
+근거 문장: Complete this form so our IT team can assist you promptly.
+구조: 명령문 동사 Complete / 목적어 this form / 목적 so (that) our IT team can assist you promptly (so + 주어 + can: ~하도록)
+해석: 저희 IT 팀이 신속하게 도와드릴 수 있도록 이 양식을 작성해 주세요.
+[메모]
+하단 안내의 첫 두 문장 "Experiencing tech issues? Complete this form ..."에서 목적이 드러납니다. tech issues와 assist가 합쳐져 보기 B의 technical support가 되었습니다. C는 software downloads라는 말 때문에 끌리지만 그것은 웹사이트에 있는 자료입니다.
+
+@Q cvhtco
+[보기별]
+A (정답): Priority Level 칸에서 학생이 직접 Low / Medium / High를 고르므로 학생이 느끼는 긴급함이 기준입니다.
+B (오답): 학년이나 학생의 연차(seniority)를 묻는 칸은 없습니다.
+C (오답): 직원이 얼마나 있는지는 양식에 나오지 않습니다.
+D (오답): 24시간 안에 해결하려 한다는 목표는 있지만 접수 시간으로 순서를 정한다는 말은 없습니다.
+[근거]
+근거 문장: Priority Level,Low / Medium / High
+구조: 표의 항목 Priority Level (우선순위) / 내용 Low / Medium / High (학생이 셋 중 하나를 직접 고르는 선택지)
+해석: 우선순위: 낮음 / 중간 / 높음
+[메모]
+표의 마지막 줄이 근거입니다. 우선순위를 학생이 직접 표시하므로, 문제가 얼마나 급한지에 대한 학생의 판단(the student's sense of the urgency)이 기준이라고 추론할 수 있습니다. D는 within 24 hours라는 시간 표현 때문에 끌리지만 처리 목표 시간일 뿐 우선순위 기준이 아닙니다.
+
+@Q 4k6gpm
+[보기별]
+A (오답): 기기를 다시 켜 보라는 말은 없습니다. troubleshooting이라는 말에서 떠올리기 쉬운 상식 함정입니다.
+B (오답): 전화는 급한 문제(urgent problems)가 있을 때 하라고 했습니다.
+C (오답): 학생회관은 양식을 직접 내러 갈 수 있는 장소입니다.
+D (정답): 양식을 작성해 제출하기 전에 웹사이트를 확인해 보라고 권했습니다.
+[근거]
+근거 문장: For faster solutions and helpful tips, check out our website before filling out and submitting this form.
+구조: 목적 For faster solutions and helpful tips / 명령문 동사 check out / 목적어 our website / 때 before filling out and submitting this form (before 뒤 동명사 두 개 병렬)
+해석: 더 빠른 해결책과 유용한 팁을 얻으려면 이 양식을 작성해 제출하기 전에 저희 웹사이트를 확인해 보세요.
+[메모]
+하단 첫 문단의 마지막 문장이 근거입니다. 질문의 before submitting a request가 지문의 before filling out and submitting this form과 짝을 이루고, check out our website가 보기 D의 Consult the website로 바뀌었습니다. B와 C는 둘째 문단에 실제로 나오는 행동이지만, 제출 방법과 급할 때 연락 방법이지 제출 전에 권하는 일이 아닙니다.
+
+@Q 1ng5433
+[보기별]
+A (오답): 무성 영화의 수요는 나오지 않습니다. 오히려 소리가 도입되면서 무성 영화 배우들이 적응해야 했습니다.
+B (오답): 지문과 반대입니다. 스튜디오 시스템은 창작의 자유를 제한했습니다.
+C (오답): 지문과 반대입니다. 스튜디오 시스템은 효율적인 조립 라인식 제작 방식이었습니다.
+D (정답): 제한적인 계약이라는 제약이 오히려 뜻밖의 혁신을 낳았다고 했습니다.
+[근거]
+근거 문장: Yet this very constraint led to unexpected innovation as filmmakers sought new ways to tell compelling stories within set boundaries.
+구조: 연결어 Yet (그런데도) / 주어 this very constraint (바로 이 제약 = 계약에 묶여 자유가 제한된 것) / 동사 led to / 목적어 unexpected innovation / 이유 as filmmakers sought new ways (to tell compelling stories within set boundaries가 ways 수식)
+해석: 그런데 바로 이 제약이 뜻밖의 혁신으로 이어졌는데, 영화인들이 정해진 한계 안에서 흥미진진한 이야기를 들려줄 새로운 방법을 찾았기 때문입니다.
+[메모]
+첫 문단 마지막 두 문장을 이어서 읽어야 합니다. this very constraint가 앞 문장의 restrictive contracts(제한적인 계약)를 가리키고, within set boundaries가 보기 D의 boundaries imposed by restrictive contracts로 바뀌었습니다. B는 innovation과 잘 어울리는 experimental 때문에 끌리지만, 지문은 자유가 아니라 제약이 혁신을 낳았다고 말합니다.
+
+@Q 1oozz7i
+[보기별]
+A (오답): modern은 "현대적인"이라는 뜻으로 이야기가 사람을 끌어당긴다는 의미와 다릅니다.
+B (오답): astonishing은 "깜짝 놀라게 하는"으로, 놀라움보다 흥미와 몰입을 뜻하는 compelling과는 거리가 있습니다.
+C (정답): compelling stories는 "마음을 사로잡는 이야기"이므로 fascinating(매혹적인)이 가장 가깝습니다.
+D (오답): complex는 "복잡한"이라는 뜻으로 의미가 다릅니다.
+[근거]
+근거 문장: Yet this very constraint led to unexpected innovation as filmmakers sought new ways to tell compelling stories within set boundaries.
+구조: 주어 this very constraint / 동사 led to / 목적어 unexpected innovation / 이유 as filmmakers sought new ways / to부정사 to tell compelling stories (compelling이 stories를 꾸미는 형용사) / 수식어 within set boundaries
+해석: 그런데 바로 이 제약이 뜻밖의 혁신으로 이어졌는데, 영화인들이 정해진 한계 안에서 흥미진진한 이야기를 들려줄 새로운 방법을 찾았기 때문입니다.
+[메모]
+compelling은 동사 compel(억지로 ~하게 만들다)에서 나온 말로 "눈을 뗄 수 없게 하는, 마음을 사로잡는"이라는 뜻입니다. 둘째 문단의 to captivate audiences(관객을 사로잡다)도 같은 방향의 문맥 단서입니다. B astonishing도 긍정적인 말이라 헷갈리지만, 놀라움이 아니라 흥미를 끄는 힘을 말하므로 fascinating이 더 정확합니다.
+
+@Q 17symsn
+[보기별]
+A (정답): 소리의 도입이 감독들에게 이야기 구조를 실험하게 만들었다고 했으므로 새로운 이야기 기법을 낳은 발전으로 언급한 것입니다.
+B (오답): 무성 영화가 예전에 인기 있었다는 점을 강조하지 않습니다. 무성 영화 배우가 적응해야 했다는 말만 있습니다.
+C (오답): 반대입니다. 무성 영화 배우들은 "adapt or risk obsolescence", 즉 적응하지 못하면 사라질 위기에 놓였습니다.
+D (오답): 스튜디오 시스템 쇠퇴의 출발점은 셋째 문단의 1948년 대법원 판결입니다.
+[근거]
+근거 문장: This shift pushed directors to experiment with narrative structures, often blurring the lines between genres to captivate audiences.
+구조: 주어 This shift (= 소리의 도입) / 동사 pushed / 목적어 directors / 목적격 보어 to experiment with narrative structures (push + 사람 + to부정사) / 분사구 often blurring the lines between genres / 목적 to captivate audiences
+해석: 이 변화로 감독들은 이야기 구조를 실험하게 되었고, 관객을 사로잡으려고 장르의 경계를 흐리는 경우도 많았습니다.
+[메모]
+둘째 문단 전체가 소리 도입의 결과를 설명하고 마지막 문장이 핵심입니다. experiment with narrative structures가 보기 A의 new, creative narrative techniques로 바뀌었습니다. D는 decline이라는 단어로 유도하지만, 쇠퇴는 소리와 상관없는 법원 판결에서 시작되었습니다.
+
+@Q 1ins1z1
+[보기별]
+A (오답): 스튜디오 수익이 늘었다는 말은 없습니다. 판결은 오히려 스튜디오의 극장 독점을 무너뜨렸습니다.
+B (정답): 판결이 독립 영화인들에게 문을 열어 주었고 그들의 영화가 극장에서 인기를 얻기 시작했다고 했습니다.
+C (오답): 뮤지컬은 판결이 아니라 소리의 도입과 관련된 장르입니다.
+D (오답): 반대입니다. 이 판결로 스튜디오 시스템의 쇠퇴가 시작되었습니다.
+[근거]
+근거 문장: This ruling opened the door for independent filmmakers, whose diverse and unconventional stories began gaining traction in theaters.
+구조: 주어 This ruling / 동사 opened / 목적어 the door / 수식어 for independent filmmakers / 관계절 whose diverse and unconventional stories began gaining traction in theaters (whose = 그 영화인들의)
+해석: 이 판결은 독립 영화인들에게 문을 열어 주었고, 그들의 다양하고 색다른 이야기가 극장에서 인기를 얻기 시작했습니다.
+[메모]
+셋째 문단 둘째 문장이 근거입니다. opened the door for가 보기 B의 allowed로, gaining traction in theaters(극장에서 호응을 얻다)가 be seen and become popular로 바뀌었습니다. gain traction은 "인기나 지지를 얻다"라는 뜻으로 자주 나오니 외워 두세요.
+
+@Q c1r9j7
+[보기별]
+A (오답): completely abandoned는 지문과 반대입니다. 스튜디오 시스템의 유산은 지금도 영향을 줍니다.
+B (오답): 그 시대의 이야기 기법이 오늘날 흔히 쓰인다는 말은 없습니다. 지문이 말하는 유산은 효율성과 스타를 만드는 체계입니다.
+C (오답): entirely replaced는 지나친 표현입니다. 스튜디오 시스템의 영향은 아직 남아 있습니다.
+D (정답): 스튜디오 시스템의 효율성, 즉 조립 라인식 제작 방식이 지금도 할리우드 운영에 영향을 준다고 했습니다.
+[근거]
+근거 문장: However, the legacy of the studio system's efficiency and star-making machinery still influences Hollywood's operations today.
+구조: 연결어 However / 주어 the legacy (of the studio system's efficiency and star-making machinery가 수식) / 동사 still influences / 목적어 Hollywood's operations / 때 today
+해석: 하지만 스튜디오 시스템의 효율성과 스타를 만들어 내는 체계가 남긴 유산은 오늘날에도 할리우드의 운영 방식에 영향을 미치고 있습니다.
+[메모]
+마지막 문장이 근거입니다. 여기서 efficiency는 첫 문단의 efficient assembly-line process를 가리키므로 보기 D와 이어집니다. A의 completely, C의 entirely처럼 극단적인 단어가 들어간 보기는 still influences와 부딪히므로 쉽게 지울 수 있습니다.
+
+@Q 1fclucn
+[보기별]
+A (오답): 쌍성은 한 번 가까워졌다가 나중에 떨어진다고 했을 뿐 계속 번갈아 반복한다(alternate)는 말이 아닙니다. 세부 내용을 비튼 보기입니다.
+B (오답): 첫 문장의 배경 정보일 뿐 글의 요지가 아닙니다.
+C (오답): 태양이 Perseus 분자 구름과 같은 방식으로 만들어졌다는 말은 없습니다. 별과 구름을 섞어 놓은 보기입니다.
+D (정답): 태양 크기의 모든 별이 쌍성계의 일원으로 시작했다는 것이 연구의 결론이자 글의 요지입니다.
+[근거]
+근거 문장: Their estimates would align with current understandings only if all stars approximately the same size as the Sun had begun as members of a binary system that first moved closer to each other and later separated.
+구조: 주어 Their estimates / 동사 would align with / 목적어 current understandings / 조건 only if + 주어 all stars (approximately the same size as the Sun가 수식) / 동사 had begun (과거완료) / 수식어 as members of a binary system / 관계절 that first moved closer to each other and later separated
+해석: 그들의 추정치는 태양과 크기가 거의 같은 모든 별이 처음에는 서로 가까워졌다가 나중에 떨어진 쌍성계의 일원으로 시작했을 경우에만 현재의 이해와 맞아떨어졌습니다.
+[메모]
+둘째 문단의 "surprising implications ... about the Sun"이 문제를 던지고, 셋째 문단의 이 문장이 답을 줍니다. had begun as members of a binary system이 보기 D의 begin their development with a binary twin으로 바뀌었습니다. B는 첫 문장에 그대로 나와 끌리지만 결론을 끌어내기 위한 배경 설명입니다.
+
+@Q 1ri3o4n
+[보기별]
+A (오답): push aside는 "옆으로 밀어내다"로, 전파가 먼지를 치워 버리는 것이 아닙니다.
+B (오답): break apart는 "부수다, 쪼개다"라는 뜻으로 문맥과 맞지 않습니다.
+C (정답): 전파가 빛을 막는 먼지와 가스를 뚫고 지나간다는 뜻이므로 pass through가 답입니다.
+D (오답): travel around는 "돌아서 가다"라는 뜻으로 뚫고 지나간다는 의미와 반대에 가깝습니다.
+[근거]
+근거 문장: Scientists mapping these dense cores must use radio waves to penetrate the dust and gases that prevent light from escaping molecular clouds; satellite images of these regions show nothing but large, black areas of space.
+구조: 주어 Scientists (mapping these dense cores가 수식) / 동사 must use / 목적어 radio waves / 목적 to penetrate the dust and gases (that prevent light from escaping molecular clouds가 수식: prevent A from -ing) ; 뒤 절 주어 satellite images / 동사 show / 목적어 nothing but large, black areas of space
+해석: 이 밀집한 중심부를 지도로 그리는 과학자들은 빛이 분자 구름 밖으로 나오지 못하게 막는 먼지와 가스를 뚫고 지나가도록 전파를 써야 합니다. 이 지역의 위성 사진에는 커다랗고 검은 우주 공간만 보일 뿐입니다.
+[메모]
+penetrate는 "뚫고 들어가다, 관통하다"라는 뜻입니다. 먼지와 가스가 빛을 막아 위성 사진이 까맣게 나온다는 뒷부분이, 전파는 그 장애물을 통과한다는 문맥 단서가 됩니다. A push aside는 장애물을 없앤다는 뜻이라 전파가 하는 일과 맞지 않습니다.
+
+@Q g6j1hm
+[보기별]
+A (정답): 새 관측으로 태양에도 쌍둥이 별이 있었다는 사실이 드러났으므로, 놀라움을 준 기존 결론은 태양에 쌍둥이가 없었다는 것입니다.
+B (오답): 태양이 다른 별보다 크다는 비교는 없습니다. 태양과 크기가 비슷한 별들이라고만 했습니다.
+C (오답): 글은 별이 분자 구름에서 생긴다는 것을 전제로 하고, 이 점을 새롭게 문제 삼지 않습니다.
+D (오답): 태양의 발달 속도를 다른 별과 비교하는 내용은 없습니다.
+[근거]
+근거 문장: This rule would also apply to the Sun, whose twin likely separated following approximately one million years of coexistence.
+구조: 주어 This rule / 동사 would also apply to / 목적어 the Sun / 관계절 whose twin likely separated (whose = 태양의) / 수식어 following approximately one million years of coexistence (following = ~ 후에)
+해석: 이 규칙은 태양에도 적용될 것이며, 태양의 쌍둥이 별은 약 백만 년 동안 함께 있다가 떨어져 나갔을 가능성이 큽니다.
+[메모]
+둘째 문단 첫 문장에서 새 관측이 태양에 관한 기존 결론에 "놀라운" 영향을 준다고 했고, 셋째 문단 끝에서 태양에도 쌍둥이 별이 있었다고 밝힙니다. 새 발견이 "쌍둥이가 있었다"이므로 뒤집힌 기존 결론은 그 반대인 "쌍둥이가 없었다"입니다. C는 별이 분자 구름에서 생긴다는 첫 문장과 충돌하므로 지문이 말하는 기존 결론이 될 수 없습니다.
+
+@Q 2fpske
+[보기별]
+A (오답): 별의 성장에 관한 지식은 예측에 쓰인 재료일 뿐 추정의 대상이 아닙니다.
+B (정답): 과학자들이 쌍성이 분자 구름 안에서 이동한 경로를 예측했고, 그 결과가 estimates입니다.
+C (오답): 쌍성계가 몇 개인지는 둘째 문단의 관측 내용입니다.
+D (오답): 분자 구름에서 생긴 별의 수를 추정했다는 말은 없습니다.
+[근거]
+근거 문장: Scientists used current knowledge about stellar growth, decay, and destruction to predict the paths along which binary stars traveled throughout the molecular cloud.
+구조: 주어 Scientists / 동사 used / 목적어 current knowledge (about stellar growth, decay, and destruction가 수식) / 목적 to predict the paths / 관계절 along which binary stars traveled throughout the molecular cloud (전치사 along + which)
+해석: 과학자들은 별의 성장과 쇠퇴, 소멸에 관한 현재의 지식을 이용해 쌍성이 분자 구름 곳곳을 이동한 경로를 예측했습니다.
+[메모]
+Their estimates는 바로 앞 문장에서 과학자들이 예측한 것, 즉 the paths along which binary stars traveled를 가리킵니다. paths가 보기 B의 course로, traveled가 move along으로 바뀌었습니다. A는 stellar growth라는 말을 그대로 가져온 함정입니다.
+
+@Q 1icwfjx
+[보기별]
+A (오답): 반대입니다. 태양 크기의 모든 별에 적용되는 규칙이 태양에도 적용된다고 했으므로 독특한 패턴이 아닙니다.
+B (정답): 쌍성은 처음에 가까워졌다가 나중에 떨어지고, 이 규칙이 태양에도 적용되므로 태양도 초기에 쌍둥이 별과 가까워졌습니다.
+C (오답): 너무 멀어서 쌍성계를 유지하지 못했다는 말은 없습니다. 오히려 먼저 가까워졌다고 했습니다.
+D (오답): 쌍둥이 별이 소멸(decay)했다는 말은 없습니다. decay는 과학자들이 쓴 지식을 설명하는 단어입니다.
+[근거]
+근거 문장: Their estimates would align with current understandings only if all stars approximately the same size as the Sun had begun as members of a binary system that first moved closer to each other and later separated.
+구조: 조건 only if all stars (approximately the same size as the Sun) had begun as members of a binary system / 관계절 that first moved closer to each other and later separated (first ~ later: 먼저 ~하고 나중에 ...하다, 순서 표현)
+해석: 그들의 추정치는 태양과 크기가 거의 같은 모든 별이 처음에는 서로 가까워졌다가 나중에 떨어진 쌍성계의 일원으로 시작했을 경우에만 현재의 이해와 맞아떨어졌습니다.
+[메모]
+셋째 문단 둘째 문장의 "first moved closer to each other and later separated"와 마지막 문장의 "This rule would also apply to the Sun"을 합쳐야 풀리는 추론 문제입니다. 두 문장을 이으면 태양도 처음에는 쌍둥이 별과 가까워졌다는 보기 B가 됩니다. D는 앞 문장의 decay라는 단어를 끌어온 함정입니다.
+
+@Q qzcuix
+[보기별]
+A (오답): replace는 "대신하다, 대체하다"로 흉내 낸다는 뜻과 다릅니다.
+B (오답): combine은 "결합하다"라는 뜻입니다.
+C (정답): mimic은 "흉내 내다, 모방하다"이므로 imitate가 답입니다.
+D (오답): challenge는 "도전하다, 이의를 제기하다"라는 뜻입니다.
+[근거]
+근거 문장: Expert systems are a branch of artificial intelligence designed to mimic the decision-making abilities of human experts.
+구조: 주어 Expert systems / 동사 are / 보어 a branch of artificial intelligence / 분사구 designed to mimic the decision-making abilities of human experts (designed to: ~하도록 만들어진)
+해석: 전문가 시스템은 인간 전문가의 의사 결정 능력을 흉내 내도록 만들어진 인공지능의 한 분야입니다.
+[메모]
+첫 문단 마지막 문장의 replicate(복제하다, 그대로 재현하다)가 mimic을 다시 말해 주는 단서입니다. 이처럼 어휘 문제는 같은 문단에서 비슷한 뜻의 단어를 찾으면 확인하기 쉽습니다. A replace는 인공지능이 사람을 대신한다는 배경지식 때문에 끌리지만 단어 뜻이 다릅니다.
+
+@Q 1oav53u
+[보기별]
+A (오답): 전문가가 직접 환자 자료를 평가한 것이 아니라, 전문가가 준 규칙을 MYCIN이 적용했습니다.
+B (정답): 의료 전문가가 제공한 규칙을 이용해 환자 자료를 분석했다고 했습니다.
+C (오답): 감염률 자료로 확률을 추론했다는 말은 없습니다. infer라는 단어만 빌려 온 보기입니다.
+D (오답): 규칙은 환자가 아니라 의료 전문가가 제공했습니다.
+[근거]
+근거 문장: MYCIN used rules provided by medical experts to analyze patient data, infer diagnoses, and suggest treatments.
+구조: 주어 MYCIN / 동사 used / 목적어 rules (provided by medical experts가 수식, 과거분사) / 목적 to analyze patient data, infer diagnoses, and suggest treatments (동사원형 세 개 병렬)
+해석: MYCIN은 의료 전문가들이 제공한 규칙을 이용해 환자 자료를 분석하고, 진단을 추론하고, 치료법을 제안했습니다.
+[메모]
+둘째 문단 둘째 문장이 근거입니다. used rules ... to analyze patient data가 보기 B의 applied set rules to analyze patient data로 거의 그대로 이어집니다. A는 medical experts가 등장해서 끌리지만, 전문가는 규칙을 만들어 주었을 뿐 진단 과정에 직접 참여하지 않았습니다.
+
+@Q 16fvahf
+[보기별]
+A (오답): 큰 데이터를 처리하지 못한다는 말은 없습니다.
+B (오답): 반대입니다. MYCIN은 인간 전문의만큼 잘한 경우가 많았습니다.
+C (정답): 전문가의 지속적인 입력이 없으면 낡은 정보가 된다고 했으므로 자주 업데이트해야 하는 것이 한계입니다.
+D (오답): 반대입니다. 데이터베이스가 static(고정된)이라서 문제가 됩니다.
+[근거]
+근거 문장: Despite their potential, expert systems have limitations; since they rely on static knowledge databases, they can become outdated without ongoing input from human experts.
+구조: 양보 Despite their potential / 주어 expert systems / 동사 have / 목적어 limitations ; 이유 since they rely on static knowledge databases / 주어 they / 동사 can become / 보어 outdated / 조건 without ongoing input from human experts
+해석: 잠재력에도 불구하고 전문가 시스템에는 한계가 있습니다. 고정된 지식 데이터베이스에 의존하기 때문에 인간 전문가의 지속적인 입력이 없으면 낡은 정보가 될 수 있습니다.
+[메모]
+셋째 문단 첫 문장의 limitations 바로 뒤에 답이 있습니다. become outdated without ongoing input이 보기 C의 need frequent updating으로 바뀌었고, 둘째 문단의 needed constant updates도 같은 내용입니다. D는 static(변하지 않는)을 always changing으로 뒤집은 함정입니다.
+
+@Q 3xi7sr
+[보기별]
+A (오답): 반대입니다. 더 넓은 범위의 문제(a wider range of challenges)를 다루게 될 것이라고 했습니다.
+B (정답): 새 데이터로 배우고 적응하며 더 독립적으로 작동할 것이라고 했으므로 언젠가 사람 없이 스스로 업데이트할 수 있습니다.
+C (오답): 반대입니다. 새 기술로 정확도가 높아진다(improving accuracy)고 했습니다.
+D (오답): 다른 기술로 대체되는 것이 아니라 새 기술을 통합해 전문가 시스템이 바뀐다고 했습니다.
+[근거]
+근거 문장: Researchers are optimistic that these advancements will transform expert systems, enabling them to tackle a wider range of challenges and operate more independently.
+구조: 주어 Researchers / 동사 are / 보어 optimistic / that절(주어 these advancements / 동사 will transform / 목적어 expert systems) / 분사구 enabling them to tackle a wider range of challenges and operate more independently (enable + 목적어 + to부정사)
+해석: 연구자들은 이런 발전이 전문가 시스템을 바꾸어 더 넓은 범위의 문제를 다루고 더 독립적으로 작동하게 할 것이라고 낙관합니다.
+[메모]
+마지막 두 문장이 근거입니다. 앞 문장의 learn from new data and adapt와 이 문장의 operate more independently를 합치면 사람의 입력 없이 스스로 업데이트한다는 보기 B가 됩니다. D는 machine learning 같은 새 기술이 등장해 끌리지만, 지문은 그 기술을 전문가 시스템에 integrating(통합)한다고 했습니다.
+
+@Q 7y0stt
+[보기별]
+A (오답): 이 자리 앞은 MYCIN 설명이라 Additionally로 덧붙일 "한계"가 아직 나오지 않았습니다.
+B (정답): 한계 두 가지(낡은 정보, 손이 많이 드는 업데이트) 바로 뒤에 한계를 하나 더 보태고, 이어서 these issues의 해결책이 나오는 흐름이 자연스럽습니다.
+C (오답): 해결책이 나온 뒤에 다시 한계를 덧붙이면 흐름이 거꾸로 돌아갑니다.
+D (오답): 연구자들의 낙관적인 전망으로 끝나는 결론 뒤라 한계를 덧붙이기 어색합니다.
+[근거]
+근거 문장: The process of updating the system can be labor-intensive.
+구조: 주어 The process (of updating the system이 수식) / 동사 can be / 보어 labor-intensive (손이 많이 드는, 노동 집약적인)
+해석: 시스템을 업데이트하는 과정은 손이 많이 들 수 있습니다.
+[메모]
+넣을 문장은 Additionally로 시작해 한계를 하나 더 보태므로 한계를 나열하는 곳에 와야 합니다. 셋째 문단은 한계 두 가지를 말한 뒤 "Advancements ... could address these issues"로 해결책을 꺼내므로, 그 앞인 B 자리에 넣어야 these issues가 새로 넣은 한계까지 받을 수 있습니다. C는 해결책 바로 뒤라 흐름이 끊기는 자리입니다.

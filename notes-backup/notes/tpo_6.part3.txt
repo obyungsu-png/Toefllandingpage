@@ -1,0 +1,315 @@
+@Q 9p04i8
+[보기별]
+A (오답): "It's the same film"이라고 했으므로 영화를 볼 수 없게 된 것이 아닙니다.
+B (오답): 미뤄진 것은 농구 경기가 아니라 동아리의 영화의 밤입니다.
+C (정답): 많은 회원이 그날 밤 농구 경기 표를 이미 갖고 있어서, 즉 다른 계획이 있어서 날짜를 옮겼습니다.
+D (오답): 반대입니다. 건물 바로 뒤에 주차 공간이 넉넉하다고 했습니다.
+[근거]
+근거 문장: But it turns out that quite a few of you already have tickets to the basketball game that night, so we're moving movie night to the following Friday.
+구조: 연결어 But / 가주어 it / 동사 turns out (~로 드러나다) / 진주어 that절(quite a few of you already have tickets to the basketball game that night) + so + 주어 we / 동사 are moving / 목적어 movie night / 수식어 to the following Friday
+해석: 그런데 알고 보니 꽤 많은 분들이 그날 밤 농구 경기 표를 이미 갖고 계셔서, 영화의 밤을 그다음 주 금요일로 옮기려고 합니다.
+[메모]
+변경 이유는 so 앞에 있습니다. have tickets to the basketball game이 보기 C의 have other plans로 넓게 바뀌었습니다. B는 basketball game과 일정 변경을 섞어 놓은 함정입니다.
+[정답 이유]
+화자는 "quite a few of you already have tickets to the basketball game that night"이라서 영화의 밤을 옮긴다고 했습니다.
+
+@V 9p04i8
+it turns out that: 알고 보니 ~이다
+quite a few: 꽤 많은
+the following Friday: 그다음 주 금요일
+postpone: 미루다, 연기하다
+insufficient: 부족한, 충분하지 않은
+
+@Q 1onobvz
+[보기별]
+A (오답): 세차 행사는 지난달에 이미 끝났습니다.
+B (오답): 다른 영화를 추천해 달라는 말은 없고, 같은 영화를 봅니다.
+C (오답): 농구 경기장 주차장에서 모인다는 말은 없습니다. 주차장은 극장 건물 뒤에 있습니다.
+D (정답): 돈을 모을 다른 방법이 떠오르면 수요일까지 제안을 보내 달라고 했습니다.
+[근거]
+근거 문장: So if you can think of other ways for us to raise money, please send me your suggestions by Wednesday.
+구조: 연결어 So / 조건 if you can think of other ways (for us to raise money가 ways 수식, for us는 to부정사의 의미상 주어) / 명령문 동사 send / 간접목적어 me / 직접목적어 your suggestions / 기한 by Wednesday
+해석: 그러니 우리가 돈을 모을 다른 방법이 떠오르면 수요일까지 제게 제안을 보내 주세요.
+[메모]
+요청 사항은 안내 끝부분의 please 문장에 있습니다. other ways for us to raise money가 보기 D의 new fundraising activities로, send me your suggestions가 Give her ideas로 바뀌었습니다. A는 car wash가 나와서 끌리지만 이미 끝난 행사입니다.
+[정답 이유]
+화자가 "if you can think of other ways for us to raise money, please send me your suggestions by Wednesday"라고 부탁했습니다.
+
+@V 1onobvz
+raise money: 돈을 모으다, 모금하다
+fundraising: 모금 (활동)
+suggestion: 제안
+car wash: 세차 (행사)
+try something different: 색다른 것을 시도하다
+
+@Q 1fi5ygj
+[보기별]
+A (정답): 지금 도서관과 튜터링 센터에서 사람을 뽑고 있다고 했으므로 현재 지원할 수 있는 일자리를 보여 주려는 것입니다.
+B (오답): tutoring center에서 공부 도움을 떠올리게 하는 함정입니다. 센터는 일할 사람을 구하고 있습니다.
+C (오답): 운영 시간이 바뀌었다는 말은 없습니다. in the evenings는 근무 시간입니다.
+D (오답): 자세한 정보와 지원서는 student employment website에서 볼 수 있다고 했습니다.
+[근거]
+근거 문장: At the moment, the library is looking for people to work at the front desk in the evenings, and the peer tutoring center needs a few assistants to schedule appointments.
+구조: 때 At the moment / 주어 the library / 동사 is looking for / 목적어 people (to work at the front desk in the evenings가 수식) + and + 주어 the peer tutoring center / 동사 needs / 목적어 a few assistants (to schedule appointments가 수식)
+해석: 지금은 도서관에서 저녁에 안내 데스크에서 일할 사람을 찾고 있고, 또래 튜터링 센터에서도 예약 일정을 잡을 보조가 몇 명 필요합니다.
+[메모]
+At the moment(현재)와 is looking for, needs가 "지금 뽑는 자리"라는 신호이고 보기 A의 currently available jobs로 이어집니다. 바로 뒤의 "More positions will be added later"도 두 곳이 지금 열려 있는 일자리라는 것을 확인해 줍니다. B는 tutoring이라는 단어만 보고 고르기 쉬운 함정입니다.
+[정답 이유]
+"At the moment, the library is looking for people ... and the peer tutoring center needs a few assistants"라고 현재 일자리가 있는 곳을 예로 들었습니다.
+
+@V 1fi5ygj
+peer tutoring: 또래 학습 지도
+front desk: 안내 데스크
+assistant: 보조, 조수
+schedule appointments: 예약 일정을 잡다
+position: 일자리, 자리
+
+@Q p44ho6
+[보기별]
+A (오답): 반대입니다. "you don't need any work experience"라고 했습니다.
+B (오답): 반대입니다. "Students from any major can apply"라고 했습니다.
+C (오답): 짧은 오리엔테이션(short orientation)만 들으면 되므로 많은 교육이 필요하지 않습니다.
+D (정답): 대학이 이번 학기에 처음으로 제공하는 프로그램이라고 했습니다.
+[근거]
+근거 문장: Before we begin today's class, I want to tell you about something the university is offering for the first time this semester.
+구조: 때 Before we begin today's class / 주어 I / 동사 want / 목적어 to tell you about something / 관계절 (that) the university is offering for the first time this semester (목적격 관계대명사 생략)
+해석: 오늘 수업을 시작하기 전에, 이번 학기에 대학이 처음으로 제공하는 것에 대해 말씀드리고 싶습니다.
+[메모]
+첫 문장의 for the first time this semester가 보기 D의 a new program beginning this semester로 바뀌었습니다. A, B, C는 모두 지문과 반대되는 내용인데, 특히 C는 short orientation을 extensive training으로 부풀린 함정입니다.
+[정답 이유]
+화자가 첫 문장에서 대학이 "for the first time this semester" 제공하는 프로그램이라고 소개했습니다.
+
+@V p44ho6
+for the first time: 처음으로
+apply: 지원하다
+work experience: 업무 경력
+orientation: 오리엔테이션, 사전 교육
+extensive: 광범위한, 많은
+specialization: 전공, 전문 분야
+
+@Q qjw82b
+[보기별]
+A (오답): 조직 변경 이야기는 없습니다. organizing your ideas의 organize를 이용한 함정입니다.
+B (오답): investigative journalist라는 말에서 조사 결과를 떠올리게 하는 함정입니다.
+C (오답): 새로운 연구를 발표하는 자리가 아니라 연구 보고서 쓰는 법을 알려 주는 워크숍입니다.
+D (정답): 곧 낼 연구 보고서를 효과적으로 완성하는 법을 다루므로 과제를 돕는 행사입니다.
+[근거]
+근거 문장: Next week, we'll have a special workshop on how to effectively complete your upcoming research paper.
+구조: 때 Next week / 주어 we / 동사 will have / 목적어 a special workshop / 수식어 on how to effectively complete your upcoming research paper (how to부정사: ~하는 방법)
+해석: 다음 주에 곧 있을 연구 보고서를 효과적으로 완성하는 방법에 관한 특별 워크숍을 엽니다.
+[메모]
+첫 문장에서 행사의 목적이 바로 나옵니다. your upcoming research paper(곧 낼 보고서)가 보기 D의 an assignment로 바뀌었습니다. B는 Reed 씨가 부정 사건을 밝혀냈다는 소개를 이용한 함정입니다.
+[정답 이유]
+"a special workshop on how to effectively complete your upcoming research paper"라고 했으므로 과제를 돕는 행사입니다.
+
+@V qjw82b
+workshop: 워크숍, 연수회
+upcoming: 곧 있을, 다가오는
+research paper: 연구 보고서
+trustworthy source: 믿을 만한 자료
+format: (문서의) 형식을 갖추다
+assignment: 과제
+
+@Q w2vn9q
+[보기별]
+A (오답): 대학에서 저널리즘을 가르쳤다는 말은 없습니다.
+B (오답): 학생을 고용한다는 말은 없습니다.
+C (정답): 학술 부정 사건을 밝혀낸 기자로서 자료의 신뢰성을 판단하는 법을 이야기하므로 그 분야의 전문가입니다.
+D (오답): 연구 보고서를 쓰는 사람은 학생들이고, Reed 씨가 논문을 냈다는 말은 없습니다.
+[근거]
+근거 문장: Mr. Reed will share insights on source credibility and how to spot misinformation.
+구조: 주어 Mr. Reed / 동사 will share / 목적어 insights / 수식어 on source credibility and how to spot misinformation (명사와 how to부정사가 on의 목적어로 병렬)
+해석: Reed 씨는 자료의 신뢰성과 잘못된 정보를 가려내는 방법에 대해 통찰을 나눠 줄 것입니다.
+[메모]
+Reed 씨가 학술 부정 사건을 밝혀낸 기자라는 소개와 source credibility를 다룬다는 말을 합치면 보기 C가 됩니다. credibility가 reliability로, academic fraud가 academic sources로 이어집니다. D는 research paper라는 말을 Reed 씨에게 잘못 붙인 함정입니다.
+[정답 이유]
+Reed 씨는 "once uncovered a major academic fraud scandal"한 기자이고 "source credibility and how to spot misinformation"에 대해 이야기할 예정입니다.
+
+@V w2vn9q
+investigative journalist: 탐사 기자
+uncover: 밝혀내다, 폭로하다
+fraud: 사기, 부정행위
+credibility: 신뢰성
+spot: 찾아내다, 알아차리다
+misinformation: 잘못된 정보
+
+@Q 1cfmx8f
+[보기별]
+A (오답): 초현실주의 작품이 대중에게 인기를 얻은 이유는 나오지 않습니다.
+B (오답): 프랑스(시작된 곳)와 스페인(미로의 국적)이 나오지만 두 장소가 강의의 주제는 아닙니다.
+C (정답): 초현실주의를 짧게 설명한 뒤 미로 한 사람의 작업 방식과 작품으로 초현실주의 원리를 보여 줍니다.
+D (오답): 여러 기법을 비교하지 않고 자동기술법 하나만 설명합니다.
+[근거]
+근거 문장: Spaniard Joan Miró was especially adept at surrealism.
+구조: 주어 Spaniard Joan Miró (Spaniard = 스페인 사람, 이름과 동격) / 동사 was / 보어 especially adept / 수식어 at surrealism (be adept at: ~에 능숙하다)
+해석: 스페인 사람 호안 미로는 특히 초현실주의에 뛰어났습니다.
+[메모]
+강의는 초현실주의를 정의한 뒤 미로의 두 단계 작업, 자동기술법, 작품 Painting으로 이어집니다. 강의 대부분이 한 화가에 대한 것이므로 보기 C가 주제입니다. B는 France와 Spaniard라는 두 지명 때문에 끌리는 함정입니다.
+[정답 이유]
+교수는 "Joan Miró was especially adept at surrealism"이라고 한 뒤 "we can see why they did when we look at Miró's work"라며 미로의 작품으로 초현실주의를 설명합니다.
+
+@V 1cfmx8f
+surrealism: 초현실주의
+embody: 구현하다, 몸소 보여 주다
+principle: 원리, 원칙
+be adept at: ~에 능숙하다
+inner reality: 내면의 현실
+depict: 묘사하다, 그리다
+
+@Q b2vfzz
+[보기별]
+A (오답): 동시대 사람들이 미로를 부러워했다는 말은 없습니다.
+B (정답): 동시대 사람들이 미로를 초현실주의자라고 불렀고, 작품을 보면 왜 그랬는지 알 수 있다고 했으므로 그 판단이 옳았다는 뜻입니다.
+C (오답): 미로의 작품에서 영감을 얻었다는 말은 없습니다.
+D (오답): 작품 수를 비교하는 내용은 없습니다.
+[근거]
+근거 문장: But his contemporaries did, and we can see why they did when we look at Miró's work.
+구조: 연결어 But / 주어 his contemporaries / 동사 did (= called him a surrealist, 대동사) + and + 주어 we / 동사 can see / 목적어 why they did (간접의문문) / 때 when we look at Miró's work
+해석: 하지만 동시대 사람들은 그를 초현실주의자라고 불렀고, 미로의 작품을 보면 왜 그랬는지 알 수 있습니다.
+[메모]
+did는 앞 문장의 "called himself a surrealist"를 받는 대동사입니다. "we can see why"는 그렇게 부를 만한 이유가 있다, 즉 옳은 판단이었다는 뜻이라 보기 B가 됩니다. 미로 자신은 사조에 묶이기 싫어했다는 앞부분 때문에 반대로 생각하지 않도록 주의하세요.
+[정답 이유]
+동시대 사람들이 미로를 초현실주의자로 불렀고 교수가 "we can see why they did when we look at Miró's work"라고 했으므로 그들의 판단이 옳았다는 뜻입니다.
+
+@V b2vfzz
+contemporary: 동시대 사람
+label: (~라고) 이름 붙이다, 규정하다
+be associated with: ~와 연관되다
+artistic movement: 예술 운동, 사조
+envious: 부러워하는
+inspiration: 영감
+
+@Q 1j75cpd
+[보기별]
+A (오답): 자동기술법은 초현실주의에서 발전한 유파가 아니라 그림을 그리는 방법입니다.
+B (오답): 사실적으로 보이게 하는 방법이 아닙니다. 초현실주의 그림은 오히려 꿈같은 느낌입니다.
+C (오답): 화가가 사조와 연결되는 과정은 앞부분 이야기를 비튼 것입니다.
+D (정답): 의식적인 통제 없이 작품을 만드는 방법이라고 정의했습니다.
+[근거]
+근거 문장: This method of creating art without conscious control is called automatism.
+구조: 주어 This method (of creating art without conscious control이 수식) / 동사 is called (수동태) / 보어 automatism
+해석: 의식적인 통제 없이 예술을 창작하는 이런 방법을 자동기술법이라고 부릅니다.
+[메모]
+"A is called B"는 정의를 알려 주는 대표적인 신호입니다. without conscious control이 보기 D의 does not act consciously로 바뀌었습니다. A는 automatism을 하나의 미술 유파(school of art)로 착각하게 만드는 함정입니다.
+[정답 이유]
+교수가 "This method of creating art without conscious control is called automatism."이라고 정의했습니다.
+
+@V 1j75cpd
+automatism: 자동기술법(의식하지 않고 손 가는 대로 그리는 방법)
+conscious: 의식적인
+define: 정의하다
+technique: 기법
+realistic: 사실적인
+school of art: 미술 유파
+
+@Q 9m3lkn
+[보기별]
+A (정답): 미로는 보통 두 단계로 그렸고 Painting에는 첫 단계인 자동기술법이 두드러지므로 두 단계로 그려졌다고 추론할 수 있습니다.
+B (오답): 미로의 초기 작품이라는 말은 없습니다.
+C (오답): 자동기술법이 두드러진 작품이므로 오히려 초현실주의의 특징을 잘 보여 줍니다.
+D (오답): 처음 그렸을 때 호평을 받았다는 말은 없습니다.
+[근거]
+근거 문장: Automatism is quite noticeable in a work of Miró's that is titled, simply, Painting.
+구조: 주어 Automatism / 동사 is / 보어 quite noticeable / 장소 in a work of Miró's / 관계절 that is titled, simply, Painting (수동태: ~라는 제목이 붙은)
+해석: 자동기술법은 그냥 Painting이라는 제목이 붙은 미로의 작품에서 꽤 두드러집니다.
+[메모]
+"Miró typically painted in two stages"와 이 문장을 연결해야 하는 추론 문제입니다. 미로가 보통 두 단계로 그렸고 Painting에 첫 단계의 흔적이 뚜렷하니, 이 작품도 두 단계를 거쳤다고 볼 수 있습니다. C는 미로가 스스로를 초현실주의자라고 부르지 않았다는 말을 이용한 함정입니다.
+[정답 이유]
+"Miró typically painted in two stages"이고 첫 단계가 자동기술법인데, "Automatism is quite noticeable in a work of Miró's that is titled, simply, Painting"이라고 했습니다.
+
+@V 9m3lkn
+distinct: 뚜렷이 구별되는
+stage: 단계
+meticulous: 꼼꼼한, 세심한
+noticeable: 눈에 띄는, 두드러진
+praise: 칭찬, 찬사
+presumably: 아마, 짐작건대
+
+@Q 1916ji5
+[보기별]
+A (오답): 오징어는 포유류가 아니고, 여러 동물의 적응을 다루지도 않습니다.
+B (정답): 보통 상상하지 못하는 오징어의 비행이라는 놀라운 행동과 그 방법, 이유를 설명합니다.
+C (오답): 날면 에너지를 아낀다는 이점은 강의 끝부분의 세부 내용입니다.
+D (오답): 하늘의 포식자가 아니라 물속 포식자(큰 물고기)를 피한다고 했습니다.
+[근거]
+근거 문장: You probably don't imagine it flying through the air. But some squid do exactly that.
+구조: 주어 You / 부사 probably / 동사 don't imagine / 목적어 it / 목적격 보어 flying through the air · 연결어 But / 주어 some squid / 동사 do / 목적어 exactly that (= flying through the air)
+해석: 오징어가 공중을 나는 모습은 아마 떠올리지 않을 겁니다. 하지만 어떤 오징어는 정말로 그렇게 합니다.
+[메모]
+도입부에서 "보통은 상상하지 못하는" 오징어의 비행을 꺼낸 뒤 나는 방법과 이유를 차례로 설명합니다. 예상 밖의 행동이라 보기 B의 surprising behavior로 요약됩니다. C는 강의 후반의 이동 이야기만 다룬 세부라서 주제로는 좁습니다.
+[정답 이유]
+화자는 "You probably don't imagine it flying through the air. But some squid do exactly that."으로 시작해 오징어가 나는 방법과 이유를 설명합니다.
+
+@V 1916ji5
+squid: 오징어
+sea creature: 바다 생물
+marine mammal: 해양 포유류
+adaptation: 적응, 적응 형태
+predator: 포식자
+
+@Q 1ijedyy
+[보기별]
+A (정답): 날다람쥐는 높은 곳에서 뛰어내리지만, 오징어는 물을 세게 뿜어 아래에서 스스로 몸을 쏘아 올립니다.
+B (오답): 나뭇가지를 이용하는 것은 날다람쥐입니다.
+C (오답): 물속과 공중에서 숨을 쉰다는 말은 없습니다.
+D (오답): 공중에서 약 30미터를 간다고 했지만, 날다람쥐와의 차이점으로 말한 것은 아닙니다. long distances는 이동(migrate) 이야기에 나온 말입니다.
+[근거]
+근거 문장: They take in water and then force it out so powerfully that they launch themselves up, right out of the ocean.
+구조: 주어 They / 동사 take in (water) and force out (it) 병렬 / so powerfully that ~ (너무 세게 ~해서 ...하다) / that절 주어 they / 동사 launch / 목적어 themselves (재귀대명사) / 방향 up, right out of the ocean
+해석: 오징어는 물을 빨아들였다가 아주 세게 뿜어내서 바다 밖으로 몸을 곧장 쏘아 올립니다.
+[메모]
+날다람쥐는 높은 가지에서 뛰어내려 활공하고, 오징어는 "on the other hand, start from below"라며 아래에서 출발한다고 대조했습니다. launch themselves up이 보기 A의 propel themselves up으로 바뀌었습니다. B는 날다람쥐의 특징을 오징어에 붙인 함정입니다.
+[정답 이유]
+날다람쥐는 "jump from a high branch and glide down"하지만 오징어는 물을 "force it out so powerfully that they launch themselves up"합니다.
+
+@V 1ijedyy
+flying squirrel: 날다람쥐
+glide: 활공하다, 미끄러지듯 날다
+propel: 나아가게 하다, 밀어 올리다
+launch: 쏘아 올리다, 발사하다
+take in: 빨아들이다
+
+@Q 1us89h0
+[보기별]
+A (오답): 바다 생물이라 지느러미를 떠올리게 하는 함정입니다.
+B (오답): a plane에서 엔진을 떠올리게 하는 함정입니다.
+C (오답): 물을 뿜어 나아가는 방식에서 프로펠러를 떠올리게 하는 함정입니다.
+D (정답): 막이 새나 비행기의 날개처럼 오징어를 공중에 떠 있게 한다고 비유했습니다.
+[근거]
+근거 문장: Between these are thin membranes, and just like the wings of a bird or a plane, these membranes help keep the squid in the air.
+구조: 도치 Between these (장소 부사구) / 동사 are / 주어 thin membranes + and + 비유 just like the wings of a bird or a plane / 주어 these membranes / 동사 help / 목적어 keep the squid in the air (help + 동사원형)
+해석: 그 사이에는 얇은 막이 있는데, 새나 비행기의 날개처럼 이 막이 오징어가 공중에 떠 있도록 도와줍니다.
+[메모]
+just like가 비교를 알려 주는 신호어입니다. a plane이 나오기 때문에 Engines나 Propellers처럼 비행기와 관련된 단어가 함정으로 들어갔지만 실제 비교 대상은 wings입니다. 앞부분 Between these are thin membranes는 장소 표현이 앞으로 나가 주어와 동사가 뒤바뀐 도치 구문입니다.
+[정답 이유]
+화자가 "just like the wings of a bird or a plane, these membranes help keep the squid in the air"라고 날개에 비유했습니다.
+
+@V 1us89h0
+membrane: 막, 얇은 막
+tentacle: (오징어·문어의) 촉수, 긴 다리
+fin: 지느러미
+propeller: 프로펠러
+compare A to B: A를 B에 비유하다
+
+@Q 1kp2kmg
+[보기별]
+A (오답): 배는 선원들의 옛이야기에 나올 뿐 이동과 관계없습니다.
+B (오답): 아주 먼 거리(long distances)를 이동한다고 했지 오랜 시간이 걸린다고 하지 않았습니다.
+C (오답): 계절에 따라 이동한다는 말은 없습니다.
+D (정답): 공기는 저항이 적어 같은 거리를 물속보다 적은 에너지로 갈 수 있다고 했습니다.
+[근거]
+근거 문장: That means that a squid can travel the same distance through the air using less energy than it would need in the water.
+구조: 주어 That / 동사 means / 목적어 that절(주어 a squid / 동사 can travel / 목적어 the same distance / 수식어 through the air / 분사구 using less energy than it would need in the water, 비교급 less ~ than)
+해석: 이는 오징어가 같은 거리를 물속에서보다 적은 에너지로 공중을 통해 이동할 수 있다는 뜻입니다.
+[메모]
+강의 마지막 부분에서 공기가 물보다 저항이 적다는 이유를 들어 공중 이동이 에너지를 아낀다고 설명합니다. using less energy가 보기 D의 more efficient로 바뀌었습니다. B는 long distances의 long을 시간으로 바꾼 함정입니다.
+[정답 이유]
+화자는 "a squid can travel the same distance through the air using less energy than it would need in the water"라고 했습니다.
+
+@V 1kp2kmg
+migrate: 이동하다, 이주하다
+migration: 이동, 이주
+resistance: 저항
+efficient: 효율적인
+seasonally: 계절에 따라
+add up: (조금씩 모여) 쌓이다, 커지다

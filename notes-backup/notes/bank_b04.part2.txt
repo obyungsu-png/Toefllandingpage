@@ -1,0 +1,703 @@
+@Q 1vg9i9l
+[보기별]
+A (오답): hurry는 "서두르다"입니다.
+B (오답): change는 "바꾸다"입니다.
+C (오답): hesitate는 "망설이다"로 오히려 반대 뜻입니다.
+D (정답): persevere는 "끈기 있게 계속하다"라서 persist와 같은 뜻입니다.
+[근거]
+근거 문장: Research suggests that students with a growth mindset are more likely to embrace challenges, persevere through difficulties, and see effort as a path to mastery.
+구조: 주어 Research / 동사 suggests / 목적어 that절(주어 students (with a growth mindset이 수식) / 동사 are more likely to embrace · persevere · see 세 개 병렬 / 목적어 challenges · through difficulties · effort as a path to mastery)
+해석: 연구에 따르면 성장 마인드셋을 가진 학생들은 도전을 더 기꺼이 받아들이고, 어려움을 끝까지 견뎌 내며, 노력을 숙달에 이르는 길로 여길 가능성이 큽니다.
+[메모]
+persevere through difficulties는 "어려움을 뚫고 버티다"라는 뜻이고, 다음 문장의 resilience(회복력)도 같은 방향입니다. 보기를 넣어 보면 persist through difficulties만 자연스럽습니다. hesitate는 정반대 뜻이라 함정입니다.
+
+@V 1vg9i9l
+persevere: 끈기 있게 계속하다
+embrace: 기꺼이 받아들이다
+mastery: 숙달
+resilience: 회복력, 끈기
+persist: 지속하다, 버티다
+
+@Q 5ifgif
+[보기별]
+A (오답): 지능이 바뀌지 않는다고 믿는 것은 고정 마인드셋입니다.
+B (오답): 오히려 도전을 받아들인다(embrace challenges)고 했습니다.
+C (정답): 노력을 숙달로 가는 길로 본다고 했으므로 노력을 발전의 수단으로 여깁니다.
+D (오답): 타고난 재능이 아니라 노력과 연습을 중시합니다.
+[근거]
+근거 문장: For example, a student who struggles with math but believes they can improve with practice is displaying a growth mindset.
+구조: 연결어 For example / 주어 a student (who struggles with math but believes they can improve with practice가 수식) / 동사 is displaying / 목적어 a growth mindset
+해석: 예를 들어 수학을 어려워하지만 연습하면 나아질 수 있다고 믿는 학생은 성장 마인드셋을 보이는 것입니다.
+[메모]
+둘째 문단의 see effort as a path to mastery와 이 예시의 improve with practice가 보기 C의 view effort as a means to improve로 합쳐졌습니다. A는 첫 문단의 고정 마인드셋(abilities are static) 설명을 가져온 함정입니다. D의 naturally talented는 innate ability와 같은 말로, 성장 마인드셋이 중시하지 않는 것입니다.
+
+@V 5ifgif
+struggle with: ~을 어려워하다
+display: 보이다, 드러내다
+static: 고정된, 변하지 않는
+dedication: 헌신, 전념
+means: 수단
+
+@Q k3hgzp
+[보기별]
+A (오답): praising effort로 나옵니다(commend = praise).
+B (정답): 타고난 능력이 "아니라(rather than)" 노력을 칭찬하라고 했으므로 지문과 반대입니다.
+C (오답): providing constructive feedback으로 나옵니다.
+D (오답): 실수를 배움의 기회로 여기는 교실 환경으로 나옵니다.
+[근거]
+근거 문장: Techniques such as praising effort rather than innate ability and providing constructive feedback can help students develop this mindset.
+구조: 주어 Techniques (such as praising effort rather than innate ability and providing constructive feedback이 예시) / 동사 can help / 목적어 students / 목적격 보어 develop this mindset (help + 목적어 + 동사원형)
+해석: 타고난 능력보다 노력을 칭찬하고 건설적인 피드백을 주는 것 같은 방법은 학생들이 이런 마인드셋을 기르도록 도울 수 있습니다.
+[메모]
+A rather than B는 "B가 아니라 A"라는 뜻이라 innate ability는 칭찬하지 말아야 할 대상입니다. 보기 B는 지문 단어를 그대로 쓰면서 뜻을 뒤집은 함정입니다. D는 다음 문장의 celebrates mistakes as learning opportunities에서 확인됩니다.
+
+@V k3hgzp
+foster: 기르다, 촉진하다
+innate ability: 타고난 능력
+constructive feedback: 건설적인 피드백
+commend: 칭찬하다
+rather than: ~보다는, ~ 대신
+
+@Q 1pjeihb
+[보기별]
+A (정답): 오랫동안 고정 마인드셋에 익숙했던 학생은 자기 능력을 보는 시각을 바꾸기 어렵다고 했습니다.
+B (오답): 부모의 지원은 나오지 않습니다.
+C (오답): 연구가 부족하다는 말은 없고, 오히려 Research suggests로 연구를 소개합니다.
+D (오답): 성적을 지나치게 강조한다는 말은 없습니다.
+[근거]
+근거 문장: Some students may find it difficult to change how they view their abilities, especially if they have been accustomed to a fixed mindset for a long time.
+구조: 주어 Some students / 동사 may find / 가목적어 it / 목적격 보어 difficult / 진목적어 to change how they view their abilities (how절 = 간접의문문) / 조건 especially if they have been accustomed to a fixed mindset for a long time
+해석: 어떤 학생들은 자기 능력을 바라보는 방식을 바꾸기 어려워할 수 있는데, 특히 오랫동안 고정 마인드셋에 익숙해져 있었다면 더 그렇습니다.
+[메모]
+마지막 문단의 However ... not without challenges 다음 문장이 근거입니다. change how they view their abilities가 보기 A의 changing students' attitudes로 바뀌었습니다. 교사도 원리를 진심으로 믿어야 한다는 또 다른 어려움은 보기에 없으니 헷갈리지 마세요.
+
+@V 1pjeihb
+implement: 실행하다, 도입하다
+be accustomed to: ~에 익숙하다
+fixed mindset: 고정 마인드셋
+attitude: 태도, 사고방식
+not without challenges: 어려움이 없지 않은
+
+@Q 14dl9g0
+[보기별]
+A (오답): 아직 학생들이 꺼리는 이야기가 나오기 전이라 This reluctance가 가리킬 대상이 없습니다.
+B (오답): 어려움이 있다고만 말한 직후라 reluctance(꺼림)에 해당하는 내용이 아직 없습니다.
+C (정답): 학생들이 능력을 보는 시각을 바꾸기 어려워한다는 문장 뒤에서 This reluctance로 그 마음을 받아 설명을 더합니다.
+D (오답): 교사의 믿음에 관한 문장 뒤라 학생의 reluctance나 continued effort와 연결되지 않습니다.
+[근거]
+근거 문장: Some students may find it difficult to change how they view their abilities, especially if they have been accustomed to a fixed mindset for a long time.
+구조: 주어 Some students / 동사 may find it difficult (가목적어 it) / 진목적어 to change how they view their abilities / 조건 especially if they have been accustomed to a fixed mindset for a long time (have been accustomed: 오랫동안 익숙해진 상태)
+해석: 어떤 학생들은 자기 능력을 바라보는 방식을 바꾸기 어려워할 수 있는데, 특히 오랫동안 고정 마인드셋에 익숙해져 있었다면 더 그렇습니다.
+[메모]
+넣을 문장의 This reluctance(이렇게 꺼리는 마음)는 바로 앞에 학생이 무언가를 하기 어려워하는 내용이 있어야 쓸 수 있습니다. find it difficult to change가 바로 그 내용이고, can be further compounded(더 심해질 수 있다)가 어려움을 하나 더 보탭니다. 그 뒤에 Additionally로 교사 쪽 어려움이 이어지는 흐름도 자연스럽습니다.
+
+@V 14dl9g0
+reluctance: 꺼림, 주저함
+compound: (문제를) 악화시키다
+immediate: 즉각적인
+visible progress: 눈에 보이는 발전
+discourage: 의욕을 꺾다
+
+@Q 12ncmje
+[보기별]
+A (정답): respite는 "잠깐의 휴식, 한숨 돌림"이라 break와 같습니다.
+B (오답): addition은 "추가"입니다.
+C (오답): symbol은 "상징"입니다.
+D (오답): surprise는 "놀라움"입니다. contrast라는 말 때문에 끌릴 수 있는 함정입니다.
+[근거]
+근거 문장: The contrast between green spaces and the surrounding concrete and glass structures can be a visual respite; such spaces also provide residents with a place to relax and connect with nature, which can significantly improve mental health, reduce stress, and encourage physical activity.
+구조: 주어 The contrast (between green spaces and the surrounding concrete and glass structures가 수식) / 동사 can be / 보어 a visual respite + 세미콜론 뒤 주어 such spaces / 동사 provide / 목적어 residents with a place (to relax and connect with nature) / 관계절 , which can improve · reduce · encourage
+해석: 녹지와 주변 콘크리트·유리 건물의 대비는 눈에 쉼을 줄 수 있고, 이런 공간은 주민들에게 쉬면서 자연과 가까워질 장소도 제공하는데, 이는 정신 건강을 크게 좋게 하고 스트레스를 줄이며 신체 활동을 늘릴 수 있습니다.
+[메모]
+세미콜론 뒤의 a place to relax가 respite의 뜻을 짐작하게 해 줍니다. 딱딱한 건물 사이에서 눈이 "잠시 쉬는" 것이므로 break가 맞습니다. surprise는 contrast(대비)라는 말 때문에 끌리지만 뜻이 다릅니다.
+
+@V 12ncmje
+respite: 일시적 휴식, 한숨 돌림
+contrast: 대비
+surrounding: 주변의
+connect with nature: 자연과 교감하다
+physical activity: 신체 활동
+
+@Q w4bht0
+[보기별]
+A (정답): 주민 개인의 이점(정신 건강 등)에 이어 also contribute to environmental sustainability로 환경적 이점이라는 새 이점을 더합니다.
+B (오답): 앞 내용을 반박하지 않고 also로 이점을 덧붙입니다.
+C (오답): 앞에서 제기한 문제를 해결하는 내용이 아닙니다.
+D (오답): 요약이 아니라 새로운 정보를 줍니다.
+[근거]
+근거 문장: Urban green spaces also contribute to environmental sustainability.
+구조: 주어 Urban green spaces / 수식어 also (추가) / 동사 contribute to / 목적어 environmental sustainability
+해석: 도시 녹지는 환경의 지속 가능성에도 기여합니다.
+[메모]
+also가 "앞의 이점에 더해"라는 신호라서 새로운 이점을 추가하는 관계입니다. 이 지문에서는 문단 구분이 합쳐져 보이지만, 주민 건강 이야기가 1문단이고 also contribute 부분부터가 2문단에 해당합니다. 지금 보이는 둘째 문단(drawbacks)을 기준으로 하면 B를 고르기 쉬우니 문제의 흐름을 기준으로 판단하세요.
+
+@V w4bht0
+sustainability: 지속 가능성
+contribute to: ~에 기여하다
+contradict: 반박하다, 모순되다
+biodiversity: 생물 다양성
+habitat: 서식지
+
+@Q rbfthk
+[보기별]
+A (오답): 자금 마련은 공간을 유지하는 어려움으로 나올 뿐, 주민에게 맡긴다는 말은 없습니다.
+B (오답): 전문 정원사는 나오지 않습니다.
+C (정답): 주민을 계획과 관리에 참여시키면 주인 의식과 책임감이 생긴다고 했습니다.
+D (오답): sense of ownership은 "주인 의식"이지 실제로 땅을 소유한다는 뜻이 아닙니다.
+[근거]
+근거 문장: These projects not only provide green spaces but also involve community members in the planning and maintenance of them, fostering a sense of ownership and responsibility.
+구조: 주어 These projects / 동사 not only provide ... but also involve (상관접속사) / 목적어 green spaces · community members / 수식어 in the planning and maintenance of them / 분사구 fostering a sense of ownership and responsibility (결과)
+해석: 이런 사업은 녹지를 제공할 뿐 아니라 주민들을 녹지의 계획과 관리에 참여시켜 주인 의식과 책임감을 길러 줍니다.
+[메모]
+첫 문단 마지막 문장이 근거입니다. involve community members in the ... maintenance가 보기 C의 inviting area residents to help maintain them으로 바뀌었습니다. D는 ownership을 실제 소유로 오해하게 만드는 함정입니다.
+
+@V rbfthk
+involve A in B: A를 B에 참여시키다
+maintenance: 유지 관리
+sense of ownership: 주인 의식
+underserved: 서비스가 부족한, 소외된
+abandoned lot: 버려진 공터
+
+@Q 9jx029
+[보기별]
+A (오답): 동네가 인기 있어진다는 것을 보여 주려는 것이 아니라 그 결과 생기는 문제를 말합니다.
+B (오답): 녹지 조성 자금의 출처는 나오지 않습니다.
+C (오답): 소외 지역에 녹지가 필요하다는 것은 앞부분 내용이고, 임대료 이야기의 목적이 아닙니다.
+D (정답): 녹지 때문에 집값이 오르고 오랜 주민이 임대료를 감당 못 해 떠나게 된다는 단점의 예입니다.
+[근거]
+근거 문장: This can unintentionally lead to the displacement of longtime residents who can no longer afford rising rents or property taxes.
+구조: 주어 This (= 주변 부동산 가치 상승) / 동사 can lead to / 수식어 unintentionally / 목적어 the displacement of longtime residents (who can no longer afford rising rents or property taxes가 수식)
+해석: 이 때문에 의도치 않게 오래 살던 주민들이 오르는 임대료나 재산세를 더는 감당하지 못해 밀려날 수 있습니다.
+[메모]
+둘째 문단 첫 문장의 they are not without drawbacks(단점이 없지 않다)가 이 문단의 주제입니다. 임대료 상승은 그 단점의 구체적인 내용이라 보기 D가 맞습니다. A는 increase the value of nearby properties를 좋은 쪽으로만 해석한 함정입니다.
+
+@V 9jx029
+drawback: 단점
+property value: 부동산 가치
+displacement: (주민의) 이주, 밀려남
+afford: (비용을) 감당하다
+property tax: 재산세
+
+@Q 147jrft
+[보기별]
+A (정답): encourage physical activity 바로 뒤에서 such activity가 신체 활동을 받고, 놀이터와 운동 시설이라는 예를 듭니다.
+B (오답): 환경적 이점을 꺼낸 문장 뒤라 운동 시설 이야기가 끼면 흐름이 끊깁니다.
+C (오답): 생물 다양성 이야기 뒤라 such activity가 가리킬 활동이 없습니다.
+D (오답): 소외 지역 사업 이야기 사이라 신체 활동과 관계가 없습니다.
+[근거]
+근거 문장: The contrast between green spaces and the surrounding concrete and glass structures can be a visual respite; such spaces also provide residents with a place to relax and connect with nature, which can significantly improve mental health, reduce stress, and encourage physical activity.
+구조: 앞부분 The contrast ... can be a visual respite / 세미콜론 뒤 주어 such spaces / 동사 provide / 관계절 , which can significantly improve mental health, reduce stress, and encourage physical activity (마지막 encourage physical activity가 넣을 문장의 such activity와 연결)
+해석: 녹지와 주변 콘크리트·유리 건물의 대비는 눈에 쉼을 줄 수 있고, 이런 공간은 주민들에게 쉬면서 자연과 가까워질 장소도 제공하는데, 이는 정신 건강을 크게 좋게 하고 스트레스를 줄이며 신체 활동을 늘릴 수 있습니다.
+[메모]
+넣을 문장의 such activity와 Some even이 앞 문장의 physical activity와 green spaces를 받습니다. 그래서 encourage physical activity로 끝나는 문장 바로 뒤인 [A]가 맞습니다. 주민 건강 이야기를 마무리한 뒤 also로 환경 이야기가 시작되는 흐름도 깔끔해집니다.
+
+@V 147jrft
+integrate: 통합하다, 포함하다
+playground: 놀이터
+exercise station: 운동 기구 구역
+accessible: 이용하기 쉬운
+local resident: 지역 주민
+
+@Q yha8s2
+[보기별]
+A (정답): 더운 지역 요리에 향신료가 많은 이유에 대한 연구와 과학자들의 결론을 소개하는 글입니다.
+B (오답): 특정 향신료를 쓰라고 권하지 않습니다.
+C (오답): 낡은 이론이 아니라 최근(recently) 제기된 설명을 다룹니다.
+D (오답): 전통과 현대의 향신료 소비를 대조하지 않습니다.
+[근거]
+근거 문장: Scientists concluded that food safety precipitated the use of many and multiple spices in hot regions.
+구조: 주어 Scientists / 동사 concluded / 목적어 that절(주어 food safety / 동사 precipitated / 목적어 the use of many and multiple spices / 수식어 in hot regions)
+해석: 과학자들은 식품 안전 때문에 더운 지역에서 많은 향신료를 여러 가지 함께 쓰게 되었다고 결론지었습니다.
+[메모]
+a recent study found, scientists have recently suggested, Scientists concluded처럼 연구 결과를 전하는 표현이 글 전체에 이어집니다. 그래서 글의 목적은 연구 결과를 소개하는 것입니다. C는 문화적 선호 설명을 낡은 이론으로 보게 만드는 함정이지만, 글은 그것을 낡았다고 하지 않고 일부 역할을 인정합니다.
+
+@V yha8s2
+conclude: 결론짓다
+food safety: 식품 안전
+research finding: 연구 결과
+outdated: 시대에 뒤떨어진
+promote: 권장하다, 홍보하다
+
+@Q aghlsf
+[보기별]
+A (정답): 동남아시아와 북유럽 전통 요리법에 쓰인 향신료 가짓수를 비교했으므로 여러 나라의 향신료 수를 모았을 것입니다.
+B (오답): 향신료에 있는 미생물 종류를 조사했다는 말은 없습니다.
+C (오답): 식당 손님의 취향은 나오지 않습니다.
+D (오답): 유럽에서 쓰이는 동남아 요리법의 수가 아니라 각 지역 요리법 속 향신료 수입니다.
+[근거]
+근거 문장: For example, a recent study found that the number of different spices was much greater in traditional recipes from Southeast Asian countries than in those from northern Europe.
+구조: 연결어 For example / 주어 a recent study / 동사 found / 목적어 that절(주어 the number of different spices / 동사 was / 보어 much greater / 수식어 in traditional recipes from Southeast Asian countries / 비교 than in those (= traditional recipes) from northern Europe)
+해석: 예를 들어 최근 한 연구에서는 동남아시아 국가들의 전통 요리법에 쓰인 향신료의 가짓수가 북유럽 요리법보다 훨씬 많다는 것이 밝혀졌습니다.
+[메모]
+the number of different spices ... Southeast Asian countries than ... northern Europe이 보기 A의 The number of spices used in a variety of countries로 바뀌었습니다. D는 Southeast Asian, Europe이라는 단어를 섞어 만든 함정입니다. those가 recipes를 가리킨다는 점을 놓치지 마세요.
+
+@V aghlsf
+traditional recipe: 전통 요리법
+prevalent: 널리 퍼진, 흔한
+feature: 특징으로 하다, 포함하다
+variety: 다양성, 종류
+collect data: 자료를 모으다
+
+@Q qvmeu5
+[보기별]
+A (오답): 상한 음식의 냄새를 감춘다는 말은 없습니다. 향신료는 음식이 상하지 않게 막는 쪽입니다.
+B (오답): 토종 식물 수요가 늘었다는 말은 없습니다.
+C (정답): 향신료의 항균 성질이 위험한 미생물의 증식을 막는다고 했습니다.
+D (오답): 동남아시아에서 줄었다는 말은 없고, 오히려 향신료를 많이 씁니다.
+[근거]
+근거 문장: While culture certainly plays a part, scientists have recently suggested that the antimicrobial properties of spices, which prevent the growth of dangerous foodborne microorganisms, ensured their widespread use in hot climates.
+구조: 양보 While culture certainly plays a part / 주어 scientists / 동사 have recently suggested / 목적어 that절(주어 the antimicrobial properties of spices / 삽입 관계절 , which prevent the growth of dangerous foodborne microorganisms, / 동사 ensured / 목적어 their widespread use in hot climates)
+해석: 문화도 분명 한몫하지만, 최근 과학자들은 음식으로 옮는 위험한 미생물의 증식을 막는 향신료의 항균 성질 덕분에 더운 기후에서 향신료가 널리 쓰이게 되었다고 주장했습니다.
+[메모]
+삽입된 which절 prevent the growth of dangerous foodborne microorganisms가 보기 C의 prevent bacteria on food from developing으로 바뀌었습니다. A는 spoilage(부패)라는 단어에서 떠올리기 쉬운 상식형 함정입니다. 지문은 냄새를 감추는 것이 아니라 상하지 않게 막는 기능을 말합니다.
+
+@V qvmeu5
+antimicrobial: 항균의
+property: 성질, 특성
+foodborne: 음식으로 옮는
+microorganism: 미생물
+conceal: 감추다
+
+@Q 4mxwot
+[보기별]
+A (오답): spice plants were native to the area에서 향신료가 식물에서 나온다는 것을 알 수 있습니다.
+B (정답): 냉장은 음식이 상하던 시대의 배경으로 나올 뿐, 향신료에 냉장이 필요하다는 말은 없습니다.
+C (오답): 향신료 사용이 문화적 선호와 관련 있다는 견해가 나오고, 문화도 한몫한다고 했습니다.
+D (오답): 어떤 향신료는 특정 요리에 더 흔하고, 더운 지역 요리에 더 많이 쓰인다고 했습니다.
+[근거]
+근거 문장: In such climates, food spoilage was a concern before the availability of refrigeration.
+구조: 수식어 In such climates / 주어 food spoilage / 동사 was / 보어 a concern / 시간 before the availability of refrigeration
+해석: 그런 기후에서는 냉장 기술을 쓸 수 있기 전에 음식이 상하는 것이 걱정거리였습니다.
+[메모]
+refrigeration은 음식 부패와 관련된 시대 배경으로만 나옵니다. 보기 B는 지문 단어를 향신료와 잘못 엮은 함정입니다. 나머지 보기는 앞부분(spice plants, prevalent in some cuisines)과 문화 이야기에서 확인됩니다.
+
+@V 4mxwot
+spoilage: (음식의) 부패
+refrigeration: 냉장
+availability: 이용 가능성
+native to: ~이 원산지인
+derive from: ~에서 나오다
+
+@Q 7muykj
+[보기별]
+A (오답): threw는 "던졌다"로, precipitate의 다른 뜻(떨어뜨리다)을 이용한 함정입니다.
+B (오답): separated는 "분리했다"로 화학의 침전을 떠올리게 하는 함정입니다.
+C (정답): 여기서 precipitate는 "일으키다, 촉발하다"라서 caused와 같습니다.
+D (오답): rained는 precipitation(강수)을 떠올리게 하는 함정입니다.
+[근거]
+근거 문장: Scientists concluded that food safety precipitated the use of many and multiple spices in hot regions.
+구조: 주어 Scientists / 동사 concluded / 목적어 that절(주어 food safety: 원인 / 동사 precipitated / 목적어 the use of many and multiple spices: 결과 / 수식어 in hot regions)
+해석: 과학자들은 식품 안전 때문에 더운 지역에서 많은 향신료를 여러 가지 함께 쓰게 되었다고 결론지었습니다.
+[메모]
+that절의 주어 food safety가 원인, 목적어 the use of ... spices가 결과라서 precipitated는 "일으켰다"라는 뜻입니다. 앞에서 항균 성질이 향신료의 널리 쓰임을 ensured했다고 한 내용과 같은 흐름입니다. rained는 precipitation(강수)에서 떠올리기 쉬운 단어 뜻 함정입니다.
+
+@V 7muykj
+precipitate: 촉발하다, 일으키다
+precipitation: 강수(량)
+ensure: 보장하다
+widespread: 널리 퍼진
+multiple: 여러, 다수의
+
+@Q xza6sg
+[보기별]
+A (오답): 인구 밀도를 높이는 것이 목적이 아닙니다.
+B (정답): 빗물을 관리하고 홍수를 줄인다고 했습니다.
+C (오답): 주민 참여는 별도의 요소로 나옵니다.
+D (오답): 재생 에너지는 태양광과 풍력 이야기입니다.
+[근거]
+근거 문장: For instance, green infrastructure, like parks and green roofs, can help manage stormwater and reduce flooding.
+구조: 연결어 For instance / 주어 green infrastructure (like parks and green roofs는 예시) / 동사 can help / 목적어 manage stormwater and reduce flooding (help + 동사원형 두 개 병렬)
+해석: 예를 들어 공원이나 옥상 녹화 같은 녹색 기반 시설은 빗물을 관리하고 홍수를 줄이는 데 도움이 됩니다.
+[메모]
+reduce flooding이 보기 B의 prevent flooding으로 바뀌었습니다. 바로 다음 문장의 renewable energy를 녹색 시설의 목적으로 착각하면 D를 고르게 됩니다. 각 전략과 효과를 짝지어 읽으세요.
+
+@V xza6sg
+green infrastructure: 녹색 기반 시설
+green roof: 옥상 녹화
+stormwater: 빗물
+flooding: 홍수
+densely populated: 인구가 밀집한
+
+@Q 139jvwq
+[보기별]
+A (오답): describes는 "설명하다"입니다.
+B (오답): neglects는 "방치하다"로 반대 뜻입니다.
+C (정답): foster는 "키우다, 북돋우다"라서 encourages와 같습니다.
+D (오답): replaces는 "대체하다"입니다.
+[근거]
+근거 문장: This participatory approach fosters a sense of ownership and accountability among citizens, improving the effectiveness of resilience strategies.
+구조: 주어 This participatory approach / 동사 fosters / 목적어 a sense of ownership and accountability / 수식어 among citizens / 분사구 improving the effectiveness of resilience strategies (결과)
+해석: 이런 참여형 접근은 시민들 사이에 주인 의식과 책임감을 키워 회복력 전략의 효과를 높입니다.
+[메모]
+주민 참여가 주인 의식을 "키워" 전략의 효과를 높인다는 흐름이라 encourages가 맞습니다. 결과를 나타내는 improving과 같은 긍정 방향이라는 점도 단서입니다. neglects는 정반대 뜻입니다.
+
+@V 139jvwq
+foster: 키우다, 촉진하다
+participatory: 참여형의
+accountability: 책임감
+effectiveness: 효과
+neglect: 방치하다
+
+@Q l7f87f
+[보기별]
+A (오답): 도시 인구 증가를 막자는 말은 없습니다.
+B (정답): 지방 정부가 주민을 계획과 결정에 참여시키는 방식이 전략의 효과를 높인다고 했습니다.
+C (오답): 스마트 기술을 덜 쓰자는 말은 없고, 오히려 기술도 역할을 한다고 했습니다.
+D (오답): 건물 수를 제한하자는 말은 없습니다.
+[근거]
+근거 문장: Local governments are involving residents in planning and decision-making processes to ensure that the needs of the community are met.
+구조: 주어 Local governments / 동사 are involving (현재진행) / 목적어 residents / 수식어 in planning and decision-making processes / 목적 to ensure that the needs of the community are met (수동태)
+해석: 지방 정부는 지역 사회의 요구가 충족되도록 주민들을 계획과 의사 결정 과정에 참여시키고 있습니다.
+[메모]
+이 문장과 다음 문장의 improving the effectiveness of resilience strategies를 함께 읽어야 합니다. 정부와 주민이 함께하는 참여형 접근이 효과를 높인다는 내용이 보기 B로 요약되었습니다. C는 기술의 역할을 반대로 뒤집은 보기입니다.
+
+@V l7f87f
+decision-making: 의사 결정
+ensure: 확실히 하다
+meet needs: 요구를 충족하다
+community engagement: 지역 사회 참여
+component: 구성 요소
+
+@Q rxx603
+[보기별]
+A (오답): Budget constraints(예산 제약)로 나옵니다.
+B (오답): political disagreements로 그대로 나옵니다.
+C (오답): 새 기술 도입에 큰 투자와 교육이 필요하다고 했습니다.
+D (정답): 주민 참여는 어려움이 아니라 회복력의 중요한 요소(critical component)로 소개되었습니다.
+[근거]
+근거 문장: Budget constraints and political disagreements can hinder the implementation of necessary measures.
+구조: 주어 Budget constraints and political disagreements / 동사 can hinder / 목적어 the implementation of necessary measures
+해석: 예산 제약과 정치적 이견은 필요한 대책의 실행을 방해할 수 있습니다.
+[메모]
+마지막 문단에 어려움이 차례로 나옵니다. Budget constraints가 보기 A의 Financial limitations로 바뀌었고, C는 Additionally 문장에서 확인됩니다. D는 지문에 나오기는 하지만 장점 쪽이라 질문과 맞지 않습니다.
+
+@V rxx603
+budget constraint: 예산 제약
+hinder: 방해하다
+implementation: 실행
+substantial investment: 상당한 투자
+obstacle: 장애물
+
+@Q pcae4k
+[보기별]
+A (정답): 스마트 시티가 데이터와 센서로 문제를 예측한다는 문장 바로 뒤에 For example로 싱가포르의 AI 교통 시스템을 예로 듭니다.
+B (오답): Nonetheless로 어려움을 꺼낸 뒤라 기술의 성공 사례가 들어갈 자리가 아닙니다.
+C (오답): 예산과 정치 문제 다음이라 For example이 받을 내용이 맞지 않습니다.
+D (오답): 기술 도입 비용 이야기 뒤라 AI 활용 사례와 흐름이 반대입니다.
+[근거]
+근거 문장: Technology also plays a role, with smart city initiatives using data and sensors to monitor infrastructure and predict potential problems.
+구조: 주어 Technology / 동사 also plays / 목적어 a role / 부대상황 with smart city initiatives using data and sensors (with + 명사 + 분사) / 목적 to monitor infrastructure and predict potential problems
+해석: 기술도 역할을 하는데, 스마트 시티 사업은 데이터와 센서를 이용해 기반 시설을 감시하고 일어날 수 있는 문제를 예측합니다.
+[메모]
+넣을 문장의 predict real-time traffic conditions가 앞 문장의 predict potential problems를 구체화한 예입니다. For example 앞에는 예를 들 일반적인 내용이 있어야 하는데, 그것이 스마트 시티 문장입니다. B, C, D는 모두 어려움을 말하는 문단이라 성공 사례와 맞지 않습니다.
+
+@V pcae4k
+smart city initiative: 스마트 시티 사업
+real-time: 실시간의
+congestion: 혼잡
+optimize: 최적화하다
+monitor: 감시하다, 점검하다
+
+@Q ger3v
+[보기별]
+A (정답): cohesive는 "하나로 잘 뭉친"이라 integrated와 같습니다.
+B (오답): outstanding은 "뛰어난"입니다.
+C (오답): proficient는 "능숙한"입니다.
+D (오답): performing은 "연주하는"입니다.
+[근거]
+근거 문장: In the world of classical music, wind ensemble conducting requires a blend of artistry and precision, demanding a conductor who can shape diverse musicians into a cohesive unit.
+구조: 수식어 In the world of classical music / 주어 wind ensemble conducting / 동사 requires / 목적어 a blend of artistry and precision / 분사구 demanding a conductor (who can shape diverse musicians into a cohesive unit가 수식, shape A into B = A를 B로 만들다)
+해석: 클래식 음악계에서 관악 합주 지휘는 예술성과 정밀함을 함께 갖춰야 하며, 다양한 연주자들을 하나로 잘 뭉친 단체로 만들 수 있는 지휘자를 필요로 합니다.
+[메모]
+diverse musicians(다양한 연주자)를 a cohesive unit으로 만든다는 대비가 단서입니다. 제각각인 사람들을 "하나로 통합된" 단위로 만든다는 뜻이라 integrated가 맞습니다. outstanding, proficient는 좋은 뜻이라 끌리지만 "뭉침"의 의미가 없습니다.
+
+@V ger3v
+cohesive: 응집력 있는, 결속된
+wind ensemble: 관악 합주단
+artistry: 예술성
+diverse: 다양한
+integrated: 통합된
+
+@Q 2n3cxi
+[보기별]
+A (오답): 리허설 시간은 나오지 않습니다.
+B (정답): 관악기는 셈여림(dynamics)과 음색(timbres)의 폭이 넓어 한 파트가 다른 파트를 압도하지 않게 해야 한다고 했습니다.
+C (오답): 신호와 몸짓이 부족하다는 말은 없고, 오히려 그것으로 균형을 맞춘다고 했습니다.
+D (오답): 공연장 음향을 고려해야 한다고 했을 뿐 대부분 음향이 나쁘다는 말은 없습니다.
+[근거]
+근거 문장: Wind instruments produce a wide range of dynamics and timbres, making it essential for conductors to ensure that no single section overpowers the others.
+구조: 주어 Wind instruments / 동사 produce / 목적어 a wide range of dynamics and timbres / 분사구 making it essential (가목적어 it) for conductors (의미상 주어) to ensure that no single section overpowers the others (진목적어)
+해석: 관악기는 셈여림과 음색의 폭이 넓어서, 지휘자는 어느 한 파트도 다른 파트를 압도하지 않도록 반드시 신경 써야 합니다.
+[메모]
+dynamics(셈여림, 소리 크기)와 timbres(음색)가 보기 B에서 volume levels와 sound qualities로 바뀌었습니다. 두 전문 용어의 뜻을 알면 바로 풀립니다. D는 문단 끝의 acoustics를 과장한 함정입니다.
+
+@V 2n3cxi
+dynamics: 셈여림, 소리 크기의 변화
+timbre: 음색
+overpower: 압도하다
+acoustics: 음향 (환경)
+cue: (연주 시작 등의) 신호
+
+@Q izgjhk
+[보기별]
+A (오답): 작곡가와의 협업은 4문단 내용입니다.
+B (오답): 관악 음악의 역사는 다루지 않습니다.
+C (정답): 현대 작곡가의 복잡하고 색다른 악보를 해석하고 전달하는 어려움을 다룹니다.
+D (오답): beat patterns와 gestures가 나오지만 문단의 일부일 뿐, 중심은 악보 해석입니다.
+[근거]
+근거 문장: Wind ensemble pieces often include compositions from modern and contemporary composers, which can be complex and unconventional.
+구조: 주어 Wind ensemble pieces / 동사 often include / 목적어 compositions (from modern and contemporary composers가 수식) / 관계절 , which can be complex and unconventional
+해석: 관악 합주곡에는 근대와 현대 작곡가의 작품이 많은데, 이런 곡은 복잡하고 관습에서 벗어난 경우가 있습니다.
+[메모]
+3문단은 Interpreting the score is another crucial aspect로 시작해 복잡한 현대 작품을 어떻게 해석하고 전달하는지 설명합니다. complex and unconventional이 보기 C의 complex modern compositions로 이어집니다. D는 문단 마지막 문장의 세부 내용만 본 함정입니다.
+
+@V izgjhk
+interpret: 해석하다
+score: 악보
+contemporary: 현대의
+unconventional: 관습에서 벗어난
+phrasing: 프레이징(악구 표현)
+
+@Q 1ld9q6m
+[보기별]
+A (오답): 다툼이 생긴다는 말은 없습니다.
+B (오답): 오히려 독특한(unique) 공연이 나온다고 했으므로 획일성과 반대입니다.
+C (오답): 협업의 분위기나 말투는 나오지 않습니다.
+D (정답): 곡과 상황에 맞게 스타일을 바꿔야 할 수 있다고 했으므로 유연성이 필요합니다.
+[근거]
+근거 문장: Conductors may need to adjust their style to suit different compositions and settings.
+구조: 주어 Conductors / 동사 may need / 목적어 to adjust their style / 목적 to suit different compositions and settings
+해석: 지휘자는 곡과 환경에 따라 자신의 스타일을 조정해야 할 수도 있습니다.
+[메모]
+마지막 문단의 adjust their style to suit이 보기 D의 flexibility로 추론됩니다. 앞 문장의 unique performances는 B의 uniformity(획일성)와 반대라 B를 지울 수 있습니다. 추론 문제는 지문 표현을 한 단계 일반화한 보기를 고르면 됩니다.
+
+@V 1ld9q6m
+collaborate: 협업하다
+original intent: 원래 의도
+adjust: 조정하다
+suit: ~에 맞추다
+flexibility: 유연성
+uniformity: 획일성
+
+@Q 1j223nc
+[보기별]
+A (오답): 첫 문장 뒤면 아직 관현악 지휘자와 어떻게 다른지, 즉 전문 분야가 나오기 전입니다.
+B (정답): 관악 지휘자가 다루는 악기와 필요한 기술이 다르다는 문장 뒤에 독특한 어려움이 있다는 문장이 오고, 다음 문단의 One challenge로 이어집니다.
+C (오답): One challenge를 말한 뒤라 소개 문장이 늦게 나오는 셈입니다.
+D (오답): 이미 구체적인 어려움을 설명하는 중이라 소개 문장이 들어갈 자리가 아닙니다.
+[근거]
+근거 문장: Unlike orchestral conductors, who often lead ensembles centered around strings, wind ensemble conductors primarily work with woodwinds, brass, and percussion, requiring a different set of interpretive and technical skills.
+구조: 대조 Unlike orchestral conductors (who often lead ensembles centered around strings가 수식) / 주어 wind ensemble conductors / 동사 primarily work with / 목적어 woodwinds, brass, and percussion / 분사구 requiring a different set of interpretive and technical skills
+해석: 주로 현악기 중심의 합주단을 이끄는 관현악 지휘자와 달리, 관악 합주 지휘자는 주로 목관, 금관, 타악기와 함께 일하므로 다른 해석 능력과 기술이 필요합니다.
+[메모]
+넣을 문장의 their area of expertise(전문 분야)가 앞 문장의 목관, 금관, 타악기를 받고, a unique set of difficulties가 다음 문단 첫 문장 One challenge ...를 예고합니다. 그래서 첫 문단 끝인 [B]가 두 문단을 이어 주는 자리입니다. C는 어려움을 이미 꺼낸 뒤라 소개 문장이 늦습니다.
+
+@V 1j223nc
+area of expertise: 전문 분야
+orchestral: 관현악의
+woodwind: 목관악기
+brass: 금관악기
+percussion: 타악기
+
+@Q kpddk3
+[보기별]
+A (오답): 의료와 농업을 구별하려는 것이 아니라 둘 다에서 남용된다고 말합니다.
+B (오답): WHO가 문제를 과소평가했다는 말은 없고, 오히려 최대 위협으로 분류했습니다.
+C (오답): 쉽게 해결된다는 말은 없고, 전문가들이 아직 논쟁 중입니다.
+D (정답): 무분별한 항생제 사용이 내성균의 출현을 앞당겼다고 하여 AMR이 세계적 문제가 된 이유를 설명합니다.
+[근거]
+근거 문장: In particular, the widespread and often indiscriminate use of antibiotics in medicine and agriculture has accelerated the emergence of resistant bacteria.
+구조: 연결어 In particular / 주어 the widespread and often indiscriminate use of antibiotics (in medicine and agriculture가 수식) / 동사 has accelerated (현재완료) / 목적어 the emergence of resistant bacteria
+해석: 특히 의료와 농업에서 항생제를 널리, 그리고 흔히 무분별하게 사용하면서 내성균의 출현이 빨라졌습니다.
+[메모]
+앞 문장에서 AMR을 urgent public health challenge globally라고 한 뒤 In particular로 그 원인을 구체적으로 말합니다. has accelerated the emergence가 문제가 커진 이유를 보여 주므로 보기 D가 맞습니다. A는 medicine and agriculture가 나란히 나와 생기는 함정입니다.
+
+@V kpddk3
+indiscriminate: 무분별한
+antibiotic: 항생제
+emergence: 출현
+resistant bacteria: 내성균
+underscore: 강조하다
+
+@Q 1m3kb1p
+[보기별]
+A (정답): 유전자 돌연변이와 유전자 공유라는, 내성이 생기는 방식(mechanisms)을 설명합니다.
+B (오답): 제약 업계가 새 항생제를 늦게 만든다는 내용입니다.
+C (오답): 항생제의 수익성이 낮다는 경제적인 내용입니다.
+D (오답): 투자가 적다는 결과를 말할 뿐 내성의 원리가 아닙니다.
+[근거]
+근거 문장: Bacteria develop resistance through a multitude of mechanisms, including genetic mutations and the sharing of genes, which allow them to survive antibiotic treatment and proliferate.
+구조: 주어 Bacteria / 동사 develop / 목적어 resistance / 수식어 through a multitude of mechanisms (including genetic mutations and the sharing of genes는 예시) / 관계절 , which allow them to survive antibiotic treatment and proliferate (allow + 목적어 + to부정사)
+해석: 세균은 유전자 돌연변이와 유전자 공유를 비롯한 여러 방식으로 내성을 키우며, 이 방식들 덕분에 항생제 치료에서 살아남아 증식합니다.
+[메모]
+질문의 how antimicrobial resistance works는 "원리"를 묻는 것이고, 문장 속 mechanisms와 develop resistance through가 그 답입니다. B, C, D는 새 항생제 개발이 더딘 이유라는 다른 주제입니다. 문장 선택 문제는 질문의 핵심어와 같은 뜻의 단어를 찾으면 빠릅니다.
+
+@V 1m3kb1p
+mechanism: 방식, 작동 원리
+genetic mutation: 유전자 돌연변이
+proliferate: 증식하다
+a multitude of: 다수의
+survive: 살아남다
+
+@Q 13si39h
+[보기별]
+A (오답): 보험 회사는 나오지 않습니다.
+B (정답): 항생제는 만성 질환 약보다 수익이 낮아 투자를 덜 받는다고 했습니다.
+C (오답): 만성 질환 약을 만들기가 더 쉽다는 말은 없습니다.
+D (오답): 돌연변이 속도가 너무 빠르다는 말은 없습니다.
+[근거]
+근거 문장: Antibiotics often yield lower financial returns compared to medications for chronic diseases.
+구조: 주어 Antibiotics / 동사 often yield / 목적어 lower financial returns / 비교 compared to medications for chronic diseases
+해석: 항생제는 만성 질환 치료제에 비해 수익이 낮은 경우가 많습니다.
+[메모]
+앞 문장의 economic disincentives(경제적으로 의욕을 꺾는 요인)를 이 문장이 구체적으로 설명합니다. lower financial returns가 보기 B의 less profitable로 바뀌었습니다. C는 chronic diseases라는 단어를 가져와 엉뚱한 비교를 만든 함정입니다.
+
+@V 13si39h
+pharmaceutical industry: 제약 업계
+hamper: 방해하다
+disincentive: 의욕을 꺾는 요인
+financial return: 수익
+chronic disease: 만성 질환
+profitable: 수익성 있는
+
+@Q 1oy0z0a
+[보기별]
+A (오답): understandable은 "이해하기 쉬운"으로, comprehend(이해하다)를 떠올리게 하는 함정입니다.
+B (오답): well-researched는 "잘 조사된"입니다.
+C (정답): comprehensive는 "포괄적인, 빠짐없는"이라 thorough와 같습니다.
+D (오답): cost-effective는 "비용 효율적인"입니다.
+[근거]
+근거 문장: Addressing AMR requires a comprehensive and coordinated international strategy.
+구조: 주어 Addressing AMR (동명사구) / 동사 requires / 목적어 a comprehensive and coordinated international strategy (형용사 두 개가 strategy 수식)
+해석: AMR에 대처하려면 포괄적이고 조율된 국제 전략이 필요합니다.
+[메모]
+이어지는 문장들에서 처방 규제, 제약사 지원, 대중 교육처럼 여러 방면의 대책을 나열하므로 "빠짐없이 아우르는"이라는 뜻임을 알 수 있습니다. understandable은 comprehensible(이해할 수 있는)과 헷갈리게 만드는 함정입니다. comprehensive와 comprehensible을 구별해 두세요.
+
+@V 1oy0z0a
+comprehensive: 포괄적인
+coordinated: 조율된
+address: (문제를) 다루다, 대처하다
+thorough: 빈틈없는, 철저한
+comprehensible: 이해할 수 있는
+
+@Q gowyqn
+[보기별]
+A (정답): 감염 예방 대책에 투자를 늘리자는 내용은 지문에 없습니다.
+B (오답): stringent regulations on antibiotic prescriptions로 나옵니다.
+C (오답): Financial incentives for pharmaceutical companies로 나옵니다.
+D (오답): 신중한 항생제 사용을 알리는 공중 보건 캠페인(public health campaigns)으로 나옵니다.
+[근거]
+근거 문장: Implementing stringent regulations on antibiotic prescriptions can curb misuse but might not eliminate it completely.
+구조: 주어 Implementing stringent regulations on antibiotic prescriptions (동명사구) / 동사 can curb · might not eliminate (but으로 대조) / 목적어 misuse · it (= misuse) / 수식어 completely
+해석: 항생제 처방에 엄격한 규제를 적용하면 남용을 억제할 수는 있지만 완전히 없애지는 못할 수도 있습니다.
+[메모]
+둘째 문단 후반부에 대책 세 가지(처방 규제, 제약사 지원, 대중 교육)가 차례로 나옵니다. 보기 B, C, D는 이를 바꿔 말한 것입니다. A는 investment라는 단어가 앞에서 항생제 개발 투자가 적다는 맥락으로 나와 언급된 것처럼 보이는 함정입니다.
+
+@V gowyqn
+stringent: 엄격한
+prescription: 처방
+curb: 억제하다
+incentive: 장려책
+judicious: 신중한, 현명한
+contentious: 논란이 많은
+
+@Q 1u8dnrz
+[보기별]
+A (오답): focus on도 on과 어울려 헷갈리지만 "초점을 맞추다"라서 의존의 뜻이 없습니다.
+B (오답): build는 "쌓다, 짓다"입니다.
+C (오답): act는 "작용하다, 행동하다"입니다.
+D (정답): hinge on은 "~에 달려 있다"라서 depends와 같습니다.
+[근거]
+근거 문장: Biochemical systems theory, a potent framework for simulating biochemical processes, hinges on mathematical models for predicting the interactions of molecules within cells.
+구조: 주어 Biochemical systems theory / 동격 a potent framework for simulating biochemical processes / 동사 hinges on / 목적어 mathematical models (for predicting the interactions of molecules within cells가 수식)
+해석: 생화학 과정을 모의 실험하는 강력한 틀인 생화학 시스템 이론은 세포 안 분자들의 상호작용을 예측하는 수학 모델에 달려 있습니다.
+[메모]
+hinge는 문의 "경첩"이라 hinge on은 "~에 달려 있다, ~에 의존하다"입니다. 둘째 문단의 it is reliant on precise data inputs도 같은 의존의 뜻이라 확인할 수 있습니다. focuses on은 그럴듯하지만, 이론이 수학 모델 없이는 성립하지 않는다는 의미를 담지 못합니다.
+
+@V 1u8dnrz
+hinge on: ~에 달려 있다
+potent: 강력한
+molecule: 분자
+interaction: 상호작용
+metabolic pathway: 대사 경로
+
+@Q 1ieqvr2
+[보기별]
+A (정답): 1문단은 이론과 그 가능성을 소개하고, 2문단은 정확한 데이터에 의존해 신뢰성이 흔들릴 수 있다는 약점을 말합니다.
+B (오답): 해결책을 내놓지 않습니다.
+C (오답): 다른 이론을 대안으로 내놓지 않습니다.
+D (오답): 성공 사례가 아니라 신뢰성에 대한 의문을 다룹니다.
+[근거]
+근거 문장: While the theory enables simulations of complex cellular behavior, it is reliant on precise data inputs.
+구조: 양보 While the theory enables simulations of complex cellular behavior / 주어 it (= the theory) / 동사 is / 보어 reliant on precise data inputs
+해석: 이 이론은 복잡한 세포 활동을 모의 실험할 수 있게 해 주지만, 정확한 데이터 입력에 의존합니다.
+[메모]
+2문단 첫 문장이 While로 장점을 인정한 뒤 약점을 꺼냅니다. 이어지는 Erroneous data can skew predictions와 raises questions about the theory's reliability가 보기 A의 shortcoming입니다. D는 drug development라는 응용 분야가 나와 끌리지만, 그 부분도 불확실성을 말하는 내용입니다.
+
+@V 1ieqvr2
+reliant on: ~에 의존하는
+data input: 데이터 입력
+cellular: 세포의
+shortcoming: 단점, 결점
+alternative: 대안
+
+@Q 155tts3
+[보기별]
+A (정답): 약물 개발에서는 예측이 매우 중요하지만 불확실성이 크다고 하며, 잘못된 데이터가 예측을 왜곡한다는 앞 내용을 강조합니다.
+B (오답): 이 이론 덕분에 업계가 바뀌었다는 말은 없습니다.
+C (오답): 신뢰성 문제가 해결된 것이 아니라 의문이 생긴다고 했습니다.
+D (오답): 신뢰성이 덜 중요하다는 말은 없고, 오히려 예측이 매우 중요하다(crucial)고 했습니다.
+[근거]
+근거 문장: That interplay raises questions about the theory's reliability, particularly in drug development, where predicting compounds' effects on metabolic pathways is crucial yet fraught with uncertainty.
+구조: 주어 That interplay / 동사 raises / 목적어 questions about the theory's reliability / 수식어 particularly in drug development / 관계부사절 , where predicting compounds' effects on metabolic pathways is crucial yet fraught with uncertainty
+해석: 그런 상호작용 때문에 이론의 신뢰성에 의문이 생기는데, 특히 화합물이 대사 경로에 미치는 영향을 예측하는 일이 매우 중요하면서도 불확실성이 큰 약물 개발에서 그렇습니다.
+[메모]
+약물 개발은 particularly로 신뢰성 문제가 특히 심각한 분야로 소개됩니다. 바로 앞의 Erroneous data can skew predictions와 연결되어 정확한 데이터의 중요성을 강조하므로 보기 A가 맞습니다. B는 drug development를 성공 사례로 오해하게 만드는 함정입니다.
+
+@V 155tts3
+erroneous: 잘못된
+skew: 왜곡하다
+interplay: 상호작용
+compound: 화합물
+reliability: 신뢰성
+
+@Q 12941ax
+[보기별]
+A (오답): 윤리학자들이 근거 없다고 일축했다는 말은 없습니다.
+B (정답): 윤리 논의가 생화학 네트워크만큼 역동적이라고 했으므로 아직 끝나지 않고 계속되고 있습니다.
+C (오답): 정밀한 모델링으로 우려가 줄었다는 말은 없습니다.
+D (오답): 연구자들이 이론을 버린다는 말은 없습니다.
+[근거]
+근거 문장: As the field evolves, ethical discussions are as dynamic as the biochemical networks themselves.
+구조: 때 As the field evolves / 주어 ethical discussions / 동사 are / 보어 as dynamic as the biochemical networks themselves (as + 형용사 + as 동등 비교)
+해석: 이 분야가 발전함에 따라 윤리적 논의도 생화학 네트워크 자체만큼이나 역동적으로 이어지고 있습니다.
+[메모]
+dynamic(역동적인, 계속 변하는)이라는 표현이 논의가 아직 진행 중임을 암시합니다. 이것이 보기 B의 far from being completely resolved로 추론됩니다. A, C, D는 논의가 끝났거나 이론을 포기한다는 쪽이라 지문의 분위기와 반대입니다.
+
+@V 12941ax
+ethical implication: 윤리적 영향
+dynamic: 역동적인, 계속 변하는
+evolve: 발전하다
+dismiss: 일축하다
+far from: 전혀 ~이 아닌
+
+@Q xt7i9u
+[보기별]
+A (오답): 앞 문장은 윤리 논쟁이 있다는 일반적인 말이라 these actions가 가리킬 행동이 아직 없습니다.
+B (정답): 연구자들이 개입할 과정을 찾아낸다는 문장 뒤에서 these actions로 그 행동을 받고, 이어 Yet this provokes concerns로 우려가 이어집니다.
+C (오답): Yet 문장이 이미 우려를 말한 뒤라 these actions가 가리킬 연구자의 행동과 멀어집니다.
+D (오답): 결론 문장 뒤에 다시 세부 우려가 나오게 되어 흐름이 어색합니다.
+[근거]
+근거 문장: By scrutinizing biological systems, researchers identify processes ripe for intervention.
+구조: 방법 By scrutinizing biological systems / 주어 researchers / 동사 identify / 목적어 processes (ripe for intervention이 뒤에서 수식)
+해석: 연구자들은 생물 시스템을 면밀히 살펴 개입하기에 알맞은 과정을 찾아냅니다.
+[메모]
+넣을 문장의 these actions는 바로 앞에 사람의 행동이 있어야 하는데, scrutinizing과 identify processes ripe for intervention이 그 행동입니다. 그래서 이 문장 바로 뒤, Yet 문장 앞인 [B]가 맞습니다. C는 이미 우려를 말한 뒤라 these actions가 가리킬 대상이 멀어집니다.
+
+@V xt7i9u
+scrutinize: 면밀히 조사하다
+ripe for: ~하기에 알맞은
+intervention: 개입
+blur the line: 경계를 흐리다
+granular: 아주 세밀한
+adversely: 해롭게, 불리하게

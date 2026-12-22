@@ -1,0 +1,355 @@
+@Q 1ono52j
+[보기별]
+A (오답): 산성화가 산호의 성장을 돕는다는 말은 없고, 오히려 골격을 약하게 만든다고 했습니다.
+B (오답): 탄산칼슘 골격을 유지하기 어렵게 만든다고 했으므로 정반대입니다.
+C (정답): 구조가 약해지고 침식과 파손에 더 취약해진다고 했으므로 더 쉽게 부서집니다.
+D (오답): 산호와 조류의 공생 관계를 방해한다(disrupts)고 했으므로 반대입니다.
+[근거]
+근거 문장: The acidic water makes it difficult for corals to maintain their calcium carbonate skeletons, leading to weakened structures and increased vulnerability to erosion and breakage.
+구조: 주어 The acidic water / 동사 makes / 가목적어 it / 목적격 보어 difficult / 진목적어 for corals to maintain their calcium carbonate skeletons / 분사구 leading to weakened structures and increased vulnerability to erosion and breakage (결과)
+해석: 산성화된 바닷물 때문에 산호는 탄산칼슘 골격을 유지하기 어려워지고, 그 결과 구조가 약해져 침식과 파손에 더 취약해집니다.
+[메모]
+첫 문단 후반의 산호 설명이 근거입니다. weakened structures와 increased vulnerability to breakage가 보기 C의 break more easily로 바뀌었습니다. D는 같은 문단의 symbiotic relationships를 가져와 disrupts를 improves로 뒤집은 함정입니다.
+
+@V 1ono52j
+acidification: 산성화
+calcium carbonate: 탄산칼슘
+skeleton: 골격
+vulnerability: 취약성
+erosion: 침식
+breakage: 파손, 부서짐
+
+@Q 110ptr4
+[보기별]
+A (오답): 연체동물이 플랑크톤을 먹는다는 말은 없습니다. 플랑크톤은 다음 문장에서 따로 다루는 생물입니다.
+B (정답): 산성 환경에서 껍데기를 만드는 데 어려움을 겪는다는 지문 문장과 같습니다.
+C (오답): 이산화탄소는 생존에 필요한 것이 아니라 산성화를 일으키는 원인입니다.
+D (오답): 연체동물이 산호초를 서식지로 삼는다는 말은 없습니다.
+[근거]
+근거 문장: Mollusks, including oysters and clams, struggle to develop their shells in acidic conditions, which can lead to reduced survival rates and impact the aquaculture industry.
+구조: 주어 Mollusks (including oysters and clams가 삽입되어 예시) / 동사 struggle / 목적어 to develop their shells (struggle to: ~하느라 애를 먹다) / 수식어 in acidic conditions / 관계절 , which can lead to reduced survival rates and impact the aquaculture industry (앞 내용 전체를 받음)
+해석: 굴과 조개를 비롯한 연체동물은 산성 환경에서 껍데기를 만드는 데 어려움을 겪으며, 이 때문에 생존율이 떨어지고 양식업에도 영향을 줄 수 있습니다.
+[메모]
+둘째 문단 첫 문장이 근거이고, 보기 B가 지문 표현을 거의 그대로 썼습니다. A는 바로 다음 문장의 plankton과 food web을 엮어 만든 함정인데, 연체동물과 플랑크톤의 먹이 관계는 지문에 나오지 않습니다.
+
+@V 110ptr4
+mollusk: 연체동물
+oyster: 굴
+clam: 조개
+survival rate: 생존율
+aquaculture: 양식업
+
+@Q 2hx9m2
+[보기별]
+A (오답): 새로운 문제가 아니라 같은 산성화의 피해를 다른 생물로 넓혀 설명합니다.
+B (정답): 산호의 피해에 이어 연체동물과 플랑크톤의 피해를 덧붙이므로 영향의 목록을 이어 갑니다.
+C (오답): 해결책(mitigate)은 마지막 문단의 내용입니다.
+D (오답): 앞 내용과 모순되는 예가 아니라 같은 방향의 피해 사례입니다.
+[근거]
+근거 문장: Plankton, at the base of the marine food web, also faces challenges, as their shells become more fragile, affecting their ability to reproduce and survive.
+구조: 주어 Plankton (at the base of the marine food web이 삽입) / 수식어 also (추가) / 동사 faces / 목적어 challenges / 이유 as their shells become more fragile / 분사구 affecting their ability to reproduce and survive (결과)
+해석: 해양 먹이 사슬의 맨 아래에 있는 플랑크톤도 껍데기가 더 약해져 번식하고 살아남는 능력에 영향을 받는 어려움을 겪습니다.
+[메모]
+이 문제는 산호 부분(Coral reefs are among the most affected ...)을 둘째 문단으로, 연체동물과 플랑크톤 부분을 셋째 문단으로 보고 있습니다(현재 지문에서는 산호 부분이 첫 문단 안에 합쳐져 있습니다). 산호 → 연체동물 → 플랑크톤으로 피해가 이어지고 also가 추가 신호입니다. 화면의 문단 번호만 세면 C처럼 보일 수 있지만, 해결책은 마지막 문단의 내용이고 키는 피해 목록의 연결을 묻습니다.
+
+@V 2hx9m2
+fragile: 약한, 깨지기 쉬운
+reproduce: 번식하다
+food web: 먹이 그물, 먹이 사슬
+face challenges: 어려움을 겪다
+contradict: 모순되다, 반박하다
+
+@Q 1vcbqv3
+[보기별]
+A (오답): 배출 감축은 함께 나열된 다른 노력일 뿐, 적응 전략이 그것을 강조하려고 나온 것은 아닙니다.
+B (오답): 현재의 노력이 효과가 없다는 말은 없습니다.
+C (오답): 해양 지역 보호도 노력 목록에 들어 있으므로 필요 없다는 주장과 반대입니다.
+D (정답): 완화 노력 가운데 하나로, 해양 생물이 산성화에 적응하도록 돕는 해결책을 소개한 것입니다.
+[근거]
+근거 문장: Efforts to mitigate ocean acidification include reducing CO2 emissions, protecting marine areas, and researching adaptive strategies for marine life.
+구조: 주어 Efforts (to mitigate ocean acidification이 수식) / 동사 include / 목적어 reducing CO2 emissions, protecting marine areas, and researching adaptive strategies for marine life (동명사 세 개 병렬)
+해석: 해양 산성화를 완화하려는 노력에는 이산화탄소 배출 줄이기, 해양 지역 보호, 해양 생물의 적응 전략 연구가 포함됩니다.
+[메모]
+마지막 문단 첫 문장이 근거입니다. Efforts to mitigate가 보기 D의 potential solutions로, adaptive strategies가 help ... cope로 바뀌었습니다. A는 같은 문장에 나와 끌리지만 세 가지 노력은 대등하게 나열되어 있을 뿐입니다.
+
+@V 1vcbqv3
+mitigate: 완화하다
+emission: 배출(량)
+adaptive: 적응의, 적응을 돕는
+cope with: ~에 대처하다
+ineffective: 효과 없는
+
+@Q m6zx83
+[보기별]
+A (정답): 산성화의 원인, 산호·연체동물·플랑크톤에 미치는 영향, 완화 노력을 차례로 설명하므로 글 전체를 담습니다.
+B (오답): 세 생물의 경제적 가치를 비교하지 않습니다. 양식업은 한 번 언급될 뿐입니다.
+C (오답): 양식업은 피해를 입는 쪽이고, 원인은 대기 중 이산화탄소입니다.
+D (오답): 탄산이 발견된 역사는 나오지 않습니다.
+[근거]
+근거 문장: Ocean acidification is a significant environmental issue resulting from increased carbon dioxide (CO2) levels in the atmosphere.
+구조: 주어 Ocean acidification / 동사 is / 보어 a significant environmental issue / 분사구 resulting from increased carbon dioxide (CO2) levels in the atmosphere (원인)
+해석: 해양 산성화는 대기 중 이산화탄소 농도가 높아져서 생기는 심각한 환경 문제입니다.
+[메모]
+지문은 원인(이산화탄소가 녹아 탄산이 됨) → 생물별 피해 → 완화 노력의 순서로 짜여 있고, 보기 A의 occurs, affects, may be addressed가 이 세 부분과 그대로 맞습니다. C는 aquaculture라는 지문 단어를 쓰지만 원인과 피해자를 뒤바꾼 함정입니다.
+
+@V m6zx83
+dissolve: 녹다, 용해되다
+carbonic acid: 탄산
+atmosphere: 대기
+address: (문제를) 다루다, 해결하다
+primary cause: 주된 원인
+
+@V 1vweq5y
+subtle: 미묘한, 알아채기 어려운
+faint: 희미한, 약한
+microseism: 미세 지진동
+vibration: 진동
+constant: 끊임없는
+
+@V 19mbzs7
+collide: 부딪치다, 충돌하다
+pressure variation: 압력 변화
+seismic wave: 지진파
+seismometer: 지진계
+vigorously: 세차게, 힘차게
+
+@V hmltjl
+crust: 지각
+mantle: 맨틀
+rock density: 암석 밀도
+fault: 단층
+fracture: 균열
+alter: 바꾸다
+
+@V 14sshzk
+exploration: 탐사
+drilling site: 시추 장소
+subsurface: 지하의, 표면 아래의
+invasive: 땅을 파헤치는, 침습적인
+pinpoint: 정확히 찾아내다
+
+@V 1621ypy
+mask: 가리다, 묻히게 하다
+state-of-the-art: 최첨단의
+filtering method: 걸러 내는 방법
+cross-reference: 서로 대조하다
+employ: 사용하다
+outdatedness: 낡음, 구식임
+
+@V dbkp2q
+polarized light: 편광
+invaluable: 매우 귀중한
+glare: 눈부심
+reflective surface: 반사하는 표면
+property: 성질, 특성
+
+@V dg8r5h
+crystal lattice: 결정 격자
+uncover: 드러내다
+birefringent: 복굴절의
+composition: 구성, 성분
+alter: 바꾸다
+
+@V slcss8
+instrumental: 중요한 역할을 하는
+amyloid plaque: 아밀로이드 판
+indication: 징후, 표시
+diagnose: 진단하다
+controversial: 논란이 많은
+
+@V 1slsd39
+aviation: 항공
+obscure: 가리다, 보기 어렵게 하다
+visual cue: 시각적 단서
+instrument reading: 계기판 수치
+navigation: 운항, 항법
+
+@Q 8zkh81
+[보기별]
+A (정답): 첫 문단의 결정(무기물) 이야기에서 생물학으로 넘어가는 다리 역할을 하므로 In biology 문단 바로 앞이 맞습니다.
+B (오답): Such techniques 앞은 이미 생물학 설명이 진행 중이라 새 분야를 여는 문장이 들어가기에 늦습니다.
+C (오답): However 앞은 장점에서 단점으로 넘어가는 자리라 적용 범위를 넓히는 문장과 맞지 않습니다.
+D (오답): 생물학 설명이 끝난 뒤에 두면 새 분야를 소개하는 문장이 이끌 내용이 없습니다.
+[근거]
+근거 문장: In biology, polarized light uncovers structural details of cells and tissues, facilitating breakthroughs in understanding cellular organization and disease mechanisms.
+구조: 수식어 In biology (새 분야 소개) / 주어 polarized light / 동사 uncovers / 목적어 structural details of cells and tissues / 분사구 facilitating breakthroughs in understanding cellular organization and disease mechanisms (결과)
+해석: 생물학에서 편광은 세포와 조직의 구조를 자세히 드러내어, 세포의 짜임과 질병의 원리를 이해하는 데 큰 진전을 가져옵니다.
+[메모]
+삽입 문장의 the inorganic world는 첫 문단의 crystals를 가리키고, not limited to는 다른 분야로도 넓어진다는 신호입니다. 바로 뒤에 In biology가 와야 무기물 → 생물이라는 전환이 자연스럽습니다. B는 생물학 이야기 한가운데라서 전환 문장이 놓이기에 너무 늦은 자리입니다.
+
+@V 8zkh81
+inorganic: 무기물의, 생물이 아닌
+be not limited to: ~에 한정되지 않다
+microstructural: 미세 구조의
+facilitate: 촉진하다, 쉽게 하다
+breakthrough: 큰 진전, 돌파구
+
+@V 1teengj
+playwriting: 극작, 희곡 쓰기
+theatrical landscape: 연극계의 모습
+linear storytelling: 시간 순서대로의 이야기 전개
+spectatorship: 관람, 관람 방식
+involvement: 참여
+
+@V t7cagu
+break the fourth wall: 제4의 벽을 허물다
+address: ~에게 직접 말을 걸다
+be absorbed in: ~에 빠져들다
+illusion: 환상, 착각
+immersion: 몰입
+participation: 참여
+
+@V gm623
+hypothesis: 가설
+conjecture: 추측, 가설
+merely: 단지
+container: 그릇, 담는 것
+critique: 비평하다
+counterargument: 반론
+
+@V 1i0r3qf
+evoke: 불러일으키다
+reshape: 새롭게 바꾸다
+dynamics: 상호 작용, 역학 관계
+the human condition: 인간의 삶, 인간의 조건
+anticipate: 예상하다
+
+@V 1jbyx1t
+nonlinear narrative: 비선형 서사
+chronological order: 시간 순서
+fragmented: 조각난
+reconstruct: 다시 짜 맞추다
+cast: 출연진
+
+@V qhj7jl
+migration: 이동
+wintering ground: 월동지
+breeding ground: 번식지
+frigid: 몹시 추운
+survival advantage: 생존상의 이점
+widespread: 널리 퍼진
+
+@V kin4tv
+abundant: 풍부한
+availability: 구할 수 있는 정도
+algae: 조류 (물속의 식물 같은 생물)
+zooplankton: 동물성 플랑크톤
+in turn: 다시, 차례로
+prey: 먹잇감
+
+@V o3e9ov
+Arctic tern: 북극제비갈매기
+undertake: (일을) 하다, 떠맡다
+polar region: 극지방
+feed on: ~을 먹고 살다
+marine: 바다의
+
+@V 14w2i9u
+rock ptarmigan: 바위뇌조
+sedentary: 한곳에 머무는
+divergence: 차이, 갈라짐
+adaptation: 적응
+contrast A to B: A를 B와 대조하다
+
+@V djyywc
+universal gravitation: 만유인력
+mass: 질량
+terrestrial: 지구의, 지상의
+framework: 틀, 체계
+general relativity: 일반 상대성 이론
+confirm: 확인하다
+
+@V nxqhr
+gravitational lensing: 중력 렌즈 현상
+curvature: 휘어짐, 곡률
+spacetime: 시공간
+massive body: 질량이 큰 천체
+superior: 더 나은, 우월한
+
+@V 1ilq689
+microgravity: 미세 중력
+minimize: 최소화하다
+eliminate: 완전히 없애다
+aboard: (우주선 등에) 탄, 안에
+
+@V 1ghe8wu
+molecular structure: 분자 구조
+atomic structure: 원자 구조
+flawed: 결함이 있는
+rational drug design: 합리적 약물 설계
+target: 겨냥하다
+
+@Q jnbo2e
+[보기별]
+A (오답): [A] 앞 문장은 단백질 결정을 분석한다는 내용뿐이라 중력 문제가 아직 나오지 않아 For instance가 받을 대상이 없습니다.
+B (정답): 중력이 결정의 고른 성장을 방해한다는 문장 바로 뒤라, 고르지 않게 자라 모양이 뒤틀린다는 예시가 자연스럽게 이어집니다.
+C (오답): [C] 앞 문장은 미세 중력에서 중력의 영향이 줄어든다는 내용이라 뒤틀림의 예와 맞지 않습니다.
+D (오답): [D] 앞 문장은 우주에서 자란 결정의 장점이라 흐름이 거꾸로 됩니다.
+[근거]
+근거 문장: However, on Earth, gravity interferes with the uniform growth of crystals.
+구조: 연결어 However / 장소 on Earth / 주어 gravity / 동사 interferes with (~을 방해하다) / 목적어 the uniform growth of crystals
+해석: 하지만 지구에서는 중력이 결정의 고른 성장을 방해합니다.
+[메모]
+삽입 문장의 For instance와 grow unevenly가 단서입니다. uniform growth를 방해한다는 일반적인 말 바로 뒤에 grow unevenly라는 구체적인 예가 와야 하고, heavier components settle도 중력 때문에 생기는 일입니다. D는 결정이 크고 고르게 자란다는 우주의 장점 뒤라 내용이 정반대로 이어집니다.
+
+@V jnbo2e
+unevenly: 고르지 않게
+settle: 가라앉다
+distortion: 뒤틀림, 변형
+interfere with: ~을 방해하다
+uniform: 고른, 균일한
+
+@Q 1m9nf4b
+[보기별]
+A (정답): 뉴턴의 모델로는 설명하지 못한 현상을 아인슈타인의 이론이 설명한 예이므로, 아인슈타인 이론이 더 뛰어난 이유를 보여 줍니다.
+B (오답): 아인슈타인이 예측한(predicted) 것은 블랙홀과 중력파이고, 중력 렌즈는 설명한(explained) 현상입니다.
+C (오답): 중력 렌즈는 뉴턴의 법칙으로 설명할 수 없었던 현상이므로 반대입니다.
+D (오답): 지상과 행성의 운동은 뉴턴 이론을 소개할 때 나온 말로 중력 렌즈와 관계없습니다.
+[근거]
+근거 문장: This shift explained phenomena Newton's model could not, such as the bending of light near massive bodies (gravitational lensing).
+구조: 주어 This shift / 동사 explained / 목적어 phenomena (Newton's model could not 뒤에 explain 생략, 관계대명사 생략) / 예시 such as the bending of light near massive bodies (gravitational lensing)
+해석: 이 변화 덕분에 질량이 큰 천체 근처에서 빛이 휘는 현상(중력 렌즈)처럼 뉴턴의 모델이 설명하지 못한 현상들이 설명되었습니다.
+[메모]
+중력 렌즈는 Newton's model could not 뒤에 예시로 붙어 있어, 아인슈타인 이론이 뉴턴 이론보다 더 많은 것을 설명한다는 근거로 쓰였습니다. 이 대비가 보기 A의 superior로 바뀌었습니다. B는 바로 다음 문장의 predicted를 끌어온 함정이니 설명과 예측을 구별하세요.
+
+@V 1m9nf4b
+phenomenon: 현상 (복수 phenomena)
+bend: 휘다
+redefine: 새롭게 정의하다
+revolution: 혁명
+illustrate: 예를 들어 보여 주다
+
+@Q vhu9wo
+[보기별]
+A (오답): ■1 앞 문장은 단백질 결정을 분석해 구조를 알아낸다는 내용이라, 고르지 않은 성장의 예가 들어갈 근거가 없습니다.
+B (정답): ■2 앞 문장이 지구에서는 중력이 결정의 고른 성장을 방해한다고 하므로, For instance로 그 구체적인 예를 드는 자리입니다.
+C (오답): ■3 앞 문장은 미세 중력에서 중력의 영향이 줄어든다는 해결 쪽 이야기라 문제의 예가 오기에 늦습니다.
+D (오답): ■4 앞 문장은 우주에서 자란 결정이 더 크고 결함이 적다는 장점이라 뒤틀림의 예와 맞지 않습니다.
+[근거]
+근거 문장: However, on Earth, gravity interferes with the uniform growth of crystals.
+구조: 연결어 However (대조) / 장소 on Earth / 주어 gravity / 동사 interferes with / 목적어 the uniform growth of crystals
+해석: 하지만 지구에서는 중력이 결정이 고르게 자라는 것을 방해합니다.
+[메모]
+삽입 문장은 For instance로 시작하므로 앞에 일반적인 진술이 있어야 합니다. interferes with the uniform growth(고른 성장 방해)가 grow unevenly ... distortions(고르지 않은 성장과 뒤틀림)로 구체화됩니다. ■3은 같은 중력 이야기라 헷갈리지만 이미 해결책(미세 중력)으로 넘어간 뒤입니다.
+
+@V vhu9wo
+grow unevenly: 고르지 않게 자라다
+component: 성분, 구성 요소
+distortion: 뒤틀림, 변형
+uniform growth: 고른 성장
+flawed: 결함이 있는
+
+@T 1toajym
+해양 산성화는 대기 중 이산화탄소(CO2) 농도가 높아져서 생기는 심각한 환경 문제입니다. 이산화탄소가 바닷물에 녹으면 탄산이 만들어지고, 이것이 바다의 pH를 낮춥니다. 이런 산성도의 변화는 해양 생물, 특히 산호, 연체동물, 일부 플랑크톤 종처럼 탄산칼슘 껍데기를 가진 생물에 영향을 줍니다. 산호초는 해양 산성화의 영향을 가장 많이 받는 생물 가운데 하나입니다. 산성화된 바닷물 때문에 산호는 탄산칼슘 골격을 유지하기 어려워지고, 그 결과 구조가 약해져 침식과 파손에 더 취약해집니다. 이 과정은 산호와 조류 사이의 공생 관계도 방해해 산호초 생태계에 더 큰 해를 끼칩니다.
+
+굴과 조개를 비롯한 연체동물은 산성 환경에서 껍데기를 만드는 데 어려움을 겪으며, 이 때문에 생존율이 떨어지고 양식업에도 영향을 줄 수 있습니다. 해양 먹이 사슬의 맨 아래에 있는 플랑크톤도 껍데기가 더 약해져 번식하고 살아남는 능력에 영향을 받는 어려움을 겪습니다.
+
+해양 산성화를 완화하려는 노력에는 이산화탄소 배출 줄이기, 해양 지역 보호, 해양 생물의 적응 전략 연구가 포함됩니다. 이 문제에 대처하는 것은 생물 다양성을 지키고 해양 생태계의 건강을 유지하는 데 매우 중요합니다.
+
+@T 1c0u3ay
+편광은 한 평면에서만 진동하는 파동으로 이루어진 빛으로, 물이나 도로 같은 반사면에서 오는 눈부심을 줄여 주는 선글라스라는 익숙한 쓰임새 말고도 여러 용도가 있습니다. 특정 과학 분야에서 편광은 물질의 숨겨진 성질을 드러내는 데 매우 귀중합니다. 예를 들어 연구자들이 결정의 내부 구조를 연구할 때, 편광은 결정 격자 안의 서로 다른 광학 경로와 다르게 상호 작용하기 때문에 보통 빛으로는 얻을 수 없는 정보를 줍니다.
+
+[A] 생물학에서 편광은 세포와 조직의 구조를 자세히 드러내어, 세포의 짜임과 질병의 원리를 이해하는 데 큰 진전을 가져옵니다. 이는 복굴절 물질에서 특히 그러한데, 이런 물질은 빛의 편광을 바꾸어 섬유의 배열이나 세포 안의 짜임 같은 미세 구조의 패턴을 드러내고, 과학자들이 세포의 밀도와 구성의 차이를 평가하도록 돕습니다. [B] 이런 기법은 알츠하이머병의 징후인 뇌 조직 속 아밀로이드 판을 찾아내는 데 중요한 역할을 해 왔습니다. [C] 하지만 편광을 쓰는 것이 언제나 이로운 것은 아닙니다. 항공 분야에서는 조종사들이 편광 렌즈를 피하기도 하는데, 비행에 꼭 필요한 계기판 수치 같은 중요한 시각 정보를 가릴 수 있기 때문입니다. 따라서 편광은 눈부심을 줄여 어떤 시야 문제를 해결할 수 있지만 꼭 필요한 시각 정보를 방해할 수도 있으므로, 실제로 쓰기 전에 상황을 신중하게 따져 보아야 합니다. [D]
+
+@T ey0tvg
+중력이라는 개념은 시간이 흐르며 발전해 왔습니다. 17세기에 아이작 뉴턴은 중력을 질량 사이에 작용하는 보편적인 힘으로 설명했고, 이를 만유인력의 법칙으로 정리했습니다. 이 이론은 지상의 운동과 행성의 운동을 모두 이해할 수 있는 보편적이고 수학적인 틀을 제공했습니다. 그러나 1915년 알베르트 아인슈타인은 일반 상대성 이론을 내놓으며 중력을 질량과 에너지 때문에 생기는 시공간의 휘어짐으로 새롭게 정의했습니다. 이 변화 덕분에 질량이 큰 천체 근처에서 빛이 휘는 현상(중력 렌즈)처럼 뉴턴의 모델이 설명하지 못한 현상들이 설명되었습니다. 물리학의 혁명이 된 아인슈타인의 이론은 블랙홀과 중력파도 예측했는데, 이 현상들은 나중에 관측으로 확인되었습니다. 중력 물리학의 이론적 발전은 신약 개발 같은 실용적인 분야에도 쓰이게 되었습니다. 단백질은 흔히 결정을 이루는데, 이 결정을 분석하면 단백질의 분자 구조를 알아낼 수 있습니다. [A] 하지만 지구에서는 중력이 결정의 고른 성장을 방해합니다. [B] 국제 우주 정거장(ISS) 안처럼 미세 중력 환경에서는 중력의 영향이 최소로 줄어듭니다. [C] 우주에서 자란 결정은 지구에서 자란 결정보다 더 크고, 더 고르며, 결함이 적은 경향이 있어서 연구자들이 결정의 원자 구조를 더 정확하게 밝혀낼 수 있습니다. [D] 이는 합리적 약물 설계에 매우 중요한데, 과학자들이 질병과 관련된 단백질을 정확히 겨냥하는 약을 개발할 수 있게 해 주기 때문입니다.

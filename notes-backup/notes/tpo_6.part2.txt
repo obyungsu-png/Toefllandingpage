@@ -1,0 +1,391 @@
+@Q 10tybts
+[보기별]
+A (오답): 질문의 music을 musical instruments로 반복한 함정입니다. 프로젝터 수리와 관계없습니다.
+B (오답): projector에서 떠올리기 쉬운 presentation으로 유도하는 함정입니다.
+C (오답): Who 질문에는 Yes로 답할 수 없고, 예산 이야기도 관계없습니다.
+D (정답): 지금은 시설 관리팀이 근무하지 않는다고 해서, 당장 고칠 사람이 없다는 뜻을 간접적으로 전합니다.
+[근거]
+근거 문장: Who can repair the projector in the music room right now?
+구조: 의문사 주어 Who / 조동사 can / 동사 repair / 목적어 the projector (in the music room이 수식) / 때 right now
+해석: 지금 음악실 프로젝터를 고칠 수 있는 사람이 누구예요?
+[메모]
+Who 질문이지만 사람 이름 대신 "지금은 담당자가 없다"는 간접 답이 정답입니다. 질문 끝의 right now가 핵심이고, D의 currently off duty가 바로 그 시점에 맞춰 답합니다. A는 music, B는 projector와 이어지는 presentation으로 소리와 연상을 이용한 함정입니다.
+[정답 이유]
+지금 고칠 사람을 묻자 D는 "Maintenance is currently off duty."라고 시설 관리팀이 지금 근무하지 않는다고 답합니다. 즉 지금은 고칠 사람이 없다는 뜻입니다.
+
+@V 10tybts
+repair: 고치다, 수리하다
+projector: 프로젝터, 영사기
+maintenance: (건물·시설) 관리팀, 유지 보수
+off duty: 근무 중이 아닌, 비번인
+currently: 현재, 지금
+budget: 예산
+
+@Q 61437u
+[보기별]
+A (오답): 무언가가 그렇다고 동의하는 말이라 부탁에 대한 답이 되지 않습니다.
+B (오답): music에서 떠올리기 쉬운 concert와 noisy로 유도하는 함정입니다.
+C (정답): Sure로 부탁을 받아들이고 sorry about that으로 사과까지 해서 가장 자연스럽습니다.
+D (오답): turn down의 turn과 소리가 비슷한 return을 넣은 함정이고, it이 가리키는 것도 없습니다.
+[근거]
+근거 문장: Could you turn your music down a little? I'm trying to study.
+구조: 요청 Could you / 동사 turn down (turn + 목적어 + down: 이어동사 사이에 목적어) / 목적어 your music / 수식어 a little · 주어 I / 동사 am trying / 목적어 to study
+해석: 음악 소리 좀 줄여 줄래요? 공부하려고 하거든요.
+[메모]
+Could you ~? 같은 부탁에는 Sure, Of course 같은 수락이나 Sorry 같은 사과가 잘 어울립니다. C는 둘을 함께 써서 가장 자연스럽습니다. D의 return은 turn down의 turn과 발음이 비슷해서 귀를 속이는 함정입니다.
+[정답 이유]
+음악 소리를 줄여 달라는 부탁에 C가 "Sure, sorry about that."이라고 수락하며 사과합니다.
+
+@V 61437u
+turn down: (소리를) 줄이다
+a little: 조금
+noisy: 시끄러운
+return: 돌려주다, 반납하다
+sorry about that: 그 점은 미안해요
+
+@Q 1damqwx
+[보기별]
+A (오답): 과거 시제라 오늘 도착할 예정을 묻는 질문과 맞지 않습니다. artist를 반복한 함정입니다.
+B (오답): When에 맞는 시간 표현이지만 오늘(today) 도착 예정이라는 질문과 모순됩니다.
+C (정답): "정오 지나서쯤"이라고 대략적인 도착 시간을 알려 줍니다.
+D (오답): campus를 off-campus로 반복한 함정이고, 저녁 식사 이야기는 관계없습니다.
+[근거]
+근거 문장: When is the guest artist supposed to arrive on campus today?
+구조: 의문사 When / be동사 is / 주어 the guest artist / be supposed to arrive (~하기로 되어 있다) / 장소 on campus / 때 today
+해석: 초청 예술가가 오늘 몇 시에 캠퍼스에 도착하기로 되어 있나요?
+[메모]
+today와 be supposed to(예정)를 들었다면 아직 일어나지 않은 오늘의 시간이 답이어야 합니다. B Yesterday는 시간 표현이라 When과 맞는 듯하지만 today와 부딪히고, A는 과거 시제라 예정을 묻는 질문과 어긋납니다. Sometime after noon처럼 대략적인 시간도 충분히 정답이 됩니다.
+[정답 이유]
+오늘 도착 예정 시간을 묻자 C가 "Sometime after noon."이라고 시간을 알려 줍니다.
+
+@V 1damqwx
+guest artist: 초청 예술가
+be supposed to: ~하기로 되어 있다
+arrive: 도착하다
+sometime: 언젠가, ~쯤
+off-campus: 캠퍼스 밖에서
+
+@Q 12mt33j
+[보기별]
+A (오답): check in과 three(3 p.m.)를 반복한 함정입니다. 호텔 체크인 시간 이야기라 관계없습니다.
+B (정답): Then(그렇다면)으로 시작해 세 명뿐이면 작은 방이면 되겠다고 자연스럽게 반응합니다.
+C (오답): attend를 반복한 함정입니다. 같은 학교에 다녔다는 말은 관계없습니다.
+D (오답): three와 weekly를 three weeks로 바꿔 반복한 함정입니다.
+[근거]
+근거 문장: Only three people will attend the weekly check-in.
+구조: 주어 Only three people / 조동사 will / 동사 attend / 목적어 the weekly check-in (주간 점검 회의)
+해석: 주간 점검 회의에는 세 명만 참석할 거예요.
+[메모]
+질문이 아닌 평서문에는 그 말을 듣고 이어지는 반응이나 해결책이 답이 됩니다. B는 "세 명뿐"이라는 정보에 맞춰 작은 방을 제안합니다. 나머지 보기는 모두 check in, attend, three를 반복하는 함정이니, 같은 단어가 들리면 오히려 의심하세요.
+
+@V 12mt33j
+attend: 참석하다
+weekly: 매주의
+check-in: (정기) 점검 회의, 진행 상황 확인
+then: 그렇다면, 그럼
+should be fine: 괜찮을 것이다
+
+@Q 1o5iix1
+[보기별]
+A (오답): 무언가가 예쁘다는 감상이라 장소를 묻는 질문에 맞지 않고, They가 가리키는 대상도 없습니다.
+B (오답): 시간을 말하는 답이라 Where와 맞지 않습니다. 장식에서 떠올리기 쉬운 party로 유도합니다.
+C (정답): 캠퍼스 근처에 공예품 가게가 있다고 해서 거기서 살 수 있다는 뜻을 전합니다.
+D (오답): decorations와 같은 뿌리의 decorate를 넣은 함정입니다.
+[근거]
+근거 문장: Where can we buy some decorations?
+구조: 의문사 Where / 조동사 can / 주어 we / 동사 buy / 목적어 some decorations
+해석: 장식품은 어디서 살 수 있어요?
+[메모]
+Where 질문에는 장소가 답이고, C는 "There's ~ near campus"로 장소를 알려 줍니다. 가게 이름을 직접 말하지 않아도 "거기서 사면 된다"는 뜻이 됩니다. D는 decorations와 소리가 비슷한 decorate로 귀를 속이는 함정입니다.
+
+@V 1o5iix1
+decoration: 장식품, 장식
+craft store: 공예품 가게
+near campus: 캠퍼스 근처에
+decorate: 장식하다
+hall: 강당, 홀
+
+@Q 11rpqey
+[보기별]
+A (오답): 음식을 칭찬받았을 때 하는 대답이라 장소를 묻는 질문과 맞지 않습니다.
+B (오답): 시간을 말하는 답이라 Where와 맞지 않고, 8 p.m.은 점심 시간도 아닙니다.
+C (정답): "The cafeteria."라고 점심을 먹은 장소를 답합니다.
+D (오답): 제안을 받아들이는 말이라 질문과 이어지지 않습니다.
+[근거]
+근거 문장: Where did you have lunch today?
+구조: 의문사 Where / 조동사 did / 주어 you / 동사 have / 목적어 lunch / 때 today
+해석: 오늘 점심은 어디서 먹었어요?
+[메모]
+쉬운 Where 질문이지만 첫 단어를 놓치면 lunch만 듣고 A나 B를 고르기 쉽습니다. C처럼 문장이 아닌 명사 하나로 된 짧은 답도 자주 정답이 됩니다.
+[정답 이유]
+점심 먹은 장소를 묻자 C가 "The cafeteria."(구내식당)라고 장소로 답합니다.
+
+@V 11rpqey
+cafeteria: 구내식당
+delicious: 맛있는
+that works: 그거 좋아요(제안에 동의할 때)
+have lunch: 점심을 먹다
+
+@Q tt4pi2
+[보기별]
+A (오답): power를 solar power로 반복한 함정입니다.
+B (오답): go out을 "외식하다"라는 다른 뜻으로 반복한 함정입니다. Yes로 시작한다고 정답이 되지 않습니다.
+C (오답): power와 소리가 비슷한 powerful을 넣은 함정입니다.
+D (정답): 기숙사 밖 가로등이 아직 켜져 있다고 해서 캠퍼스 전체가 정전된 것은 아니라는 뜻을 전합니다.
+[근거]
+근거 문장: Did the power go out across the whole campus?
+구조: 조동사 Did / 주어 the power / 동사 go out (전기가 나가다) / 범위 across the whole campus
+해석: 캠퍼스 전체가 정전됐어요?
+[메모]
+Yes/No 질문이지만 정답은 Yes나 No 없이 "기숙사 밖 가로등은 켜져 있다"는 정보로 "전체는 아닌 것 같다"고 답합니다. 나머지 세 보기는 power와 go out을 다른 뜻으로 반복한 함정입니다. 간접 응답이 정답이 되는 경우가 많다는 것을 기억하세요.
+[정답 이유]
+캠퍼스 전체 정전 여부를 묻자 D는 "the streetlights outside the dorm are still on"이라며 적어도 기숙사 근처에는 전기가 들어온다고, 즉 전체 정전은 아닌 것 같다고 답합니다.
+
+@V tt4pi2
+power: 전기, 전력
+go out: (전기·불이) 나가다, 꺼지다
+across the whole campus: 캠퍼스 전체에 걸쳐
+streetlight: 가로등
+dorm: 기숙사
+solar power: 태양광 발전
+
+@Q 1ge7q7h
+[보기별]
+A (오답): open을 반복한 함정입니다. 무엇에 갔는지를 묻는 질문이 아닙니다.
+B (오답): 부탁이나 제안을 받아들이는 말이라 과거에 갔는지 묻는 질문과 시제가 맞지 않습니다.
+C (정답): No로 가지 않았다고 답하고 너무 멀었다는 이유까지 덧붙입니다.
+D (오답): 장소를 말하는 답이라 open house를 장소 질문으로 착각하게 만드는 함정입니다.
+[근거]
+근거 문장: Did you end up going to the open house on Saturday?
+구조: 조동사 Did / 주어 you / 동사 end up (결국 ~하다) / 목적어 going to the open house (end up + -ing) / 때 on Saturday
+해석: 토요일에 오픈 하우스에 결국 갔어요?
+[메모]
+end up -ing는 "결국 ~하게 되다"라는 뜻으로, 갔는지 안 갔는지를 묻습니다. C는 No 뒤에 이유까지 말해 가장 자연스럽습니다. B "Sure, I'd be happy to."는 앞으로 할 일을 받아들이는 말이라 과거를 묻는 질문과 맞지 않습니다.
+[정답 이유]
+토요일 오픈 하우스에 갔는지 묻자 C가 "No, it was too far from here."라고 가지 않았다고 답하고 이유도 말합니다.
+
+@V 1ge7q7h
+end up -ing: 결국 ~하게 되다
+open house: 오픈 하우스(학교·기관을 일반에 공개하는 행사)
+open discussion: 공개 토론
+too far from: ~에서 너무 먼
+floor: 층
+
+@Q 1861gvz
+[보기별]
+A (오답): 평가하는 말이지만 대상이 음식이 아니라 도서관입니다. campus를 반복한 함정입니다.
+B (정답): choices를 options로 바꿔 "선택지가 좀 적다"는 의견을 말합니다.
+C (오답): 가 본 경험을 말하는 답이라 의견을 묻는 질문과 맞지 않습니다.
+D (오답): food에서 떠올리는 pastries로 유도하는 함정이고, 의견이 아니라 제안입니다.
+[근거]
+근거 문장: What do you think of the food choices on campus?
+구조: 의문사 What / 조동사 do / 주어 you / 동사 think of (~을 어떻게 생각하다) / 목적어 the food choices (on campus가 수식)
+해석: 캠퍼스 음식 선택지에 대해 어떻게 생각해요?
+[메모]
+What do you think of ~?는 의견을 묻는 질문이라 평가하는 말이 답입니다. A도 excellent라는 평가지만 대상이 바뀌었으니, 무엇을 평가하는지까지 확인해야 합니다. B의 Honestly는 솔직한 의견을 말할 때 자주 쓰는 신호어입니다.
+[정답 이유]
+캠퍼스 음식에 대한 의견을 묻자 B가 "Honestly, options are a bit limited."라고 선택지가 적다고 평가합니다.
+
+@V 1861gvz
+think of: ~을 (어떻게) 생각하다
+food choices: 음식 선택지
+honestly: 솔직히
+limited: 제한된, 적은
+pastry: 페이스트리(빵 과자)
+
+@Q 754ofb
+[보기별]
+A (오답): annual을 반복한 함정입니다. 회원 자격 요건은 발표자와 관계없습니다.
+B (오답): 누가 발표하는지 묻는데 행사 규모를 되묻는 것은 질문과 이어지지 않습니다.
+C (정답): Dr. Evans라는 사람으로 답합니다. is supposed to 뒤에 present가 생략되어 있습니다.
+D (오답): present를 "제시하다"라는 다른 뜻으로 쓴 함정입니다.
+[근거]
+근거 문장: Who's presenting at the annual research conference this year?
+구조: 의문사 주어 Who / 동사 is presenting (현재진행형으로 정해진 미래 일정) / 장소 at the annual research conference / 때 this year
+해석: 올해 연례 연구 학회에서는 누가 발표해요?
+[메모]
+Who 질문이라 사람이 답이고, C의 Dr. Evans가 바로 그 사람입니다. "is supposed to." 뒤에 질문의 present가 생략된 형태도 알아 두세요. D는 present의 다른 뜻을, A는 annual을 반복해 귀를 속입니다.
+[정답 이유]
+발표자를 묻자 C가 "Dr. Evans is supposed to."라고 사람 이름으로 답합니다.
+
+@V 754ofb
+present: 발표하다; (신분증 등을) 제시하다
+annual: 매년 열리는, 연례의
+conference: 학회, 회의
+membership requirement: 회원 자격 요건
+I.D.: 신분증
+
+@Q let89g
+[보기별]
+A (오답): team을 local teams(지역 스포츠 팀)로 반복한 함정입니다.
+B (오답): work를 반복한 함정입니다. 일하는 순서를 알려 주는 말이라 제안에 대한 답이 아닙니다.
+C (정답): "그렇게 하기로 하자"며 제안을 받아들입니다. that은 같이 보고서 작업하기를 가리킵니다.
+D (오답): 새로운 관점을 들었을 때 하는 말이라 제안에 대한 답으로 어색합니다.
+[근거]
+근거 문장: Should we team up and work on the lab report this weekend?
+구조: 제안 Should we / 동사 team up and work on (병렬) / 목적어 the lab report / 때 this weekend
+해석: 이번 주말에 같이 팀을 짜서 실험 보고서를 쓸까요?
+[메모]
+Should we ~?는 "~할까요?"라는 제안이라 수락이나 거절이 답입니다. C의 Let's ~는 제안을 받아들이는 대표적인 표현입니다. A는 team, B는 work를 반복하는 함정입니다.
+[정답 이유]
+함께 보고서를 쓰자는 제안에 C가 "Let's plan to do that."이라며 받아들입니다.
+
+@V let89g
+team up: 팀을 이루다, 협력하다
+work on: ~에 공을 들이다, 작업하다
+lab report: 실험 보고서
+work one's way down: 위에서부터 차례로 처리해 내려가다
+local: 지역의
+
+@Q n31wza
+[보기별]
+A (오답): Sure로 무언가를 수락하는 말이라 방법을 묻는 질문과 맞지 않고, them이 가리키는 것도 없습니다.
+B (오답): 제안을 받아들이는 말이라 질문과 이어지지 않습니다.
+C (오답): 질문의 graphic design을 반복한 함정입니다. 방법이 아니라 의견입니다.
+D (정답): 좋은 온라인 강좌가 있다며 실력을 키우는 구체적인 방법을 알려 줍니다.
+[근거]
+근거 문장: How can I improve my graphic design skills?
+구조: 의문사 How (방법) / 조동사 can / 주어 I / 동사 improve / 목적어 my graphic design skills
+해석: 그래픽 디자인 실력을 어떻게 키울 수 있을까요?
+[메모]
+How can I ~?는 방법을 묻는 질문이라 구체적인 방법이나 수단이 답입니다. D는 "There are ~"로 방법을 소개하는 형태입니다. C처럼 질문의 단어를 그대로 반복하는 보기는 함정일 때가 많습니다.
+[정답 이유]
+실력을 키울 방법을 묻자 D가 "There are some great online courses."라고 온라인 강좌라는 방법을 제시합니다.
+
+@V n31wza
+improve: 향상시키다, 키우다
+skill: 기술, 실력
+online course: 온라인 강좌
+That would be fine: 그거면 괜찮겠어요
+
+@Q 1xkuv85
+[보기별]
+A (오답): Lakeside Park는 콘서트 장소일 뿐 새 공원의 위치를 이야기하지 않습니다.
+B (오답): 좋아하는 음악 장르는 나오지 않습니다.
+C (정답): 콘서트에 가는지 묻고 표, 자리, 만날 시간까지 정하므로 행사에 갈 계획을 이야기합니다.
+D (오답): 무대 근처와 잔디밭 중 어디가 좋은지 말하는 부분은 대화 일부일 뿐입니다.
+[근거]
+근거 문장: Are you going to the outdoor concert at Lakeside Park on Saturday?
+구조: be동사 Are / 주어 you / 동사 going to (현재진행형으로 예정) / 목적어 the outdoor concert / 장소 at Lakeside Park / 때 on Saturday
+해석: 토요일에 Lakeside Park에서 하는 야외 콘서트에 갈 거야?
+[메모]
+대화의 주제는 첫 질문에 나옵니다. 이후 표를 샀는지, 어디 앉을지, 언제 만날지로 이어지므로 보기 C의 plans to attend an event로 요약됩니다. D는 자리 이야기 때문에 끌리지만 대화의 일부만 다룬 보기입니다.
+[정답 이유]
+남자의 첫 말 "Are you going to the outdoor concert ...?"로 시작해 "Let's meet at the main gate around six."까지 콘서트에 갈 계획을 이야기합니다.
+
+@V 1xkuv85
+outdoor concert: 야외 콘서트
+lawn: 잔디밭
+relaxed: 편안한, 느긋한
+blanket: 담요
+main gate: 정문
+
+@Q 6djccv
+[보기별]
+A (오답): 춥다는 이야기는 없습니다. blanket에서 추위를 떠올리게 하는 함정입니다.
+B (오답): 표 가격 이야기는 없고, 남자는 이미 표를 샀습니다.
+C (오답): 반대입니다. 남자는 무대 앞 자리가 아니라 잔디밭에 함께 앉기로 했습니다.
+D (정답): 잔디밭에 담요를 가져가 함께 앉자는 여자의 초대를 받아들이는 말입니다.
+[근거]
+근거 문장: We're bringing blankets and some snacks. You're welcome to join us.
+구조: 주어 We / 동사 are bringing / 목적어 blankets and some snacks · 주어 You / 동사 are / 보어 welcome to join us (be welcome to: 얼마든지 ~해도 된다)
+해석: 우리는 담요랑 간식을 좀 가져갈 거야. 너도 같이 와도 돼.
+[메모]
+남자의 말 끝에 있는 too가 핵심입니다. 여자가 잔디밭에 담요를 깔고 앉자며 초대하자 "나도 담요 가져갈게"라고 했으니 함께 앉겠다는 뜻입니다. C는 남자가 처음에 고민했던 무대 근처 자리를 이용한 함정입니다.
+[정답 이유]
+여자가 "We're going to be on the lawn ... You're welcome to join us."라고 초대하자 남자가 "That sounds great. I'll bring a blanket too."라고 받아들였습니다.
+
+@V 6djccv
+imply: 넌지시 말하다, 암시하다
+be welcome to: 얼마든지 ~해도 된다
+join: 함께하다, 합류하다
+decide between A and B: A와 B 중에서 고르다
+near the stage: 무대 근처의
+
+@Q 4775e8
+[보기별]
+A (오답): 책을 쓰는 과정은 나오지 않습니다.
+B (오답): 두 사람이 좋아하는 문학 장르를 말하지 않습니다. "A bit of everything"이라고만 했습니다.
+C (정답): 학생들이 새로 시작하는 독서 모임이 대화의 주제입니다.
+D (오답): 작가의 강연 이야기는 없습니다.
+[근거]
+근거 문장: Did you hear that some students are starting a book club on campus?
+구조: 조동사 Did / 주어 you / 동사 hear / 목적어 that절(주어 some students / 동사 are starting / 목적어 a book club / 장소 on campus)
+해석: 몇몇 학생들이 캠퍼스에서 독서 모임을 시작한다는 얘기 들었어?
+[메모]
+여자의 첫 문장에서 주제가 바로 나옵니다. starting a book club이 보기 C에서는 A new organization으로 넓게 바뀌었습니다. B는 남자가 어떤 책을 읽는지 묻는 부분 때문에 끌리지만, 두 사람의 취향 이야기는 없습니다.
+[정답 이유]
+여자가 "some students are starting a book club on campus"라고 말을 꺼낸 뒤 모임 방식과 가입 장소를 이야기합니다.
+
+@V 4775e8
+book club: 독서 모임
+organization: 단체, 조직
+vote on: ~에 대해 투표하다
+discuss: 토론하다, 의논하다
+literature: 문학
+
+@Q 10aqtz4
+[보기별]
+A (오답): 도서관 카드 이야기는 없습니다. library는 모임 장소로 나왔을 뿐입니다.
+B (정답): 지금 신청 테이블로 가서 이름을 적자고 했으므로 독서 모임에 가입할 것입니다.
+C (오답): 읽을 책은 회원들이 매달 투표로 정하므로 아직 정해지지 않았습니다.
+D (오답): 작가를 만난다는 말은 없습니다.
+[근거]
+근거 문장: Why don't we head over there now and put our names down?
+구조: 제안 Why don't we / 동사 head over (there now) and put down (our names) 병렬 / put one's name down = 이름을 적다, 신청하다
+해석: 지금 거기 가서 이름 올리는 게 어때?
+[메모]
+다음에 할 일은 대화 끝부분의 제안(Why don't we ~?)과 수락(Good idea. Let's go.)에서 찾습니다. put our names down이 보기 B의 Join a book club으로 바뀌었습니다. A는 모임 장소인 library를 이용한 함정입니다.
+[정답 이유]
+남자가 "Why don't we head over there now and put our names down?"이라고 제안하자 여자가 "Good idea. Let's go."라고 답했습니다.
+
+@V 10aqtz4
+sign-up table: 신청 접수 테이블
+head over: ~로 가다, 향하다
+put one's name down: 이름을 적다, 신청하다
+student center: 학생회관
+apply for: ~을 신청하다
+
+@Q 1nzmgp0
+[보기별]
+A (정답): 학생이 적어서 함께 공부할 사람이 적고 고급 과목도 적어 필요한 과목을 못 들을까 걱정하고 있습니다.
+B (오답): 잘못된 정보를 바로잡는 말이 아닙니다.
+C (오답): 무언가가 바뀌었다는 이야기는 없습니다.
+D (오답): 학생이 적은 것을 장점으로 본 사람은 여자입니다. 남자는 문제로 보고 있습니다.
+[근거]
+근거 문장: I'm afraid I won't be able to take everything I need.
+구조: 주어 I / 동사 am afraid (걱정하다) / 목적어 (that) I won't be able to take everything (I need가 everything 수식)
+해석: 필요한 과목을 다 듣지 못할까 봐 걱정이야.
+[메모]
+문장 앞의 But이 신호입니다. 남자는 수업이 괜찮다고 한 뒤 But으로 문제를 꺼냈고, 이어서 "I'm afraid ~"라고 걱정을 분명히 말합니다. D는 여자의 "I'd think that would be nice"를 이용한 함정이니 누가 한 말인지 구분하세요.
+[정답 이유]
+남자는 학생이 적어서 "there aren't many people to work with"이고 고급 과목이 적어 "I'm afraid I won't be able to take everything I need"라고 걱정합니다.
+
+@V 1nzmgp0
+program: (대학의) 학과 과정
+concern: 걱정, 우려
+attention: 관심, 보살핌
+advanced course: 고급 과정, 심화 과목
+department: 학과
+
+@Q apaacx
+[보기별]
+A (오답): 남자는 "I really like my major."라고 했고, 같은 분야(the same field)로 옮기려 합니다.
+B (정답): 다른 대학의 더 큰 과정에 학점이 얼마나 인정되는지 물어봤으므로 학교를 옮기려는 것입니다.
+C (오답): 일찍 졸업한다는 말은 없습니다.
+D (오답): 지금 이미 학생 수가 적은 것이 불만이므로 반대입니다.
+[근거]
+근거 문장: Well, State University has a much bigger program in the same field. I've already asked them how many of my credits would transfer.
+구조: 주어 State University / 동사 has / 목적어 a much bigger program (in the same field가 수식, much가 비교급 강조) · 주어 I / 동사 have already asked / 간접목적어 them / 직접목적어 how many of my credits would transfer (간접의문문, 평서문 어순)
+해석: 음, State University에 같은 분야로 훨씬 큰 과정이 있어. 내 학점이 얼마나 인정될지 벌써 물어봤어.
+[메모]
+마지막 말의 credits would transfer(학점이 옮겨져 인정되다)가 결정적인 단서입니다. 학점 이전을 알아본다는 것은 다른 학교로 옮기려 한다는 뜻이라 보기 B의 Switching to another university가 됩니다. A는 field라는 단어 때문에 끌리지만 남자는 전공을 좋아합니다.
+[정답 이유]
+남자는 "State University has a much bigger program in the same field"라며 그 학교에 "how many of my credits would transfer"를 이미 물어봤다고 했습니다.
+
+@V apaacx
+consider: 고려하다
+switch to: ~로 바꾸다, 옮기다
+field: 분야
+credit: 학점
+transfer: (학점이) 옮겨져 인정되다; 편입하다

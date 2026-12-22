@@ -1,0 +1,3 @@
+tpo:11 Q 1km8qdu (Listening Announcements #17): key B "It is housed within the library" looks wrong; script says "We'll also have space in the library next term, so we'll be much easier to find" → implies the center is currently hard to find (C). Notes explain B per key but flag C.
+tpo:11 Q mofwk5 / 16a0gw7 (Listening Short Conversation #6, #7, passage z8es33): questions ask about "the man", but in the script the yoga-class complaint and the biology seminar lines are labeled "Woman:". Speaker labels or question wording are swapped; translation keeps the script labels.
+tpo:11 Q d13stq (Academic Talk #24, passage 434in6): question uses "She", but the script line is labeled "M:" (minor gender label mismatch).

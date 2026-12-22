@@ -1,0 +1,406 @@
+@Q 1yamt4i
+[보기별]
+A (오답): improves는 뒤의 to enhance(향상시키다)에서 온 함정입니다. 향상은 결합의 목적이지 integrate의 뜻이 아닙니다.
+B (오답): produces(생산하다)는 두 분야를 합친다는 문맥과 맞지 않습니다.
+C (오답): requires(필요로 하다)로 바꾸면 정보 기술과 데이터 과학을 하나로 묶는다는 뜻이 사라집니다.
+D (정답): integrate A and B는 A와 B를 하나로 합친다는 뜻이므로 combines와 같습니다.
+[근거]
+근거 문장: Health informatics, which integrates information technology and data science to enhance healthcare outcomes, is fundamentally reshaping how care is delivered.
+구조: 주어 Health informatics / 관계절 which integrates information technology and data science (to enhance healthcare outcomes: 목적) / 동사 is reshaping (fundamentally가 수식) / 목적어 how care is delivered (간접의문문)
+해석: 정보 기술과 데이터 과학을 결합해 의료 성과를 높이는 보건 정보학은 의료가 제공되는 방식을 근본적으로 바꾸고 있습니다.
+[메모]
+첫 문장의 관계절이 근거입니다. integrates의 목적어가 information technology and data science라는 두 분야여서 '합치다'라는 뜻이 분명합니다. 바로 뒤 to enhance 때문에 A를 고르기 쉬우니 단어 자체의 뜻을 확인해야 합니다.
+
+@V 1yamt4i
+integrate: 통합하다, 결합하다
+enhance: 향상시키다
+outcome: 결과, 성과
+fundamentally: 근본적으로
+reshape: 바꾸어 놓다, 재편하다
+
+@Q 1gdtjl1
+[보기별]
+A (오답): improved coordination among providers로 언급된 혜택입니다.
+B (정답): 의사 개인의 판단(직관) 역할이 줄어드는 것은 혜택이 아니라 비판자들이 걱정하는 부작용입니다.
+C (오답): reducing the likelihood of errors로 언급된 혜택입니다.
+D (오답): enabling more timely interventions로 언급된 혜택입니다.
+[근거]
+근거 문장: Some critics argue that the growing reliance on digital tools may have the unfortunate side effects of diminishing the role of clinicians' intuition and reducing access to individualized care.
+구조: 주어 Some critics / 동사 argue / 목적어 that절(주어 the growing reliance on digital tools / 동사 may have / 목적어 the unfortunate side effects / of + 동명사 diminishing ... and reducing ...)
+해석: 일부 비판자들은 디지털 도구에 대한 의존이 커지면서 임상의의 직관이 하는 역할이 줄어들고 개인 맞춤형 진료를 받기 어려워지는 안타까운 부작용이 생길 수 있다고 주장합니다.
+[메모]
+A, C, D는 둘째·셋째 문장의 혜택(coordination, fewer errors, timely interventions)을 바꿔 쓴 것입니다. B는 "This efficiency, however" 뒤에 나오는 부작용이라 혜택이 아닙니다. EXCEPT 문제는 however를 기준으로 장점과 단점을 나눠 보면 쉽게 풀립니다.
+
+@V 1gdtjl1
+coordination: 조율, 협력
+retrieve: 불러오다, 찾아오다
+intervention: 개입, 치료 조치
+side effect: 부작용
+intuition: 직관
+reliance: 의존
+
+@Q hq3x6p
+[보기별]
+A (오답): 문장 1은 건강 결과의 변화를 설명하지 않고 문제를 경고합니다.
+B (오답): 문장 1은 해결책을 내놓지 않습니다. 효율성이라는 장점은 그 앞 문장들의 내용입니다.
+C (정답): 문장 1은 효율성이 new complexities를 낳는다고 경고하고, 문장 2는 직관 약화와 맞춤 진료 감소라는 구체적인 예를 듭니다.
+D (오답): complexities는 이미 해결된 문제가 아니라 새로 생긴 문제입니다.
+[근거]
+근거 문장: This efficiency, however, introduces new complexities.
+구조: 주어 This efficiency / 삽입 however (역접) / 동사 introduces / 목적어 new complexities
+해석: 그러나 이러한 효율성은 새로운 복잡한 문제들을 가져옵니다.
+[메모]
+이 문제는 "This efficiency, however, introduces new complexities."를 둘째 문단의 문장 1로 보고 있습니다(현재 지문에서는 첫 문단 안에 들어 있습니다). 문장 2의 "diminishing the role of clinicians' intuition"과 "reducing access to individualized care"가 문장 1의 complexities를 구체화하므로 '경고 + 예시' 관계입니다. B는 효율성을 해결책으로 보고 끌리지만, 문장 1은 문제를 말하는 문장입니다.
+
+@V hq3x6p
+complexity: 복잡한 문제, 복잡성
+introduce: (문제 등을) 가져오다, 도입하다
+individualized: 개인 맞춤형의
+flaw: 결함
+unresolved: 해결되지 않은
+
+@Q y2ll6j
+[보기별]
+A (정답): 알고리즘이 가족력이나 식습관을 놓쳐 불완전한 평가를 내릴 수 있음을 보여 주는 예입니다.
+B (오답): 체질량 지수 자체를 믿을 수 없다는 말은 없습니다. 문제는 다른 요인을 빼먹는 것입니다.
+C (오답): 가족력이 점점 중요해진다는 추세는 언급되지 않습니다.
+D (오답): 이 예는 효율성이 아니라 디지털 진단의 한계를 보여 줍니다.
+[근거]
+근거 문장: A patient might be flagged as low-risk for diabetes based on age and body mass index, while critical factors like family history or dietary habits are overlooked.
+구조: 주어 A patient / 동사 might be flagged (수동태) / 보어 as low-risk for diabetes / 수식어 based on age and body mass index / 대조절 while + 주어 critical factors (like family history or dietary habits) + 동사 are overlooked (수동태)
+해석: 어떤 환자는 나이와 체질량 지수만으로 당뇨병 저위험군으로 분류되고, 가족력이나 식습관 같은 중요한 요인은 간과될 수 있습니다.
+[메모]
+바로 앞 문장의 "may fail to account for ... unique patient variables"를 보여 주는 예시입니다. 중요한 요인이 overlooked된다는 내용이 보기 A의 incomplete assessment로 바뀌었습니다. B는 body mass index가 지문에 그대로 나와 끌리지만 지표 자체를 비판하는 내용은 없습니다.
+
+@V y2ll6j
+predictive algorithm: 예측 알고리즘
+flag: (표시해) 분류하다, 지목하다
+overlook: 간과하다
+account for: 고려하다
+variable: 변수, 요인
+dietary habit: 식습관
+
+@Q yjbevx
+[보기별]
+A (정답): stay alert to what the system might miss를 바꿔 말한 것으로, 시스템이 놓치는 세부 사항을 잘 살피라는 뜻입니다.
+B (오답): streamline은 정보학이 해 주는 일로 나온 말이고, 의사가 더 노력해야 할 일이 아닙니다.
+C (오답): 의사가 기록 시스템 설계에 참여해야 한다는 말은 없습니다.
+D (오답): 의사 자신의 판독 능력을 점검하라는 내용이 아니라 시스템이 놓치는 부분에 주의하라는 내용입니다.
+[근거]
+근거 문장: As a result, while informatics can streamline care, it also risks oversimplifying human health, challenging clinicians to stay alert to what the system might miss.
+구조: 연결어 As a result / 양보절 while informatics can streamline care / 주어 it / 동사 risks / 목적어 oversimplifying human health (동명사) / 분사구문 challenging clinicians to stay alert to what the system might miss (challenge A to B: A에게 B하도록 요구하다)
+해석: 그 결과, 정보학은 진료를 효율화할 수 있지만 인간의 건강을 지나치게 단순화할 위험도 있어서 임상의들은 시스템이 놓칠 수 있는 것에 늘 주의를 기울여야 합니다.
+[메모]
+둘째 문단 마지막 문장이 근거입니다. "stay alert to what the system might miss"가 보기 A의 "watch closely for details that digital systems may not perceive"로 바뀌었습니다. B의 streamline은 같은 문장에 나오는 단어를 그대로 가져온 함정입니다.
+
+@V yjbevx
+subtly: 미묘하게, 은근히
+template: 정해진 양식, 틀
+downplay: 경시하다, 축소하다
+quantify: 수치화하다
+streamline: 간소화하다, 효율화하다
+stay alert to: ~에 주의를 기울이다
+
+@Q 4rij7
+[보기별]
+A (오답): NASA는 Kessler의 소속으로만 나오고, NASA의 연구가 늘어난다는 말은 없습니다.
+B (정답): 연쇄 충돌로 특정 궤도 영역을 수십 년간 쓸 수 없게 되므로 위성이 안전하게 돌 수 있는 곳이 제한됩니다.
+C (오답): 위성 발사 증가는 잔해 증가를 설명하는 다른 원인으로 나온 것이지 증후군의 결과가 아닙니다.
+D (오답): 잔해가 지구로 떨어진다는 내용은 없습니다. 문제는 궤도 안의 충돌입니다.
+[근거]
+근거 문장: This feedback loop could render certain orbital regions unusable for decades.
+구조: 주어 This feedback loop / 동사 could render / 목적어 certain orbital regions / 목적격 보어 unusable (render + 목적어 + 형용사: ~을 …하게 만들다) / 수식어 for decades
+해석: 이러한 되먹임 고리 때문에 특정 궤도 영역은 수십 년 동안 쓸 수 없게 될 수도 있습니다.
+[메모]
+둘째 문장이 근거입니다. "certain orbital regions unusable"이 보기 B의 "a limitation on where satellites could safely orbit"으로 바뀌었습니다. C의 위성 발사 증가는 지문 뒤쪽에 나오지만 원인과 결과를 뒤바꾼 함정입니다.
+
+@V 4rij7
+cascading: 연쇄적인
+debris: 잔해, 파편
+defunct: 작동하지 않는, 폐기된
+feedback loop: 되먹임 고리
+render: (어떤 상태로) 만들다
+orbital: 궤도의
+
+@Q 4p6ntf
+[보기별]
+A (오답): 충돌이 늘어나는 이유가 아니라 연쇄 충돌의 범위가 제한될 수 있다는 근거입니다.
+B (오답): 되먹임 고리의 일부를 설명하는 것이 아니라 그 이론의 가정을 반박합니다.
+C (정답): 잔해가 고르게 퍼져 있다는 가정을 반박하므로 케슬러 가설에 대한 반론입니다.
+D (오답): 추적 기술은 다음 Moreover 문장에서 따로 나오는 또 다른 반론입니다.
+[근거]
+근거 문장: For instance, it presumes a uniform distribution of debris and constant collision probability, yet orbital mechanics suggest that debris clusters in specific altitudes and orbital paths, potentially limiting the scope of cascading events.
+구조: 연결어 For instance / 주어 it / 동사 presumes / 목적어 a uniform distribution of debris and constant collision probability / 역접 yet + 주어 orbital mechanics + 동사 suggest + that절(debris clusters ...) / 분사구문 potentially limiting the scope of cascading events
+해석: 예를 들어 이 모델은 잔해가 고르게 분포하고 충돌 확률이 일정하다고 가정하지만, 궤도 역학에 따르면 잔해는 특정 고도와 궤도에 몰려 있어 연쇄 충돌의 범위가 제한될 수 있습니다.
+[메모]
+앞 문장 "some assumptions merit scrutiny"의 예시로 나온 내용이므로 반론이라는 것을 알 수 있습니다. yet 뒤의 "limiting the scope of cascading events"가 가설의 힘을 약하게 만듭니다. A는 충돌과 잔해라는 단어만 보고 고르기 쉬운, 방향이 반대인 보기입니다.
+
+@V 4p6ntf
+presume: 가정하다
+uniform distribution: 균일한 분포
+cluster: 모이다, 밀집하다
+altitude: 고도
+scrutiny: 면밀한 검토
+objection: 반론, 이의
+
+@Q iz6hpg
+[보기별]
+A (정답): 기반 시설이 충돌을 견디고 버티는 힘을 말하므로 strength입니다.
+B (오답): threat(위협)는 충돌 위험이라는 주제에서 온 함정으로, resilience와 반대 방향의 말입니다.
+C (오답): knowledge(지식)는 기반 시설의 성질을 설명하는 말로 맞지 않습니다.
+D (오답): supervision(감독)은 관리한다는 뜻으로 견디는 힘과 다릅니다.
+[근거]
+근거 문장: Critics argue that the syndrome underestimates the resilience of orbital infrastructure and overstates the inevitability of runaway collisions.
+구조: 주어 Critics / 동사 argue / 목적어 that절(주어 the syndrome / 동사1 underestimates + 목적어 the resilience of orbital infrastructure / and 동사2 overstates + 목적어 the inevitability of runaway collisions)
+해석: 비판자들은 이 이론이 궤도 기반 시설의 회복력을 과소평가하고 걷잡을 수 없는 충돌이 불가피하다는 점을 과장한다고 주장합니다.
+[메모]
+underestimate(과소평가하다)와 overstate(과장하다)가 짝을 이루어, 기반 시설이 이론의 생각보다 튼튼하다는 비판이 됩니다. 따라서 resilience는 충격을 견디는 힘, 즉 strength입니다. 위험한 상황이라는 분위기만 보고 B를 고르지 않도록 주의합니다.
+
+@V iz6hpg
+resilience: 회복력, 견디는 힘
+underestimate: 과소평가하다
+overstate: 과장하다
+inevitability: 불가피성
+runaway: 걷잡을 수 없는
+infrastructure: 기반 시설
+
+@Q i2btlv
+[보기별]
+A (오답): 잔해가 특정 고도에 몰려 있다는 반론으로 언급됩니다.
+B (오답): 잔해 추적과 능동적 제거 기술이 위험을 줄일 수 있다는 반론으로 언급됩니다.
+C (정답): NASA가 충돌을 피하는 새 궤도 기반 시설을 개발했다는 내용은 지문에 없습니다.
+D (오답): 위성 발사 증가와 노후 우주선 파편화라는 다른 설명으로 언급됩니다.
+[근거]
+근거 문장: Moreover, technological advancements in debris tracking and active removal may mitigate the risk more effectively than Kessler originally envisioned.
+구조: 연결어 Moreover / 주어 technological advancements in debris tracking and active removal / 동사 may mitigate / 목적어 the risk / 비교 more effectively than Kessler originally envisioned
+해석: 게다가 잔해 추적과 능동적 제거 기술의 발전은 Kessler가 처음 예상했던 것보다 더 효과적으로 위험을 줄일 수 있습니다.
+[메모]
+A는 균일 분포 가정에 대한 반론, B는 이 Moreover 문장, D는 "Alternative explanations" 문장에서 확인됩니다. C는 NASA와 orbital infrastructure라는 지문 단어를 섞어 만든 함정으로, 기술 발전을 말한 B와 비슷해 보이지만 지문에 없는 내용입니다.
+
+@V i2btlv
+mitigate: 완화하다
+envision: 예상하다, 상상하다
+advancement: 발전
+active removal: 능동적 제거
+alternative explanation: 다른 설명
+fragmentation: 파편화
+
+@Q 8l47yl
+[보기별]
+A (오답): cautionary는 '조심해서 따져 보라'는 뜻이 아니라 이론이 주는 '경고'를 뜻합니다.
+B (정답): Its는 케슬러 증후군을 가리키고, 그 경고는 저궤도에서 연쇄 충돌이 일어나 위성이 온전하기 어렵다는 내용입니다.
+C (오답): 국제 협력이 필요하다는 말은 있지만 협력이 더 어려워진다는 말은 없습니다.
+D (오답): 추적과 제거 기술은 위험을 줄이는 수단으로 나오고, 새로운 위험으로 나오지 않습니다.
+[근거]
+근거 문장: Its cautionary implications are profound—especially as commercial constellations dramatically increase the number of active satellites in LEO.
+구조: 주어 Its cautionary implications (Its = the Kessler Syndrome's) / 동사 are / 보어 profound / 대시 뒤 수식절 especially as + 주어 commercial constellations + 동사 increase + 목적어 the number of active satellites in LEO
+해석: 이 이론이 주는 경고의 의미는 매우 큽니다. 특히 상업용 위성군이 저궤도에서 운용 중인 위성 수를 크게 늘리고 있어서 더욱 그렇습니다.
+[메모]
+Its는 바로 앞 문장의 the Kessler Syndrome이고, 그 이론이 경고하는 핵심은 첫 문장의 연쇄 충돌입니다. 위성이 늘수록 경고가 더 중요해진다는 대시 뒤 설명도 B와 이어집니다. C는 앞 문장의 international cooperation을 가져와 내용을 바꾼 함정입니다.
+
+@V 8l47yl
+cautionary: 경고의, 주의를 주는
+implication: 함의, 시사점
+profound: 깊은, 심대한
+constellation: (인공위성) 군집
+heuristic: 사고의 틀, 경험적 지침
+intact: 온전한
+
+@Q qsrs5h
+[보기별]
+A (오답): demanding(요구하는)은 지식이 참여를 강요한다는 뜻이 되어 문맥과 맞지 않습니다.
+B (정답): 지식을 갖추면 정치 참여가 늘어나므로 fostering은 '촉진하는'이라는 뜻의 promoting입니다.
+C (오답): analyzing(분석하는)은 참여를 대상으로 하는 행위로 어울리지 않습니다.
+D (오답): limiting(제한하는)은 정반대 의미입니다.
+[근거]
+근거 문장: It equips citizens with knowledge about their rights and responsibilities, fostering informed participation in the political process.
+구조: 주어 It (= civic education) / 동사 equips / 목적어 citizens / 전치사구 with knowledge about their rights and responsibilities (equip A with B: A에게 B를 갖춰 주다) / 분사구문 fostering informed participation in the political process
+해석: 시민 교육은 시민들에게 권리와 책임에 관한 지식을 갖춰 주어, 정치 과정에 대한 정보에 근거한 참여를 촉진합니다.
+[메모]
+분사구문 fostering은 앞의 결과를 나타내므로, 지식을 갖춘 결과 참여가 '길러진다'는 흐름입니다. 그래서 promoting이 가장 가깝습니다. A demanding은 참여와 함께 쓰일 수 있는 단어라 끌리지만 긍정적 결과라는 흐름을 놓친 보기입니다.
+
+@V qsrs5h
+foster: 촉진하다, 기르다
+equip A with B: A에게 B를 갖춰 주다
+informed: 정보에 근거한, 잘 아는
+electoral process: 선거 과정
+comprehensive: 포괄적인
+
+@Q 1c3yhgz
+[보기별]
+A (오답): 질문은 연구를 반박하지 않고, 오히려 시민 지식 부족을 문제로 받아들입니다.
+B (오답): 해결책은 그다음에 나오는 교육과정 활동 부분에서 제시됩니다.
+C (오답): 인과 방향이 반대입니다. 참여가 지식을 늘리는 것이 아니라 지식이 참여를 이끕니다.
+D (정답): 정부를 아는 젊은이가 더 참여한다는 뻔한 답을 떠올리게 해 시민 지식의 중요성을 강조합니다.
+[근거]
+근거 문장: Who is more likely to actively participate in the democratic process: a young person who knows how the government functions or one who does not?
+구조: 의문사 주어 Who / 동사 is / 보어 more likely to actively participate in the democratic process / 콜론 뒤 선택지 a young person (who knows how the government functions가 수식) or one (who does not)
+해석: 민주적 과정에 적극적으로 참여할 가능성이 더 높은 사람은 누구일까요? 정부가 어떻게 돌아가는지 아는 젊은이일까요, 모르는 젊은이일까요?
+[메모]
+답이 정해진 수사 의문문입니다. 바로 뒤의 "A successful democracy depends on active participation by its citizens."와 이어져, 시민 지식이 참여를 낳고 참여가 민주주의를 지탱한다는 논리를 완성합니다. C는 participation과 knowledge를 모두 담고 있어 끌리지만 인과 순서를 뒤집은 함정입니다.
+
+@V 1c3yhgz
+rhetorical question: 수사 의문문
+democratic process: 민주적 절차
+function: 작동하다, 기능하다
+participation: 참여
+highlight: 강조하다
+
+@Q orzw2h
+[보기별]
+A (오답): 오래전부터 교육과정에 있었다는 정보는 없습니다.
+B (오답): socioeconomic background는 시민 교육 접근을 제한하는 요인으로 나온 말입니다.
+C (오답): 모의 의회와 모의재판은 나란히 소개될 뿐 어느 쪽이 더 적합하다는 비교는 없습니다.
+D (정답): 모의 의회는 학생들이 재미있고 신나게 느끼는 활동의 예이므로 흥미로운 교육 방법입니다.
+[근거]
+근거 문장: Efforts to address the problem include integrating civic education into school curriculums with activities that students find fun and exciting.
+구조: 주어 Efforts (to address the problem이 수식) / 동사 include / 목적어 integrating civic education into school curriculums (동명사구) / 수식어 with activities (that students find fun and exciting: find + 목적어 + 형용사)
+해석: 이 문제를 해결하려는 노력에는 학생들이 재미있고 신나게 느끼는 활동으로 시민 교육을 학교 교육과정에 넣는 것이 포함됩니다.
+[메모]
+바로 다음 문장에서 mock legislatures가 이 "fun and exciting" 활동의 첫 번째 예로 나옵니다. 지문의 fun and exciting이 보기 D의 engaging으로 바뀌었습니다. C는 두 활동이 연달아 나와 비교처럼 보이지만 also로 덧붙였을 뿐입니다.
+
+@V orzw2h
+mock legislature: 모의 의회
+role-play: 역할극을 하다
+draft: (법안을) 작성하다
+bill: 법안
+curriculum: 교육과정
+engaging: 흥미를 끄는
+
+@Q 1c0km12
+[보기별]
+A (오답): problem이라는 단어가 있지만 문제를 해결하려는 노력을 소개하는 문장입니다.
+B (오답): 모의 의회라는 활동 예시입니다.
+C (오답): 모의재판이라는 활동 예시입니다.
+D (정답): 사회경제적 배경과 자원 접근성이 양질의 시민 교육을 제한할 수 있다는 문제점을 말합니다.
+[근거]
+근거 문장: However, it should be noted that factors such as socioeconomic background and access to resources may limit access to high-quality civic education.
+구조: 역접 However / 가주어 it / 동사 should be noted (수동태) / 진주어 that절(주어 factors such as socioeconomic background and access to resources / 동사 may limit / 목적어 access to high-quality civic education)
+해석: 그러나 사회경제적 배경이나 자원 접근성 같은 요인이 양질의 시민 교육을 받을 기회를 제한할 수 있다는 점에 유의해야 합니다.
+[메모]
+마지막 문장이 However로 시작하며 앞의 해결책과 대비되는 어려움을 제시합니다. may limit access가 '시민 교육을 실시하는 데 생기는 문제'에 해당합니다. A는 problem이라는 단어 때문에 끌리지만 그 problem은 시민 지식 감소이고, 문장은 해결 노력을 말합니다.
+
+@V 1c0km12
+socioeconomic: 사회경제적인
+it should be noted that: ~라는 점에 유의해야 한다
+mock trial: 모의재판
+legal system: 사법 제도
+access to: ~에 대한 접근, 이용 기회
+
+@Q 1agsy8z
+[보기별]
+A (오답): 첫 문장에서 공학 프로그램이 처음 이 방식을 시작했다고 했습니다.
+B (정답): 이론 수업에 어려움을 겪는 학생에게 권한다는 내용은 지문에 없습니다.
+C (오답): 기술 분야에는 이론 수업과 함께 실습이 필요하다는 인식이 언급됩니다.
+D (오답): structured, paid work experience라고 했으므로 일하며 돈을 받습니다.
+[근거]
+근거 문장: Although the model was first formalized at the University of Cincinnati, its rapid adoption across institutions specializing in scientific and technical fields reflected broader recognition that technical fields required applied practice alongside theoretical coursework.
+구조: 양보절 Although the model was first formalized at the University of Cincinnati / 주어 its rapid adoption (across institutions specializing in scientific and technical fields가 수식) / 동사 reflected / 목적어 broader recognition / 동격 that절 technical fields required applied practice alongside theoretical coursework
+해석: 이 모델은 신시내티 대학에서 처음 공식화되었지만, 과학·기술 분야 기관들에 빠르게 퍼졌다는 것은 기술 분야에는 이론 수업과 함께 실제 적용 경험이 필요하다는 인식이 넓게 퍼져 있었음을 보여 줍니다.
+[메모]
+C는 이 문장의 recognition that절, A와 D는 첫 문장의 engineering programs와 paid work experience에서 확인됩니다. B는 theoretical coursework라는 단어를 이용한 함정입니다. 코업은 이론과 실습을 함께 하는 제도이지 이론에 약한 학생을 위한 제도가 아닙니다.
+
+@V 1agsy8z
+alignment: 연계, 일치
+alternate: 번갈아 하다
+formalize: 공식화하다
+adoption: 채택, 도입
+applied practice: 실제 적용, 실습
+coursework: 교과 과정
+
+@Q 1ru68ot
+[보기별]
+A (정답): 두 학교는 고용주와 깊은 협력 관계를 가진 대학의 예이고, 코업이 학위 요건에 포함될 만큼 체계적입니다.
+B (오답): 입학할 때 실무 경험을 요구한다는 말은 없습니다.
+C (오답): 오히려 코업은 졸업 기간을 늘릴 수 있다고 했습니다.
+D (오답): most students complete co-ops라고 했으므로 상위 학생에게만 제한하지 않습니다.
+[근거]
+근거 문장: Today, co-ops are most prevalent at universities with deep employer partnerships.
+구조: 시간 Today / 주어 co-ops / 동사 are / 보어 most prevalent / 수식어 at universities with deep employer partnerships
+해석: 오늘날 코업은 고용주와 깊은 협력 관계를 맺은 대학에서 가장 널리 시행됩니다.
+[메모]
+이 문장 바로 뒤에 Northeastern과 Drexel이 예로 나오므로, 두 학교는 고용주와 긴밀히 협력하는 대학입니다. "integrated into degree requirements"는 보기 A의 comprehensive를 뒷받침합니다. C는 multiple work terms를 보고 졸업이 빨라진다고 착각하게 만드는 함정입니다.
+
+@V 1ru68ot
+prevalent: 널리 퍼진, 일반적인
+partnership: 협력 관계
+placement: 실습 자리, 배치
+sequenced: 순서대로 이어지는
+degree requirement: 졸업 요건
+
+@Q 1a0dx1o
+[보기별]
+A (오답): precede(앞서다)는 순서를 나타내는 말로 문맥과 맞지 않습니다.
+B (오답): highlight(강조하다)는 이미 있는 것을 드러내는 뜻이라 '길러 준다'는 의미가 없습니다.
+C (오답): demonstrate(보여 주다)도 이미 있는 성숙함을 드러낸다는 뜻이 되어 경험을 통해 키운다는 흐름과 다릅니다.
+D (정답): cultivate professional maturity는 직업적 성숙을 길러 준다는 뜻이므로 promote(촉진하다)와 같습니다.
+[근거]
+근거 문장: Proponents argue that co-ops cultivate professional maturity by requiring students to navigate real organizational structures, contribute to long-term projects, and build evidence-based portfolios before graduation.
+구조: 주어 Proponents / 동사 argue / 목적어 that절(주어 co-ops / 동사 cultivate / 목적어 professional maturity / 수단 by requiring students to navigate ..., contribute ..., and build ...)
+해석: 지지자들은 코업이 학생들에게 실제 조직 구조를 헤쳐 나가고, 장기 프로젝트에 기여하고, 졸업 전에 근거 있는 포트폴리오를 만들게 함으로써 직업적 성숙을 길러 준다고 주장합니다.
+[메모]
+cultivate는 '경작하다'에서 나와 '기르다, 키우다'로 쓰입니다. by requiring 이하의 경험을 통해 성숙함이 자란다는 흐름이므로 promote가 맞습니다. C는 포트폴리오로 능력을 '보여 준다'는 연상 때문에 고르기 쉬운 함정입니다.
+
+@V 1a0dx1o
+cultivate: 기르다, 함양하다
+proponent: 지지자
+maturity: 성숙
+navigate: (어려움을) 헤쳐 나가다
+evidence-based: 근거에 기반한
+
+@Q 1cp48vs
+[보기별]
+A (오답): 졸업할 가능성이 낮다는 말은 없고, 졸업이 늦어질 수 있다고 했을 뿐입니다.
+B (오답): 이론 지식을 희생한다는 말은 없습니다. 학업 연속성이 깨진다는 것과는 다른 내용입니다.
+C (정답): extend time-to-degree, 즉 학위를 받는 데 시간이 더 걸린다는 단점이 언급됩니다.
+D (오답): 두 일을 동시에 한다는 것이 아니라 교내 일을 쉴 여유가 없는 학생이 불리하다는 내용입니다.
+[근거]
+근거 문장: Critics, however, contend that alternating semesters can disrupt academic continuity, extend time-to-degree, and disadvantage students who cannot relocate or afford breaks in campus employment.
+구조: 주어 Critics / 삽입 however / 동사 contend / 목적어 that절(주어 alternating semesters / 동사 can disrupt ..., extend ..., and disadvantage ... / students를 who cannot relocate or afford breaks in campus employment가 수식)
+해석: 그러나 비판자들은 학기를 번갈아 하는 방식이 학업의 연속성을 깨고, 학위 취득 기간을 늘리며, 이사할 수 없거나 교내 아르바이트를 쉴 여유가 없는 학생들에게 불리하게 작용할 수 있다고 주장합니다.
+[메모]
+둘째 문단의 Critics 문장이 근거입니다. extend time-to-degree가 보기 C의 take longer to graduate로 바뀌었습니다. D는 campus employment라는 단어를 섞어 만든 함정입니다.
+
+@V 1cp48vs
+contend: 주장하다
+disrupt: 방해하다, 지장을 주다
+continuity: 연속성
+time-to-degree: 학위 취득 기간
+relocate: 이주하다
+drawback: 단점
+
+@Q 535xf0
+[보기별]
+A (정답): 코업은 실무 전문성이 필요한 분야에 맞는 제도이므로 텍스트 분석과 학술 연구를 좋아하는 학생에게는 매력이 가장 적습니다.
+B (오답): computing은 코업이 이루어지는 분야로 직접 언급됩니다.
+C (오답): 코업 졸업생은 취업이 더 잘된다고 했으므로 이 학생에게 매력적입니다.
+D (오답): 실제 조직에서 일하므로 전문가와 인맥을 쌓고 싶은 학생에게 잘 맞습니다.
+[근거]
+근거 문장: Despite these concerns, co-op education remains a defining form of work-integrated learning, especially in fields where applied expertise is essential.
+구조: 양보 Despite these concerns / 주어 co-op education / 동사 remains / 보어 a defining form of work-integrated learning / 수식어 especially in fields (where applied expertise is essential가 수식)
+해석: 이러한 우려에도 불구하고 코업 교육은, 특히 실무 전문성이 꼭 필요한 분야에서, 일과 학습을 결합한 대표적인 형태로 남아 있습니다.
+[메모]
+지문 전체에서 코업은 공학, 컴퓨팅처럼 applied expertise가 필요한 분야와 연결됩니다. 그러니 순수 학술 연구를 원하는 학생이 가장 덜 끌릴 것이라고 추론합니다. C와 D는 지지자들이 말한 장점(취업, 실제 조직 경험)과 이어지므로 오히려 코업을 좋아할 학생입니다.
+
+@V 535xf0
+work-integrated learning: 일 연계 학습
+applied expertise: 실무 전문성
+essential: 필수적인
+defining: 대표적인, 특징적인
+network: 인맥을 쌓다
+
+@T 15tvujq
+정보 기술과 데이터 과학을 결합해 의료 성과를 높이는 보건 정보학은 의료가 제공되는 방식을 근본적으로 바꾸고 있습니다. 종이 기록에서 전자 의료 시스템으로 넘어가면서 환자 정보에 대한 접근성과 의료진 사이의 협력이 크게 좋아졌습니다. 의사는 병력을 즉시 불러올 수 있어 실수할 가능성이 줄고 더 시기적절하게 치료할 수 있습니다. 그러나 이러한 효율성은 새로운 복잡한 문제들을 가져옵니다. 일부 비판자들은 디지털 도구에 대한 의존이 커지면서 임상의의 직관이 하는 역할이 줄어들고 개인 맞춤형 진료를 받기 어려워지는 안타까운 부작용이 생길 수 있다고 주장합니다. 예를 들어 예측 알고리즘이 대규모 데이터 세트로 질병 위험을 평가할 때, 표준 모델에서 벗어나는 생활 습관이나 환자 고유의 다른 변수를 고려하지 못할 수 있습니다. 어떤 환자는 나이와 체질량 지수만으로 당뇨병 저위험군으로 분류되고, 가족력이나 식습관 같은 중요한 요인은 간과될 수 있습니다.
+
+또한 전자 기록 시스템의 설계는 의사의 사고방식에 은근히 영향을 주어, 양식에 깔끔하게 들어맞는 것에는 주목하게 하고 수치화하기 어려운 것은 가볍게 보게 만들 수 있습니다. 그 결과, 정보학은 진료를 효율화할 수 있지만 인간의 건강을 지나치게 단순화할 위험도 있어서 임상의들은 시스템이 놓칠 수 있는 것에 늘 주의를 기울여야 합니다.
+
+@T 1op4c44
+1978년 NASA의 과학자 Donald J. Kessler가 제안한 케슬러 증후군은, 저궤도(LEO)에서 위성과 잔해(작동을 멈춘 위성, 다 쓴 로켓 단, 이전 충돌에서 생긴 파편) 사이의 충돌이 더 많은 파편을 만들어 추가 충돌 가능성을 기하급수적으로 높이는 연쇄 효과를 가정합니다. 이러한 되먹임 고리 때문에 특정 궤도 영역은 수십 년 동안 쓸 수 없게 될 수도 있습니다. 이 모델은 설득력이 있지만 몇 가지 가정은 따져 볼 필요가 있습니다. 예를 들어 이 모델은 잔해가 고르게 분포하고 충돌 확률이 일정하다고 가정하지만, 궤도 역학에 따르면 잔해는 특정 고도와 궤도에 몰려 있어 연쇄 충돌의 범위가 제한될 수 있습니다. 게다가 잔해 추적과 능동적 제거 기술의 발전은 Kessler가 처음 예상했던 것보다 더 효과적으로 위험을 줄일 수 있습니다. 비판자들은 이 이론이 궤도 기반 시설의 회복력을 과소평가하고 걷잡을 수 없는 충돌이 불가피하다는 점을 과장한다고 주장합니다. 관측된 잔해 증가에 대한 다른 설명으로는, 스스로 계속되는 연쇄 반응보다는 위성 발사 횟수의 증가와 노후 우주선의 파편화가 있습니다. 그럼에도 케슬러 증후군은 국제 협력과 지속 가능한 궤도 이용의 필요성을 강조한다는 점에서 우주 정책에 유용한 사고의 틀로 남아 있습니다. 이 이론이 주는 경고의 의미는 매우 큽니다. 특히 상업용 위성군이 저궤도에서 운용 중인 위성 수를 크게 늘리고 있어서 더욱 그렇습니다.
+
+@T 1ltt7ji
+포괄적인 시민 교육에는 한 나라의 정부 구조, 선거 과정, 법 체계를 이해하는 것이 포함됩니다. 시민 교육은 시민들에게 권리와 책임에 관한 지식을 갖춰 주어, 정치 과정에 대한 정보에 근거한 참여를 촉진합니다. 최근 연구에 따르면 미국 젊은이들의 시민 지식이 줄어들고 있습니다. 많은 젊은이가 가장 기본적인 개념조차 잘 모릅니다. 법이 어떻게 만들어지는지 설명하거나 정부 각 부의 역할을 말하는 데 어려움을 겪습니다. 민주적 과정에 적극적으로 참여할 가능성이 더 높은 사람은 누구일까요? 정부가 어떻게 돌아가는지 아는 젊은이일까요, 모르는 젊은이일까요? 성공적인 민주주의는 시민들의 적극적인 참여에 달려 있습니다. 이 문제를 해결하려는 노력에는 학생들이 재미있고 신나게 느끼는 활동으로 시민 교육을 학교 교육과정에 넣는 것이 포함됩니다. 교사는 모의 의회를 열어 학생들이 입법 기관의 구성원 역할을 맡아 법안을 작성하고 토론하고 표결하게 할 수 있습니다. 학생들은 모의재판을 하며 사법 제도에 대해 배울 수도 있습니다. 그러나 사회경제적 배경이나 자원 접근성 같은 요인이 양질의 시민 교육을 받을 기회를 제한할 수 있다는 점에 유의해야 합니다.
+
+@T 9igdhb
+코업이라고 불리는 협동 교육은 20세기 초 미국에서 생겨났습니다. 당시 산업계와 더 긴밀히 연계하려던 공학 프로그램들이 학업 학기와 체계적인 유급 근무 경험을 번갈아 하기 시작한 것입니다. 이 모델은 신시내티 대학에서 처음 공식화되었지만, 과학·기술 분야를 전문으로 하는 여러 기관에 빠르게 퍼졌다는 것은 기술 분야에는 이론 수업과 함께 실제 적용 경험이 필요하다는 인식이 넓게 퍼져 있었음을 보여 줍니다. 오늘날 코업은 고용주와 깊은 협력 관계를 맺은 대학에서 가장 널리 시행됩니다. Northeastern 대학과 Drexel 대학에서는 대부분의 학생이 공학에서 컴퓨팅, 디자인에 이르는 분야에서 코업(몇 달간의 유급 실습)을 마칩니다. 이런 프로그램은 대개 책임이 점점 커지는 여러 차례의 근무 학기로 이어지며, 선택 사항인 인턴십이 아니라 졸업 요건에 포함되어 있습니다.
+
+지지자들은 코업이 학생들에게 실제 조직 구조를 헤쳐 나가고, 장기 프로젝트에 기여하고, 졸업 전에 근거 있는 포트폴리오를 만들게 함으로써 직업적 성숙을 길러 준다고 주장합니다. 또한 코업을 거친 졸업생이 첫 연봉이 더 높고 취업도 더 잘된다고 말하는 경우가 많다고 지적합니다. 그러나 비판자들은 학기를 번갈아 하는 방식이 학업의 연속성을 깨고, 학위 취득 기간을 늘리며, 이사할 수 없거나 교내 아르바이트를 쉴 여유가 없는 학생들에게 불리하게 작용할 수 있다고 주장합니다. 이러한 우려에도 불구하고 코업 교육은, 특히 실무 전문성이 꼭 필요한 분야에서, 일과 학습을 결합한 대표적인 형태로 남아 있습니다.

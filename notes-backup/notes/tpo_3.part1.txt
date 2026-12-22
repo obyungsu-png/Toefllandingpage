@@ -1,0 +1,272 @@
+@Q 1nmxzym
+[보기별]
+A (오답): 비용을 내라는 말은 없습니다.
+B (정답): 첫 문장에서 충치 치료 예약 날짜와 시간을 알려 주므로 예약을 확인하는 메일입니다.
+C (오답): 치료 내용(cavity filled)이 나오지만 그것에 대해 묻는 메일이 아닙니다.
+D (오답): 아침을 든든히 먹으라는 주의 사항이 있을 뿐 음식 선택지를 설명하지 않습니다.
+[근거]
+근거 문장: Your appointment for having a cavity filled is scheduled for December 3 at 11:00 A.M.
+구조: 주어 Your appointment (for having a cavity filled가 수식: have + 목적어 + 과거분사 = ~을 받다) / 동사 is scheduled (수동태) / 수식어 for December 3 at 11:00 A.M.
+해석: 충치 치료 예약이 12월 3일 오전 11시로 잡혀 있습니다.
+[메모]
+첫 문장에서 예약 날짜와 시간을 알려 주므로 보기 B의 confirm an appointment가 목적입니다. D는 둘째 문장의 breakfast 때문에 끌리지만 덧붙인 주의 사항일 뿐입니다. have a cavity filled는 "충치를 때우다(치료받다)"라는 사역 구문으로, 직접 때우는 것이 아니라 치료를 받는다는 뜻입니다.
+
+@Q onm1sv
+[보기별]
+A (오답): 이를 닦으라는 말은 없습니다. 치과라는 상황에서 떠올리기 쉬운 함정입니다.
+B (오답): 치과 치료 결과를 살펴보라는 말은 없습니다.
+C (정답): 치료 후 한 시간 동안 못 먹으니 오기 전에 아침을 든든히 먹으라고 권했습니다.
+D (오답): 먹지 말라는 시간은 치료 후이고, 뜨거운 음료 이야기는 없습니다.
+[근거]
+근거 문장: You should not eat for an hour after your appointment, so we recommend having a large breakfast before showing up for your appointment.
+구조: 주어 You / 동사 should not eat / 기간 for an hour after your appointment + so + 주어 we / 동사 recommend / 목적어 having a large breakfast (recommend + 동명사) / 때 before showing up for your appointment
+해석: 치료 후 한 시간 동안은 드시면 안 되니, 예약 시간에 오시기 전에 아침을 든든히 드시기를 권합니다.
+[메모]
+예약이 오전 11시라서 그 전에 먹는 a large breakfast가 질문의 in the morning과 연결되고, 보기 C의 Eat a large meal로 바뀌었습니다. so 뒤에 권고 내용이 나오니 접속사 뒤를 놓치지 마세요. D는 "먹지 말라"는 말을 뜨거운 음료로 바꾼 함정입니다.
+
+@Q qe97o3
+[보기별]
+A (오답): 15분 일찍 오라는 말을 계산한 도착 시각이라 예약 시각이 아닙니다.
+B (정답): 예약은 1월 12일 오전 10시라고 했습니다.
+C (오답): 예약 시각보다 15분 늦은 시각입니다.
+D (오답): 날짜 12일의 숫자 12를 시각으로 바꾼 함정입니다.
+[근거]
+근거 문장: Your appointment with Dr. Kim for a dental check-up is on January 12 at 10:00 A.M.
+구조: 주어 Your appointment (with Dr. Kim for a dental check-up이 수식) / 동사 is / 수식어 on January 12 at 10:00 A.M. (날짜 앞 on, 시각 앞 at)
+해석: Kim 선생님과의 치과 검진 예약은 1월 12일 오전 10시입니다.
+[메모]
+질문은 도착 시각이 아니라 예약 시각을 묻습니다. 메일에 숫자(12, 10:00, 15)가 여러 개 나오므로 각 숫자가 무엇을 가리키는지 구분해야 합니다. A는 도착 시각, D는 날짜에서 나온 숫자 함정입니다.
+
+@Q vdr3tn
+[보기별]
+A (오답): 보험 정보 이야기는 없습니다.
+B (오답): 수수료는 예약에 아예 나타나지 않을 때 내는 것이지 일찍 오는 이유가 아닙니다.
+C (정답): 서류를 작성하려고 15분 일찍 오라고 했습니다.
+D (오답): 치료 계획을 검토한다는 말은 없습니다.
+[근거]
+근거 문장: Please arrive 15 minutes early to fill out some paperwork.
+구조: 명령문 동사 arrive / 부사 15 minutes early / 목적 to fill out some paperwork (fill out = 작성하다)
+해석: 서류를 작성하실 수 있도록 15분 일찍 와 주세요.
+[메모]
+to fill out이 목적을 나타내는 to부정사이고, fill out이 보기 C의 complete로 바뀌었습니다. B는 마지막 문장의 cancellation fees에서 나온 함정입니다. 요금은 늦게 와서가 아니라 오지 않았을 때(fail to show up) 부과됩니다.
+
+@Q 1jstayu
+[보기별]
+A (오답): 주요 성과를 보여 주는 자료를 가져오라고 했으므로 성과를 발표할 수 있습니다.
+B (오답): 직업적 성장 목표(professional development goals)를 논의한다고 했습니다.
+C (정답): 상사와 동료의 의견은 이미 Ms. Harris에 대해 모아 둔 것이고, 그녀가 그들을 평가한다는 말은 없습니다.
+D (오답): 건설적인 피드백(constructive feedback)을 받는다고 했습니다.
+[근거]
+근거 문장: We have also collected comments from supervisors and colleagues, based on which you will receive constructive feedback.
+구조: 주어 We / 동사 have also collected (현재완료) / 목적어 comments from supervisors and colleagues / 관계절 based on which you will receive constructive feedback (전치사구 + which = 그 의견을 바탕으로)
+해석: 또한 상사와 동료들의 의견을 모아 두었으며, 이를 바탕으로 건설적인 피드백을 받으시게 됩니다.
+[메모]
+comments from supervisors and colleagues는 상사와 동료가 Ms. Harris에 대해 낸 의견입니다. C는 같은 단어를 쓰면서 평가의 방향을 거꾸로 바꾼 함정입니다. A는 key achievements, B는 discuss professional development goals, D는 constructive feedback으로 확인하고 지우면 됩니다.
+
+@Q joqfu8
+[보기별]
+A (오답): 장소는 본사 사무실이 아니라 5A 회의실입니다.
+B (정답): 희망 시간을 미리 회신하고 성과 자료를 가져오라고 했으며, 준비에 감사한다고 했습니다.
+C (오답): 회의실에서 열리므로 온라인이 아닙니다.
+D (오답): 면담은 한 사람당 약 30분입니다.
+[근거]
+근거 문장: Additionally, we request that you bring any supporting documentation that highlights your key achievements, completed projects, and contributions over the past year.
+구조: 연결어 Additionally / 주어 we / 동사 request / 목적어 that절(that + you + bring: 요청 동사 뒤 that절에는 동사원형) / bring의 목적어 any supporting documentation (that highlights your key achievements, completed projects, and contributions over the past year가 수식)
+해석: 또한 지난 한 해 동안의 주요 성과, 완료한 프로젝트, 기여한 바를 보여 주는 증빙 자료를 가져와 주시기 바랍니다.
+[메모]
+RSVP로 희망 시간을 알리는 것과 성과 자료를 챙겨 오는 것이 모두 준비에 해당하고, 마지막 문단의 We appreciate your preparation이 이를 확인해 줍니다. D는 10:00 A.M. to 4:00 P.M.이라는 시간 범위 때문에 끌리지만 그것은 전체 평가 기간이고 각 면담은 30분입니다.
+
+@Q 1nnb4k9
+[보기별]
+A (정답): 원하는 시간대와 안 되는 시간을 알려 달라고 했으므로 이를 고려해 일정을 정합니다.
+B (오답): 성과 순서대로 정한다는 말은 없습니다.
+C (오답): completed projects라는 표현을 이용한 함정으로, 프로젝트별로 묶는다는 말은 없습니다.
+D (오답): 입사 순서대로 정한다는 말은 없습니다.
+[근거]
+근거 문장: To facilitate scheduling, please RSVP by end of day Monday, providing your preferred time slots and unavailable times.
+구조: 목적 To facilitate scheduling / 명령문 동사 RSVP / 기한 by end of day Monday / 분사구 providing your preferred time slots and unavailable times
+해석: 일정 조율을 위해 월요일 업무 종료 전까지 원하시는 시간대와 안 되는 시간을 알려 회신해 주세요.
+[메모]
+To facilitate scheduling(일정을 쉽게 짜기 위해)이라는 목적이 질문과 바로 연결됩니다. preferred time slots가 preferences로, unavailable times가 times when they are otherwise busy로 바뀌었습니다. 둘째 문단 첫 문장이 근거입니다.
+
+@Q i3x5jt
+[보기별]
+A (오답): replacement(교체)는 무언가를 바꾼다는 뜻이라 맞지 않습니다.
+B (오답): reduction(감소)은 정반대입니다.
+C (정답): proliferation은 "급증, 확산"이라는 뜻이라 increase와 같습니다.
+D (오답): 사람들이 이동했다는 앞 문장 때문에 끌리지만 proliferation의 주체는 공장입니다.
+[근거]
+근거 문장: The proliferation of factories and the promise of higher wages attracted a diverse workforce, including women and children.
+구조: 주어 The proliferation of factories and the promise of higher wages (명사구 두 개 병렬) / 동사 attracted / 목적어 a diverse workforce / 수식어 including women and children
+해석: 공장이 급증하고 더 높은 임금을 기대할 수 있게 되자 여성과 아이들을 포함한 다양한 노동력이 모여들었습니다.
+[메모]
+공장이 "늘어나서" 노동자를 끌어들였다는 흐름이므로 proliferation은 increase입니다. 생물학에서 세포가 "증식하다"라고 할 때도 proliferate를 씁니다. D movement는 앞 문장의 drawing people from rural areas to cities에 이끌린 함정입니다.
+
+@Q b9v7xi
+[보기별]
+A (정답): 산업화가 사람들을 농촌에서 도시로 끌어들였으므로 농촌 인구가 줄었습니다.
+B (오답): 위생 문제가 흔했다(sanitation issues were prevalent)고 했으므로 반대입니다.
+C (오답): 공장이 여성까지 끌어들였다고 했으므로 반대입니다.
+D (오답): 농업 기술의 발전 이야기는 없습니다.
+[근거]
+근거 문장: Industrialization played a crucial role in this transformation, drawing people from rural areas to cities in search of employment and better living conditions.
+구조: 주어 Industrialization / 동사 played / 목적어 a crucial role / 수식어 in this transformation / 분사구 drawing people from rural areas to cities (from A to B) / 목적 in search of employment and better living conditions
+해석: 산업화는 이 변화에서 아주 중요한 역할을 했는데, 사람들이 일자리와 더 나은 생활 환경을 찾아 농촌에서 도시로 모여들게 했습니다.
+[메모]
+drawing people from rural areas to cities를 농촌 쪽에서 보면 인구가 빠져나간 것이므로 A가 맞습니다. 지문에 decrease라는 단어가 직접 나오지 않아 한 단계 추론이 필요합니다. B와 C는 지문 내용을 정반대로 바꾼 함정입니다.
+
+@Q 1pjnxdx
+[보기별]
+A (정답): 열악한 주택과 위생 때문에 도시가 질병의 온상이 되었다며 보건 문제의 예로 든 것입니다.
+B (오답): 현대 의료가 필요하다고 주장하지 않습니다.
+C (오답): 농촌의 보건 상태와 비교하지 않습니다.
+D (오답): 질병이 퍼졌다고 했으므로 거의 사라졌다는 말과 반대입니다.
+[근거]
+근거 문장: As a result, urban areas became hot spots for diseases such as cholera and tuberculosis.
+구조: 연결어 As a result / 주어 urban areas / 동사 became / 보어 hot spots for diseases (such as cholera and tuberculosis가 예시)
+해석: 그 결과 도시 지역은 콜레라와 결핵 같은 질병이 퍼지는 온상이 되었습니다.
+[메모]
+As a result가 앞 문장의 열악한 주택과 위생 문제의 결과임을 알려 줍니다. such as 뒤의 질병은 도시가 겪은 보건 문제를 구체적으로 보여 주는 예입니다. B는 그럴듯한 일반론이지만 지문이 말한 내용이 아닙니다.
+
+@Q g1kui7
+[보기별]
+A (오답): 질이 떨어졌다는 말은 없고 오히려 발전했다고 했습니다.
+B (정답): 도시화가 대중교통에 큰 발전을 가져왔다고 했습니다.
+C (오답): 선택지가 줄었다는 말은 없습니다.
+D (오답): 요금이 올랐다는 말은 없습니다.
+[근거]
+근거 문장: Despite the challenges faced by urban planners and legislators, urbanization brought significant advancements in public transportation, communication, and commerce.
+구조: 양보 Despite the challenges (faced by urban planners and legislators가 수식) / 주어 urbanization / 동사 brought / 목적어 significant advancements in public transportation, communication, and commerce
+해석: 도시 계획가와 입법자들이 어려움을 겪었음에도 도시화는 대중교통, 통신, 상업에 큰 발전을 가져왔습니다.
+[메모]
+Despite는 앞의 문제점과 반대되는 좋은 결과가 이어진다는 신호입니다. significant advancements가 보기 B의 various improvements로 바뀌었습니다. A와 C는 Despite 앞의 challenges만 듣고 고르기 쉬운 함정입니다.
+
+@Q yfv6ep
+[보기별]
+A (오답): 3문단은 2문단을 반박하지 않습니다.
+B (오답): 중산층이 사회 개혁을 요구했다는 내용이 있지만 3문단의 중심은 해결책이 아니라 사회 변화입니다.
+C (오답): 2문단의 주장을 뒷받침하는 증거를 내놓지 않습니다.
+D (정답): 2문단의 인구 집중 상황이 3문단의 문화 변화와 새 계층 등장으로 이어졌다고 설명합니다.
+[근거]
+근거 문장: The influx of people into cities also led to major cultural shifts and the rise of new social classes.
+구조: 주어 The influx of people into cities / 동사 also led to / 목적어 major cultural shifts and the rise of new social classes
+해석: 도시로 사람들이 몰려든 것은 또한 큰 문화적 변화와 새로운 사회 계층의 등장으로 이어졌습니다.
+[메모]
+3문단 첫 문장의 led to(~으로 이어졌다)가 2문단의 상황은 원인, 3문단은 그 결과라는 관계를 보여 줍니다. 문단 관계 문제는 다음 문단의 첫 문장에 나오는 연결어를 먼저 확인하세요. B는 social reforms, public-health measures라는 말 때문에 끌리는 함정입니다.
+
+@Q 1gjepaj
+[보기별]
+A (오답): map이라는 단어 때문에 실제 지도를 떠올리게 하지만 정신적 과정입니다.
+B (정답): 공간 환경에 관한 정보를 얻고 저장하고 떠올리는 정신적 과정이라고 정의했습니다.
+C (오답): 해마는 이 과정에 관여하는 뇌 부위일 뿐 인지 지도의 정의가 아닙니다.
+D (오답): 길 찾기의 한 장면일 뿐이고, 지문에서 해마가 활발해지는 곳은 낯선 환경입니다.
+[근거]
+근거 문장: Cognitive mapping is a term used to describe the mental process by which humans and animals acquire, code, store, recall, and decode information about their spatial environment.
+구조: 주어 Cognitive mapping / 동사 is / 보어 a term (used to describe the mental process가 수식) / 관계절 by which humans and animals acquire, code, store, recall, and decode information about their spatial environment (전치사 + which)
+해석: 인지 지도란 사람과 동물이 자신을 둘러싼 공간 환경에 관한 정보를 얻고, 부호화하고, 저장하고, 떠올리고, 해독하는 정신적 과정을 가리키는 용어입니다.
+[메모]
+정의 문제는 대개 첫 문장 "A is a term used to describe ~"에 답이 있습니다. mental process와 spatial environment가 보기 B에 그대로 나옵니다. 동사 다섯 개가 나열되어 길어 보이지만 핵심은 "공간 정보를 다루는 정신 과정"입니다.
+
+@Q 1ae8gaz
+[보기별]
+A (정답): crucial은 "아주 중요한"이라는 뜻이라 significant와 같습니다.
+B (오답): 바로 앞 문장의 more complex 때문에 끌리지만 crucial의 뜻이 아닙니다.
+C (오답): optional(선택적인)은 정반대입니다.
+D (오답): rare(드문)는 관계없는 뜻입니다.
+[근거]
+근거 문장: Neuroscientists have discovered that the hippocampus, a region of the brain associated with memory, plays a crucial role in this process.
+구조: 주어 Neuroscientists / 동사 have discovered / 목적어 that절(주어 the hippocampus, 동격 a region of the brain associated with memory / 동사 plays / 목적어 a crucial role / 수식어 in this process)
+해석: 신경과학자들은 기억과 관련된 뇌 부위인 해마가 이 과정에서 아주 중요한 역할을 한다는 것을 발견했습니다.
+[메모]
+play a crucial role은 "아주 중요한 역할을 하다"라는 짝 표현으로 play a significant role, play a key role과 바꿔 쓸 수 있습니다. 동격 표현 a region of the brain ...이 주어와 동사 사이에 끼어 있으니 동사 plays를 놓치지 마세요.
+
+@Q lq4gzw
+[보기별]
+A (오답): 해마가 실제 지도를 저장한다는 말은 없습니다.
+B (오답): 지문은 낯선(unfamiliar) 환경이라고 했으므로 familiar routes는 반대입니다.
+C (오답): 첫 문장 정의에 나온 decode를 가져왔지만 해마의 역할로 설명된 내용이 아닙니다.
+D (정답): 낯선 환경에서 길을 찾을 때 해마가 매우 활발해진다고 했습니다.
+[근거]
+근거 문장: Studies involving brain imaging have shown that when people navigate through unfamiliar environments, the hippocampus becomes highly active.
+구조: 주어 Studies (involving brain imaging이 수식) / 동사 have shown / 목적어 that절(때 when people navigate through unfamiliar environments / 주어 the hippocampus / 동사 becomes / 보어 highly active)
+해석: 뇌 영상 연구에 따르면 사람들이 낯선 환경에서 길을 찾을 때 해마가 매우 활발해집니다.
+[메모]
+unfamiliar environments가 보기 D의 new environments로, becomes highly active가 functions로 바뀌었습니다. B는 unfamiliar의 un-을 놓치면 고르게 되는 함정이니 접두사까지 정확히 읽으세요.
+
+@Q lcivaj
+[보기별]
+A (오답): 고정되어 있지 않다(not static)고 했으므로 반대입니다.
+B (정답): 새로운 경험과 정보에 따라 발전하고 기존 지도가 업데이트된다고 했습니다.
+C (오답): 덜 자세해진다는 말은 없습니다.
+D (오답): 기존 지도를 고친다(update)고 했지 통째로 바뀐다(replace)고 하지 않았습니다.
+[근거]
+근거 문장: Moreover, cognitive maps are not static; they evolve with new experiences and information.
+구조: 연결어 Moreover / 주어 cognitive maps / 동사 are not / 보어 static + 세미콜론 뒤: 주어 they / 동사 evolve / 수식어 with new experiences and information
+해석: 게다가 인지 지도는 고정되어 있지 않고 새로운 경험과 정보에 따라 발전합니다.
+[메모]
+세미콜론 뒤의 they evolve with new experiences가 보기 B로 이어지고, 다음 문장의 your brain updates the existing map도 같은 뜻입니다. D는 2문단의 complex라는 단어를 끌어와 "더 복잡한 지도로 대체된다"로 바꾼 함정입니다.
+
+@Q 1buwatx
+[보기별]
+A (정답): Moreover로 시작해 인지 지도가 계속 변한다는 또 하나의 특징을 덧붙입니다.
+B (오답): 앞 내용을 반박하는 증거가 아니라 내용을 보탭니다.
+C (오답): 마지막 문장에서 아직 풀리지 않은 질문이 많다(many questions remain)고 했으므로 반대입니다.
+D (오답): 출근길 예시는 2문단이 아니라 3문단 자신이 말한 "변하는 지도"를 설명합니다.
+[근거]
+근거 문장: This dynamic nature of cognitive mapping underscores its importance in learning and adaptation.
+구조: 주어 This dynamic nature of cognitive mapping / 동사 underscores (강조하다) / 목적어 its importance in learning and adaptation
+해석: 이처럼 인지 지도가 끊임없이 변한다는 성질은 학습과 적응에서 인지 지도가 얼마나 중요한지 보여 줍니다.
+[메모]
+3문단은 Moreover로 시작해 "인지 지도는 변한다(dynamic nature)"는 새로운 특징을 소개하고 그 의미까지 정리합니다. additional feature가 바로 이 dynamic nature입니다. C는 Despite these advances 뒤의 내용을 거꾸로 이해한 함정입니다.
+
+@Q 15vu8y4
+[보기별]
+A (정답): prevalent는 "널리 퍼진, 흔한"이라는 뜻이라 widespread와 같습니다.
+B (오답): limited(제한된)는 반대입니다.
+C (오답): 감염을 일으키는 세균이라 그럴듯하지만 prevalent의 뜻이 아닙니다.
+D (오답): rare(드문)는 반대입니다.
+[근거]
+근거 문장: Vibrio species thrive in warm, salty environments, making them particularly prevalent in tropical and subtropical regions.
+구조: 주어 Vibrio species / 동사 thrive / 수식어 in warm, salty environments / 분사구 making them particularly prevalent in tropical and subtropical regions (make + 목적어 + 형용사)
+해석: 비브리오 종은 따뜻하고 짠 환경에서 잘 자라기 때문에 열대와 아열대 지역에 특히 널리 퍼져 있습니다.
+[메모]
+thrive(잘 자라다)의 결과로 prevalent하다고 했으므로 "많이 퍼져 있는"이라는 뜻입니다. 어휘 문제는 문맥상 어울리는 말(C dangerous)이 아니라 같은 뜻으로 바꿔 쓸 수 있는 말을 골라야 합니다.
+
+@Q fw0j99
+[보기별]
+A (오답): 해안의 바다에서 흔히 발견된다(commonly found in coastal waters)고 했으므로 맞는 내용입니다.
+B (정답): 가벼운 위장염부터 심한 상처 감염까지 다양하다고 했으므로 모든 종이 심한 감염을 일으킨다는 말은 틀립니다.
+C (오답): 스무 종이 넘는다고 했으므로 맞습니다.
+D (오답): 세 종이 가장 잘 알려져 있다고 했으므로 맞습니다.
+[근거]
+근거 문장: These bacteria are known for their ability to cause a variety of infections in humans, ranging from mild gastroenteritis to severe wound infections.
+구조: 주어 These bacteria / 동사 are known for / 목적어 their ability to cause a variety of infections in humans / 분사구 ranging from mild gastroenteritis to severe wound infections (range from A to B = A에서 B까지 걸치다)
+해석: 이 세균은 가벼운 위장염부터 심각한 상처 감염까지 사람에게 다양한 감염을 일으키는 것으로 알려져 있습니다.
+[메모]
+ranging from mild ... to severe는 감염 정도가 가벼운 것부터 심한 것까지 다양하다는 뜻이라 B와 맞지 않습니다. All처럼 예외를 허락하지 않는 표현은 EXCEPT 문제에서 정답이 되는 경우가 많습니다. A, C, D는 모두 첫 문단에서 확인됩니다.
+
+@Q km8j34
+[보기별]
+A (오답): 열대 지역에 특히 많다고 했고 줄고 있다는 말은 없습니다.
+B (오답): 감염이 오히려 늘고 있다고 했으므로 반대입니다.
+C (오답): 유전자 변이(genetic mutations)는 나오지만 어떤 종이 더 빨리 변이한다는 비교는 없습니다.
+D (정답): 가장 걱정스러운 점 중 하나가 항생제 내성이 커지는 것이라고 했습니다.
+[근거]
+근거 문장: One of the most concerning aspects of Vibrio bacteria is their increasing resistance to antibiotics.
+구조: 주어 One of the most concerning aspects of Vibrio bacteria (one of + 복수 명사) / 동사 is (주어가 One이므로 단수) / 보어 their increasing resistance to antibiotics
+해석: 비브리오균에서 가장 걱정스러운 점 중 하나는 항생제에 대한 내성이 커지고 있다는 것입니다.
+[메모]
+질문의 important concern이 지문의 most concerning aspects와 이어집니다. resistance to antibiotics가 보기 D의 resistant to an important drug로 바뀌었습니다. C는 2문단의 genetic mutations를 이용해 지문에 없는 비교를 만든 함정입니다.
+
+@Q qc3uzc
+[보기별]
+A (오답): 기후 변화가 위험을 키운다(amplifying the risks)고 했으므로 반대입니다.
+B (오답): 차가운 바다에 없는 이유를 설명하려는 것이 아닙니다.
+C (정답): 바다 수온 상승과 염도 변화로 이전에 피해가 없던 지역에서도 감염이 늘었다고 설명합니다.
+D (오답): 기후 변화는 항생제 내성과 별개의 위험 요인으로 Additionally 뒤에 덧붙여졌습니다.
+[근거]
+근거 문장: As a result, there has been a noticeable increase in Vibrio-related infections in regions previously unaffected.
+구조: 연결어 As a result / 유도부사 there + 동사 has been (현재완료) / 주어 a noticeable increase in Vibrio-related infections / 장소 in regions previously unaffected (previously unaffected가 regions를 뒤에서 수식)
+해석: 그 결과 이전에는 피해가 없던 지역에서 비브리오 관련 감염이 눈에 띄게 늘었습니다.
+[메모]
+기후 변화 → 수온 상승과 염도 변화 → As a result 새 지역에서 감염 증가의 흐름입니다. regions previously unaffected가 보기 C의 formerly unaffected areas로 바뀌었습니다. D는 "또 다른 위험"을 뜻하는 Additionally를 "내성의 또 다른 이유"로 오해하게 만든 함정입니다.

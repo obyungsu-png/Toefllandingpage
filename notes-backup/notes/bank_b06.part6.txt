@@ -1,0 +1,427 @@
+@Q 1r07fqw
+[보기별]
+A (오답): simplify(단순화하다)는 변화의 크기를 나타내지 못하고 뜻도 다릅니다.
+B (정답): revolutionize는 혁명처럼 완전히 바꾼다는 뜻이므로 transform과 같습니다.
+C (오답): study(연구하다)는 기술을 바꾼다는 뜻이 없습니다.
+D (오답): use(사용하다)는 문맥상 의미가 너무 약합니다.
+[근거]
+근거 문장: Quantum computing promises to revolutionize technology by delivering unprecedented computational power.
+구조: 주어 Quantum computing / 동사 promises / 목적어 to revolutionize technology (to부정사) / 수단 by delivering unprecedented computational power
+해석: 양자 컴퓨팅은 전례 없는 계산 능력을 제공해 기술에 혁명을 일으킬 것으로 기대됩니다.
+[메모]
+revolutionize는 revolution(혁명)에서 나온 동사로 '근본적으로 바꾸다'라는 뜻입니다. 같은 문장의 unprecedented(전례 없는)도 그만큼 큰 변화라는 점을 뒷받침합니다. A는 기술이 쉬워진다는 연상으로 끌리지만 뜻이 다릅니다.
+
+@V 1r07fqw
+revolutionize: 혁명을 일으키다, 완전히 바꾸다
+unprecedented: 전례 없는
+computational power: 계산 능력
+transform: 변화시키다
+promise to: ~할 것으로 기대되다
+
+@Q a7tsgx
+[보기별]
+A (정답): 비트와 큐비트를 대비해, 큐비트 덕분에 양자 컴퓨터가 기존 컴퓨터보다 훨씬 빨리 문제를 푼다는 점을 설명합니다.
+B (오답): 이진 비트는 기존 컴퓨터의 저장 방식이고, 양자 컴퓨터는 큐비트만 씁니다.
+C (오답): 컴퓨터 기술의 발전 속도를 강조하려는 것이 아닙니다.
+D (오답): 중첩이 무엇인지 소개할 뿐 그 원인을 설명하지 않습니다.
+[근거]
+근거 문장: This allows quantum computers to process vast amounts of data simultaneously, solving complex problems much faster than classical computers.
+구조: 주어 This (= 큐비트가 0과 1을 동시에 나타내는 것) / 동사 allows / 목적어 quantum computers / 목적격 보어 to process vast amounts of data simultaneously / 분사구문 solving complex problems much faster than classical computers
+해석: 이 덕분에 양자 컴퓨터는 방대한 데이터를 동시에 처리해 기존 컴퓨터보다 훨씬 빨리 복잡한 문제를 풀 수 있습니다.
+[메모]
+첫 문단은 비트(0 또는 1)와 큐비트(0, 1, 또는 둘 다)를 대비한 뒤 "This allows ... much faster than classical computers"로 결론을 냅니다. 즉 두 개념은 양자 컴퓨터가 더 강력한 이유를 보여 주기 위해 나옵니다. B는 Traditional computers라는 주어를 놓치면 고르게 되는 함정입니다.
+
+@V a7tsgx
+binary bit: 이진 비트
+qubit: 큐비트
+superposition: 중첩
+classical computer: 기존(고전) 컴퓨터
+vast: 방대한
+
+@Q 1muci11
+[보기별]
+A (오답): 양자 컴퓨터 자체가 덜 안전하다는 말은 없습니다.
+B (오답): 저장하는 데이터의 가치를 비교하지 않습니다.
+C (정답): 양자 컴퓨터가 현재의 암호화 알고리즘을 쉽게 깨뜨릴 수 있어서 새 기술이 필요하다고 했습니다.
+D (오답): 반대입니다. 기존 암호를 처리하지 못하는 것이 아니라 너무 쉽게 풀어 버리는 것이 문제입니다.
+[근거]
+근거 문장: Quantum computers could potentially break these encryption algorithms with ease, requiring new, quantum-resistant techniques.
+구조: 주어 Quantum computers / 동사 could break (potentially가 수식) / 목적어 these encryption algorithms / 수식어 with ease / 분사구문 requiring new, quantum-resistant techniques
+해석: 양자 컴퓨터는 이러한 암호화 알고리즘을 쉽게 깨뜨릴 수 있어서, 양자 컴퓨터에 견딜 수 있는 새로운 기술이 필요합니다.
+[메모]
+둘째 문단 셋째 문장의 "break these encryption algorithms with ease"가 보기 C로 바뀌었고, requiring 이하가 새 기술이 필요한 이유입니다. D는 앞 문장의 "classical computers struggle to break"를 양자 컴퓨터에 잘못 붙인 함정입니다.
+
+@V 1muci11
+cryptography: 암호학
+encryption: 암호화
+quantum-resistant: 양자 내성의
+with ease: 쉽게
+decode: 해독하다
+
+@Q halt3m
+[보기별]
+A (정답): 큐비트는 극저온과 잡음 차단이라는 특정한 환경에서만 제대로 작동한다는 점을 소개합니다.
+B (오답): 기존 컴퓨터와의 공통점을 말하는 내용이 아닙니다.
+C (오답): 자기장·전기장 변동은 양자 컴퓨터가 만드는 것이 아니라 큐비트를 방해하는 외부 잡음입니다.
+D (오답): 비용 이야기는 나오지 않습니다.
+[근거]
+근거 문장: Maintaining coherence, the state needed by qubits to perform calculations, requires extremely low temperatures and isolation from environmental noise, such as magnetic or electric field fluctuations.
+구조: 주어 Maintaining coherence (동명사구, 동격 the state needed by qubits to perform calculations) / 동사 requires / 목적어 extremely low temperatures and isolation from environmental noise (such as magnetic or electric field fluctuations가 예시)
+해석: 큐비트가 계산을 하는 데 필요한 상태인 결맞음을 유지하려면 극도로 낮은 온도와, 자기장이나 전기장의 변동 같은 환경 잡음으로부터의 차단이 필요합니다.
+[메모]
+external disturbances는 바로 다음 문장의 극저온, 잡음 차단 조건으로 이어집니다. 보기 A의 "certain environmental conditions"가 이 조건들을 묶어 표현했습니다. C는 원인과 결과의 방향을 뒤바꾼 함정입니다.
+
+@V halt3m
+external disturbance: 외부 교란
+coherence: 결맞음(양자 상태 유지)
+isolation: 차단, 격리
+fluctuation: 변동
+sensitive to: ~에 민감한
+
+@Q 1hbk057
+[보기별]
+A (오답): 어려움을 막 소개한 자리라 Seeing progress가 받을 진전이 아직 나오지 않았습니다.
+B (오답): 결맞음 유지의 어려움 직후이고, 진전이 언급되기 전입니다.
+C (정답): "progress is accelerating" 바로 뒤라 Seeing progress가 자연스럽게 이어집니다.
+D (오답): 과학자들의 연구 내용 뒤라 progress와 직접 이어지지 않고 결론 문장과도 어색합니다.
+[근거]
+근거 문장: Despite the challenges, progress is accelerating.
+구조: 양보 Despite the challenges / 주어 progress / 동사 is accelerating (현재진행)
+해석: 이러한 어려움에도 불구하고 발전은 빨라지고 있습니다.
+[메모]
+삽입 문장의 "Seeing progress"는 바로 앞 문장의 progress를 다시 받는 표현입니다. [C]에 넣으면 '발전이 빨라짐 → 그것을 보고 투자가 늘어남 → 과학자들의 구체적인 개발'로 흐름이 이어집니다. 앞 문장의 핵심어를 다시 쓰는 연결 표현을 찾는 것이 삽입 문제의 요령입니다.
+
+@V 1hbk057
+invest: 투자하다
+unlock: 끌어내다, 열다
+potential: 잠재력
+error-correcting code: 오류 정정 부호
+stable: 안정적인
+
+@Q 1626vnu
+[보기별]
+A (오답): rapid(빠른)는 속도를 말하는데, 10년에 3점은 빠르다기보다 꾸준한 증가입니다.
+B (정답): 세대마다 일정하게 오르는 증가이므로 steady와 같습니다.
+C (오답): large(큰)는 크기를 말하며 consistent의 뜻이 아닙니다.
+D (오답): impressive(인상적인)는 평가하는 말이라 뜻이 다릅니다.
+[근거]
+근거 문장: Researchers have observed a phenomenon known as the Flynn Effect: a consistent increase in Intelligence Quotient (IQ) scores from one generation to the next.
+구조: 주어 Researchers / 동사 have observed / 목적어 a phenomenon (known as the Flynn Effect가 수식) / 콜론 뒤 설명 a consistent increase in Intelligence Quotient (IQ) scores from one generation to the next
+해석: 연구자들은 플린 효과라는 현상을 관찰했는데, 이는 지능 지수(IQ) 점수가 세대에서 세대로 꾸준히 오르는 현상입니다.
+[메모]
+다음 문장의 "about three points per decade"가 일정한 속도로 오른다는 단서입니다. consistent는 '한결같은, 꾸준한'이라는 뜻이므로 steady가 맞습니다. A와 C는 증가라는 말과 잘 어울리는 형용사라서 끌리는 함정입니다.
+
+@V 1626vnu
+consistent: 꾸준한, 일관된
+Intelligence Quotient: 지능 지수
+generation: 세대
+decade: 10년
+phenomenon: 현상
+
+@Q lotewa
+[보기별]
+A (오답): 영양과 의료의 개선(nutrition and healthcare)으로 언급됩니다.
+B (정답): 부모의 양육이 나아졌다는 내용은 지문에 없습니다.
+C (오답): 인지적 요구가 커진 현대 생활의 복잡성으로 언급됩니다.
+D (오답): 기술의 광범위한 사용으로 언급됩니다.
+[근거]
+근거 문장: One hypothesis is that improvements in nutrition and healthcare have enhanced brain development, leading to higher IQ scores.
+구조: 주어 One hypothesis / 동사 is / 보어 that절(주어 improvements in nutrition and healthcare / 동사 have enhanced / 목적어 brain development) / 분사구문 leading to higher IQ scores
+해석: 한 가설은 영양과 의료의 개선이 뇌 발달을 촉진해 IQ 점수를 높였다는 것입니다.
+[메모]
+A는 이 문장, C는 다음 문장의 "increased cognitive demands", D는 마지막 문장의 "widespread use of technology"에서 확인됩니다. 같은 문장의 "a more stimulating environment"를 부모의 양육으로 확대 해석하면 B를 언급된 것으로 착각할 수 있습니다.
+
+@V lotewa
+hypothesis: 가설
+nutrition: 영양
+cognitive demand: 인지적 요구
+stimulating: 자극을 주는
+contributing factor: 기여 요인
+
+@Q cf601u
+[보기별]
+A (정답): IQ 상승이 더 나아진 시험 응시 요령을 반영한다고 주장한다고 했습니다.
+B (오답): 시험이 쉬워진 것이 아니라 사람들이 시험 유형에 익숙해진 것입니다.
+C (오답): 자극적인 환경은 둘째 문단에서 점수 상승의 원인 이론으로 나온 말입니다.
+D (오답): 학교가 더 나은 시험을 만들었다는 내용은 없습니다.
+[근거]
+근거 문장: Some researchers argue that the rise in IQ scores reflects better test-taking skills or familiarity with the types of tasks presented in IQ tests, rather than a genuine increase in cognitive abilities.
+구조: 주어 Some researchers / 동사 argue / 목적어 that절(주어 the rise in IQ scores / 동사 reflects / 목적어 better test-taking skills or familiarity with the types of tasks presented in IQ tests / rather than a genuine increase in cognitive abilities)
+해석: 일부 연구자들은 IQ 점수의 상승이 실제 인지 능력의 증가라기보다 더 나아진 시험 응시 요령이나 IQ 시험에 나오는 과제 유형에 대한 익숙함을 반영한다고 주장합니다.
+[메모]
+셋째 문단의 Some researchers 문장이 근거입니다. "better test-taking skills"가 보기 A의 "becoming better at taking tests"로 바뀌었습니다. B는 '시험 쪽'의 변화로 바꿔 놓은 함정이고, 지문은 '응시자 쪽'의 변화를 말합니다.
+
+@V cf601u
+test-taking skill: 시험 응시 요령
+familiarity with: ~에 대한 익숙함
+genuine: 진짜의
+cognitive ability: 인지 능력
+reflect: 반영하다
+
+@Q vmta6d
+[보기별]
+A (정답): 일부 나라에서 둔화나 역전이 나타난다는 것은 지능이 전 세계적으로 끝없이 오른다는 생각에 의문을 던집니다.
+B (오답): 일부 나라의 이야기일 뿐 전 세계적으로 인지 능력이 떨어진다는 주장은 없습니다.
+C (오답): 더 많은 연구가 필요하다는 말은 없습니다.
+D (오답): 현대 생활이 지능에 해롭다는 주장은 없습니다.
+[근거]
+근거 문장: Recent studies have shown that the Flynn Effect may be slowing down or even reversing in some countries, challenging the notion of a universal and perpetual increase in intelligence.
+구조: 주어 Recent studies / 동사 have shown / 목적어 that절(the Flynn Effect may be slowing down or even reversing in some countries) / 분사구문 challenging the notion of a universal and perpetual increase in intelligence
+해석: 최근 연구에 따르면 일부 나라에서는 플린 효과가 둔화되거나 심지어 거꾸로 나타나고 있어, 지능이 전 세계적으로 끝없이 높아진다는 생각에 의문을 던집니다.
+[메모]
+분사구문 "challenging the notion of a universal and perpetual increase"가 목적을 직접 말해 줍니다. universal(전 세계적인)이 보기 A의 global로 바뀌었습니다. B는 in some countries를 around the world로 부풀린 과장 함정입니다.
+
+@V vmta6d
+reverse: 뒤집히다, 역전되다
+notion: 개념, 생각
+universal: 보편적인, 전 세계적인
+perpetual: 끝없는, 영구적인
+slow down: 둔화되다
+
+@Q tw4qp1
+[보기별]
+A (오답): 하락(downturn)이 아직 언급되지 않아 the downturn이 가리킬 대상이 없습니다.
+B (오답): 플린 효과가 지능 상승을 뜻하지 않을 수 있다는 말 뒤일 뿐, 하락 이야기는 없습니다.
+C (오답): 시험 요령 이야기 뒤라 downturn이 나오기 전입니다.
+D (정답): 플린 효과가 둔화되거나 역전된다는 문장 바로 뒤에서 그 하락의 원인을 설명합니다.
+[근거]
+근거 문장: Recent studies have shown that the Flynn Effect may be slowing down or even reversing in some countries, challenging the notion of a universal and perpetual increase in intelligence.
+구조: 주어 Recent studies / 동사 have shown / 목적어 that절(the Flynn Effect may be slowing down or even reversing in some countries) / 분사구문 challenging the notion of a universal and perpetual increase in intelligence
+해석: 최근 연구에 따르면 일부 나라에서는 플린 효과가 둔화되거나 심지어 거꾸로 나타나고 있어, 지능이 전 세계적으로 끝없이 높아진다는 생각에 의문을 던집니다.
+[메모]
+삽입 문장의 "the downturn"은 정관사 the가 붙어 이미 나온 하락, 즉 "slowing down or even reversing"을 가리킵니다. could account for(~을 설명할 수 있다)로 그 원인을 덧붙이므로 [D]가 맞습니다. 지시어와 정관사가 가리키는 대상이 앞에 있는지부터 확인하면 쉽게 풀립니다.
+
+@V tw4qp1
+downturn: 하락, 감소
+account for: 설명하다, ~의 원인이 되다
+educational practice: 교육 방식
+societal value: 사회적 가치관
+shift: 변화
+
+@Q ksusir
+[보기별]
+A (오답): Nile과 canal이 나와 끌리지만, 나일강의 문화적 중요성을 말하려는 비유가 아닙니다.
+B (정답): 통로가 막혀 병이 생긴다는 이집트인의 생각을 수로가 막혀 홍수가 나는 일에 빗대어 설명합니다.
+C (오답): 이집트에 흔했던 병의 종류는 언급되지 않습니다.
+D (오답): 농업과 의학의 관계를 설명하는 내용이 아닙니다.
+[근거]
+근거 문장: Illness was thought to be caused by blockages in these channels, like a blocked canal causing flooding.
+구조: 주어 Illness / 동사 was thought to be caused (수동태) / 행위자 by blockages in these channels / 비유 like a blocked canal causing flooding
+해석: 병은 이 통로들이 막혀서 생긴다고 여겨졌는데, 마치 수로가 막히면 홍수가 나는 것과 같았습니다.
+[메모]
+like 이하는 병이 생기는 원리를 친숙한 수로에 빗댄 비유입니다. 보기 B의 "why humans became sick"이 "Illness was thought to be caused by"를 바꿔 쓴 말입니다. A와 D는 강과 수로에서 연상되는 주제를 끌어온 함정입니다.
+
+@V ksusir
+blockage: 막힘
+canal: 수로, 운하
+channel: 통로
+herbal remedy: 약초 치료제
+flooding: 홍수, 범람
+
+@Q 1utfhou
+[보기별]
+A (오답): 시대에 따라 시술이 크게 발전했다는 내용은 없습니다.
+B (정답): 청결과 감염 예방의 관계는 훨씬 나중에야 널리 받아들여진 개념이므로 시대를 앞선 성취입니다.
+C (오답): 나일강 물을 치료에 썼다는 말은 없습니다. 나일강은 몸을 설명하는 비유로만 나옵니다.
+D (오답): 통로가 막혀 병이 생긴다는 생각은 오늘날 기준으로 정확하다고 보기 어렵고, 지문도 그렇게 말하지 않습니다.
+[근거]
+근거 문장: This suggests that Egyptian doctors understood the connection between cleanliness and preventing infections, a concept widely accepted only much later in history.
+구조: 주어 This / 동사 suggests / 목적어 that절(주어 Egyptian doctors / 동사 understood / 목적어 the connection between cleanliness and preventing infections) / 동격 a concept widely accepted only much later in history
+해석: 이는 이집트 의사들이 청결과 감염 예방 사이의 관계를 이해했다는 것을 보여 주는데, 이 개념은 역사에서 훨씬 나중에야 널리 받아들여졌습니다.
+[메모]
+첫 문단 마지막 문장의 "widely accepted only much later in history"가 '놀라운' 성취라는 근거입니다. 상처 세척과 도구 소독 기록에서 이 이해를 추론했습니다. D는 이집트 의학이 advanced였다는 첫 문장만 보고 고르기 쉬운 함정입니다.
+
+@V 1utfhou
+disinfect: 소독하다
+cleanliness: 청결
+infection: 감염
+tumor: 종양
+set a broken bone: 부러진 뼈를 맞추다
+
+@Q 1kyjd9g
+[보기별]
+A (오답): 고대 치료법이 해로울 수 있다는 말은 없습니다.
+B (오답): aspirin이라는 단어에 끌리지만, 아스피린의 발명 과정을 설명하는 글이 아닙니다.
+C (오답): 여러 치료제의 다양성을 강조하려는 것이 아니라 효과를 보여 주는 예입니다.
+D (정답): 현대 과학이 일부 고대 치료법을 입증했다는 주장의 예로 버드나무 껍질을 듭니다.
+[근거]
+근거 문장: Modern science has validated some ancient remedies; for example, willow bark contains salicin, a precursor to aspirin, with pain-relieving properties.
+구조: 주어 Modern science / 동사 has validated / 목적어 some ancient remedies / 세미콜론 뒤 예시 for example + 주어 willow bark + 동사 contains + 목적어 salicin (동격 a precursor to aspirin, with pain-relieving properties)
+해석: 현대 과학은 일부 고대 치료법이 효과가 있음을 입증했습니다. 예를 들어 버드나무 껍질에는 진통 효과가 있는 아스피린의 전구 물질인 살리신이 들어 있습니다.
+[메모]
+세미콜론 앞의 주장(validated some ancient remedies)과 뒤의 예시(willow bark)를 연결해 읽어야 합니다. validated(입증했다)가 보기 D의 were effective로 바뀌었습니다. 예시 문제는 for example 바로 앞의 주장이 답이 되는 경우가 많습니다.
+
+@V 1kyjd9g
+validate: 입증하다
+willow bark: 버드나무 껍질
+precursor: 전구 물질, 선구
+pain-relieving: 진통의
+pharmacology: 약학, 약리학
+ailment: 질병
+
+@Q kqxohy
+[보기별]
+A (정답): 기도와 의식으로 신의 은총을 청한다는 뜻이므로 request와 같습니다.
+B (오답): understand(이해하다)는 신에게 무언가를 구한다는 뜻이 없습니다.
+C (오답): increase(늘리다)는 은총을 '얻으려는' 행위와 맞지 않습니다.
+D (오답): express(표현하다)는 감정을 드러낸다는 뜻이라 문맥과 다릅니다.
+[근거]
+근거 문장: Many treatments involved prayers and rituals to invoke the favor of the gods.
+구조: 주어 Many treatments / 동사 involved / 목적어 prayers and rituals / 목적 to invoke the favor of the gods
+해석: 많은 치료에는 신들의 은총을 구하는 기도와 의식이 포함되었습니다.
+[메모]
+기도(prayers)는 신에게 무언가를 비는 행위이므로, 그 목적인 invoke the favor는 '은총을 청하다'가 됩니다. invoke는 신이나 권위에 도움을 호소할 때 자주 쓰는 동사입니다. D는 기도와 의식이 감정 표현처럼 느껴져 끌리는 함정입니다.
+
+@V kqxohy
+invoke: (신에게) 빌다, 호소하다
+favor: 은총, 호의
+ritual: 의식
+prayer: 기도
+intertwined with: ~와 얽힌
+
+@Q 7qc5pm
+[보기별]
+A (오답): 의사가 종교 지도자에게 훈련받았다는 말은 없습니다.
+B (오답): 종교가 쓸 수 있는 약을 제한했다는 부정적인 관계는 지문에 없습니다.
+C (정답): 많은 치료에 기도와 의식이 포함되었다고 했습니다.
+D (오답): 의사가 신과 특별한 관계라고 여겨졌다는 내용은 없습니다.
+[근거]
+근거 문장: While Egyptians demonstrated an impressive body of knowledge, Egyptian medicine was also intertwined with religion.
+구조: 양보절 While Egyptians demonstrated an impressive body of knowledge / 주어 Egyptian medicine / 동사 was intertwined with (also가 수식, 수동태) / 목적어 religion
+해석: 이집트인들은 인상적인 지식을 보여 주었지만, 이집트 의학은 종교와도 얽혀 있었습니다.
+[메모]
+이 문장이 종교와의 관계를 소개하고, 바로 다음 문장 "Many treatments involved prayers and rituals"가 그 구체적인 모습을 보여 줍니다. 보기 C의 "often a part of medical treatment"가 many treatments involved를 바꿔 쓴 말입니다. B와 D는 종교와 의학의 관계를 그럴듯하게 지어낸 보기입니다.
+
+@V 7qc5pm
+empirical: 경험에 근거한
+spiritual belief: 영적 믿음
+blend: 혼합
+body of knowledge: 지식 체계
+religious authority: 종교 지도자
+
+@Q 9xxypb
+[보기별]
+A (오답): inaccurately(부정확하게)는 정반대 의미입니다.
+B (정답): 물이 일정하게 흐르도록 경사를 아주 정확하게 계산했다는 뜻이므로 precisely입니다.
+C (오답): vaguely(막연하게)는 반대 의미입니다.
+D (오답): carelessly(부주의하게)도 반대 의미입니다.
+[근거]
+근거 문장: These structures used a combination of gravity and meticulously calculated gradients to ensure a steady flow of water.
+구조: 주어 These structures / 동사 used / 목적어 a combination of gravity and meticulously calculated gradients / 목적 to ensure a steady flow of water
+해석: 이 구조물들은 중력과 아주 꼼꼼하게 계산한 경사를 함께 이용해 물이 일정하게 흐르도록 했습니다.
+[메모]
+to ensure a steady flow of water라는 목적을 보면, 경사를 정밀하게 계산해야 했다는 것을 알 수 있습니다. 보기 중 B만 긍정적인 뜻이고 나머지는 모두 반대 뜻이어서, 문맥의 방향만 잡아도 답이 나옵니다.
+
+@V 9xxypb
+aqueduct: 수도교, 송수로
+meticulously: 꼼꼼하게, 정밀하게
+gradient: 경사, 기울기
+gravity: 중력
+steady flow: 일정한 흐름
+
+@Q 1r0a4p2
+[보기별]
+A (오답): 오히려 뛰어난 공학 기술이 강조되며, 일꾼의 실력이 낮았다는 근거는 없습니다.
+B (정답): 노동 집약적인 과정에서 산을 뚫고 골짜기에 다리를 놓아야 했으므로 큰 육체적 어려움을 겪었습니다.
+C (오답): 다리만 지은 것이 아니라 산을 뚫어 수로도 팠습니다.
+D (오답): 일꾼들이 수도교의 중요성을 몰랐다는 근거는 없습니다.
+[근거]
+근거 문장: Workers had to carve channels through mountains and construct bridges over valleys.
+구조: 주어 Workers / 동사 had to carve + 목적어 channels through mountains / and (had to) construct + 목적어 bridges over valleys
+해석: 일꾼들은 산을 뚫어 수로를 파고 골짜기 위에 다리를 놓아야 했습니다.
+[메모]
+앞 문장의 "labor-intensive process"와 이 문장의 작업 내용을 합치면 B를 추론할 수 있습니다. 다음 문장의 "Despite these challenges"도 그 어려움을 다시 확인해 줍니다. C는 bridges라는 단어에 끌리게 만든 함정입니다.
+
+@V 1r0a4p2
+labor-intensive: 노동 집약적인
+carve: 파다, 깎다
+valley: 골짜기
+outweigh: ~보다 크다
+construct: 건설하다
+
+@Q 1edcco7
+[보기별]
+A (오답): 수도교를 어떻게 지었는지 설명하는 예가 아닙니다.
+B (정답): 오늘날까지 서 있는 수도교, 즉 잘 보존된 수도교의 예로 나옵니다.
+C (오답): 프랑스에서 수도교가 얼마나 중요했는지는 말하지 않습니다.
+D (오답): engineering skills가 나오지만, 구체적인 기법(중력과 경사)은 앞 문장에서 설명합니다.
+[근거]
+근거 문장: Some Roman aqueducts, like the Pont du Gard in France, are still standing today, showcasing the Romans' remarkable engineering skills.
+구조: 주어 Some Roman aqueducts (like the Pont du Gard in France: 예시) / 동사 are still standing / 수식어 today / 분사구문 showcasing the Romans' remarkable engineering skills
+해석: 프랑스의 Pont du Gard처럼 일부 로마 수도교는 오늘날까지 서 있어 로마인들의 뛰어난 공학 기술을 보여 줍니다.
+[메모]
+Pont du Gard는 "still standing today"인 수도교의 예이고, 보기 B의 well-preserved가 이를 바꿔 쓴 말입니다. D는 같은 문장의 engineering skills에 끌리게 만든 함정으로, 이 예는 기법이 아니라 그 결과로 남은 건축물을 보여 줍니다.
+
+@V 1edcco7
+still standing: 아직 서 있는, 남아 있는
+showcase: 보여 주다
+remarkable: 뛰어난
+well-preserved: 잘 보존된
+engineering feat: 공학적 위업
+
+@Q 26ayfm
+[보기별]
+A (오답): 물건을 운반했다는 내용은 없습니다. 수도교가 나른 것은 물입니다.
+B (정답): 마시는 물과 위생용 물을 공급한 것이 도시 성장과 제국 확장을 뒷받침했다고 했습니다.
+C (오답): 다리는 수도교를 놓기 위해 지은 것이지, 수도교가 다리 건설을 도운 것이 아닙니다.
+D (오답): 수도교는 공중목욕탕에 물을 공급했을 뿐 목욕탕 건설을 가능하게 했다는 말은 없습니다.
+[근거]
+근거 문장: The availability of fresh water also supported the growth of cities and the expansion of the Roman Empire.
+구조: 주어 The availability of fresh water / 동사 supported (also가 수식) / 목적어 the growth of cities and the expansion of the Roman Empire
+해석: 깨끗한 물을 쓸 수 있게 된 것은 도시의 성장과 로마 제국의 확장도 뒷받침했습니다.
+[메모]
+제국의 확장을 뒷받침한 것은 "the availability of fresh water"이고, 같은 문단에서 그 물은 마시는 물, 관개, 목욕탕을 통한 위생에 쓰였습니다. D는 public baths라는 지문 단어를 쓰지만 '물 공급'을 '건설'로 바꾼 함정입니다.
+
+@V 26ayfm
+availability: 이용 가능성
+expansion: 확장
+irrigation: 관개
+hygiene: 위생
+densely populated: 인구가 밀집한
+integral to: ~에 필수적인
+
+@Q 1ovwquv
+[보기별]
+A (오답): 정반대입니다. 로마 수도교가 지금도 영향을 준다고 했습니다.
+B (오답): 현대 체계가 덜 효율적이라는 비교는 없습니다.
+C (정답): 로마 수도교의 유산이 오늘날의 물 관리 체계에 계속 영향을 준다고 했습니다.
+D (오답): 노동량을 비교하는 내용은 없습니다.
+[근거]
+근거 문장: The legacy of Roman aqueducts continues to influence modern water management systems, highlighting the importance of sustainable engineering practices.
+구조: 주어 The legacy of Roman aqueducts / 동사 continues to influence / 목적어 modern water management systems / 분사구문 highlighting the importance of sustainable engineering practices
+해석: 로마 수도교의 유산은 오늘날의 물 관리 체계에 계속 영향을 주고 있으며, 지속 가능한 공학 실천의 중요성을 보여 줍니다.
+[메모]
+마지막 문장의 "continues to influence modern water management systems"가 보기 C로 거의 그대로 바뀌었습니다. D는 labor-intensive라는 앞 문장의 단어를 끌어와 비교를 지어낸 함정입니다.
+
+@V 1ovwquv
+legacy: 유산
+water management: 물 관리
+sustainable: 지속 가능한
+engineering practice: 공학 실천
+influence: 영향을 주다
+
+@T 1ny08s7
+양자 컴퓨팅은 전례 없는 계산 능력을 제공해 기술에 혁명을 일으킬 것으로 기대됩니다. 기존 컴퓨터는 0 또는 1을 나타내는 이진 비트로 데이터를 저장합니다. 양자 컴퓨터는 0이나 1, 또는 둘 다를 동시에 나타낼 수 있는 큐비트를 사용합니다(이 상태를 중첩이라고 합니다). 이 덕분에 양자 컴퓨터는 방대한 데이터를 동시에 처리해 기존 컴퓨터보다 훨씬 빨리 복잡한 문제를 풀 수 있습니다.
+
+양자 컴퓨팅은 메시지를 암호화하고 해독하는 기술인 암호학에서 유망하게 쓰일 수 있습니다. 현재의 암호화 방식은 기존 컴퓨터로는 깨기 어려운 복잡한 알고리즘에 의존합니다. 양자 컴퓨터는 이러한 암호화 알고리즘을 쉽게 깨뜨릴 수 있어서, 양자 컴퓨터에 견딜 수 있는 새로운 기술이 필요합니다. 연구자들은 양자 컴퓨터 이후의 세상에서 데이터를 보호하기 위해 이런 방법을 연구하고 있습니다.
+
+양자 컴퓨팅을 완전히 실현하는 데 걸림돌 하나는 큐비트가 외부 교란에 매우 민감하다는 점입니다. [A] 큐비트가 계산을 하는 데 필요한 상태인 결맞음을 유지하려면 극도로 낮은 온도와, 자기장이나 전기장의 변동 같은 환경 잡음으로부터의 차단이 필요합니다. [B] 이러한 어려움에도 불구하고 발전은 빨라지고 있습니다. [C] 과학자들은 이 문제를 해결하기 위해 오류 정정 부호와 안정적인 큐비트 설계를 개발하고 있습니다. [D] 양자 컴퓨팅은 의학, 금융, 인공지능 같은 분야의 발전에 큰 가능성을 지니고 있습니다.
+
+@T 118oi0z
+연구자들은 플린 효과라는 현상을 관찰했는데, 이는 지능 지수(IQ) 점수가 세대에서 세대로 꾸준히 오르는 현상입니다. 지능 연구자 James Flynn의 이름을 딴 이 경향은 세계 여러 지역에서 평균 IQ 점수가 10년마다 약 3점씩 올랐음을 보여 줍니다.
+
+이 경향을 설명하기 위해 여러 이론이 제시되었습니다. 한 가설은 영양과 의료의 개선이 뇌 발달을 촉진해 IQ 점수를 높였다는 것입니다. 또 다른 이론은 인지적 요구가 커진 현대 생활의 복잡성이 이러한 상승을 이끌었다고 봅니다. 기술의 광범위한 사용과 더 자극적인 환경도 기여 요인이 될 수 있습니다.
+
+[A] 그러나 플린 효과가 반드시 사람들이 더 똑똑해지고 있다는 뜻은 아닙니다. [B] 일부 연구자들은 IQ 점수의 상승이 실제 인지 능력의 증가라기보다 더 나아진 시험 응시 요령이나 IQ 시험에 나오는 과제 유형에 대한 익숙함을 반영한다고 주장합니다. [C] 최근 연구에 따르면 일부 나라에서는 플린 효과가 둔화되거나 심지어 거꾸로 나타나고 있어, 지능이 전 세계적으로 끝없이 높아진다는 생각에 의문을 던집니다. [D]
+
+@T o5h1zu
+고대 이집트 의학은 당시로서는 발전된 것이었으며 많은 현대 의료 관행의 토대를 놓았습니다. 이집트인들은 몸이 나일강과 비슷한 통로들로 이루어진 체계라고 믿었습니다. 병은 이 통로들이 막혀서 생긴다고 여겨졌는데, 마치 수로가 막히면 홍수가 나는 것과 같았습니다. 치료는 약초 치료제와 신체적 시술로 통로를 뚫는 데 초점을 맞추었습니다. 이집트 의학의 중요한 공헌 하나는 수술 기술이었습니다. 고대 문헌에는 종양 제거나 부러진 뼈를 맞추는 시술이 기록되어 있습니다. 또한 상처를 깨끗이 하고 의료 도구를 소독하는 관행도 기록되어 있습니다. 이는 이집트 의사들이 청결과 감염 예방 사이의 관계를 이해했다는 것을 보여 주는데, 이 개념은 역사에서 훨씬 나중에야 널리 받아들여졌습니다.
+
+이집트인들은 수술뿐 아니라 약학에도 능숙했습니다. 그들은 꿀과 버드나무 껍질 같은 물질로 질병을 치료했습니다. 현대 과학은 일부 고대 치료법이 효과가 있음을 입증했습니다. 예를 들어 버드나무 껍질에는 진통 효과가 있는 아스피린의 전구 물질인 살리신이 들어 있습니다. 이집트인들은 인상적인 지식을 보여 주었지만, 이집트 의학은 종교와도 얽혀 있었습니다. 많은 치료에는 신들의 은총을 구하는 기도와 의식이 포함되었습니다. 이렇게 경험적 실천과 영적 믿음이 섞여 있다는 점은 고대 이집트 의학의 복잡성을 보여 줍니다.
+
+@T 1htaqxh
+수도교는 먼 수원에서 도시와 농경지로 물을 실어 나르도록 설계되었으며, 고대 문명에서 매우 중요한 공학적 위업이었습니다. 이 놀라운 공학 덕분에 문명은 원래라면 살기 어려운 환경에서도 번성할 수 있었습니다.
+
+특히 로마인들은 수도교 건설에 통달해, 도시 중심지에 물을 공급하는 광범위한 연결망을 만들었습니다. 이 구조물들은 중력과 아주 꼼꼼하게 계산한 경사를 함께 이용해 물이 일정하게 흐르도록 했습니다. 프랑스의 Pont du Gard처럼 일부 로마 수도교는 오늘날까지 서 있어 로마인들의 뛰어난 공학 기술을 보여 줍니다. 수도교는 마시는 물과 관개용 물을 공급했을 뿐 아니라 공중 보건과 위생에도 꼭 필요했습니다. 수도교는 공중목욕탕에 물을 공급해 인구가 밀집한 도시 지역의 위생을 유지하는 데 도움을 주었습니다. 깨끗한 물을 쓸 수 있게 된 것은 도시의 성장과 로마 제국의 확장도 뒷받침했습니다.
+
+수도교 건설은 복잡하고 노동 집약적인 과정이었습니다. 일꾼들은 산을 뚫어 수로를 파고 골짜기 위에 다리를 놓아야 했습니다. 이러한 어려움에도 불구하고 수도교의 이점은 어려움보다 훨씬 컸습니다. 로마 수도교의 유산은 오늘날의 물 관리 체계에 계속 영향을 주고 있으며, 지속 가능한 공학 실천의 중요성을 보여 줍니다.

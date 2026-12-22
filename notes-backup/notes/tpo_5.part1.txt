@@ -1,0 +1,246 @@
+@Q yizzf6
+[보기별]
+A (오답): 휴일 안내가 아니라 시상식 안내입니다. 12월이라는 날짜 때문에 방학이나 휴일을 떠올리기 쉬운 함정입니다.
+B (오답): 규정이 바뀐다는 내용은 없습니다.
+C (오답): 의견을 달라는 말은 없습니다. RSVP는 의견이 아니라 참석 여부를 알려 달라는 뜻입니다.
+D (정답): Join us to celebrate ~라며 시상식에 와 달라고 하고 참석 회신까지 받으므로 행사 초대가 목적입니다.
+[근거]
+근거 문장: Join us to celebrate outstanding student-athlete achievements for this academic year.
+구조: 명령문 동사 Join / 목적어 us / 목적 to celebrate outstanding student-athlete achievements / 수식어 for this academic year
+해석: 이번 학년도에 뛰어난 성과를 거둔 학생 선수들을 함께 축하해 주세요.
+[메모]
+제목 Annual Awards Ceremony와 둘째 문장의 Join us가 목적을 알려 줍니다. Join us to ~(함께 ~해요)는 초대문의 정해진 표현이고, 보기 D의 invite students to an event로 바뀌었습니다. C는 RSVP를 의견 요청으로 착각하게 만드는 함정입니다.
+
+@Q fp40mu
+[보기별]
+A (오답): 수상자가 상품권을 받는다고만 했고, 누가 나눠 주는지는 나오지 않습니다.
+B (정답): 수요일까지 Janet Simmons에게 RSVP(참석 회신)를 하라고 했으므로 참석자 이름을 모으는 일을 합니다.
+C (오답): 수상자를 정한다는 말은 없습니다.
+D (오답): 리셉션이 로비에서 이어진다고 했을 뿐 Janet이 연다는 말은 없습니다.
+[근거]
+근거 문장: RSVP by Wednesday, December 1, to Janet Simmons in Event Services.
+구조: 명령문 동사 RSVP (참석 여부를 알리다) / 기한 by Wednesday, December 1 / 대상 to Janet Simmons / 수식어 in Event Services (소속 부서)
+해석: 12월 1일 수요일까지 행사 지원과의 Janet Simmons에게 참석 여부를 알려 주세요.
+[메모]
+마지막 줄이 근거입니다. RSVP는 "참석 여부를 회신해 주세요"라는 뜻이라 Janet은 회신을 받아 참석자 이름을 모으는 사람입니다. Event Services라는 부서 이름 때문에 D(리셉션 주최)를 고르기 쉬운 함정입니다.
+
+@Q 1mbhmw1
+[보기별]
+A (오답): 아프리카 북 연주는 공연(Performances)으로 보는 것이지 직접 연습한다는 말은 없습니다.
+B (정답): 요리 시연에서 이탈리아 파스타부터 일본 초밥까지 정통 요리를 만드는 법을 가르친다고 했습니다.
+C (오답): 수공예품과 직물은 Global Market에서 선보이는 것이지 직접 만들어 보는 활동이 아닙니다.
+D (오답): Children's Corner는 미술 활동과 이야기 시간을 제공하고, 음악 수업 등록 이야기는 없습니다.
+[근거]
+근거 문장: Cooking demonstrations will teach the preparation of authentic dishes ranging from Italian pasta to Japanese sushi.
+구조: 주어 Cooking demonstrations / 동사 will teach / 목적어 the preparation of authentic dishes / 수식어 ranging from Italian pasta to Japanese sushi (from A to B = A부터 B까지)
+해석: 요리 시연에서는 이탈리아 파스타부터 일본 초밥까지 정통 요리를 만드는 방법을 알려 줍니다.
+[메모]
+teach the preparation of ... sushi가 보기 B의 Learn how to make sushi로 바뀌었습니다. A와 C는 각각 공연과 시장 항목에 나온 말을 "직접 해 본다"는 활동으로 바꾼 함정이라, 보는 것인지 하는 것인지 구분해야 합니다.
+
+@Q 1cb1r64
+[보기별]
+A (오답): 학생들이 음악, 음식, 예술로 20개국이 넘는 나라의 전통을 소개한다고 했습니다.
+B (오답): 학생 단체가 다양성과 포용에 관한 토론회를 열어 캠퍼스 전체의 대화를 이끈다고 했습니다.
+C (오답): 표 판매 수익이 학생 주도 사업을 돕는다고 했으므로 표를 사는 것도 축제를 돕는 방법입니다.
+D (정답): 요리는 시연으로 가르친다고만 했고, 기금을 모으려고 음식을 만들어 판다는 말은 없습니다.
+[근거]
+근거 문장: Cooking demonstrations will teach the preparation of authentic dishes ranging from Italian pasta to Japanese sushi.
+구조: 주어 Cooking demonstrations / 동사 will teach / 목적어 the preparation of authentic dishes (음식을 파는 것이 아니라 만드는 법을 보여 주는 시연) / 수식어 ranging from Italian pasta to Japanese sushi
+해석: 요리 시연에서는 이탈리아 파스타부터 일본 초밥까지 정통 요리를 만드는 방법을 알려 줍니다.
+[메모]
+EXCEPT 문제는 세 보기를 지문과 맞춰 지웁니다. A는 첫 문단, B는 panels on diversity and inclusion, C는 마지막 문단의 Ticket proceeds에서 확인됩니다. D는 요리 시연과 Global Market을 섞어 "음식을 팔아 기금을 모은다"로 지어낸 함정입니다.
+
+@Q 13swv4c
+[보기별]
+A (오답): 입학을 고민하는 학생들에게 대학을 알리려는 목적은 나오지 않습니다.
+B (오답): 수익금은 대학 예술 프로그램이 아니라 학생 주도의 공동체 사업을 돕습니다.
+C (정답): 캠퍼스와 지역 사회의 유대를 강화한다고 했고 지역 주민도 함께 모인다고 했으므로, 대학과 주민을 잇는 것이 목표입니다.
+D (오답): 해외 유학을 권하는 내용은 없습니다.
+[근거]
+근거 문장: Ticket proceeds will support student-led community-building initiatives, reinforcing the festival's mission to celebrate diversity and unity while strengthening ties between the campus and its host community.
+구조: 주어 Ticket proceeds / 동사 will support / 목적어 student-led community-building initiatives / 분사구 reinforcing the festival's mission (to celebrate diversity and unity가 mission 수식) / while strengthening ties between the campus and its host community (동시 동작)
+해석: 표 판매 수익금은 학생 주도의 공동체 만들기 사업을 지원하여, 다양성과 화합을 기리면서 캠퍼스와 지역 사회의 유대를 강화한다는 축제의 사명을 더욱 굳건히 합니다.
+[메모]
+마지막 문장의 strengthening ties between the campus and its host community가 보기 C의 build connections between the university and local residents로 바뀌었습니다. host community(대학이 자리 잡은 지역 사회)가 local residents라는 것을 알아야 합니다. B는 support와 arts를 엮어 수익금의 쓰임새를 바꾼 함정입니다.
+
+@Q rid6y5
+[보기별]
+A (오답): long histories는 "오랜 역사"라서 역할에 따라 기대되는 행동이라는 문맥과 맞지 않습니다.
+B (오답): hidden benefits는 "숨은 이점"으로 뜻이 다릅니다.
+C (오답): practical effects는 "실제 효과"로 뜻이 다릅니다.
+D (정답): norms는 사회가 당연하게 기대하는 행동 기준, 즉 규범이므로 unwritten rules(글로 정해지지 않은 규칙)가 가장 가깝습니다.
+[근거]
+근거 문장: Society is structured by roles, each with specific behaviors and norms.
+구조: 주어 Society / 동사 is structured (수동태) / 수식어 by roles / 독립 구문 each (role) with specific behaviors and norms (역할마다 정해진 행동과 규범이 있음)
+해석: 사회는 역할들로 짜여 있고, 각 역할에는 정해진 행동과 규범이 있습니다.
+[메모]
+norms가 behaviors와 나란히 놓여 "역할에 따라 기대되는 행동의 기준"을 뜻합니다. 첫 문장의 societal expectations(사회적 기대)도 같은 뜻을 받쳐 줍니다. 규범은 법처럼 글로 정해 두지 않아도 지키는 규칙이므로 unwritten rules가 답입니다.
+
+@Q 1yn0w46
+[보기별]
+A (오답): 여러 의무를 잘 조화시키는 방법이 아니라 균형을 잡느라 애먹는(struggle) 상황을 보여 줍니다.
+B (오답): 역할이 엄격히 정해져 있지 않다는 주장과는 관계없습니다.
+C (정답): 역할 갈등을 정의한 바로 뒤에 For instance로 든 예로, 부모와 직원이라는 두 역할의 기대가 서로 부딪힙니다.
+D (오답): 좋은 육아의 중요성을 강조하려는 것이 아닙니다.
+[근거]
+근거 문장: For instance, a person who is both a parent and an employee might struggle to balance caring for their children and meeting work obligations.
+구조: 연결어 For instance / 주어 a person (who is both a parent and an employee가 수식) / 동사 might struggle / to balance + 목적어 caring for their children and meeting work obligations (동명사 두 개 병렬)
+해석: 예를 들어 부모이면서 직원인 사람은 아이를 돌보는 일과 업무상 의무를 다하는 일 사이에서 균형을 잡느라 애를 먹을 수 있습니다.
+[메모]
+앞 문장이 role conflict를 "한 역할의 기대가 다른 역할의 기대와 부딪히는 것"으로 정의하고, For instance가 그 예를 이끕니다. A는 balance라는 단어를 그대로 쓰면서 struggle(애를 먹다)을 "잘 해낸다"로 뒤집은 함정입니다.
+
+@Q 17fjvo1
+[보기별]
+A (오답): 이론이 이해하기 어렵다는 말은 없습니다.
+B (정답): 역할 긴장(role strain)을 "한 역할 안에서 요구가 부딪혀 생기는 스트레스"라고 정의한 뒤, 교실 관리와 흥미로운 수업을 동시에 해내야 하는 교사를 예로 들었습니다.
+C (오답): insufficient resources는 정의에 나오지만, 교사 예는 자원 부족이 아니라 두 요구의 충돌을 보여 줍니다. 교사에게 늘 자원이 부족하다고 일반화하지도 않았습니다.
+D (오답): 행동 문제가 모두의 학습을 어렵게 한다는 내용이 아닙니다.
+[근거]
+근거 문장: An example is a teacher who feels overwhelmed by the need to manage classroom behavior while also keeping lessons engaging.
+구조: 주어 An example / 동사 is / 보어 a teacher (who feels overwhelmed by the need to manage classroom behavior while also keeping lessons engaging이 수식, while also = 동시에 ~도)
+해석: 예를 들어 교실 내 행동을 관리하면서 동시에 수업도 흥미롭게 이끌어야 해서 버거워하는 교사가 있습니다.
+[메모]
+바로 앞 문장의 role strain 정의와 짝을 이루는 예시입니다. manage classroom behavior와 keeping lessons engaging이라는 두 요구가 교사라는 하나의 역할 안에서 부딪히므로 보기 B의 competing demands within a role이 됩니다. C는 정의의 insufficient resources를 가져와 교사 전체로 일반화한 함정입니다.
+
+@Q 1500gtv
+[보기별]
+A (정답): 바로 앞 문장들이 역할이 시간에 따라 변하고 역할에 붙은 기대가 바뀐다는 내용이므로 these dynamics는 사회적 역할의 변화를 가리킵니다.
+B (오답): 리더 자리를 두고 경쟁한다는 말은 없습니다. leadership이라는 단어를 이용한 함정입니다.
+C (오답): 직장에서 남녀가 어떻게 어울리는지는 다루지 않았습니다. 여성의 역할 변화는 한 가지 예일 뿐입니다.
+D (오답): 어떤 역할의 위신이 떨어진다는 말은 없습니다.
+[근거]
+근거 문장: Social role theory also addresses how roles change over time.
+구조: 주어 Social role theory / 동사 also addresses / 목적어 how roles change over time (간접의문문: how + 주어 + 동사)
+해석: 사회적 역할 이론은 역할이 시간이 지나며 어떻게 변하는지도 다룹니다.
+[메모]
+dynamics는 "변화하는 움직임"이라는 뜻이라, 앞에서 change, evolves, shift, has changed로 이어진 역할 변화 이야기를 묶어 받습니다. C는 바로 앞 문장의 women in the workforce를 그대로 가져온 함정인데, 그것은 변화의 예일 뿐입니다.
+
+@Q tn1k65
+[보기별]
+A (정답): 부모와 군인에게 기대되는 행동의 예이므로 "각 역할에는 정해진 행동과 규범이 있다"는 문장 바로 뒤, 즉 역할 갈등 문장 앞에 들어가야 합니다.
+B (오답): 이 자리 앞은 역할 갈등의 결과(스트레스와 성과 저하)라서, 역할별 기대의 예가 오면 흐름이 끊깁니다.
+C (오답): 이 자리 앞은 역할 긴장의 예(교사)로 이미 예시가 끝난 상태입니다.
+D (오답): 이 자리 앞은 역할 변화의 예(여성의 리더십)라 부모와 군인에게 기대되는 행동과 맞지 않습니다.
+[근거]
+근거 문장: Society is structured by roles, each with specific behaviors and norms.
+구조: 주어 Society / 동사 is structured / 수식어 by roles / each (role) with specific behaviors and norms (삽입 문장의 is expected to offer ..., is expected to follow orders가 바로 이 behaviors and norms의 예)
+해석: 사회는 역할들로 짜여 있고, 각 역할에는 정해진 행동과 규범이 있습니다.
+[메모]
+삽입 문장이 For example로 시작하므로 앞에 일반적인 진술이 있어야 합니다. "부모는 애정을, 군인은 명령 복종을 기대받는다"는 specific behaviors and norms의 구체적인 예입니다. B도 parent가 나와 끌리지만, 그 자리는 역할끼리 부딪히는 갈등 이야기라 기대 자체를 설명하는 예와 맞지 않습니다.
+
+@Q 18d5f24
+[보기별]
+A (오답): 과학자들의 관심은 첫 문장에 나오지만, 지진 이야기는 관심이 아니라 핵을 알아내는 방법을 보여 줍니다.
+B (정답): 지진이 지구 전체로 지진파를 보내 이 신비한 세계를 엿볼 드문 기회를 준다고 했으므로 핵을 연구하는 한 가지 방법입니다.
+C (오답): 지진파가 핵을 파괴한다는 말은 없습니다.
+D (오답): 오히려 핵을 mysterious world라고 불렀습니다.
+[근거]
+근거 문장: When earthquakes occur, they send seismic waves through the planet, offering rare glimpses into this mysterious world.
+구조: 때 When earthquakes occur / 주어 they (= earthquakes) / 동사 send / 목적어 seismic waves / 수식어 through the planet / 분사구 offering rare glimpses into this mysterious world (결과)
+해석: 지진이 일어나면 지구 전체로 지진파가 퍼져 나가면서 이 신비한 세계를 엿볼 수 있는 드문 기회를 줍니다.
+[메모]
+offering rare glimpses into(~을 엿볼 기회를 주다)가 보기 B의 gain insights into로 바뀌었습니다. A는 첫 문장의 intrigued를 이용한 함정이고, D는 mysterious world라는 표현을 거꾸로 이용한 함정입니다.
+
+@Q ulpw7u
+[보기별]
+A (오답): 핵이 완전한 고체가 아닐 수 있다고 했으므로 고체라서 느려진다는 말과 반대입니다.
+B (오답): 철과 니켈만으로는 설명이 안 되어 더 복잡할 수 있다고 했습니다. 예전 생각을 이유로 내세운 함정입니다.
+C (정답): 파동이 느려지는 것은 핵 안에 녹은 층이나 특이한 원소가 있을 가능성을 보여 준다고 했습니다.
+D (오답): 원소의 강도는 나오지 않습니다.
+[근거]
+근거 문장: Some scientists suggest it might not be entirely solid, possibly containing molten layers or unusual elements that create a unique state of matter.
+구조: 주어 Some scientists / 동사 suggest / 목적어 (that) it might not be entirely solid / 분사구 possibly containing molten layers or unusual elements (that create a unique state of matter가 수식)
+해석: 일부 과학자들은 핵이 완전한 고체가 아닐 수 있으며, 독특한 물질 상태를 만드는 녹은 층이나 특이한 원소를 품고 있을지 모른다고 봅니다.
+[메모]
+앞 문장에서 파동이 예상 밖으로 느려진다는 관찰을 말하고, 이 문장이 그 이유가 될 수 있는 가설을 내놓습니다. possibly containing molten layers or unusual elements가 보기 C와 거의 같습니다. B는 as previously believed(예전에 믿었던 것)를 놓치면 끌리는 함정입니다.
+
+@Q 7mk4dz
+[보기별]
+A (오답): generally는 "대체로"라서 여러 발견을 하나로 묶는다는 뜻이 없습니다.
+B (정답): Collectively는 "모두 합쳐서, 함께"라는 뜻이므로 together가 가장 가깝습니다.
+C (오답): somehow는 "어떻게든, 왠지"로 뜻이 다릅니다.
+D (오답): interestingly는 "흥미롭게도"로 뜻이 다릅니다. 첫 문단의 Interestingly를 떠올리게 하는 함정입니다.
+[근거]
+근거 문장: Collectively, these findings portray a core in constant motion.
+구조: 부사 Collectively (모두 합쳐서) / 주어 these findings (= 층 구조, 초회전, 비등방성) / 동사 portray / 목적어 a core in constant motion
+해석: 이 발견들을 모두 합쳐 보면 끊임없이 움직이는 핵의 모습이 그려집니다.
+[메모]
+앞에서 나열한 여러 발견(층 구조, super-rotation, anisotropies)을 하나로 묶어 결론을 내리는 자리라 "함께, 모두 합쳐서"라는 뜻입니다. collect(모으다)에서 온 단어라는 점을 기억하면 쉽습니다. 보기를 넣어 읽으면 together만 자연스럽습니다.
+
+@Q 1iqik4m
+[보기별]
+A (오답): 핵을 뚜렷한 영역이 있는 층 구조로 그린다고 했습니다.
+B (오답): 내핵이 지구의 나머지 부분보다 약간 더 빨리 도는 super-rotation을 제안한다고 했습니다.
+C (오답): 파동의 움직임이 방향에 따라 다른 anisotropies를 제안한다고 했습니다.
+D (정답): super-rotation과 anisotropies는 and로 나란히 놓인 별개의 현상이고, 하나가 다른 하나의 원인이라는 말은 없습니다.
+[근거]
+근거 문장: These models also propose phenomena like super-rotation—where the inner core (the inner part of Earth's core) spins slightly faster than the rest of the planet—and directional differences in wave behavior, known as anisotropies.
+구조: 주어 These models / 동사 also propose / 목적어 phenomena like super-rotation (대시 사이 where절이 super-rotation 설명) and directional differences in wave behavior (known as anisotropies가 수식)
+해석: 이 모델들은 또한 내핵이 지구의 나머지 부분보다 약간 더 빨리 도는 초회전과, 비등방성이라고 불리는 파동 움직임의 방향별 차이 같은 현상도 제안합니다.
+[메모]
+대시 사이의 설명을 걷어 내면 "super-rotation and directional differences"라는 병렬 구조가 보입니다. 두 현상이 and로 나란히 나열되었을 뿐이므로 D처럼 인과 관계로 묶은 보기가 정답입니다. 나열을 인과로 바꾸는 것은 EXCEPT 문제의 대표적인 함정입니다.
+
+@Q 1yrxjdd
+[보기별]
+A (정답): 동적 스트레칭은 운동 범위 전체를 움직이는 동작이고, 운동 범위가 줄어든다는 말은 없습니다.
+B (오답): 근육을 활동에 대비시켜 운동 수행을 높인다고 했습니다.
+C (오답): 셋째 문단에서 협응력(coordination)을 높일 수 있다고 했습니다.
+D (오답): 신경근 효율(neuromuscular efficiency)을 높일 수 있다고 했고, 보기 D가 이를 신경과 근육 사이의 소통으로 바꿔 말했습니다.
+[근거]
+근거 문장: Dynamic stretching, involving controlled, fluid movements through a range of motion, apparently improves athletic performance by priming muscles for activity.
+구조: 주어 Dynamic stretching / 삽입 분사구 involving controlled, fluid movements through a range of motion (동적 스트레칭 설명) / 동사 apparently improves / 목적어 athletic performance / 방법 by priming muscles for activity
+해석: 운동 범위 전체에 걸쳐 조절된 부드러운 동작을 하는 동적 스트레칭은 근육을 활동에 대비시켜 운동 수행 능력을 높이는 것으로 보입니다.
+[메모]
+A는 정의 속 a range of motion이라는 말을 그대로 가져와 decreased를 붙인 함정입니다. 운동 범위는 동적 스트레칭을 하는 "방식"을 설명하는 말일 뿐 결과가 아닙니다. B는 둘째 문단, C와 D는 셋째 문단 둘째 문장에서 확인하고 지우면 됩니다.
+
+@Q 1yke0zh
+[보기별]
+A (오답): aid는 "돕다"로 반대 뜻입니다.
+B (오답): reinforce는 "강화하다"로 반대 뜻입니다.
+C (오답): end는 "끝내다"라서 temporarily(일시적으로)라는 문맥보다 지나칩니다.
+D (정답): impair는 "손상시키다, 약하게 하다"라는 뜻이므로 weaken이 맞습니다.
+[근거]
+근거 문장: Related studies show that static stretching can temporarily reduce muscle strength, likely due to reduced muscle activation through the nervous system and a decrease in muscle stiffness, both of which can impair the ability to generate force.
+구조: 주어 Related studies / 동사 show / 목적어 that절(주어 static stretching / 동사 can temporarily reduce / 목적어 muscle strength) / 이유 likely due to reduced muscle activation ... and a decrease in muscle stiffness / 관계절 both of which can impair the ability to generate force (both of which = 앞의 두 원인 모두)
+해석: 관련 연구들은 정적 스트레칭이 일시적으로 근력을 떨어뜨릴 수 있음을 보여 주는데, 이는 신경계를 통한 근육 활성화가 줄고 근육의 뻣뻣함이 줄어들기 때문일 가능성이 높으며, 이 두 가지 모두 힘을 내는 능력을 약하게 할 수 있습니다.
+[메모]
+같은 문장 앞부분의 reduce muscle strength와 같은 방향의 말이라 impair가 "약하게 하다"라는 뜻임을 알 수 있습니다. 어휘 문제는 단어를 빼고 보기를 넣어 읽어 보세요. weaken the ability to generate force만 자연스럽습니다.
+
+@Q gbireg
+[보기별]
+A (오답): 정적 스트레칭은 오히려 근력을 일시적으로 떨어뜨린다고 했습니다.
+B (오답): 정적 스트레칭은 근육 활성화를 줄인다고 했으므로 활성화에 문제가 있을 때 도움이 된다고 볼 수 없습니다.
+C (정답): 정적 스트레칭은 운동 전에는 해로울 수 있지만 운동 뒤에는 회복과 유연성 유지에 도움이 된다고 했습니다.
+D (오답): 경기 전에 정적 스트레칭을 한 선수들은 전력 질주 속도가 떨어졌다고 했으므로 반대입니다.
+[근거]
+근거 문장: There is, however, a key qualification to this contrast: While static stretching may be detrimental before exertion, it remains valuable post-exercise, aiding in recovery and flexibility maintenance.
+구조: There is + 주어 a key qualification (to this contrast가 수식, however는 삽입) + 콜론 뒤 설명: 양보 While static stretching may be detrimental before exertion / 주어 it (= static stretching) / 동사 remains / 보어 valuable / 시점 post-exercise / 분사구 aiding in recovery and flexibility maintenance
+해석: 하지만 이 대조에는 중요한 단서가 있습니다. 정적 스트레칭은 힘을 쓰기 전에는 해로울 수 있지만, 운동 뒤에는 여전히 유용해서 회복과 유연성 유지에 도움이 됩니다.
+[메모]
+셋째 문단의 a key qualification(중요한 단서)이 앞 내용에 조건을 붙이겠다는 신호입니다. post-exercise가 보기 C의 have completed a training session으로 바뀌었습니다. D는 둘째 문단 마지막 문장의 sprint speed를 이용한 반대 함정입니다.
+
+@Q v736s0
+[보기별]
+A (정답): 시기, 상황, 종류를 신체 준비와 장기적 체력 향상을 최적화하는 데 꼭 필요한 변수라고 했으므로 스트레칭할 때 고려해야 할 요소입니다.
+B (오답): 선수의 경기력 전반에 영향을 주는 변수가 아니라 스트레칭 방법을 정할 때의 변수입니다.
+C (오답): 연구자들이 새로 만든 스트레칭 종류를 말하는 것이 아닙니다.
+D (오답): 협응력에 영향을 주는 요인을 말하는 것이 아닙니다.
+[근거]
+근거 문장: The evolving understanding of these techniques challenges the one-size-fits-all approach to stretching, suggesting that timing, context, and type are essential variables in optimizing physical readiness and long-term fitness outcomes.
+구조: 주어 The evolving understanding of these techniques / 동사 challenges / 목적어 the one-size-fits-all approach to stretching / 분사구 suggesting that timing, context, and type are essential variables (in optimizing physical readiness and long-term fitness outcomes가 수식)
+해석: 이런 기법에 대한 이해가 발전하면서 모든 경우에 똑같이 적용하는 스트레칭 방식에 의문이 제기되고 있으며, 시기, 상황, 종류가 신체 준비와 장기적인 체력 향상을 최적화하는 데 꼭 필요한 변수라는 점이 드러납니다.
+[메모]
+one-size-fits-all(어떤 경우에나 하나로 통하는) 방식을 비판한 뒤, 대신 따져야 할 세 가지를 제시한 것입니다. 앞 문단의 내용(운동 전에는 동적, 운동 뒤에는 정적)이 바로 timing과 type의 예입니다. B는 performance라는 지문 단어를 이용해 범위를 넓힌 함정입니다.
+
+@Q 16ujgbo
+[보기별]
+A (오답): 이 자리 앞은 정적 스트레칭이 운동 전에 해롭다는 내용이라, 운동 뒤 정적 스트레칭의 예가 오면 앞 내용과 어긋납니다.
+B (정답): 바로 앞 문장이 정적 스트레칭은 운동 뒤 회복과 유연성 유지에 좋다는 내용이고, 수영 선수의 예가 이를 구체적으로 보여 줍니다.
+C (오답): 이 자리 앞은 동적 스트레칭의 장점이라 정적 스트레칭의 예가 오면 흐름이 끊깁니다.
+D (오답): 마지막 문장은 글 전체를 정리하는 결론이라 구체적인 예가 그 뒤에 오기 어렵습니다.
+[근거]
+근거 문장: There is, however, a key qualification to this contrast: While static stretching may be detrimental before exertion, it remains valuable post-exercise, aiding in recovery and flexibility maintenance.
+구조: 단서 There is, however, a key qualification to this contrast: / 양보 While static stretching may be detrimental before exertion / 주절 it remains valuable post-exercise / 분사구 aiding in recovery and flexibility maintenance (삽입 문장의 after intense training sessions와 relieve muscle tightness가 이 부분과 연결)
+해석: 하지만 이 대조에는 중요한 단서가 있습니다. 정적 스트레칭은 힘을 쓰기 전에는 해로울 수 있지만, 운동 뒤에는 여전히 유용해서 회복과 유연성 유지에 도움이 됩니다.
+[메모]
+삽입 문장의 after intense training sessions가 post-exercise와, relieve muscle tightness and prevent overuse injuries가 aiding in recovery와 짝을 이룹니다. 이렇게 일반 진술 바로 뒤에 구체적인 예가 오는 자리를 찾으면 됩니다. A는 정적 스트레칭 이야기 근처라 끌리지만, 바로 앞이 운동 전에 해롭다는 내용이라 맞지 않습니다.

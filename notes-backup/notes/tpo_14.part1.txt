@@ -1,0 +1,259 @@
+@Q kp6p5b
+[보기별]
+A (오답): 낯선 요리를 설명해 주는 것은 메뉴가 아니라 직원(servers)입니다.
+B (정답): a wide array of Indian regional fare라고 했으므로 인도 여러 지역의 요리가 메뉴에 있습니다.
+C (오답): 비건, 채식주의자, 잡식하는 사람(omnivores) 모두 즐긴다고 했으므로 고기 없는 요리에만 집중하지 않습니다.
+D (오답): 계절에 따라 메뉴가 바뀐다는 말은 없습니다.
+[근거]
+근거 문장: Mishti offers a wide array of Indian regional fare.
+구조: 주어 Mishti / 동사 offers / 목적어 a wide array of Indian regional fare (a wide array of = 매우 다양한, regional fare = 지역 음식)
+해석: Mishti는 인도 여러 지역의 다양한 음식을 내놓습니다.
+[메모]
+본문 첫 문장이 근거입니다. regional fare(지역 음식)가 보기 B의 dishes from various parts of India로, a wide array of가 various로 바뀌었습니다. A는 마지막 문장의 explain unfamiliar dishes에서 나온 함정으로, 설명하는 주체는 메뉴가 아니라 직원입니다.
+
+@Q 16gx5k6
+[보기별]
+A (오답): Vegans, vegetarians도 즐길 수 있다고 했으므로 식물성 메뉴가 있다는 칭찬이 나옵니다.
+B (오답): attentive servers happily explain unfamiliar dishes가 친절하고 설명을 잘해 주는 직원에 해당합니다.
+C (오답): surprisingly low prices라고 가격이 싸다고 칭찬했습니다.
+D (정답): 식당 내부나 인테리어에 대한 말은 리뷰 어디에도 없습니다.
+[근거]
+근거 문장: Vegans, vegetarians, and omnivores alike will enjoy brilliantly prepared dishes at surprisingly low prices.
+구조: 주어 Vegans, vegetarians, and omnivores alike (alike = 모두 똑같이) / 동사 will enjoy / 목적어 brilliantly prepared dishes / 수식어 at surprisingly low prices
+해석: 비건, 채식주의자, 잡식하는 사람 모두 놀랄 만큼 저렴한 가격에 훌륭하게 조리된 요리를 즐길 수 있습니다.
+[메모]
+EXCEPT 문제는 보기를 하나씩 리뷰에서 찾아 지워 나가야 합니다. Vegans, vegetarians가 A의 plant-based options로, surprisingly low prices가 C의 affordable로, attentive servers가 B의 friendly and informative로 바뀌었습니다. 식당 공간(dining room)에 대한 말만 어디에도 없습니다.
+
+@Q qp7f79
+[보기별]
+A (오답): 전화로 예약을 확인하라는 말은 없습니다.
+B (오답): 병원 오는 길에 대한 안내는 없습니다.
+C (정답): 보험사가 바뀌었다면 환자 포털에서 정보를 업데이트하라고 했습니다.
+D (오답): 보험이 돈과 관련 있어 끌리지만 결제 수단을 알려 달라는 말은 없습니다.
+[근거]
+근거 문장: If your insurance provider has changed, please update your information in the clinic's patient portal.
+구조: 조건 If your insurance provider has changed (현재완료) / 명령문 동사 update / 목적어 your information / 장소 in the clinic's patient portal
+해석: 보험사가 바뀌었다면 병원의 환자 포털에서 정보를 업데이트해 주세요.
+[메모]
+둘째 문장의 if절이 근거입니다. 질문의 may need to do(해야 할 수도 있는)는 "보험사가 바뀌었다면"이라는 조건이 붙은 지시라는 점을 반영한 표현입니다. D는 insurance라는 단어 때문에 돈 이야기를 떠올리게 하는 함정입니다.
+
+@Q dozcyn
+[보기별]
+A (오답): 20분 일찍 오는 시각이라 10 minutes early와 맞지 않습니다.
+B (정답): 예약이 오전 9시이고 10분 일찍 오라고 했으므로 8시 50분입니다.
+C (오답): 예약 시각을 그대로 쓴 함정입니다.
+D (오답): 10분 늦게 오는 시각입니다.
+[근거]
+근거 문장: Please arrive 10 minutes early to fill out and sign a health form.
+구조: 명령문 동사 arrive / 부사 10 minutes early (얼마나 일찍) / 목적 to fill out and sign a health form (to부정사 목적)
+해석: 건강 설문지를 작성하고 서명할 수 있도록 10분 일찍 와 주세요.
+[메모]
+첫 문장의 예약 시각 9:00 A.M.과 마지막 문장의 10 minutes early를 합쳐 계산하는 문제입니다. C는 예약 시각만 보고 고르기 쉬운 함정이고, 10분을 더하거나 두 번 빼면 D나 A가 됩니다.
+
+@Q amc24y
+[보기별]
+A (오답): 폭풍이 아니라 수도관 정비 때문에 물이 끊기는 것입니다.
+B (정답): 수도 공급이 일시적으로 중단된다는 것을 알리는 공지입니다.
+C (오답): After Service Resumes의 지시 사항과 appliances라는 단어로 유도하지만 새 가전제품 설치 이야기는 없습니다.
+D (오답): water라는 단어를 이용한 함정입니다. 물놀이 공원 개장 이야기는 없습니다.
+[근거]
+근거 문장: Due to necessary maintenance on the main water line, there will be a temporary interruption in water service for all residents in the Maplewood dormitory.
+구조: 이유 Due to necessary maintenance on the main water line / 유도부사 there + 동사 will be / 주어 a temporary interruption in water service / 대상 for all residents in the Maplewood dormitory
+해석: 주 수도관의 필수 정비 때문에 Maplewood 기숙사의 모든 거주자에게 수도 공급이 일시적으로 중단됩니다.
+[메모]
+공지의 첫 문장이 주제입니다. temporary interruption in water service가 보기 B의 disruption to a service로 바뀌었습니다. 나머지 항목(준비, 중단 중, 재개 후)은 모두 이 단수를 위한 세부 안내입니다.
+
+@Q xcy7sl
+[보기별]
+A (오답): 정전이 아니라 단수입니다.
+B (오답): 물을 쓰는 기기를 사용하지 말라고 했지 연결을 끊으라고 하지 않았고, 그것도 단수 중의 안내입니다.
+C (오답): 누수 점검은 물이 다시 나온 뒤(After Service Resumes)에 할 일입니다.
+D (정답): 단수 전에 마실 물, 요리할 물, 위생용 물을 충분히 받아 두라고 했고 단수는 하루 동안입니다.
+[근거]
+근거 문장: Fill containers with water for drinking and cooking before the interruption.
+구조: 명령문 동사 Fill / 목적어 containers / 수식어 with water (for drinking and cooking이 수식) / 때 before the interruption
+해석: 단수 전에 마시고 요리할 물을 용기에 채워 두세요.
+[메모]
+"1. Preparation" 항목이 사전 준비에 해당합니다. Fill containers와 Store enough water가 D의 Ensure enough water is stored로 합쳐졌고, 단수가 하루(9:00 A.M.–4:00 P.M.)이므로 for one day가 됩니다. C는 내용은 공지에 있지만 시점이 틀린 함정입니다.
+
+@Q 1veaznu
+[보기별]
+A (오답): 전화번호는 질문이나 문의를 위한 것이고 일정을 미룰 수 있다는 말은 없습니다.
+B (정답): 필수 정비(necessary maintenance)이고 수도 기반 시설을 개선하기 위한 작업이라고 했습니다.
+C (오답): 3월 15일 하루 일정만 나오고 매주 한다는 말은 없습니다.
+D (오답): 자연재해가 아니라 계획된 정비입니다.
+[근거]
+근거 문장: We apologize for the inconvenience and appreciate your understanding as we work to improve our community's water infrastructure.
+구조: 주어 We / 동사 apologize (for the inconvenience) and appreciate (your understanding) 병렬 / 때·이유 as we work to improve our community's water infrastructure
+해석: 불편을 드려 죄송하며, 저희가 공동체의 수도 기반 시설을 개선하는 동안 양해해 주셔서 감사합니다.
+[메모]
+마지막 문장의 improve ... water infrastructure와 첫 문장의 necessary maintenance가 합쳐져 보기 B의 required for infrastructure upgrades가 되었습니다. A는 연락처(555-4321)가 나와서 끌리지만 전화로 일정을 바꿀 수 있다는 근거는 없습니다.
+
+@Q 8z5hjo
+[보기별]
+A (오답): 친환경은 관심 분야 하나(environmental action)와 경품(eco-friendly swag)으로만 나옵니다.
+B (오답): 마지막 문장의 connect는 봉사자끼리 친해지라는 뜻이 아니라 단체와 연결되라는 뜻입니다.
+C (정답): 봉사자가 필요한 여러 단체를 만나고 자신에게 맞는 봉사 기회를 찾게 해 주는 행사입니다.
+D (오답): 교내 동아리(campus service clubs)는 참가 단체의 일부일 뿐이라 범위가 너무 좁습니다.
+[근거]
+근거 문장: Discover dozens of local nonprofit organizations, campus service clubs, and community partners who need your skills and passion.
+구조: 명령문 동사 Discover / 목적어 dozens of local nonprofit organizations, campus service clubs, and community partners (세 명사 병렬) / 관계절 who need your skills and passion
+해석: 여러분의 능력과 열정이 필요한 수십 곳의 지역 비영리 단체, 교내 봉사 동아리, 지역 협력 기관을 만나 보세요.
+[메모]
+제목의 Volunteer Opportunities Expo와 첫 문장, 그리고 Volunteer Matching Desk가 모두 "봉사 기회와 연결해 주기"를 가리킵니다. D는 campus service clubs만 떼어 낸 보기이고, B는 connect를 사람끼리의 친목으로 바꾼 함정입니다.
+
+@Q 1uu20lg
+[보기별]
+A (오답): Students가 환영 대상에 들어 있습니다.
+B (정답): 환영 대상은 학생, 교수진, 교직원뿐이고 졸업생(alumni)은 나오지 않습니다.
+C (오답): staff가 환영 대상에 들어 있습니다.
+D (오답): faculty가 환영 대상에 들어 있습니다.
+[근거]
+근거 문장: Students, faculty, and staff are welcome.
+구조: 주어 Students, faculty, and staff (세 명사 병렬) / 동사 are / 보어 welcome (환영받는)
+해석: 학생, 교수진, 교직원 모두 환영합니다.
+[메모]
+셋째 문단의 짧은 문장에 초대 대상이 모두 나옵니다. 이 문장에 없는 alumni(졸업생)가 정답입니다. university ID를 가져오라는 말 때문에 졸업생도 갈 수 있을 것 같지만 근거 없는 추측입니다.
+
+@Q i7oedc
+[보기별]
+A (오답): 사전 등록을 하면 현장에서 편의 요청을 하느라 생기는 지연을 피할 수 있다는 뜻이지, 편의를 요청하려고 등록하는 것이 아닙니다.
+B (오답): 리더 역할은 봉사 기회의 종류로 나올 뿐 사전 등록과 관계없습니다.
+C (정답): Preregister for priority check-in이라고 그대로 나옵니다.
+D (오답): 미리 받는 것은 인쇄본이 아니라 디지털 프로그램입니다.
+[근거]
+근거 문장: Preregister for priority check-in and to gain advance access to the digital program.
+구조: 명령문 동사 Preregister / 목적 for priority check-in and to gain advance access to the digital program (전치사구 for ~와 to부정사가 and로 연결)
+해석: 우선 입장 수속을 받고 디지털 프로그램을 미리 보시려면 사전 등록하세요.
+[메모]
+셋째 문단의 Preregister for ~가 근거입니다. D는 advance와 program이 그대로 들어 있지만 printed와 digital이 다르다는 한 단어 차이로 틀립니다. A도 accommodations라는 단어를 그대로 가져와 헷갈리게 만든 보기입니다.
+
+@Q 11eu74a
+[보기별]
+A (오답): limit(제한하다)은 자원을 쓴다는 뜻과 반대 방향입니다.
+B (오답): distribute(나누어 주다)는 전기를 떠올리게 하지만 harness의 뜻이 아닙니다.
+C (오답): release(풀어 주다, 방출하다)는 붙잡아 이용한다는 뜻과 반대입니다.
+D (정답): harness는 자원을 "활용하다, 이용하다"라는 뜻으로 exploit과 같습니다.
+[근거]
+근거 문장: The deeper placement means the wind turbines can harness untapped wind resources that traditional turbines cannot access.
+구조: 주어 The deeper placement / 동사 means / 목적어 (that) the wind turbines can harness untapped wind resources (that traditional turbines cannot access가 resources 수식)
+해석: 더 깊은 곳에 설치한다는 것은 풍력 터빈이 기존 터빈이 닿을 수 없는 미개척 풍력 자원을 활용할 수 있다는 뜻입니다.
+[메모]
+harness의 목적어가 untapped wind resources(아직 쓰이지 않은 자원)이므로 "활용하다"라는 뜻입니다. exploit은 "착취하다"라는 나쁜 뜻으로만 외우기 쉽지만 자원을 "이용하다, 개발하다"라는 뜻으로도 자주 쓰입니다.
+
+@Q imwppq
+[보기별]
+A (오답): 큰 크기와 긴 날개는 첫 문장에서 모든 풍력 터빈을 설명한 말이라 부유식만의 장점이 아닙니다.
+B (오답): 둘째 문단에서 유지 보수가 복잡하다고 했으므로 반대입니다.
+C (정답): 해저에 고정되지 않아 바람이 더 일정한 깊은 바다에 설치할 수 있다고 했습니다.
+D (오답): 설계가 복잡하다(complex)고 했으므로 반대입니다.
+[근거]
+근거 문장: Floating wind turbines are a special type of wind turbines because they are not fixed to the seabed but are anchored using advanced mooring systems, allowing placement in deeper waters where winds are more consistent.
+구조: 주어 Floating wind turbines / 동사 are / 보어 a special type of wind turbines / 이유 because they are not fixed to the seabed but are anchored ... (not A but B) / 분사구 allowing placement in deeper waters (where winds are more consistent가 waters 수식)
+해석: 부유식 풍력 터빈은 해저에 고정되지 않고 첨단 계류 장치로 붙잡아 두기 때문에 특별한 종류인데, 덕분에 바람이 더 일정한 깊은 바다에 설치할 수 있습니다.
+[메모]
+첫 문단 둘째 문장의 allowing placement in deeper waters가 보기 C로 거의 그대로 이어지고, 첫 문단 마지막 문장도 deeper placement를 다시 강조합니다. B와 D는 둘째 문단의 complex와 정반대인 보기입니다.
+
+@Q 1ywekmr
+[보기별]
+A (정답): unique challenges라고 한 뒤 부력 원리에 의존해서 설계와 유지 보수가 복잡하다고 했으므로 어려움을 보여 주는 예입니다.
+B (오답): 연구 이야기는 셋째 문단에 나오고 부력 원리를 새 연구 분야로 제안하지 않았습니다.
+C (오답): 땅에 고정되지 않는다는 점을 장점처럼 보이게 하지만 여기서는 어려움으로 제시되었습니다.
+D (오답): 바로 다음 문장에서 비용이 늘어난다(increased costs)고 했으므로 비용 절감과 반대입니다.
+[근거]
+근거 문장: They rely on buoyancy principles rather than on solid ground, making their design and maintenance complex.
+구조: 주어 They / 동사 rely on / 목적어 buoyancy principles (rather than on solid ground와 대조) / 분사구 making their design and maintenance complex (make + 목적어 + 형용사)
+해석: 부유식 터빈은 단단한 땅이 아니라 부력 원리에 의존하기 때문에 설계와 유지 보수가 복잡해집니다.
+[메모]
+둘째 문단 첫 문장(unique challenges)이 주제문이고 buoyancy 문장은 그 어려움을 구체적으로 보여 줍니다. 결과를 나타내는 making ~ complex가 challenge와 연결됩니다. C는 "고정되지 않으니 유연하다"는 착각을 노린 함정입니다.
+
+@Q 63mat0
+[보기별]
+A (오답): 연구가 계속되고 있다(Research continues)고 했을 뿐 실패할 것이라는 말은 없습니다.
+B (정답): 전문가들이 내구성을 높일 소재와 설계를 연구하고 있다고 했습니다.
+C (오답): 오히려 더 깊은 먼 바다의 자원을 활용하려는 노력이 이어진다고 했습니다.
+D (오답): 부유식 터빈은 시각 공해를 줄인다고 했으므로 반대입니다.
+[근거]
+근거 문장: Some experts are investigating materials and designs to enhance durability.
+구조: 주어 Some experts / 동사 are investigating (현재진행) / 목적어 materials and designs / 목적 to enhance durability (to부정사 목적)
+해석: 일부 전문가들은 내구성을 높일 소재와 설계를 연구하고 있습니다.
+[메모]
+둘째 문단 끝의 wear and tear(마모) 문제를 셋째 문단이 these problems로 받아 해결 노력을 소개합니다. enhance durability가 B의 control it으로, materials and designs가 better designs and materials로 바뀌었습니다. D는 visual pollution을 줄인다는 장점을 뒤집은 함정입니다.
+
+@Q auchwf
+[보기별]
+A (오답): 이 자리에 넣으면 Others와 짝을 이룰 Some이 앞에 없습니다.
+B (오답): Some experts 문장보다 앞에 오게 되어 Some ~, Others ~ 순서가 거꾸로 됩니다.
+C (정답): Some experts 문장 바로 뒤라 Some ~, Others ~ 짝이 완성되고, 내구성 해결책에 이어 비용 해결책이 나옵니다.
+D (오답): 글을 마무리하는 결론 문장 뒤라 새 연구 내용을 덧붙이기에 어색합니다.
+[근거]
+근거 문장: Some experts are investigating materials and designs to enhance durability.
+구조: 주어 Some experts (뒤의 Others와 짝) / 동사 are investigating / 목적어 materials and designs / 목적 to enhance durability
+해석: 일부 전문가들은 내구성을 높일 소재와 설계를 연구하고 있습니다.
+[메모]
+삽입 문장의 Others는 앞에 Some이 있어야 쓸 수 있는 말입니다. higher initial expenses는 둘째 문단의 increased costs를 받아서, 마모(내구성)와 함께 지적된 비용 문제의 해결책을 보여 줍니다. [C] 다음의 As efforts ... 문장은 전체를 정리하는 결론이므로 그 앞에 넣어야 흐름이 맞습니다.
+
+@Q 1jbizg0
+[보기별]
+A (오답): 빙하를 도서관에 비유한 도입 문장이라 보존 과정을 설명하지 않습니다.
+B (정답): 눈이 쌓이고 다져지면서 공기 방울을 가두는 자연적 과정을 설명합니다.
+C (오답): 공기 방울이 중요하다는 평가만 있고 과정은 없습니다.
+D (오답): 주어가 researchers라서 사람이 자료를 분석하는 방법이지 자연이 자료를 보존하는 과정이 아닙니다.
+[근거]
+근거 문장: As snow accumulates and compresses over centuries, it traps air bubbles that create tiny atmospheric snapshots.
+구조: 때 As snow accumulates and compresses over centuries (as = ~하면서) / 주어 it(= snow) / 동사 traps / 목적어 air bubbles (that create tiny atmospheric snapshots가 수식)
+해석: 수 세기에 걸쳐 눈이 쌓이고 다져지면서 공기 방울을 가두는데, 이 공기 방울이 대기의 모습을 담은 작은 스냅사진이 됩니다.
+[메모]
+질문의 핵심어는 natural process와 preserved입니다. accumulates, compresses, traps처럼 자연이 스스로 하는 동작이 이어지는 문장은 B뿐입니다. D도 기후 자료를 다루지만 보존이 아니라 분석에 관한 문장이라 함정입니다.
+
+@Q 1nnpzwd
+[보기별]
+A (정답): escalating은 "점점 커지는, 늘어나는"이라는 뜻으로 increasing과 같습니다.
+B (오답): continuing(계속되는)에는 "점점 커진다"는 변화의 뜻이 없습니다.
+C (오답): powerful(강력한)은 정도를 말할 뿐 늘어난다는 뜻이 아닙니다.
+D (오답): 인간 활동의 영향이 해롭다는 배경지식으로 고르기 쉽지만 escalating의 뜻은 아닙니다.
+[근거]
+근거 문장: By analyzing the gases within the bubbles, researchers are able to reconstruct past concentrations of greenhouse gases like carbon dioxide and methane, revealing both natural climate cycles and the escalating impact of human activity.
+구조: 수단 By analyzing the gases within the bubbles / 주어 researchers / 동사 are able to reconstruct / 목적어 past concentrations of greenhouse gases like carbon dioxide and methane / 분사구 revealing both A and B (natural climate cycles / the escalating impact of human activity)
+해석: 공기 방울 속 기체를 분석해서 연구자들은 이산화탄소와 메탄 같은 온실가스의 과거 농도를 재구성할 수 있고, 이를 통해 자연적인 기후 주기와 점점 커지는 인간 활동의 영향을 모두 밝혀냅니다.
+[메모]
+escalate는 escalator(에스컬레이터)처럼 "점점 올라가다, 커지다"라는 뜻입니다. both A and B 구조에서 natural climate cycles와 대비되어, 인간의 영향이 갈수록 커진다는 의미입니다. 어휘 문제에서는 문맥상 그럴듯한 말(D)보다 단어 자체의 뜻과 바꿔 쓸 수 있는 말을 골라야 합니다.
+
+@Q ebzm0n
+[보기별]
+A (오답): Scientists drill deep into the ice라고 했으므로 지문과 맞습니다.
+B (오답): 층이 distinct time periods에 해당한다고 했으므로 맞습니다.
+C (정답): 화산 폭발이나 산불 같은 사건이 층에 기록된다고 했지 층이 파괴된다는 말은 없습니다.
+D (오답): 화산재와 황산염 층으로 화산 폭발 자료를 알 수 있다고 했으므로 맞습니다.
+[근거]
+근거 문장: Ice cores can reveal data about volcanic eruptions via ash and sulfate layers, solar activity via isotopic changes, and forest fires via trapped particulates and black carbon.
+구조: 주어 Ice cores / 동사 can reveal / 목적어 data about A via ~, B via ~, and C via ~ (volcanic eruptions / solar activity / forest fires 세 항목 병렬)
+해석: 얼음 코어는 화산재와 황산염 층으로 화산 폭발에 대한 자료를, 동위원소 변화로 태양 활동에 대한 자료를, 갇힌 미립자와 검은 탄소로 산불에 대한 자료를 알려 줄 수 있습니다.
+[메모]
+둘째 문단에서 A(drill deep), B(distinct time periods), D(volcanic eruptions via ash)를 차례로 확인해 지우면 C가 남습니다. C는 volcanic eruptions, forest fires 같은 사건 단어를 이용해 "층이 파괴된다"로 뒤집은 함정입니다.
+
+@Q uk4ac9
+[보기별]
+A (오답): 나무와 얼음 코어 중 어느 쪽이 더 유용한지 비교하지 않습니다.
+B (오답): 층이 매우 오래되었다는 점을 강조하려는 것이 아닙니다.
+C (정답): 얼음 코어의 층이 시기별로 쌓여 있다는 것을 나이테에 빗대어 보여 줍니다.
+D (오답): 층에 화학적, 물리적 표지가 함께 있다고 했을 뿐 나이테와 대조하지 않습니다.
+[근거]
+근거 문장: Scientists drill deep into the ice to extract cylindrical cores, whose layers, much like tree rings, correspond to distinct time periods.
+구조: 주어 Scientists / 동사 drill / 수식어 deep into the ice / 목적 to extract cylindrical cores / 관계절 whose layers (much like tree rings 삽입) correspond to distinct time periods
+해석: 과학자들은 얼음 깊숙이 구멍을 뚫어 원통 모양의 코어를 뽑아내는데, 이 코어의 층은 나무의 나이테처럼 각각 다른 시기에 해당합니다.
+[메모]
+much like tree rings는 whose layers 바로 뒤에 끼어든 삽입구로, 층이 시기별로 쌓인다는 점을 익숙한 예로 보여 주는 비유입니다. much like는 비슷한 예를 드는 신호라서 A나 D처럼 둘을 비교하거나 대조하는 보기는 틀립니다.
+
+@Q khrigt
+[보기별]
+A (오답): 다른 기후 자료를 찾아야 한다는 말은 없습니다.
+B (오답): 코어의 크기에 대한 말은 없습니다.
+C (오답): 해수면 상승은 빙하가 녹은 결과로 나왔을 뿐 과학자가 할 일로 제시되지 않았습니다.
+D (정답): 기록을 연구하고 보존할 긴급성이 커지고 과학자들이 시간과 경주한다고 했으므로 서둘러 코어를 모아야 합니다.
+[근거]
+근거 문장: The urgency to study and preserve these records grows.
+구조: 주어 The urgency (to study and preserve these records가 수식) / 동사 grows
+해석: 이 기록을 연구하고 보존해야 할 긴급성이 커지고 있습니다.
+[메모]
+마지막 문단의 urgency와 race against time(시간과의 경주)이 D의 as quickly as possible로 바뀌었습니다. 빙하가 녹으면 자료가 사라질 위험이 커지므로 그 전에 코어를 모아야 한다는 추론입니다. C는 rising sea levels라는 표현을 그대로 가져온 함정입니다.

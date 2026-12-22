@@ -1,0 +1,610 @@
+@Q se39di
+[보기별]
+A (정답): 정보를 알려 달라는 부탁에 웹사이트가 가장 좋은 자료라며 정보를 얻을 곳을 알려 주는 응답입니다.
+B (오답): 하이킹 동아리 이야기라 강 탐사 정보와 관계없습니다. outdoor adventure라는 비슷한 분위기의 말로 헷갈리게 합니다.
+C (오답): 캠핑이 휴식에 좋은지 되묻는 말이라 정보 요청에 대한 답이 아닙니다.
+D (오답): river에서 떠올리기 쉬운 수영 이야기지만 질문과 관계없습니다.
+[근거]
+근거 문장: Can you share information about the upcoming river expedition?
+구조: 조동사 Can / 주어 you / 동사 share / 목적어 information (about the upcoming river expedition이 수식)
+해석: 곧 있을 강 탐사에 대한 정보 좀 알려 줄 수 있어요?
+[메모]
+Can you ~?는 부탁하는 표현이라 직접 알려 주거나, 정보가 있는 곳을 알려 주는 응답이 자연스럽습니다. 정답처럼 직접 답하지 않고 다른 자료를 소개하는 간접 응답이 자주 정답이 됩니다. B와 D는 expedition, river에서 연상되는 활동을 늘어놓은 함정입니다.
+
+@Q 6clt6
+[보기별]
+A (정답): 장소를 묻는 질문에 장소가 적힌 학회 일정표를 확인해 봤냐고 되묻는 간접 응답입니다.
+B (오답): Michigan이라는 장소가 나오지만 Amy가 이사한 이야기라 질문과 관계없습니다.
+C (오답): 행사가 캐주얼하다는, 즉 복장이나 분위기에 대한 말이라 장소 질문과 맞지 않습니다.
+D (오답): speech(연설)가 address와 비슷한 뜻이라 끌리지만, 교수님 강의 때 필기를 안 했다는 엉뚱한 말입니다.
+[근거]
+근거 문장: Where is the keynote address going to take place?
+구조: 의문사 Where / be동사 is / 주어 the keynote address / 동사 going to take place (be going to = 예정, take place = 열리다)
+해석: 기조연설은 어디에서 열리나요?
+[메모]
+Where 질문이지만 정답은 장소를 직접 말하지 않고 일정표(agenda)를 보라고 되묻습니다. 이런 "되묻기·안내" 응답은 어떤 의문사 질문에도 정답이 될 수 있습니다. D는 keynote address의 address(연설)와 speech를 연결한 단어 함정입니다.
+
+@Q vjgmit
+[보기별]
+A (정답): Where 질문에 장소(In the auditorium)로 바로 답했습니다.
+B (오답): 발표자의 준비 상태는 장소와 관계없습니다. presentation과 비슷한 presenters로 헷갈리게 합니다.
+C (오답): 늦게 시작했다는 시간 이야기라 장소 질문의 답이 아닙니다.
+D (오답): 발표가 유익했다는 감상이라 장소 질문과 맞지 않습니다.
+[근거]
+근거 문장: Where is the honor society presentation being given?
+구조: 의문사 Where / be동사 is / 주어 the honor society presentation / 동사 being given (현재진행 수동태: 발표가 진행되다)
+해석: 우등생 협회 발표는 어디에서 하나요?
+[메모]
+첫 단어 Where만 잘 들어도 장소로 답한 A를 고를 수 있습니다. 질문이 진행형 수동태(is being given)라 귀에 잘 안 들어올 수 있지만, 답의 종류는 의문사가 정합니다. B는 presentation과 소리가 비슷한 presenters를 쓴 함정입니다.
+
+@Q 1jjlkih
+[보기별]
+A (오답): 날씨 이야기라 질문과 관계없습니다.
+B (오답): 콘서트 시작 시간은 질문과 관계없습니다.
+C (정답): 들어올 생각이 있냐는 질문에 "생각 중이에요"라고 아직 고민하고 있음을 알립니다.
+D (오답): 무언가를 어제 읽었다는 말이라 관심 여부와 맞지 않습니다.
+[근거]
+근거 문장: Are you interested in joining the curriculum committee?
+구조: be동사 Are / 주어 you / 보어 interested / 수식어 in joining the curriculum committee (전치사 in 뒤 동명사 joining)
+해석: 교과 과정 위원회에 들어오는 데 관심 있어요?
+[메모]
+Are you interested in ~?은 Yes/No 질문이지만 정답은 Yes나 No 대신 "고민 중"이라는 중간 답입니다. 이런 질문에는 I'm thinking about it, I'm not sure yet 같은 응답이 자주 정답이 됩니다. 나머지 보기는 질문과 전혀 이어지지 않는 엉뚱한 말입니다.
+
+@Q 1rs2ves
+[보기별]
+A (오답): 일찍 나와야 했다는 사실만 말해 워크숍이 어땠는지에 대한 감상이 빠져 있습니다.
+B (오답): 배터리 충전 이야기라 관계없습니다.
+C (정답): 유용한 기술을 여러 가지 배웠다며 워크숍에 대한 좋은 평가를 말했습니다.
+D (오답): 위치를 말하는 응답이라 Where 질문에 맞는 답입니다.
+[근거]
+근거 문장: How did you enjoy the design workshop?
+구조: 의문사 How / 조동사 did / 주어 you / 동사 enjoy / 목적어 the design workshop
+해석: 디자인 워크숍은 어땠어요?
+[메모]
+How did you enjoy ~?는 "얼마나 즐겼냐"가 아니라 "어땠어요?"라는 감상 질문입니다. 감상을 직접 말한 C가 정답이고, D처럼 다른 의문사에 맞는 답은 바로 지웁니다. A는 워크숍에 갔다는 점은 이어지지만 감상을 말하지 않아 덜 자연스럽습니다.
+
+@Q nql0o4
+[보기별]
+A (오답): She가 누구인지 알 수 없고, 유학 중이라는 말은 연사와 관계없습니다.
+B (정답): Who 질문에 사람(초청 강사)으로 답했습니다.
+C (오답): 시간을 말하므로 When 질문에 맞는 답입니다.
+D (오답): 참석할 수 있는 사람을 말해 연사를 묻는 질문과 맞지 않습니다.
+[근거]
+근거 문장: Who is speaking at the seminar?
+구조: 의문사 주어 Who / 동사 is speaking (현재진행형으로 정해진 예정) / 수식어 at the seminar
+해석: 세미나에서 누가 발표해요?
+[메모]
+Who 질문에는 사람 이름이나 직함이 답이고, A guest lecturer처럼 직함만 말해도 됩니다. A는 She라는 사람이 나오지만 연사를 가리키는지 알 수 없고 내용도 엉뚱합니다. D는 "누가 오는지"를 말해, speaking을 놓친 사람이 고르기 쉬운 함정입니다.
+
+@Q 8hadbw
+[보기별]
+A (정답): 관심 있냐는 질문에 꼭 함께하고 싶다고 분명하게 답했습니다.
+B (오답): team을 운동 팀으로 바꾼 말이라 관계없습니다.
+C (오답): Her가 누구인지 알 수 없고, research라는 단어만 겹칩니다.
+D (오답): river라는 단어가 겹치지만 작년에 강에 갔다는 엉뚱한 말입니다.
+[근거]
+근거 문장: Are you interested in joining the river research team?
+구조: be동사 Are / 주어 you / 보어 interested / 수식어 in joining the river research team (in + 동명사)
+해석: 강 연구팀에 들어오는 데 관심 있어요?
+[메모]
+질문의 joining이 정답의 join으로 그대로 이어집니다. B, C, D는 각각 team, research, river처럼 질문의 단어를 하나씩 가져온 함정이라 단어가 겹친다고 고르면 안 됩니다. I would love to ~는 기꺼이 하겠다는 강한 수락 표현입니다.
+
+@Q 1xko0xn
+[보기별]
+A (오답): 언제 열렸는지 말하므로 의견을 묻는 질문에 맞지 않습니다.
+B (정답): 세미나가 가치 있는 통찰을 주었다며 세미나 자체에 대한 의견을 말했습니다.
+C (오답): 연사가 유익했다는 말도 그럴듯하지만, 질문은 세미나 전체에 대한 생각을 묻고 있어 세미나를 주어로 평가한 B가 더 직접적인 답입니다.
+D (오답): 언제 시작하냐고 되묻는데, 세미나는 이미 끝났으므로(recent) 맞지 않습니다.
+[근거]
+근거 문장: What did you think of the recent seminar?
+구조: 의문사 What / 조동사 did / 주어 you / 동사 think of (~을 어떻게 생각하다) / 목적어 the recent seminar
+해석: 최근 세미나 어땠어요?
+[메모]
+What did you think of ~?는 의견을 묻는 표현이라 평가하는 말이 답입니다. B의 It은 세미나를 가리켜 질문에 바로 답합니다. C는 speaker라는 사람을 평가해 초점이 조금 벗어나지만 매우 헷갈리는 보기이니, 질문의 대상(seminar)과 응답의 주어를 맞춰 보세요.
+
+@Q uyoeom
+[보기별]
+A (오답): 경기 일정 이야기라 관계없습니다.
+B (오답): 결정이 위에서 내려왔다는 말은 계획에 대한 반응이 아닙니다.
+C (정답): 미술관에 가고 싶다는 말에 좋은 계획 같다고 맞장구친 자연스러운 반응입니다.
+D (오답): 그 주제를 생각해 본 적 없다는 말은 어떤 의견이나 주제를 들었을 때의 반응이라 맞지 않습니다.
+[근거]
+근거 문장: I’d like to visit the art gallery on campus.
+구조: 주어 I / 동사 would like (I'd = I would) / 목적어 to visit the art gallery / 수식어 on campus
+해석: 교내 미술관에 가 보고 싶어요.
+[메모]
+질문이 아니라 바람을 말하는 평서문이므로 동의, 제안, 추가 질문 같은 반응이 답이 됩니다. That sounds like a good plan은 상대의 계획에 찬성하는 대표 표현입니다. D는 무언가에 반응하는 말처럼 들려 헷갈리지만 미술관 방문과 연결되지 않습니다.
+
+@Q 2zlrgu
+[보기별]
+A (오답): 확인했는지(Yes/No)에 답하지 않고 날짜만 말합니다. 바뀐(updated) 일정과도 연결되지 않습니다.
+B (오답): 주제가 좋았다는 감상이라 맞지 않습니다.
+C (정답): 확인했냐는 질문에 Yes로 답하고 변경 사항을 봤다고 덧붙였습니다.
+D (오답): 위치를 말해 질문과 관계없습니다.
+[근거]
+근거 문장: By the way, have you checked the updated seminar schedule?
+구조: 화제 전환 By the way / 조동사 have / 주어 you / 동사 checked (현재완료) / 목적어 the updated seminar schedule (updated가 schedule 수식)
+해석: 그런데 바뀐 세미나 일정 확인했어요?
+[메모]
+Have you checked ~?는 확인했는지를 묻는 Yes/No 질문이라 Yes로 시작하는 C가 자연스럽습니다. 질문의 updated가 C의 the changes로 바뀌었습니다. A는 seminar라는 단어가 겹쳐 그럴듯하지만 질문에 대한 직접적인 답이 아닙니다.
+
+@Q 85kcxl
+[보기별]
+A (오답): 위치를 말하는 응답이라 Why 질문에 맞지 않습니다.
+B (오답): 회의 시간 이야기라 관계없습니다.
+C (정답): Why 질문에 너무 바빴다고 이유를 말했습니다.
+D (오답): 서류에 서명했다는 말은 늦은 이유가 되지 않습니다.
+[근거]
+근거 문장: Why did you send me your assignment late?
+구조: 의문사 Why / 조동사 did / 주어 you / 동사 send / 간접목적어 me / 직접목적어 your assignment / 부사 late (늦게)
+해석: 과제를 왜 늦게 보냈어요?
+[메모]
+Why 질문에는 이유가 답이고, 정답처럼 because 없이 이유만 말해도 됩니다. 문장 끝의 late는 "늦게"라는 부사이니 lately(최근에)와 헷갈리지 마세요. 나머지 보기는 장소, 시간, 행동을 말해 이유가 되지 않습니다.
+
+@Q 1a7tsse
+[보기별]
+A (정답): 토요일 오후를 어떻게 보내냐는 질문에 보통 도서관에서 공부한다고 습관을 말했습니다.
+B (오답): 연못의 물고기 이야기라 관계없습니다.
+C (오답): 너무 비쌌다는 말이라 관계없습니다.
+D (오답): 가게가 문 닫는 시간이라 관계없습니다.
+[근거]
+근거 문장: How do you spend your Saturday afternoons?
+구조: 의문사 How / 조동사 do / 주어 you / 동사 spend / 목적어 your Saturday afternoons (복수형: 매주 토요일 오후)
+해석: 토요일 오후는 보통 어떻게 보내요?
+[메모]
+현재시제 do you spend와 복수형 afternoons가 "평소 습관"을 묻는다는 신호입니다. 그래서 usually(보통)를 쓴 A가 시제와 내용 모두 맞습니다. 다른 보기는 질문과 전혀 연결되지 않으니 바로 지우면 됩니다.
+
+@Q 1tsy67x
+[보기별]
+A (오답): 스키 이야기는 없습니다.
+B (오답): 하룻밤 묵는 캠핑이 아니라 당일 여행(day trip)이라고 했습니다.
+C (오답): 해변이 아니라 산에 갑니다.
+D (정답): 산에서 산길을 걷는 당일 여행이 다가온다고 했으므로 산행 준비입니다.
+[근거]
+근거 문장: I've got a day trip to walk some trails in the mountains coming up, and I realized my old shoes aren't going to cut it.
+구조: 앞 절 주어 I / 동사 have got / 목적어 a day trip (to walk some trails in the mountains가 수식) / coming up (다가오는) + and / 뒤 절 주어 I / 동사 realized / 목적어 (that) my old shoes aren't going to cut it (cut it = 충분하다, 쓸 만하다)
+해석: 곧 산에서 산길을 걷는 당일 여행이 있는데, 내 오래된 신발로는 안 되겠다는 걸 알았어.
+[메모]
+남자의 둘째 말이 근거입니다. walk some trails in the mountains가 보기 D의 A hike in the mountains로 바뀌었습니다. 여자가 outdoor supply store, waterproof boots를 말해 B의 캠핑을 떠올리기 쉽지만, 남자는 day trip(당일 여행)이라고 했습니다.
+
+@Q wlgxr3
+[보기별]
+A (정답): 같이 갈 사람이 필요하면 말하라며 자기도 살 게 있다고 했으므로 가게에 함께 가겠다는 제안입니다.
+B (오답): 신발을 빌려준다는 말은 없습니다.
+C (오답): company는 가게에 갈 때의 동행이고, 산행에 함께 간다는 말은 없습니다.
+D (오답): 가게 주인을 소개한다는 말은 없습니다.
+[근거]
+근거 문장: Let me know if you want company.
+구조: 명령문 동사 Let / 목적어 me / 목적격 보어 know (사역동사 let + 동사원형) / 조건 if you want company (company = 동행, 함께 있어 줄 사람)
+해석: 같이 갈 사람이 필요하면 말해.
+[메모]
+여자의 마지막 말이 근거입니다. 바로 뒤의 I could use a few things myself(나도 살 게 몇 개 있어)를 들어야 company가 가게에 같이 가는 것임을 알 수 있습니다. C는 남자의 adventurous라는 말을 끌어와 산행에 동행한다고 착각하게 하는 함정입니다.
+
+@Q 1rnv77q
+[보기별]
+A (오답): 친절한 서비스에 대한 말은 없습니다.
+B (정답): 유기농 제품과 특산품이 아주 다양해서 정말 인상적이었다고 했습니다.
+C (오답): 역 근처라는 위치는 여자가 질문하며 말한 정보일 뿐 남자의 평가가 아닙니다.
+D (오답): 진열에 대한 평가는 없습니다. 빵 코너가 좋아 보였다는 말은 진열을 칭찬한 것이 아닙니다.
+[근거]
+근거 문장: They've got a huge range of organic and specialty items, even some things I've never seen before.
+구조: 주어 They (= 가게) / 동사 have got / 목적어 a huge range of organic and specialty items / 덧붙임 even some things (I've never seen before가 things를 꾸밈)
+해석: 유기농 제품이랑 특산품이 정말 다양하게 있더라. 처음 보는 것도 있었어.
+[메모]
+남자가 I was really impressed라고 한 바로 다음 문장이 그 이유입니다. a huge range of가 보기 B의 an impressive variety로 바뀌었습니다. C는 여자의 질문에 나온 near the train station을 남자의 의견처럼 바꾼 함정입니다.
+
+@Q 1r3n9ni
+[보기별]
+A (오답): 신선하지 않았다는 말은 없습니다. 오히려 빵 코너가 좋아 보였다고 했습니다.
+B (오답): 가격 이야기는 없습니다.
+C (정답): 빵 코너를 둘러볼 시간이 충분하지 않아서 사지 못했다고 했습니다.
+D (오답): 빵 코너가 정말 좋아 보였다고 했으므로 빵이 없었다는 것은 맞지 않습니다.
+[근거]
+근거 문장: I didn't get anything there, though, because I didn't really have enough time to explore it.
+구조: 주어 I / 동사 didn't get / 목적어 anything / 장소 there (= 빵 코너) / 이유 because I didn't really have enough time to explore it (enough time + to부정사)
+해석: 그런데 거기서는 아무것도 안 샀어. 둘러볼 시간이 별로 없었거든.
+[메모]
+because 뒤가 이유입니다. didn't have enough time이 보기 C의 in a hurry(서두르는)로 바뀌었습니다. 남자가 빵 코너가 looked really good이라고 했으므로 A와 D는 그 말과 반대입니다.
+
+@Q 18jh8zq
+[보기별]
+A (정답): 지난여름 공원 가이드 인턴을 해서 발표쯤은 해낼 수 있다고 했으므로 사람들 앞에서 말하는 데 자신이 있습니다.
+B (오답): 일을 그만둔다는 말은 없습니다. 인턴십은 지난여름에 끝난 일입니다.
+C (오답): 프로젝트를 거의 끝냈고 자신감도 보였으므로 반대입니다.
+D (오답): 생태학 과제를 열심히 하고 있을 뿐, 관심이 없다는 근거는 없습니다.
+[근거]
+근거 문장: I had an internship as a tour guide at Dawson State Park last summer, so I think I can handle this.
+구조: 앞 절 주어 I / 동사 had / 목적어 an internship (as a tour guide at Dawson State Park가 수식) / 시간 last summer + 결과 so / 뒤 절 주어 I / 동사 think / 목적어 (that) I can handle this
+해석: 지난여름에 Dawson 주립공원에서 관광 가이드로 인턴을 해서 이건 해낼 수 있을 것 같아.
+[메모]
+여자가 사람들 앞에서 말하면 긴장된다고 하자 남자가 Really?라며 다른 입장을 보입니다. I can handle this가 보기 A의 confident about speaking to groups로 바뀌었고, 가이드 경험이 그 이유입니다. C는 여자의 nervous를 남자에게 덮어씌운 함정입니다.
+
+@Q m2ek92
+[보기별]
+A (오답): 동료 때문에 긴장한다는 말은 없습니다. nervous는 발표 이야기에서 나온 단어입니다.
+B (정답): 지난달 지원했는데 아직 아무 연락이 없다고 해서 인턴 자리를 못 얻을까 걱정하는 마음이 드러납니다.
+C (오답): 일정에 맞는다는 말은 없습니다.
+D (오답): 박물관이 시내(downtown)에 있다고 했을 뿐, 캠퍼스와 가깝다는 말은 없습니다.
+[근거]
+근거 문장: I sent my application in last month, but I still haven't heard anything.
+구조: 앞 절 주어 I / 동사 sent in (send in = 제출하다, 목적어 my application이 사이에 들어감) / 시간 last month + 대조 but / 뒤 절 주어 I / 동사 still haven't heard (현재완료 부정) / 목적어 anything
+해석: 지난달에 지원서를 냈는데 아직 아무 소식이 없어.
+[메모]
+여자의 마지막 두 문장(still waiting to hear back, still haven't heard anything)이 근거입니다. 직접 "걱정된다"고 말하지 않았지만, still을 두 번 쓰며 소식이 없다고 하는 데서 B의 concerned를 추론할 수 있습니다. A는 앞에서 여자가 한 nervous를 엉뚱한 대상에 붙인 함정입니다.
+
+@Q h1lj2x
+[보기별]
+A (정답): 새 플랫폼으로 모든 자료를 한곳에서 보기가 쉬워질 것이라고 했습니다.
+B (오답): exciting은 교수가 처음에 쓴 말이지만 현장 학습(field trips) 이야기는 없습니다.
+C (오답): 교수는 성공을 의심하지 않고 긍정적으로 말합니다.
+D (오답): 학생들이 답답해할 것이라는 말은 없습니다. 문제가 생기면 알려 달라는 말은 도와주겠다는 뜻입니다.
+[근거]
+근거 문장: This should make it easier for you to stay organized and access everything in one place.
+구조: 주어 This (= 새 온라인 플랫폼) / 동사 should make / 가목적어 it / 목적격 보어 easier / 의미상 주어 for you / 진목적어 to stay organized and access everything in one place (to부정사 병렬)
+해석: 이렇게 하면 여러분이 자료를 정리해 두고 모든 것을 한곳에서 보기가 더 쉬워질 거예요.
+[메모]
+교수의 둘째 말이 의견을 담은 문장입니다. make it easier ... to access everything in one place가 보기 A의 more convenient to access로 바뀌었습니다. B는 첫마디 something exciting에서 단어만 가져온 함정입니다.
+
+@Q fia1lm
+[보기별]
+A (오답): 에세이 개요 이야기는 없습니다.
+B (정답): 금요일까지 계정을 만들고 화면 구성과 기능을 둘러보라고 했습니다.
+C (오답): 조별 과제 이야기는 없습니다.
+D (오답): 시스템 설문 이야기는 없습니다.
+[근거]
+근거 문장: Please create your account by Friday and take some time to explore the layout and features.
+구조: 명령문 동사 create · take 병렬 / 목적어 your account · some time / 기한 by Friday (by = ~까지) / to explore the layout and features (to부정사, time을 꾸밈)
+해석: 금요일까지 계정을 만들고, 시간을 내서 화면 구성과 기능을 살펴보세요.
+[메모]
+질문의 by Friday가 교수의 셋째 말에 그대로 나옵니다. create your account가 보기 B에 거의 그대로 쓰였습니다. 마감일 문제는 by + 요일과 붙어 있는 동사를 잡으면 바로 풀립니다.
+
+@Q ofuhrh
+[보기별]
+A (정답): 캠퍼스 안팎에서 변화를 만든 학생들의 감동적인 이야기를 듣게 된다고 했습니다.
+B (오답): 학생 단체끼리 토론한다는 말은 없습니다.
+C (오답): Research Excellence Award라는 상 이름에 research가 들어 있지만 연구 계획서 발표는 없습니다.
+D (오답): 지역 역사 강연은 없습니다.
+[근거]
+근거 문장: You'll hear inspiring stories from students who've made a real difference on campus and beyond.
+구조: 주어 You / 동사 will hear / 목적어 inspiring stories / 수식어 from students (who've made a real difference on campus and beyond가 students를 꾸미는 관계절)
+해석: 캠퍼스 안팎에서 진정한 변화를 만들어 낸 학생들의 감동적인 이야기를 듣게 됩니다.
+[메모]
+질문의 hear가 방송의 You'll hear와 그대로 이어집니다. stories from students가 보기 A의 stories about the award recipients로 바뀌었는데, 이 학생들이 바로 상을 받는 사람들입니다. C는 상 이름 속 Research를 이용한 함정입니다.
+
+@Q omvv6m
+[보기별]
+A (오답): 단체 사진 이야기는 없습니다.
+B (정답): 시상식 뒤에 다과가 있는 짧은 리셉션이 있다고 했습니다.
+C (오답): 캠퍼스 투어는 없습니다. 교직원과 학생을 만날 기회가 있다고 했을 뿐입니다.
+D (오답): 책 사인회는 없습니다.
+[근거]
+근거 문장: There will be a short reception afterward with refreshments and a chance to meet faculty, staff, and fellow students.
+구조: There will be (~이 있을 것이다) / 주어 a short reception / 시간 afterward (그 후에) / 수식어 with refreshments and a chance (to meet faculty, staff, and fellow students가 chance를 꾸밈)
+해석: 행사 후에는 다과와 함께 교수진, 직원, 동료 학생들을 만날 수 있는 짧은 리셉션이 있습니다.
+[메모]
+질문의 after the ceremony가 방송에서는 afterward(그 후에) 한 단어로 나옵니다. 마지막 문장의 reception with refreshments가 보기 B에 그대로 쓰였습니다. 안내 방송의 마지막 문장은 다음 일정을 알려 주는 경우가 많으니 끝까지 들으세요.
+
+@Q zymw3n
+[보기별]
+A (오답): 음악 공연 이야기는 없습니다. gala라는 말에서 공연을 떠올릴 수 있지만 근거가 없습니다.
+B (오답): 청소년 스포츠 프로그램은 협력 단체이고 운동 용품은 기부 물품일 뿐, 경기가 열리는 것이 아닙니다.
+C (오답): 동아리가 여는 행사지만 일반 동아리 모임이 아니라 기부를 모으는 갈라입니다.
+D (정답): 여러 자선 단체를 위한 기부를 가져오라고 하고 운동 용품 기부도 받는다고 했으므로 모금 행사입니다.
+[근거]
+근거 문장: Please remember to bring donations with you for the various charities our gala supports.
+구조: 명령문 동사 remember / 목적어 to bring donations (remember + to부정사 = 잊지 말고 ~하다) / 수식어 with you · for the various charities (our gala supports가 charities를 꾸미는 관계절, 목적격 관계대명사 생략)
+해석: 우리 갈라가 후원하는 여러 자선 단체를 위해 기부할 것을 잊지 말고 가져오세요.
+[메모]
+행사 이름(gala)만으로는 종류를 알기 어렵고, donations와 charities가 결정적인 단서입니다. monetary donations(기부금)와 sports equipment 기부가 보기 D의 fundraising event로 묶입니다. B는 sports라는 단어를 이용한 함정입니다.
+
+@Q bn1chh
+[보기별]
+A (오답): 좌석 배정 이야기는 없습니다.
+B (정답): 도착하면 접수처에서 체크인하고 이름표를 받으라고 했습니다.
+C (오답): 인쇄된 프로그램 안내지는 나오지 않습니다.
+D (오답): 할인 쿠폰은 나오지 않습니다.
+[근거]
+근거 문장: When you arrive, first stop at the reception desk to check in and receive a name badge.
+구조: 때 When you arrive / 명령문 동사 stop (first = 먼저) / 장소 at the reception desk / 목적 to check in and receive a name badge (to부정사 병렬)
+해석: 도착하면 먼저 접수처에 들러 체크인하고 이름표를 받으세요.
+[메모]
+질문의 when they arrive가 마지막 문장의 When you arrive와 그대로 이어집니다. receive a name badge가 보기 B에 그대로 나옵니다. 여기서 reception desk는 "접수처"라는 뜻이니, 환영 모임을 뜻하는 reception과 구분하세요.
+
+@Q aha9co
+[보기별]
+A (정답): 다크 스토어의 개념, 장점, 단점, 전망을 차례로 다루며 소매업과 사회에 미치는 영향을 설명합니다.
+B (오답): 매장 내부 디자인은 다루지 않습니다.
+C (오답): 창고와 닮았다는 말은 정의에서 잠깐 나올 뿐 강의의 중심이 아닙니다.
+D (오답): 창고 건설의 역사는 나오지 않습니다.
+[근거]
+근거 문장: Today we're discussing the concept of dark stores, that is, retail centers that resemble warehouses and are usually located near city centers.
+구조: 시간 Today / 주어 we / 동사 are discussing / 목적어 the concept of dark stores / 동격 that is, retail centers (that resemble warehouses and are usually located near city centers가 centers를 꾸미는 관계절)
+해석: 오늘은 다크 스토어라는 개념, 즉 창고처럼 생겼고 보통 도심 가까이에 있는 소매 시설에 대해 이야기하겠습니다.
+[메모]
+첫 문장에서 주제(dark stores)를 밝히고, 이어서 장점(efficiency), 단점(drawbacks, employment), 전망(Looking ahead)을 차례로 다룹니다. 마지막 문장의 social and economic implications까지 합치면 보기 A가 강의 전체를 담습니다. C는 첫 문장의 resemble warehouses만 잡은 부분 보기입니다.
+
+@Q 1jjnhw1
+[보기별]
+A (오답): 대량으로 사들인다는 말은 없습니다.
+B (오답): 이익 없이 운영한다는 말은 없습니다.
+C (오답): 더 싼 상품을 판다는 말은 없습니다. 같은 상품을 싸게 팔 수 있는 이유는 비용 절감입니다.
+D (정답): 매장을 없애 운영비(overhead costs)를 줄이고 그 절감분을 낮은 가격으로 돌려준다고 했습니다.
+[근거]
+근거 문장: By eliminating the traditional storefront, businesses can reduce overhead costs and pass savings onto consumers through lower prices.
+구조: 방법 By eliminating the traditional storefront / 주어 businesses / 동사 can reduce · pass 병렬 / 목적어 overhead costs · savings / 수식어 onto consumers through lower prices
+해석: 전통적인 매장을 없앰으로써 기업은 운영비를 줄이고, 아낀 돈을 낮은 가격으로 소비자에게 돌려줄 수 있습니다.
+[메모]
+질문의 lower prices가 강의에 그대로 나오고, 그 앞의 reduce overhead costs가 원인입니다. 보기 D의 lower overhead costs는 이 부분을 거의 그대로 옮긴 것입니다. C는 "싸게 판다"를 "싼 물건을 판다"로 바꾼 함정입니다.
+
+@Q 1bfsxbs
+[보기별]
+A (정답): 1시간 안에 식료품을 배달하면 기존 슈퍼마켓보다 큰 경쟁 우위를 갖는다는 예로 들었습니다.
+B (오답): 도시와 시골의 쇼핑을 비교하지 않습니다.
+C (오답): 상하기 쉬운 식품을 다루는 이야기는 없습니다. groceries에서 떠올리기 쉬운 함정입니다.
+D (오답): 배달비가 비싸다는 말은 없습니다.
+[근거]
+근거 문장: For instance, a company might deliver groceries in under an hour, giving it a major competitive advantage over traditional supermarkets.
+구조: 예시 For instance / 주어 a company / 동사 might deliver / 목적어 groceries / 시간 in under an hour / 분사구 giving it a major competitive advantage over traditional supermarkets (결과)
+해석: 예를 들어 어떤 회사는 1시간 안에 식료품을 배달해 기존 슈퍼마켓보다 큰 경쟁 우위를 가질 수 있습니다.
+[메모]
+For instance는 바로 앞 문장(faster delivery times, speed and convenience)의 예를 든다는 신호입니다. 문장 뒤의 competitive advantage가 보기 A에 그대로 나옵니다. 예시 문제는 예시 자체보다 그 예가 뒷받침하는 주장(빠른 배송 = 경쟁력)을 찾아야 합니다.
+
+@Q 1n74gfm
+[보기별]
+A (오답): 임시직이 많다는 말은 없습니다.
+B (오답): 고급 기술이 필요하다는 말은 없습니다. 자동화는 앞으로의 전망에서 나온 이야기입니다.
+C (정답): 물류와 배달 일자리는 생기지만 매장에서 손님을 상대하는 일자리는 줄 수 있다고 했습니다.
+D (오답): 배달원 임금 이야기는 없습니다.
+[근거]
+근거 문장: While these centers generate jobs in logistics and delivery, they may reduce the number of customer-facing roles available in physical stores.
+구조: 양보 While these centers generate jobs in logistics and delivery / 주어 they / 동사 may reduce / 목적어 the number of customer-facing roles (available in physical stores가 roles를 꾸밈)
+해석: 이런 시설이 물류와 배달 분야의 일자리를 만들기는 하지만, 오프라인 매장에서 손님을 상대하는 일자리는 줄어들 수 있습니다.
+[메모]
+Employment is another concern 바로 다음 문장이 근거입니다. While(~이지만) 뒤는 좋은 점이고, 주절의 reduce the number of customer-facing roles가 걱정입니다. 이것이 보기 C의 Fewer customer-facing jobs로 바뀌었고, B는 뒤에 나오는 automation을 고용 문제와 섞은 함정입니다.
+
+@Q m4hsc8
+[보기별]
+A (오답): 현대 집이 로마 집을 흉내 낸다는 말은 없습니다. 로마는 이야기의 출발점일 뿐입니다.
+B (정답): 로마의 armarium에서 프랑스 armoire, 영국 closet, 미국의 붙박이 closet까지 수납 가구의 변화를 시대 순서로 설명합니다.
+C (오답): 나무 상자가 군대에서 쓰였다는 말은 있지만 나무의 쓸모가 주제는 아닙니다.
+D (오답): 부자들이 armoire를 가졌다는 것은 일부 정보이고, 미국의 붙박이 closet은 오히려 더 저렴했습니다.
+[근거]
+근거 문장: Both the armoire and the English closet were precursors to the modern closet.
+구조: 주어 Both the armoire and the English closet (both A and B) / 동사 were / 보어 precursors to the modern closet (precursor to = ~의 전신)
+해석: armoire와 영국의 closet은 둘 다 현대식 벽장의 전신이었습니다.
+[메모]
+강의가 Roman Empire, sixteenth century, mid-1800s처럼 시대 순서로 이어지고, 이 문장이 "현대 벽장으로 가는 과정"이라는 큰 흐름을 정리해 줍니다. 보기 B의 evolution이 이 흐름을 한 단어로 담습니다. D는 wealthy people이라는 일부 정보를 only로 부풀린 함정입니다.
+
+@Q 1x8mb3p
+[보기별]
+A (정답): armarium은 원래 군인의 무기와 갑옷을 넣었고 armoire는 옷, 책, 귀중품을 넣었으므로 보관하는 물건의 종류가 다릅니다.
+B (오답): 크기나 무게를 비교하지 않았습니다. armarium도 big이라고 했습니다.
+C (오답): 나무의 종류는 나오지 않습니다.
+D (오답): 장식용이라는 말은 없고, 물건을 보관하는 가구라고 했습니다.
+[근거]
+근거 문장: Later, people, including civilians, kept using armariums in their homes, but to store items like clothing, books, or other valuables.
+구조: 시간 Later / 주어 people (including civilians는 삽입) / 동사 kept using / 목적어 armariums / 장소 in their homes / 대조 but to store items like clothing, books, or other valuables (to부정사 = 목적)
+해석: 나중에는 민간인을 포함한 사람들도 집에서 armarium을 계속 썼지만, 옷이나 책, 다른 귀중품 같은 물건을 보관하는 용도였습니다.
+[메모]
+군인이 무기를 넣던 armarium이 이 문장에서 생활용품을 넣는 가구로 바뀌고, 다음 문장에서 프랑스에서는 이것을 armoire라고 불렀다고 합니다. but to store items like clothing이 보기 A의 a different category of items에 해당합니다. B는 big, large라는 말 때문에 헷갈릴 수 있지만 크기를 비교한 적은 없습니다.
+
+@Q w3e30v
+[보기별]
+A (오답): 기타가 깨지기 쉬운 물건이라는 이야기가 아닙니다.
+B (오답): 군인의 활동이 아니라 16세기 영국 가정의 closet 이야기입니다.
+C (오답): armoire의 크기와는 관계없습니다.
+D (정답): 초기 영국 closet은 물건을 두거나 책을 읽거나 혼자 있는 작은 서재 같은 곳이었고, 기타 연주는 그 쓰임새의 예입니다.
+[근거]
+근거 문장: Around the same time, some homes in England started to have what they called closets, but these closets were more like small studies where people could store things or also just read or be alone.
+구조: 앞 절 주어 some homes in England / 동사 started / 목적어 to have what they called closets (what절 = 그들이 closet이라 부른 것) + 대조 but / 뒤 절 주어 these closets / 동사 were / 보어 more like small studies (where people could store things or also just read or be alone이 studies를 꾸미는 관계부사절)
+해석: 비슷한 시기에 영국의 일부 집에는 closet이라고 부르는 공간이 생겼는데, 이 closet은 물건을 보관하거나 그냥 책을 읽거나 혼자 있을 수 있는 작은 서재에 더 가까웠습니다.
+[메모]
+기타 이야기는 이 문장의 read or be alone에 이어 "쉬려고 들어가는 방"이라는 쓰임새를 보여 줍니다. 그래서 보기 D의 one purpose of an early English closet이 답입니다. B는 강의 처음의 soldiers를 엉뚱하게 연결한 함정입니다.
+
+@Q 184fh26
+[보기별]
+A (오답): 옷을 더 많이 넣을 수 있다는 말은 없습니다. 오히려 당시 사람들은 옷이 적었습니다.
+B (오답): 옷걸이는 1800년대 후반에야 발명되었으므로 1800년대 중반의 closet에는 없었습니다.
+C (정답): 가장 큰 장점은 armoire보다 값이 덜 든다는 점이었다고 했습니다.
+D (오답): 혼자 있는 공간은 영국 closet의 쓰임새이고, 미국 붙박이 closet의 장점으로 나오지 않았습니다.
+[근거]
+근거 문장: The big benefit was that they were less expensive than armoires.
+구조: 주어 The big benefit / 동사 was / 보어 that절(주어 they = 붙박이 closet / 동사 were / 보어 less expensive than armoires: 비교급)
+해석: 큰 장점은 armoire보다 값이 덜 든다는 것이었습니다.
+[메모]
+질문의 main advantage가 강의에서는 The big benefit으로 바뀌어 나옵니다. less expensive than armoires가 보기 C에 그대로 쓰였습니다. B는 coat hangers가 강의 마지막에 나와 끌리지만, 1800년대 후반에야 발명되었다고 했으니 시기가 맞지 않습니다.
+
+@Q 1meq4vv
+[보기별]
+A (오답): 아직 못 끝냈다는 말은 같이 하자는 제안에 대한 답이 되지 않습니다. 과제 이야기라 그럴듯해 보이는 함정입니다.
+B (오답): team을 운동 팀으로 바꾼 말입니다.
+C (정답): 같이 하자는 제안에 Sure로 수락하고, 우리가 잘 맞는다는 이유까지 덧붙였습니다.
+D (오답): 아무도 없었다는 말이라 관계없습니다.
+[근거]
+근거 문장: Want to team up on this assignment?
+구조: Do you가 생략된 구어체 의문문 (Do you) want / 목적어 to team up (team up = 함께하다, 팀을 이루다) / 수식어 on this assignment
+해석: 이 과제 같이 할래요?
+[메모]
+Want to ~?는 Do you want to ~?를 줄인 제안 표현이라 수락이나 거절이 답입니다. Sure가 수락이고, we work well together는 수락하는 이유입니다. A는 assignment에서 이어지는 말처럼 들리지만 제안에 대한 대답이 아닙니다.
+
+@Q 1xe3emv
+[보기별]
+A (정답): 질의응답이 있기로 하지 않았냐는 확인 질문에 Yes로 맞다고 하고, 직전에 취소되었다는 사정을 덧붙였습니다.
+B (오답): session이라는 단어가 겹치지만 즐거웠다는 감상은 질문에 대한 답이 아닙니다.
+C (오답): She가 누구인지 알 수 없고, included라는 단어만 겹칩니다.
+D (오답): 점심이 포함된다는 말은 include라는 단어만 같은 엉뚱한 답입니다.
+[근거]
+근거 문장: Wasn’t the seminar supposed to include a Q&A session?
+구조: 부정 의문 Wasn't / 주어 the seminar / 보어 supposed to include (be supposed to = ~하기로 되어 있다) / 목적어 a Q&A session
+해석: 세미나에 질의응답 시간이 있기로 하지 않았어요?
+[메모]
+부정 의문문(Wasn't ~?)은 "~이지 않았나요?"라고 확인하거나 의아함을 드러내는 질문입니다. 예정대로 되지 않은 상황에 대한 질문이라 "맞아요, 그런데 취소됐어요"가 자연스럽습니다. B, C, D는 session, include라는 단어를 겹쳐 쓴 함정입니다.
+
+@Q 1ko3kt
+[보기별]
+A (정답): 점심 뒤에 시간이 난다고 해서, 아직 올리지 못했지만 그때 올리겠다는 뜻을 간접적으로 전합니다.
+B (오답): 다른 학생들이 책을 기다린다는 말이라 관계없습니다.
+C (오답): 작년에 그 영화를 봤다는 말이라 질문과 관계없습니다.
+D (오답): uploaded와 소리가 비슷한 loaded를 쓴 함정입니다.
+[근거]
+근거 문장: Any chance you’ve uploaded the slides to the course portal yet?
+구조: Is there가 생략된 구어체 (Is there) any chance / (that) 주어 you / 동사 have uploaded (현재완료) / 목적어 the slides / 수식어 to the course portal / 부사 yet (의문문에서 "벌써")
+해석: 혹시 강의 포털에 슬라이드 벌써 올렸어요?
+[메모]
+Any chance ~?는 "혹시 ~했어요?"라고 조심스럽게 묻는 표현입니다. 정답 A는 No라고 말하지 않았지만 "점심 뒤에 시간이 난다"는 말로 아직 못 했고 곧 하겠다는 뜻을 전합니다. D는 uploaded와 비슷하게 들리는 loaded를 쓴 소리 함정입니다.
+
+@Q 3te2zh
+[보기별]
+A (정답): 다른 주말이면 좋겠다며 월요일 마감인 큰 보고서가 있다고 했으므로 이번 주말 영화제에 못 간다는 뜻입니다.
+B (오답): 보고서를 제때 못 끝낸다는 말은 없습니다. 보고서 때문에 시간이 없다는 것입니다.
+C (오답): 다큐멘터리를 좋아한다는 말은 없습니다. 다큐멘터리 감독은 여자의 친구입니다.
+D (오답): 성적 이야기는 없습니다.
+[근거]
+근거 문장: I wish it were taking place on a different weekend, though.
+구조: 주어 I / 동사 wish / 목적어 (that) it were taking place on a different weekend (I wish + 가정법 과거: 현재 사실과 반대되는 바람, it = 영화제) / 부사 though (그래도, 하지만)
+해석: 그래도 다른 주말에 열리면 좋을 텐데.
+[메모]
+I wish + 과거형(were)은 "실제로는 그렇지 않아서 아쉽다"는 뜻입니다. 바로 뒤의 연구 보고서 이야기가 그 이유이므로 보기 A의 cannot attend가 숨은 뜻입니다. B는 마감(due on Monday)을 지키지 못할 것이라고 지나치게 추측한 함정입니다.
+
+@Q 818h6i
+[보기별]
+A (오답): 남자의 보고서를 돕는다는 말은 없습니다. 보고서가 있는 사람은 여자입니다.
+B (오답): 다큐멘터리를 만드는 사람은 여자가 아니라 여자의 친구입니다.
+C (오답): 극장에 지원한다는 말은 없습니다.
+D (정답): 여름 다큐멘터리 영화제 이야기를 듣고 다큐멘터리 감독인 친구가 분명 관심 있을 거라고 했으므로 친구에게 알려 줄 것입니다.
+[근거]
+근거 문장: I'm sure he'd be interested in it.
+구조: 주어 I / 동사 am / 보어 sure / 이어지는 (that)절(주어 he = 다큐멘터리 감독 친구 / 동사 would be / 보어 interested in it, it = 여름 영화제)
+해석: 그 친구는 분명 관심 있을 거야.
+[메모]
+여자의 마지막 말이 근거입니다. 직접 "알려 주겠다"고 하지 않았지만, 친구가 관심 있을 거라는 말에서 이 소식을 전해 줄 것을 추론할 수 있습니다. B는 documentary filmmaker를 여자 본인으로 착각하게 하는 함정입니다.
+
+@Q q5ca9g
+[보기별]
+A (오답): 프로그램이 바뀌었다는 소식을 알리려는 것이 아닙니다. 남자는 학생을 더 모집한다는 글을 봤을 뿐입니다.
+B (정답): 여자가 설명회에 갔었는지 확인하고, 시간을 들일 가치가 있는지 고민하며 여자의 의견을 구합니다.
+C (오답): 여자에게 지원하라고 권하지 않습니다. 오히려 남자 자신이 참여할지 고민합니다.
+D (오답): 행사에 초대하지 않습니다.
+[근거]
+근거 문장: I wonder if it is worth the time.
+구조: 주어 I / 동사 wonder / 목적어 if절(~인지: 주어 it = 그 프로그램 / 동사 is / 보어 worth the time)
+해석: 시간을 들일 만한 가치가 있는지 모르겠어.
+[메모]
+남자는 첫 말에서 You went to the information session ..., right?으로 여자의 경험을 확인하고, 둘째 말에서 I wonder if ~로 고민을 털어놓습니다. 이것이 보기 B의 ask for her opinion입니다. A는 newsletter에서 새 소식을 봤다는 말 때문에 끌리지만 바뀐 내용을 전하는 것이 아닙니다.
+
+@Q qld1o5
+[보기별]
+A (오답): 설명회가 좋게 들렸다(it sounded great)고 했으므로 반대입니다.
+B (오답): 모임이 늘었다는 말은 없습니다.
+C (정답): 주 5시간 정도 걸리지만 그만큼 못 해도 환영한다고 했으므로 시간 부담이 유연합니다.
+D (오답): 전일제 수준이 아니라 주 5시간 정도이고, 그보다 적어도 괜찮다고 했습니다.
+[근거]
+근거 문장: They said it takes around five hours a week, but even if you cannot commit to that, they are happy to have you join anyway.
+구조: 앞 절 주어 They / 동사 said / 목적어 (that) it takes around five hours a week + 대조 but / 양보 even if you cannot commit to that / 뒤 절 주어 they / 동사 are / 보어 happy (to have you join anyway: have + 목적어 + 동사원형)
+해석: 일주일에 5시간 정도 걸린다고 했는데, 그만큼 시간을 못 내더라도 어쨌든 함께하면 반갑다고 했어.
+[메모]
+even if you cannot commit to that이 핵심입니다. 정해진 시간을 채우지 않아도 된다는 말이 보기 C의 flexible로 바뀌었습니다. D는 five hours a week만 듣고 부담이 크다고 착각하게 하는 함정입니다.
+
+@Q 1gvzk8h
+[보기별]
+A (오답): 지구에서 번개를 처음 발견한 이야기는 없습니다.
+B (오답): Venera 탐사는 나오지만 원격 장비의 설계는 다루지 않습니다.
+C (오답): SF 영화는 금성 하늘의 모습을 묘사하려고 잠깐 꺼낸 비유입니다.
+D (정답): 금성의 번개가 날씨, 대기 화학, 지질 활동에 대해 무엇을 알려 줄 수 있는지 설명합니다.
+[근거]
+근거 문장: Understanding lightning on Venus could give us clues about the planet's dynamic weather systems.
+구조: 주어 Understanding lightning on Venus (동명사구) / 동사 could give / 간접목적어 us / 직접목적어 clues (about the planet's dynamic weather systems가 수식)
+해석: 금성의 번개를 이해하면 이 행성의 역동적인 기상 시스템에 대한 단서를 얻을 수 있습니다.
+[메모]
+첫 문장에서 주제(lightning in the atmosphere of Venus)를 말하고, 둘째 문장에서 그 의미(clues)를 밝힙니다. give us clues about가 보기 D의 reveal about conditions on Venus로 바뀌었습니다. C는 강의 중간의 비유를 주제로 착각하게 하는 함정입니다.
+
+@Q 11xua05
+[보기별]
+A (오답): 과학 모델 이야기는 뒤에 나오지만 영화와는 관계없습니다.
+B (정답): 늘 구름에 덮인 하늘에 번개가 번쩍이는 모습이 SF 영화 같다며 금성 대기의 극적인 모습을 강조합니다.
+C (오답): 금성에 가는 어려움은 다루지 않습니다.
+D (오답): 영화와 실제 과학을 대비했을 뿐, 두 연구 방법을 비교하지 않습니다.
+[근거]
+근거 문장: It is practically the setting for a science fiction movie, but this is real science.
+구조: 주어 It (= 번개가 번쩍이는 금성의 하늘) / 동사 is / 보어 practically the setting for a science fiction movie (practically = 거의) + 대조 but / 주어 this / 동사 is / 보어 real science
+해석: 거의 SF 영화의 배경 같지만, 이건 실제 과학입니다.
+[메모]
+바로 앞 문장 Picture a sky ...(떠올려 보세요)와 함께 금성 하늘을 생생하게 그려 보이는 부분입니다. 영화 이야기는 그 장면이 얼마나 극적인지 강조하는 비유이므로 보기 B가 답입니다. D는 movie와 real science의 대비를 "연구 방법 비교"로 바꾼 함정입니다.
+
+@Q 1tcld35
+[보기별]
+A (오답): 대기 화학에 영향을 줄 수 있다고 했을 뿐 지구와 똑같다는 말은 없습니다.
+B (오답): 대기가 역동적(dynamic)이라고 했으므로 날씨가 안정적이라는 것은 반대입니다.
+C (정답): 번개가 있다는 것은 금성 대기가 예전 생각보다 더 역동적이라는 뜻이라고 했습니다.
+D (오답): 식물이 살 수 있다는 말은 없습니다.
+[근거]
+근거 문장: The presence of lightning suggests that the atmosphere of Venus is more dynamic than once assumed.
+구조: 주어 The presence of lightning / 동사 suggests / 목적어 that절(주어 the atmosphere of Venus / 동사 is / 보어 more dynamic than once assumed: 비교급 + than once assumed = 예전에 생각했던 것보다)
+해석: 번개가 있다는 것은 금성의 대기가 예전에 생각했던 것보다 더 역동적이라는 뜻입니다.
+[메모]
+질문의 presence of lightning ... suggest가 강의 문장에 그대로 나옵니다. more dynamic than once assumed가 보기 C의 more active than previously believed로 단어만 바뀌었습니다. B는 dynamic과 반대인 stable을 쓴 보기입니다.
+
+@Q 1cm6sca
+[보기별]
+A (오답): 회의적인 태도가 아닙니다. 연구 가능성을 긍정적으로 봅니다.
+B (오답): 걱정하는 말은 없습니다.
+C (정답): 마지막에 새로운 연구 가능성이 열린다고 말하며, 처음부터 상상력을 자극하는 주제라고 흥미를 보였습니다.
+D (오답): 실망하는 말은 없습니다.
+[근거]
+근거 문장: If lightning is as prevalent as the Venera missions suggest, Venus may be more geologically active than previously assumed, opening new research possibilities.
+구조: 조건 If lightning is as prevalent as the Venera missions suggest (as ~ as 비교) / 주어 Venus / 동사 may be / 보어 more geologically active than previously assumed / 분사구 opening new research possibilities (결과)
+해석: Venera 탐사가 보여 주는 만큼 번개가 흔하다면, 금성은 예전 생각보다 지질 활동이 더 활발할 수 있고, 이는 새로운 연구 가능성을 열어 줍니다.
+[메모]
+마지막 문장의 opening new research possibilities가 보기 C의 new possibilities로 이어집니다. 첫 문장의 electrify your imagination(상상력을 자극하다)도 같은 흥미로운 태도를 보여 줍니다. 태도 문제는 화자가 쓴 동사와 형용사(electrify, opening)의 느낌을 모아 판단하세요.
+
+@Q upi5cr
+[보기별]
+A (오답): 몇 퍼센트가 채집벌이 되는지는 묻지 않았습니다. 20퍼센트는 결과로 나온 숫자입니다.
+B (오답): 매일 같은 활동을 하는지는 묻지 않았습니다.
+C (오답): 하루 중 언제 활발한지는 다루지 않습니다.
+D (정답): 연구자들은 채집벌들이 일을 고르게 나누는지, 일부가 더 열심히 일하는지 알고 싶어 했습니다.
+[근거]
+근거 문장: Researchers wanted to know whether forager bees shared their workload evenly or whether some worked harder than others.
+구조: 주어 Researchers / 동사 wanted / 목적어 to know + whether절 두 개가 or로 병렬(whether forager bees shared their workload evenly / whether some worked harder than others)
+해석: 연구자들은 채집벌들이 일을 고르게 나누는지, 아니면 일부가 다른 벌보다 더 열심히 일하는지 알고 싶었습니다.
+[메모]
+wanted to know whether가 연구 질문을 알려 주는 신호입니다. shared their workload evenly가 보기 D의 contributed equally to the workload로 바뀌었습니다. A는 결과에 나온 twenty percent를 질문으로 착각하게 하는 함정입니다.
+
+@Q mzp7gu
+[보기별]
+A (정답): 작은 송신기를 달아 벌집을 드나드는 모든 비행을 추적했다고 했습니다.
+B (오답): 에너지 사용량은 나오지 않습니다.
+C (오답): 비행 속도는 나오지 않습니다.
+D (오답): 꽃꿀의 양은 나오지 않습니다. 채집벌이라는 말에서 떠올리기 쉬운 함정입니다.
+[근거]
+근거 문장: They tagged thousands of foragers with tiny microtransponders and tracked every trip into and out of the hive.
+구조: 주어 They / 동사 tagged · tracked 병렬 / 목적어 thousands of foragers (with tiny microtransponders = 도구) · every trip (into and out of the hive가 수식)
+해석: 연구자들은 수천 마리의 채집벌에 아주 작은 송신기를 달고 벌집을 드나드는 모든 비행을 추적했습니다.
+[메모]
+송신기 이야기 바로 뒤의 tracked every trip into and out of the hive가 근거입니다. 보기 A는 이것을 the number of trips each bee made로 바꿨고, 다음 문장의 more than half of all the trips도 송신기가 비행 횟수를 셌다는 것을 보여 줍니다. B, C, D는 그럴듯하지만 강의에 없는 측정값입니다.
+
+@Q r4ke8t
+[보기별]
+A (오답): 군집은 무너지지 않고 빠르게 회복했습니다.
+B (오답): 처음에는 활동이 오히려 줄었다고 했으므로 즉시 늘었다는 것은 틀립니다.
+C (정답): 처음에는 활동이 줄었지만 하루 뒤 덜 활동적이던 채집벌들이 일을 늘려 회복했습니다.
+D (오답): 벌집 안 일벌이 영원히 채집벌이 되었다는 말은 없습니다. 일을 늘린 것은 덜 활동적이던 채집벌입니다.
+[근거]
+근거 문장: Initially, overall activity dropped, but a day later less active foragers suddenly increased their work, and the colony quickly recovered.
+구조: 시간 Initially / 절1 overall activity dropped + but / 시간 a day later / 절2 주어 less active foragers / 동사 increased / 목적어 their work + and / 절3 주어 the colony / 동사 recovered
+해석: 처음에는 전체 활동이 줄었지만, 하루 뒤에는 덜 활동적이던 채집벌들이 갑자기 일을 늘렸고 군집은 빠르게 회복했습니다.
+[메모]
+Initially(처음에는)와 a day later(하루 뒤)가 시간 순서를 보여 줍니다. 보기 C는 dropped에서 increased로 가는 흐름을 그대로 담았습니다. B는 immediately라는 말로 순서를 바꾼 함정이니, 변화를 묻는 문제는 시간 표현을 꼭 확인하세요.
+
+@Q 16se1ps
+[보기별]
+A (오답): 덜 활동적인 벌도 필요할 때 일을 늘렸으므로 소수만 채집할 수 있다는 것은 틀립니다.
+B (오답): 채집벌의 활동이 상황에 따라 바뀌었으므로 고정되어 있다는 것은 반대입니다.
+C (정답): 덜 활동적인 채집벌이 예비 인력처럼 군집의 필요를 살피고 활동을 조절했다고 했습니다.
+D (오답): 채집벌이 다른 일벌보다 중요하다는 비교는 없습니다.
+[근거]
+근거 문장: The less active foragers functioned like a reserve workforce, monitoring the colony's needs and adjusting their activity accordingly.
+구조: 주어 The less active foragers / 동사 functioned / 수식어 like a reserve workforce (~처럼) / 분사구 monitoring the colony's needs and adjusting their activity accordingly (동시 동작)
+해석: 덜 활동적인 채집벌들은 예비 인력처럼 군집에 필요한 것을 살피고 그에 맞게 활동을 조절했습니다.
+[메모]
+마지막 문장이 실험의 결론입니다. monitoring the colony's needs and adjusting their activity가 보기 C의 adjust their behavior to the colony's needs로 바뀌었습니다. A와 B는 첫 실험 결과(20퍼센트가 대부분의 일을 함)만 보고 내린 잘못된 결론입니다.

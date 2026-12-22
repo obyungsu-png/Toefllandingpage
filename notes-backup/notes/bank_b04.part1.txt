@@ -1,0 +1,701 @@
+@Q 1bwiefd
+[보기별]
+A (오답): 둘째 문장의 질문 "What makes something good?"에 그대로 나옵니다.
+B (오답): 가치가 주관적인 선호(subjective preferences)인지 묻는 질문으로 나옵니다.
+C (정답): 첫 문장에 values와 principles가 함께 나오지만, 둘을 구별하는 것이 관심사라는 말은 없습니다.
+D (오답): 내재적 가치와 도구적 가치의 구별이 key distinction이라고 했습니다.
+[근거]
+근거 문장: Value theory investigates the nature of values and the principles that determine what is worth pursuing, both individually and collectively.
+구조: 주어 Value theory / 동사 investigates / 목적어 the nature of values and the principles (that determine what is worth pursuing이 principles 수식) / 수식어 both individually and collectively
+해석: 가치론은 가치의 본질, 그리고 개인적으로나 집단적으로 무엇을 추구할 가치가 있는지 정하는 원리를 탐구합니다.
+[메모]
+EXCEPT 문제는 보기를 하나씩 지문과 맞춰 지워 나갑니다. A와 B는 둘째 문장의 두 질문, D는 셋째 문장의 key distinction에서 확인됩니다. C는 첫 문장에 values와 principles가 나란히 나와 그럴듯하지만, 둘을 구별한다는 내용은 없습니다.
+
+@V 1bwiefd
+investigate: 탐구하다, 조사하다
+intrinsic value: 내재적 가치(그 자체로 지닌 가치)
+instrumental value: 도구적 가치(수단으로서의 가치)
+subjective preference: 주관적 선호
+distinction: 구별, 차이
+
+@Q 1mibvcy
+[보기별]
+A (정답): 바로 앞 문장의 공리주의, 즉 행위의 결과가 도덕적 가치를 정한다는 견해를 가리킵니다.
+B (오답): 개인의 행복이 아니라 전체 행복(overall happiness)의 극대화를 말했습니다.
+C (오답): 가치 이론이 삶의 결정에 영향을 준다는 일반적인 견해는 앞 문장에 없습니다.
+D (오답): 행복과 효용 사이의 균형에 관한 논쟁은 나오지 않습니다.
+[근거]
+근거 문장: One influential theory within this domain is utilitarianism, which posits that the moral worth of actions is determined by their consequences, specifically the maximization of overall happiness or utility.
+구조: 주어 One influential theory (within this domain이 수식) / 동사 is / 보어 utilitarianism / 관계절 , which posits that절(주어 the moral worth of actions / 동사 is determined (수동태) / by their consequences) / 동격 specifically the maximization of overall happiness or utility
+해석: 이 분야에서 영향력 있는 이론 하나는 공리주의인데, 공리주의는 행위의 도덕적 가치가 그 결과, 특히 전체 행복이나 효용의 극대화로 정해진다고 봅니다.
+[메모]
+지시어 문제는 바로 앞 문장에서 답을 찾습니다. consequentialist(결과주의적)가 앞 문장의 determined by their consequences를 다시 받는다는 점이 단서이고, 보기 A가 이를 그대로 풀어 썼습니다. B는 happiness라는 단어를 가져왔지만 individual이 overall과 반대라서 함정입니다.
+
+@V 1mibvcy
+posit: (사실로) 상정하다, 주장하다
+moral worth: 도덕적 가치
+consequence: 결과
+maximization: 극대화
+framework: 틀, 체계
+
+@Q 1s6pzbs
+[보기별]
+A (정답): allocate는 "나누어 주다, 배분하다"라서 distributing과 같은 뜻입니다.
+B (오답): acquire는 "얻다"로, 자원을 나누는 문맥과 방향이 반대입니다.
+C (오답): increase는 "늘리다"입니다. 한정된 자원을 늘린다는 내용이 아닙니다.
+D (오답): track은 "추적하다"로 뜻이 다릅니다.
+[근거]
+근거 문장: For example, allocating limited healthcare resources to benefit the majority may disadvantage those with rare or costly conditions, raising concerns about fairness and equity.
+구조: 연결어 For example / 주어 allocating limited healthcare resources (동명사구, to benefit the majority는 목적) / 동사 may disadvantage / 목적어 those (with rare or costly conditions가 수식) / 분사구 raising concerns about fairness and equity (결과)
+해석: 예를 들어 한정된 의료 자원을 다수에게 이롭도록 배분하면 희귀하거나 치료비가 많이 드는 질환을 가진 사람들이 불리해질 수 있어 공정성과 형평성에 대한 우려가 생깁니다.
+[메모]
+한정된 자원을 다수와 소수 사이에 어떻게 "나누느냐"가 이 문장의 핵심이라 distributing이 맞습니다. 단어 자리에 보기를 넣어 읽으면 distributing limited healthcare resources만 자연스럽습니다. acquiring은 자원을 얻는 쪽이라 공정성 문제와 연결되지 않습니다.
+
+@V 1s6pzbs
+allocate: 배분하다, 할당하다
+disadvantage: 불리하게 하다
+costly: 비용이 많이 드는
+equity: 형평성, 공평
+the majority: 다수
+
+@Q pnme1r
+[보기별]
+A (오답): 공공 정책과 경제학은 공리주의가 영향을 준 분야로 나열되었을 뿐 서로 비교하지 않았습니다.
+B (오답): 의료 접근성 때문에 대다수의 비용이 오른다는 말은 없습니다.
+C (정답): 행복을 합산하다 보면 개인의 권리를 무시하고 일부 사람을 불리하게 만들 수 있다는 비판과 같습니다.
+D (오답): 다수의 의료가 나아진다는 증거가 부족하다는 말은 없습니다.
+[근거]
+근거 문장: However, critics argue that utilitarianism's aggregation of happiness can negate individual rights and seemingly justify morally troubling trade-offs.
+구조: 연결어 However / 주어 critics / 동사 argue / 목적어 that절(주어 utilitarianism's aggregation of happiness / 동사 can negate · (can) seemingly justify 병렬 / 목적어 individual rights · morally troubling trade-offs)
+해석: 하지만 비판자들은 공리주의가 행복을 합산하다 보면 개인의 권리를 무시하고, 도덕적으로 문제가 되는 맞바꿈을 정당화하는 것처럼 보일 수 있다고 주장합니다.
+[메모]
+However와 critics argue가 비판이 시작되는 신호입니다. negate individual rights와 뒤따르는 의료 예시(disadvantage those ...)가 보기 C의 may harm some individuals로 바뀌었습니다. A는 지문의 public policy, economics를 그대로 가져와 끌리지만 비판 내용이 아닙니다.
+
+@V pnme1r
+critic: 비판자
+aggregation: 합산, 총합
+negate: 무효로 만들다, 부정하다
+justify: 정당화하다
+trade-off: 맞바꿈, 상충 관계
+
+@Q 1300ku0
+[보기별]
+A (오답): 최근까지 인기 있었다는 말은 없고, 오히려 오늘날의 학자들이 지지하는 견해입니다.
+B (오답): autonomy, justice, compassion을 모두 중요하다고 했을 뿐 순위를 매기지 않았습니다.
+C (오답): 여러 명의 결정권자가 아니라 여러 가치(multiple values)를 말합니다.
+D (정답): 경쟁하는 가치들을 하나의 척도로 줄이지 말라고 했으므로, 하나의 기준에만 기대면 안 된다는 뜻입니다.
+[근거]
+근거 문장: This pluralistic approach emphasizes the complexity of ethical decision-making and the need to navigate competing goods instead of reducing them to a single metric.
+구조: 주어 This pluralistic approach / 동사 emphasizes / 목적어 the complexity of ethical decision-making and the need (to navigate competing goods가 need 수식) / 수식어 instead of reducing them to a single metric
+해석: 이런 다원주의적 접근은 윤리적 결정이 복잡하다는 점과, 서로 경쟁하는 가치들을 하나의 척도로 줄이지 말고 그 사이에서 길을 찾아야 한다는 점을 강조합니다.
+[메모]
+마지막 문단 둘째 문장이 근거입니다. instead of reducing them to a single metric이 보기 D의 should not be based on just one criterion으로 바뀌었습니다. C는 multiple을 사람 수로 바꾼 함정이니 무엇이 여러 개인지 확인해야 합니다.
+
+@V 1300ku0
+endorse: 지지하다
+value pluralism: 가치 다원주의
+irreducibly: 더 줄일 수 없을 만큼
+navigate: (어려운 상황을) 헤쳐 나가다
+metric: 척도, 기준
+criterion: 기준
+
+@Q 1k8j6qy
+[보기별]
+A (오답): 열의 양을 비교하지 않았습니다. HPHT 방식은 오히려 극한의 열을 씁니다.
+B (정답): 채굴은 환경 문제가 많고 합성 다이아몬드가 유망한 대안이라고 했으므로 환경 피해가 적다는 뜻입니다.
+C (오답): 화학적, 물리적으로 "똑같다(identical)"고 했지 더 낫다고 하지 않았습니다.
+D (오답): 종류가 더 다양하다는 말은 없습니다.
+[근거]
+근거 문장: Traditionally, diamonds were extracted from mines, a process fraught with environmental concerns.
+구조: 수식어 Traditionally / 주어 diamonds / 동사 were extracted (수동태) / 수식어 from mines / 동격 a process fraught with environmental concerns (fraught with = ~로 가득한)
+해석: 전통적으로 다이아몬드는 광산에서 캐냈는데, 이 과정에는 환경 문제가 많았습니다.
+[메모]
+첫 문단 두 문장을 이어 읽어야 합니다. 채굴의 environmental concerns 다음에 합성 다이아몬드를 a promising alternative라고 소개하므로 환경 면에서 낫다고 추론할 수 있습니다. C는 identical을 superior로 바꾼 함정입니다.
+
+@V 1k8j6qy
+extract: 캐내다, 추출하다
+fraught with: ~로 가득한
+environmental concern: 환경 문제
+alternative: 대안
+synthetic: 합성의, 인조의
+
+@Q 1rapav4
+[보기별]
+A (오답): analyze는 "분석하다"입니다.
+B (정답): replicate는 "똑같이 재현하다"라서 recreate와 같은 뜻입니다.
+C (오답): alter는 "바꾸다"로 오히려 반대에 가깝습니다.
+D (오답): enhance는 "강화하다"입니다.
+[근거]
+근거 문장: Creating synthetic diamonds involves replicating the conditions under which natural diamonds form.
+구조: 주어 Creating synthetic diamonds (동명사구) / 동사 involves / 목적어 replicating the conditions (under which natural diamonds form이 conditions 수식, 전치사 + 관계대명사)
+해석: 합성 다이아몬드를 만들려면 천연 다이아몬드가 생기는 조건을 그대로 재현해야 합니다.
+[메모]
+바로 뒤 문장에서 탄소에 극한의 열과 압력을 가한다고 설명하므로, 천연 조건을 "다시 만들어 내는" 것임을 알 수 있습니다. 보기를 넣어 보면 recreating the conditions만 자연스럽습니다. altering은 조건을 바꾼다는 뜻이라 문맥과 반대입니다.
+
+@V 1rapav4
+replicate: 재현하다, 복제하다
+condition: 조건, 환경
+be subjected to: ~을 받다, ~에 노출되다
+extreme: 극도의
+under which: 그 조건 아래에서
+
+@Q gkz75u
+[보기별]
+A (오답): 품질은 오히려 불순물이 적은 CVD 쪽이 낫습니다.
+B (정답): HPHT는 빠르게 대량으로 만들 수 있고, CVD는 기술적으로 더 까다롭고 느리다고 했습니다.
+C (오답): 두 방식 모두 보석으로 쓰기에 알맞다고 했습니다.
+D (오답): HPHT는 금속 내포물 때문에 투명도와 색이 오히려 나빠질 수 있습니다.
+[근거]
+근거 문장: HPHT diamonds can be produced quickly and in large quantities, making them suitable for mass production.
+구조: 주어 HPHT diamonds / 동사 can be produced (수동태) / 수식어 quickly and in large quantities / 분사구 making them suitable for mass production (결과)
+해석: HPHT 다이아몬드는 빠르게, 대량으로 만들 수 있어 대량 생산에 알맞습니다.
+[메모]
+둘째 문단의 장점과 셋째 문단의 CVD 단점(more technically demanding and slower)을 비교해야 합니다. quickly, in large quantities가 보기 B의 easier to produce로 요약되었습니다. D는 HPHT의 단점(clarity and color에 영향)을 장점으로 뒤집은 함정입니다.
+
+@V gkz75u
+mass production: 대량 생산
+metallic inclusion: 금속 내포물(불순물)
+catalyst: 촉매
+clarity: (보석의) 투명도
+technically demanding: 기술적으로 까다로운
+
+@Q 1s3y989
+[보기별]
+A (오답): 천연 다이아몬드를 계속 쓰라고 권하지 않습니다.
+B (오답): 커지고 있는 시장은 합성 다이아몬드 시장입니다.
+C (정답): 소비자들이 희소성과 역사적 의미를 천연 다이아몬드에만 연결해 합성 다이아몬드를 의심한다는 이유 설명입니다.
+D (오답): 가격과 지속 가능성은 다음 문장에 나오는 합성 다이아몬드의 장점으로, 이 표현을 쓴 목적이 아닙니다.
+[근거]
+근거 문장: Consumers are often skeptical of synthetic diamonds, as they associate rarity and historical significance only with natural diamonds.
+구조: 주어 Consumers / 동사 are / 보어 often skeptical of synthetic diamonds / 이유 as they associate rarity and historical significance only with natural diamonds (associate A with B = A를 B와 연결 짓다)
+해석: 소비자들은 희소성과 역사적 의미를 천연 다이아몬드에만 연결 지어 생각하기 때문에 합성 다이아몬드를 의심하는 경우가 많습니다.
+[메모]
+as(~ 때문에)가 이 표현이 이유를 설명한다는 신호입니다. skeptical이 보기 C의 acceptance ... is somewhat limited로 바뀌었습니다. D는 바로 뒤 Nevertheless 문장의 내용으로, 대조되는 다른 이야기입니다.
+
+@V 1s3y989
+skeptical of: ~을 의심하는
+associate A with B: A를 B와 연관 짓다
+rarity: 희소성
+historical significance: 역사적 의미
+acceptance: 수용, 받아들임
+
+@Q cdrpr0
+[보기별]
+A (오답): 바로 앞은 CVD의 비용 이야기라 용도를 덧붙이는 And 문장과 이어지지 않습니다.
+B (오답): 천연과 똑같다는 문장과 그것을 풀어 쓴 They share ... 문장 사이를 끊게 됩니다.
+C (정답): 보석용으로 알맞다(suitable for jewelry)는 문장 뒤에 And로 산업용 용도를 덧붙이는 흐름이 자연스럽습니다.
+D (오답): Nevertheless는 바로 앞 소비자의 의심을 받아야 하므로 그 사이에 넣으면 흐름이 끊깁니다.
+[근거]
+근거 문장: They share the same hardness, brilliance, and clarity, making them suitable for jewelry.
+구조: 주어 They (= HPHT and CVD diamonds) / 동사 share / 목적어 the same hardness, brilliance, and clarity / 분사구 making them suitable for jewelry (결과)
+해석: 두 방식의 다이아몬드는 경도, 광채, 투명도가 천연과 같아서 보석으로 쓰기에 알맞습니다.
+[메모]
+넣을 문장의 And와 industrial uses가 앞에 나온 용도(jewelry)에 용도를 하나 더 보탠다는 단서입니다. 보석 → 산업용으로 쓰임을 나열한 뒤 Consumers ... skeptical로 반론이 시작되는 흐름이 됩니다. D는 Nevertheless와 바로 앞 문장의 대조 관계를 깨뜨립니다.
+
+@V cdrpr0
+controlled condition: 통제된 조건
+industrial use: 산업용 쓰임
+cutting tool: 절삭 공구
+brilliance: 광채
+hardness: 경도, 단단함
+
+@Q ak4un7
+[보기별]
+A (오답): 둘째 문장은 질문이 아니라 사실을 말하는 문장입니다.
+B (오답): 해결할 문제를 제시하거나 해결책을 내놓지 않습니다.
+C (정답): 둘째 문장은 Z세대의 성장 환경이라는 사실을, 셋째 문장은 This has led to로 그 결과로 나온 주장을 말합니다.
+D (오답): 실험으로 얻은 발견(empirical discovery)이 아니고, 셋째 문장도 맥락 설명이 아닙니다.
+[근거]
+근거 문장: This has led to claims that Gen Z exhibits higher digital literacy but lower trust in institutions and media than millennials do.
+구조: 주어 This (= 앞 문장의 성장 환경) / 동사 has led to / 목적어 claims (that절이 claims의 내용: 주어 Gen Z / 동사 exhibits / 목적어 higher digital literacy but lower trust in institutions and media) / 비교 than millennials do
+해석: 이 때문에 Z세대가 밀레니얼 세대보다 디지털 활용 능력은 높지만 기관과 언론에 대한 신뢰는 낮다는 주장이 나왔습니다.
+[메모]
+셋째 문장 첫머리의 This has led to(이것이 ~로 이어졌다)가 원인과 결과의 관계를 보여 줍니다. claims(주장)라는 말 때문에 확정된 결과가 아니라 possible consequence라는 표현과 맞습니다. A는 문장 관계 문제에 자주 나오는 틀이지만 둘째 문장은 질문이 아닙니다.
+
+@V ak4un7
+cohort: (같은 시기에 태어난) 집단, 세대
+come of age: 성년이 되다, 자라다
+pervasive: 널리 퍼진
+surveillance: 감시
+digital literacy: 디지털 활용 능력
+
+@Q 13tmkxf
+[보기별]
+A (정답): precarity는 "불안정함"이라서 insecurity와 같습니다.
+B (오답): status는 "지위"입니다.
+C (오답): difference는 "차이"입니다.
+D (오답): dependence는 "의존"입니다.
+[근거]
+근거 문장: For instance, the assumption that technological immersion leads to skepticism may overlook other factors, such as economic precarity or political polarization, which also influence trust.
+구조: 주어 the assumption (that technological immersion leads to skepticism이 동격절) / 동사 may overlook / 목적어 other factors (such as economic precarity or political polarization은 예시) / 관계절 , which also influence trust
+해석: 예를 들어 기술에 몰입하면 회의적이 된다는 가정은 경제적 불안정이나 정치적 양극화처럼 신뢰에 영향을 주는 다른 요인을 놓칠 수 있습니다.
+[메모]
+신뢰를 떨어뜨리는 요인으로 정치적 양극화와 나란히 나오므로 부정적인 뜻임을 짐작할 수 있습니다. precarious(불안정한)의 명사형이라는 점을 알면 쉽게 풀립니다. status는 economic status(경제적 지위)라는 익숙한 짝 때문에 끌리는 함정입니다.
+
+@V 13tmkxf
+precarity: 불안정, 위태로움
+immersion: 몰입
+skepticism: 회의, 불신
+overlook: 간과하다, 놓치다
+polarization: 양극화
+
+@Q ejlqay
+[보기별]
+A (오답): 소셜 미디어는 밀레니얼 세대가 자랄 때 등장했다고 했을 뿐, Z세대가 더 편하게 쓴다는 비교는 없습니다.
+B (오답): 오히려 Z세대가 돈에 더 신중하다(financially cautious)는 연구가 있다고 했습니다.
+C (정답): Z세대는 곳곳에 퍼진 디지털 감시가 없는 세상을 겪어 본 적이 없으므로 늘 관찰당하는 데 익숙합니다.
+D (오답): 세대 안의 다양성이 낮다는 말은 없습니다.
+[근거]
+근거 문장: While millennials came of age during the rise of the Internet and social media, Gen Z has never known a world without smartphones, automated content filtering, and pervasive digital surveillance.
+구조: 대조 While millennials came of age during the rise of the Internet and social media / 주어 Gen Z / 동사 has never known (현재완료 경험) / 목적어 a world (without smartphones, automated content filtering, and pervasive digital surveillance가 수식)
+해석: 밀레니얼 세대가 인터넷과 소셜 미디어가 떠오르던 시기에 자랐다면, Z세대는 스마트폰과 자동 콘텐츠 필터링, 곳곳에 퍼진 디지털 감시가 없는 세상을 겪어 본 적이 없습니다.
+[메모]
+pervasive digital surveillance가 보기 C의 being constantly observed로 바뀌었습니다. never known a world without(~ 없는 세상을 모른다)은 "늘 그것과 함께 살았다"는 뜻입니다. B는 financially cautious를 반대로 뒤집은 함정입니다.
+
+@V ejlqay
+automated: 자동화된
+content filtering: 콘텐츠 걸러 내기
+constantly: 끊임없이
+observe: 관찰하다, 지켜보다
+be used to -ing: ~에 익숙하다
+
+@Q kr6acd
+[보기별]
+A (정답): 기술 몰입의 영향을 부정하지 않고, 경제적 불안정 같은 다른 요인도 신뢰에 영향을 준다고 지적합니다.
+B (오답): 나이가 들면 줄어든다는 말은 없습니다. 생애 단계 효과는 실용성과 신중함에 관한 이야기입니다.
+C (오답): 밀레니얼 세대보다 약하다는 말은 없습니다.
+D (오답): 세대 사이의 신뢰가 아니라 기관과 언론에 대한 신뢰를 말합니다.
+[근거]
+근거 문장: For instance, the assumption that technological immersion leads to skepticism may overlook other factors, such as economic precarity or political polarization, which also influence trust.
+구조: 주절 the assumption ... may overlook other factors / 핵심 may overlook(놓칠 수 있다: 가정이 완전히 틀렸다는 뜻은 아님) / 예시 such as economic precarity or political polarization / 관계절 which also influence trust (also = 기술 말고도)
+해석: 예를 들어 기술에 몰입하면 회의적이 된다는 가정은 경제적 불안정이나 정치적 양극화처럼 신뢰에 영향을 주는 다른 요인을 놓칠 수 있습니다.
+[메모]
+둘째 문단 둘째 문장이 근거입니다. may overlook other factors와 also influence trust의 also가 "기술도 영향을 주지만 다른 요인도 있다"는 뜻이라 보기 A와 맞습니다. D는 trust라는 단어를 세대 사이의 신뢰로 바꾼 함정입니다.
+
+@V kr6acd
+objection: 반대, 이의
+factor: 요인
+diminish: 줄어들다
+pronounced: 뚜렷한
+life-stage effect: 생애 단계 효과(나이 때문에 생기는 특성)
+
+@Q 1tow907
+[보기별]
+A (오답): 기술의 영향을 정확히 재기 어렵다는 말은 없습니다.
+B (정답): 세대 차이가 과장되었다(overstated)는 학자들의 견해를 그대로 바꿔 말했습니다.
+C (오답): 이분법에 의문을 품는 쪽은 학자들이고, Z세대나 밀레니얼 당사자들의 생각은 나오지 않습니다.
+D (오답): 그 믿음이 왜 계속되는지 연구가 필요하다는 말은 없습니다.
+[근거]
+근거 문장: Other scholars believe that generational differences are overstated and that intragenerational diversity (e.g., socioeconomic class, race, or geography) is more significant than intergenerational contrasts.
+구조: 주어 Other scholars / 동사 believe / 목적어 that절 두 개가 and로 병렬(① generational differences are overstated ② intragenerational diversity ... is more significant than intergenerational contrasts)
+해석: 다른 학자들은 세대 차이가 과장되었으며, 사회경제적 계층이나 인종, 지역 같은 세대 내 다양성이 세대 간 차이보다 더 중요하다고 봅니다.
+[메모]
+마지막 문단 첫 문장의 overstated가 보기 B의 exaggerated로 바뀌었습니다. 마지막 문장의 its explanatory power may be limited도 같은 방향입니다. C는 dichotomy라는 지문 단어를 쓰지만 누가 받아들이지 않는지가 다릅니다.
+
+@V 1tow907
+overstate: 과장하다
+intragenerational: 세대 내의
+intergenerational: 세대 간의
+dichotomy: 이분법
+explanatory power: 설명력
+shorthand: 간단한 표현
+
+@Q 1utzw6t
+[보기별]
+A (정답): 병렬 알고리즘이 문제를 더 빨리 푼다고 하며 하나씩 확인하는 순차 알고리즘과 대조했으므로 순차 알고리즘이 덜 효율적입니다.
+B (오답): 하나씩(one by one) 처리하는 방식과 동시에(simultaneously) 처리하는 방식으로 서로 다릅니다.
+C (오답): 순차 알고리즘만 풀 수 있는 문제가 있다는 말은 없습니다.
+D (오답): 더 발전된 하드웨어 이야기는 없습니다. GPU는 병렬 알고리즘과 함께 나옵니다.
+[근거]
+근거 문장: Parallel algorithms, a computing method common in modern computers, solve problems faster by dividing a task into smaller parts that run at the same time.
+구조: 주어 Parallel algorithms / 동격 a computing method common in modern computers / 동사 solve / 목적어 problems / 수식어 faster (비교) / 방법 by dividing a task into smaller parts (that run at the same time이 parts 수식)
+해석: 현대 컴퓨터에서 흔히 쓰이는 계산 방식인 병렬 알고리즘은 작업을 동시에 실행되는 작은 부분으로 나누어 문제를 더 빨리 풉니다.
+[메모]
+첫 문장의 faster와 둘째 문장의 Instead of checking every item ... one by one as in a sequential algorithm을 함께 읽으면 순차 알고리즘이 더 느린 쪽임을 알 수 있습니다. 병렬 쪽의 faster가 보기 A에서는 순차 쪽의 less efficient로 뒤집어 표현되었습니다. B는 instead of가 보여 주는 대조를 놓치면 고르게 되는 함정입니다.
+
+@V 1utzw6t
+sequential: 순차적인
+simultaneously: 동시에
+processor core: 프로세서 코어(처리 장치)
+portion: 일부, 부분
+efficient: 효율적인
+
+@Q 1btd0lk
+[보기별]
+A (오답): 보건 당국의 어려움이 아니라 병렬 알고리즘 덕분에 더 빨리 결정할 수 있다는 장점을 보여 줍니다.
+B (정답): 의료 분야에서 병렬 알고리즘이 중요한 역할을 한다는 바로 앞 문장의 구체적인 예입니다.
+C (오답): 감염률과 인구 통계는 데이터의 예로 잠깐 나올 뿐 강조하려는 내용이 아닙니다.
+D (오답): 작은 데이터가 아니라 큰 데이터(large datasets)를 다룹니다.
+[근거]
+근거 문장: In healthcare, parallel algorithms play a crucial role in analyzing large datasets quickly.
+구조: 수식어 In healthcare / 주어 parallel algorithms / 동사 play / 목적어 a crucial role / 수식어 in analyzing large datasets quickly
+해석: 의료 분야에서 병렬 알고리즘은 큰 데이터를 빠르게 분석하는 데 중요한 역할을 합니다.
+[메모]
+예시 문제는 그 예 바로 앞의 주장을 찾으면 됩니다. play a crucial role이 보기 B의 significance로 바뀌었습니다. C는 예시 속 세부 사항(infection rates and demographics)을 목적으로 착각하게 만드는 함정입니다.
+
+@V 1btd0lk
+crucial role: 중요한 역할
+dataset: 데이터 묶음
+simulate: 모의 실험하다
+demographics: 인구 통계
+outbreak: (질병의) 발생, 유행
+
+@Q g6724u
+[보기별]
+A (오답): 의료 분야에서 중요한 역할을 한다는 장점입니다.
+B (오답): 연구자가 처리해야 할 데이터의 양을 설명할 뿐 문제점이 아닙니다.
+C (오답): 몇 시간 걸리던 일이 몇 분으로 줄어든다는 장점입니다.
+D (정답): However로 시작해 데이터를 한꺼번에 너무 많이 보내면 시스템이 느려진다는 한계를 말합니다.
+[근거]
+근거 문장: However, if too much data is sent to the processors at once without proper management, the system slows down.
+구조: 연결어 However / 조건 if too much data is sent (수동태) to the processors at once without proper management / 주어 the system / 동사 slows down
+해석: 하지만 적절한 관리 없이 한꺼번에 너무 많은 데이터를 프로세서로 보내면 시스템이 느려집니다.
+[메모]
+장점을 나열하다가 However로 방향이 바뀌는 곳이 문제점입니다. slows down이 질문의 challenges에 해당합니다. 질문은 paragraph 2라고 했지만 이 지문에서는 첫 문단 마지막 문장이니, 문단 번호보다 내용으로 찾으세요.
+
+@V g6724u
+proper management: 적절한 관리
+at once: 한꺼번에
+slow down: 느려지다
+challenge: 어려움, 문제점
+process: 처리하다
+
+@Q 1ewqzg7
+[보기별]
+A (오답): direct는 "지시하다, 향하게 하다"입니다.
+B (오답): explore는 "탐색하다"입니다.
+C (정답): tailor는 "목적에 맞게 조정하다"라서 adapt와 같은 뜻입니다.
+D (오답): prepare는 "준비하다"로, 하드웨어에 맞춰 바꾼다는 뜻이 없습니다.
+[근거]
+근거 문장: Developers can tailor them to work efficiently on different types of hardware, such as graphics processing units (GPUs), which are especially good at handling many tasks at once.
+구조: 주어 Developers / 동사 can tailor / 목적어 them (= parallel algorithms) / 목적 to work efficiently on different types of hardware / 예시 such as graphics processing units (GPUs) / 관계절 , which are especially good at handling many tasks at once
+해석: 개발자들은 병렬 알고리즘을 여러 종류의 하드웨어, 예를 들어 한 번에 많은 작업을 처리하는 데 특히 뛰어난 그래픽 처리 장치(GPU)에서 효율적으로 작동하도록 맞출 수 있습니다.
+[메모]
+앞 문장의 versatility(다용도성)와 different types of hardware가 단서입니다. 서로 다른 하드웨어에 "맞춰 바꾼다"는 뜻이라 adapt가 맞습니다. 옷을 몸에 맞게 만드는 재단사(tailor)를 떠올리면 기억하기 쉽습니다.
+
+@V 1ewqzg7
+tailor: (목적에 맞게) 조정하다
+versatility: 다용도성
+graphics processing unit: 그래픽 처리 장치
+handle: 처리하다
+adapt: 맞추다, 조정하다
+
+@Q 1vz4xm
+[보기별]
+A (오답): versatility를 말한 첫 문장과 그 설명(Developers can tailor ...) 사이를 끊게 됩니다.
+B (오답): 바로 뒤 This is a big reason이 GPU 문장을 받아야 하므로 그 사이에 넣으면 This가 가리키는 대상이 흐려집니다.
+C (오답): 딥러닝 이야기 한가운데라 결론 문장이 들어갈 자리가 아닙니다.
+D (정답): 장점을 모두 설명한 뒤 In light of their many advantages로 정리하고 앞으로의 전망을 말하는 마지막 자리가 알맞습니다.
+[근거]
+근거 문장: Training a deep learning model would be nearly impossible without parallel computing.
+구조: 주어 Training a deep learning model (동명사구) / 동사 would be / 보어 nearly impossible / 조건 without parallel computing (~이 없다면: 가정)
+해석: 병렬 컴퓨팅이 없다면 딥러닝 모델을 훈련하는 것은 거의 불가능할 것입니다.
+[메모]
+넣을 문장의 In light of their many advantages(많은 장점을 고려하면)와 will surely continue(앞으로도 계속)가 요약과 전망을 담은 결론의 신호입니다. 지문은 장점 설명으로 끝나므로 마지막 [D] 자리에 놓여야 합니다. B는 문단 중간이라 This is a big reason의 연결을 끊습니다.
+
+@V 1vz4xm
+in light of: ~을 고려하여
+drive innovation: 혁신을 이끌다
+climate modeling: 기후 모델링
+financial analysis: 재무 분석
+deep learning: 딥러닝
+
+@Q 1spxqm1
+[보기별]
+A (오답): 원격 조정(remote controls)은 나오지 않습니다. control이라는 단어를 이용한 함정입니다.
+B (정답): 스스로 출력을 지켜보고 그에 맞춰 입력을 조정한다고 했습니다.
+C (오답): 다른 시스템보다 덜 복잡하다는 비교는 없습니다.
+D (오답): 시스템이 스스로 안정성을 유지한다고 했지, 엔지니어의 설계를 돕는다는 말은 없습니다.
+[근거]
+근거 문장: These systems monitor their output and adjust their input accordingly, forming closed-loop mechanisms that maintain stability and performance.
+구조: 주어 These systems / 동사 monitor · adjust (and로 병렬) / 목적어 their output · their input / 수식어 accordingly / 분사구 forming closed-loop mechanisms (that maintain stability and performance가 수식)
+해석: 이런 시스템은 자신의 출력을 지켜보고 그에 맞춰 입력을 조정하면서, 안정성과 성능을 유지하는 폐쇄 루프 구조를 이룹니다.
+[메모]
+첫 문단 둘째 문장이 근거입니다. monitor their output이 보기 B의 continuously monitor their own performance로 바뀌었습니다. D는 stability라는 단어 때문에 끌리지만 엔지니어를 돕는다는 내용은 지문에 없습니다.
+
+@V 1spxqm1
+regulate: 조절하다
+feedback mechanism: 되먹임 장치
+closed-loop: 폐쇄 루프의
+accordingly: 그에 맞춰
+stability: 안정성
+
+@Q er6s2w
+[보기별]
+A (정답): 계속 진동(oscillate)하며 안정되지 못한다는 것은 온도가 오르내린다는 뜻입니다.
+B (오답): 온도가 설정값보다 계속 낮게 머문다는 말은 없습니다.
+C (오답): 온도 조절기는 현재 온도를 설정값과 비교한다고 했고, 측정을 못 한다는 말은 없습니다.
+D (오답): 고장 난다는 말은 없습니다. oscillations를 넘겨짚은 보기입니다.
+[근거]
+근거 문장: If the feedback response is not precisely calibrated, the system may oscillate continuously, failing to stabilize.
+구조: 조건 If the feedback response is not precisely calibrated (수동태) / 주어 the system / 동사 may oscillate / 수식어 continuously / 분사구 failing to stabilize (결과)
+해석: 되먹임 반응이 정밀하게 조정되지 않으면 시스템이 계속 오르내리며 안정되지 못할 수 있습니다.
+[메모]
+둘째 문단 마지막 문장이 근거이고, 앞 문장의 temperature fluctuations도 같은 내용입니다. oscillate continuously, failing to stabilize가 보기 A의 goes up and down rather than remaining at a constant level로 바뀌었습니다. D는 지문에 없는 고장(break down)까지 넘겨짚은 함정입니다.
+
+@V er6s2w
+calibrate: (정밀하게) 조정하다
+oscillate: 진동하다, 오르내리다
+fluctuation: 변동
+overcorrection: 과잉 수정
+set point: 설정값
+
+@Q 17f6hmn
+[보기별]
+A (오답): 드론이 대중에게 위험하다는 주장은 없습니다.
+B (오답): 드론과 로봇을 다루는 난이도를 비교하지 않습니다.
+C (정답): 드론이 작은 방해에 과하게 반응하는 예를 든 뒤, 바로 이 현상을 chaotic behavior라고 부릅니다.
+D (오답): 센서가 작동하는 방식은 설명하지 않습니다.
+[근거]
+근거 문장: This phenomenon, known as chaotic behavior, reveals that feedback is not inherently stabilizing.
+구조: 주어 This phenomenon (= 드론이 과잉 반응하는 현상) / 삽입 known as chaotic behavior / 동사 reveals / 목적어 that feedback is not inherently stabilizing
+해석: 혼돈 행동이라고 불리는 이 현상은 되먹임이 본래부터 안정을 가져오는 것은 아님을 보여 줍니다.
+[메모]
+드론 문장이 For example로 시작하고, 다음 문장의 This phenomenon이 그 예에 chaotic behavior라는 이름을 붙입니다. 예시 문제는 이렇게 앞뒤 문장으로 무엇의 예인지 확인합니다. D는 sensors라는 단어만 가져온 함정입니다.
+
+@V 17f6hmn
+erratic: 불규칙한, 종잡을 수 없는
+disturbance: 방해, 교란
+overreact: 과잉 반응하다
+chaotic behavior: 혼돈 행동
+inherently: 본래, 본질적으로
+
+@Q 17h6no6
+[보기별]
+A (오답): prevent는 "막다"로, 아예 생기지 않게 한다는 뜻이라 지나칩니다.
+B (오답): monitor는 "지켜보다"입니다.
+C (정답): mitigate는 "줄이다, 완화하다"라서 decreasing과 같습니다.
+D (오답): analyze는 "분석하다"이고, 그 역할은 앞의 understanding이 맡고 있습니다.
+[근거]
+근거 문장: As control engineering advances, understanding and mitigating this unpredictability will be essential for ensuring reliability and precision, especially in high-stakes fields like aerospace and robotics.
+구조: 때 As control engineering advances / 주어 understanding and mitigating this unpredictability (동명사 두 개) / 동사 will be / 보어 essential / 수식어 for ensuring reliability and precision, especially in high-stakes fields like aerospace and robotics
+해석: 제어 공학이 발전할수록 이런 예측 불가능성을 이해하고 줄이는 일은 신뢰성과 정밀성을 확보하는 데, 특히 항공 우주나 로봇 공학처럼 위험이 큰 분야에서 꼭 필요할 것입니다.
+[메모]
+앞 문장에서 되먹임은 careful tuning이 필요하다고 했으므로 예측 불가능성을 "줄이는" 것이 목표입니다. preventing은 완전히 없앤다는 뜻이라 지문이 말하는 정도보다 강합니다. 비슷해 보이는 보기 중 강도가 맞는 것을 고르세요.
+
+@V 17h6no6
+mitigate: 완화하다, 줄이다
+unpredictability: 예측 불가능성
+reliability: 신뢰성
+precision: 정밀성
+high-stakes: 위험 부담이 큰
+
+@Q 1gjc929
+[보기별]
+A (오답): 아직 드론이 나오기 전이라 넣을 문장의 the drone이 가리킬 대상이 없습니다.
+B (오답): For example 문장보다 앞이면 a drone이 처음 나오기 전이 됩니다.
+C (정답): 드론이 작은 방해에 과잉 반응한다는 문장 뒤에 돌풍이라는 구체적인 예를 덧붙이는 자리입니다.
+D (오답): This phenomenon 문장과 Instead 문장은 바로 이어져야 하므로 끼어들 수 없습니다.
+[근거]
+근거 문장: For example, small timing mismatches or overly sensitive sensors may cause a drone to overreact to minor disturbances, leading to erratic flight patterns.
+구조: 연결어 For example / 주어 small timing mismatches or overly sensitive sensors / 동사 may cause / 목적어 a drone / 목적격 보어 to overreact to minor disturbances / 분사구 leading to erratic flight patterns
+해석: 예를 들어 작은 타이밍 차이나 지나치게 민감한 센서 때문에 드론이 작은 방해에도 과잉 반응해 비행이 불규칙해질 수 있습니다.
+[메모]
+넣을 문장의 the drone(정관사)과 a sudden gust of wind가 앞에 나온 a drone과 minor disturbances를 구체화합니다. 그래서 For example 문장 바로 뒤, This phenomenon 앞인 [C]에 들어가야 합니다. 그러면 This phenomenon이 돌풍 예까지 묶어 받게 되어 흐름도 자연스럽습니다.
+
+@V 1gjc929
+gust of wind: 돌풍
+exaggerated: 과장된, 지나친
+veer: 갑자기 방향을 틀다
+wobble: 흔들리다
+timing mismatch: 타이밍 불일치
+
+@Q 271zl2
+[보기별]
+A (오답): 군인의 인지 기능이 아니라 트라우마를 겪는 참전 용사를 위한 연주에서 시작되었습니다.
+B (오답): 고대 치유 의식은 뿌리로만 언급되었고, 그것을 연구해서 생겼다는 말은 없습니다.
+C (오답): 알츠하이머 환자 연구는 나중에 나오는 효과의 예입니다.
+D (정답): 2차 세계 대전 뒤 음악가들이 트라우마를 겪는 참전 용사들을 위해 연주하면서 생겼다고 했습니다.
+[근거]
+근거 문장: The roots of music therapy trace back to ancient healing rituals, but its modern form appeared after World War II, when musicians played for veterans suffering from trauma.
+구조: 주어 The roots of music therapy / 동사 trace back to / 목적어 ancient healing rituals + but 주어 its modern form / 동사 appeared / 수식어 after World War II / 관계부사절 , when musicians played for veterans (suffering from trauma가 veterans 수식)
+해석: 음악 치료의 뿌리는 고대의 치유 의식으로 거슬러 올라가지만, 현대적인 형태는 2차 세계 대전 이후 음악가들이 트라우마를 겪는 참전 용사들을 위해 연주하면서 나타났습니다.
+[메모]
+but 뒤가 현대적 형태(modern form)에 대한 답입니다. veterans suffering from trauma가 보기 D의 help veterans cope with the effects of the war로 바뀌었습니다. B는 but 앞의 ancient healing rituals를 가져온 함정입니다.
+
+@V 271zl2
+trace back to: ~로 거슬러 올라가다
+healing ritual: 치유 의식
+veteran: 참전 용사
+trauma: 정신적 외상, 트라우마
+cope with: ~에 대처하다
+
+@Q 1un9l5d
+[보기별]
+A (정답): trigger는 "일으키다, 불러오다"로, 여기서는 기억을 떠오르게 한다는 뜻이라 bring과 같습니다.
+B (오답): shoot는 총의 방아쇠(trigger)를 떠올리게 하는 함정입니다.
+C (오답): heal은 "치유하다"입니다. 기억을 치유한다는 말은 어색합니다.
+D (오답): enjoy는 "즐기다"입니다.
+[근거]
+근거 문장: Engaging with familiar music can also trigger pleasant memories and improve mood.
+구조: 주어 Engaging with familiar music (동명사구) / 동사 can trigger · (can) improve (and로 병렬) / 목적어 pleasant memories · mood
+해석: 익숙한 음악을 접하면 즐거운 기억이 떠오르고 기분도 좋아질 수 있습니다.
+[메모]
+trigger pleasant memories는 "즐거운 기억을 불러일으키다"라는 뜻입니다. bring (back) memories처럼 바꿔 넣어 보면 자연스럽습니다. shoot는 trigger의 다른 뜻(방아쇠)에서 온 함정이라 문맥으로 걸러야 합니다.
+
+@V 1un9l5d
+trigger: 일으키다, 촉발하다
+engage with: ~을 접하다, ~에 참여하다
+familiar: 익숙한
+pleasant: 즐거운
+improve mood: 기분을 좋게 하다
+
+@Q rj2mpz
+[보기별]
+A (오답): 치료 한 회의 길이를 정하려는 것이 아닙니다.
+B (정답): 음악 치료가 불안을 줄인다는 주장을 뒷받침하는 연구 결과입니다.
+C (오답): 병원에서 연구한 이유는 설명하지 않습니다.
+D (오답): 집에서 하라는 말은 없습니다.
+[근거]
+근거 문장: A study found that patients who listened to 30 minutes of music daily experienced significant reductions in anxiety.
+구조: 주어 A study / 동사 found / 목적어 that절(주어 patients (who listened to 30 minutes of music daily가 수식) / 동사 experienced / 목적어 significant reductions in anxiety)
+해석: 한 연구에서는 매일 30분씩 음악을 들은 환자들의 불안이 크게 줄었다는 사실이 밝혀졌습니다.
+[메모]
+A study found ~는 앞의 주장(Research shows that music therapy can reduce anxiety and stress)에 근거를 대는 전형적인 표현입니다. significant reductions in anxiety가 보기 B의 effectiveness로 요약됩니다. A는 30 minutes라는 숫자에 끌려 고르는 함정입니다.
+
+@V rj2mpz
+significant: 상당한, 뚜렷한
+reduction: 감소
+anxiety: 불안
+cortisol: 코르티솔(스트레스 호르몬)
+effectiveness: 효과
+
+@Q tr2sbx
+[보기별]
+A (오답): personal musical preferences로 나옵니다.
+B (오답): cultural background로 나옵니다.
+C (오답): the context in which the music is played로 나옵니다.
+D (정답): 환자가 음악을 얼마나 잘 아는지는 언급되지 않았습니다.
+[근거]
+근거 문장: Personal musical preferences, cultural background, and the context in which the music is played are crucial to the therapy's success.
+구조: 주어 Personal musical preferences, cultural background, and the context (in which the music is played가 수식) 세 개 병렬 / 동사 are / 보어 crucial / 수식어 to the therapy's success
+해석: 개인의 음악 취향, 문화적 배경, 음악이 연주되는 상황이 치료의 성공에 결정적입니다.
+[메모]
+마지막 문장에 세 가지 요인이 나열되어 있어 보기와 하나씩 맞춰 보면 됩니다. context가 보기 C에서 environment로 바뀐 점에 주의하세요. 남는 D는 그럴듯하지만 지문 어디에도 없습니다.
+
+@V tr2sbx
+one-size-fits-all: 누구에게나 맞는
+preference: 선호, 취향
+cultural background: 문화적 배경
+context: 상황, 맥락
+knowledgeable: 잘 아는
+
+@Q 18p9pn3
+[보기별]
+A (오답): 앞은 심박수와 코르티솔 이야기라 인지적, 사회적 효과가 아직 나오지 않았습니다.
+B (오답): 불안 감소 연구 뒤라 인지적, 사회적 효과와 연결되지 않습니다.
+C (정답): 기억력 향상과 사회적 교류 증가를 말한 문장 바로 뒤에 Both cognitive and social benefits가 이어집니다.
+D (오답): 치료가 모두에게 맞지는 않는다는 문단이라 효과가 오래갔다는 말과 맞지 않습니다.
+[근거]
+근거 문장: Patients who participated in music therapy showed better memory recall and increased social interaction.
+구조: 주어 Patients (who participated in music therapy가 수식) / 동사 showed / 목적어 better memory recall and increased social interaction
+해석: 음악 치료에 참여한 환자들은 기억을 더 잘 떠올렸고 사회적 교류도 늘었습니다.
+[메모]
+넣을 문장의 Both cognitive and social benefits가 바로 앞 문장의 memory recall(인지)과 social interaction(사회)을 함께 받습니다. 넣을 문장의 주어가 앞 문장의 두 내용을 묶는지 확인하면 위치가 정해집니다. D는 Despite로 시작한 반론 문단이라 효과를 강조하는 문장이 들어갈 수 없습니다.
+
+@V 18p9pn3
+persist: 지속되다
+memory recall: 기억 회상
+social interaction: 사회적 교류
+treatment session: 치료 회기
+cognitive: 인지적인
+
+@Q 1r07fqw
+[보기별]
+A (오답): simplify는 "단순화하다"입니다.
+B (정답): revolutionize는 "완전히 바꾸다"라서 transform과 같습니다.
+C (오답): study는 "연구하다"입니다.
+D (오답): use는 "사용하다"입니다.
+[근거]
+근거 문장: Quantum computing promises to revolutionize technology by delivering unprecedented computational power.
+구조: 주어 Quantum computing / 동사 promises / 목적어 to revolutionize technology / 방법 by delivering unprecedented computational power
+해석: 양자 컴퓨팅은 전례 없는 계산 능력을 제공해 기술을 완전히 바꿀 것으로 기대됩니다.
+[메모]
+unprecedented(전례 없는) 계산 능력이 기술을 "혁명적으로 바꾼다"는 맥락입니다. revolution(혁명)의 동사형이라 큰 변화를 뜻하는 transform이 맞습니다. simplify는 기술이 쉬워진다는 뜻이라 지문과 관계없습니다.
+
+@V 1r07fqw
+revolutionize: 혁신적으로 바꾸다
+unprecedented: 전례 없는
+computational power: 계산 능력
+deliver: 제공하다
+transform: 완전히 바꾸다
+
+@Q a7tsgx
+[보기별]
+A (정답): 0이나 1만 나타내는 비트와 둘 다 동시에 나타내는 큐비트를 비교해, 양자 컴퓨터가 훨씬 빨리 처리하는 이유를 설명합니다.
+B (오답): 비트는 기존 컴퓨터의 방식이므로 양자 컴퓨터가 데이터를 저장하는 두 방식이 아닙니다.
+C (오답): 기술 발전 속도는 다루지 않습니다.
+D (오답): 중첩이 무엇인지 말할 뿐 그 원인을 설명하지 않습니다.
+[근거]
+근거 문장: This allows quantum computers to process vast amounts of data simultaneously, solving complex problems much faster than classical computers.
+구조: 주어 This (= 큐비트의 중첩 상태) / 동사 allows / 목적어 quantum computers / 목적격 보어 to process vast amounts of data simultaneously / 분사구 solving complex problems much faster than classical computers
+해석: 이 덕분에 양자 컴퓨터는 막대한 양의 데이터를 동시에 처리해 기존 컴퓨터보다 훨씬 빠르게 복잡한 문제를 풉니다.
+[메모]
+비트와 큐비트를 설명한 뒤 This allows ~로 결과를 말하므로, 비교의 목적은 양자 컴퓨터의 힘을 설명하는 데 있습니다. much faster than classical computers가 보기 A의 more powerful로 바뀌었습니다. B는 two ways라는 말이 그럴듯하지만 비트는 양자 컴퓨터의 방식이 아닙니다.
+
+@V a7tsgx
+binary: 이진법의
+qubit: 큐비트(양자 비트)
+superposition: 중첩
+vast: 막대한
+classical computer: 기존(고전) 컴퓨터
+
+@Q 1muci11
+[보기별]
+A (오답): 양자 컴퓨터 자체가 덜 안전하다는 말은 없습니다.
+B (오답): 더 귀한 데이터를 저장한다는 말은 없습니다.
+C (정답): 양자 컴퓨터가 지금의 암호 알고리즘을 쉽게 깰 수 있어서 새 기술이 필요하다고 했습니다.
+D (오답): 처리하지 못하는 것이 아니라 오히려 쉽게(with ease) 깹니다. 정반대입니다.
+[근거]
+근거 문장: Quantum computers could potentially break these encryption algorithms with ease, requiring new, quantum-resistant techniques.
+구조: 주어 Quantum computers / 동사 could potentially break / 목적어 these encryption algorithms / 수식어 with ease / 분사구 requiring new, quantum-resistant techniques (결과)
+해석: 양자 컴퓨터는 이런 암호 알고리즘을 쉽게 깰 수도 있어서, 양자 컴퓨터에 견딜 수 있는 새로운 기술이 필요해집니다.
+[메모]
+둘째 문단 셋째 문장의 break ... with ease가 보기 C의 can break existing encryption과 같습니다. requiring 이하가 질문의 "새 기술이 필요한 이유"와 바로 연결됩니다. D는 break를 "처리 못 한다"로 뒤집은 함정입니다.
+
+@V 1muci11
+cryptography: 암호학
+encryption: 암호화
+encode: 암호로 바꾸다
+quantum-resistant: 양자 컴퓨터 공격에 견디는
+with ease: 쉽게
+
+@Q halt3m
+[보기별]
+A (정답): 큐비트는 아주 낮은 온도와 잡음 차단이 있어야 결맞음을 유지하므로 특정 환경에서만 작동합니다.
+B (오답): 기존 컴퓨터와의 공통점은 나오지 않습니다.
+C (오답): 자기장과 전기장의 변동은 큐비트를 방해하는 원인이지, 양자 컴퓨터가 만드는 것이 아닙니다.
+D (오답): 비용은 언급되지 않았습니다.
+[근거]
+근거 문장: Maintaining coherence, the state needed by qubits to perform calculations, requires extremely low temperatures and isolation from environmental noise, such as magnetic or electric field fluctuations.
+구조: 주어 Maintaining coherence (동명사구) / 동격 the state needed by qubits to perform calculations / 동사 requires / 목적어 extremely low temperatures and isolation from environmental noise (such as magnetic or electric field fluctuations는 예시)
+해석: 큐비트가 계산하는 데 필요한 상태인 결맞음을 유지하려면 아주 낮은 온도와, 자기장이나 전기장 변동 같은 환경 잡음으로부터의 차단이 필요합니다.
+[메모]
+external disturbances를 말한 문장 바로 뒤에 필요한 조건(low temperatures, isolation)이 나옵니다. 이것이 보기 A의 only function in certain environmental conditions로 요약되었습니다. C는 원인과 결과를 뒤집은 함정입니다.
+
+@V halt3m
+external disturbance: 외부 교란
+coherence: 결맞음(양자 상태의 유지)
+isolation: 격리, 차단
+environmental noise: 환경 잡음
+prohibitively expensive: 엄두를 못 낼 만큼 비싼
+
+@Q shmii4
+[보기별]
+A (오답): 문제점을 말한 문장과 그 설명 사이라 Seeing progress가 어울리지 않습니다.
+B (오답): 아직 progress가 나오기 전이라 Seeing progress가 받을 말이 없습니다.
+C (정답): progress is accelerating 바로 뒤에 Seeing progress로 이어지고, 투자 이야기 뒤에 과학자들의 연구가 자연스럽게 나옵니다.
+D (오답): 앞 문장이 오류 정정 연구라 투자 문장이 끼면 흐름이 어색해집니다.
+[근거]
+근거 문장: Despite the challenges, progress is accelerating.
+구조: 양보 Despite the challenges / 주어 progress / 동사 is accelerating (현재진행)
+해석: 이런 어려움에도 불구하고 발전은 빨라지고 있습니다.
+[메모]
+넣을 문장의 Seeing progress가 바로 앞 문장의 progress is accelerating을 받는 연결 고리입니다. 그래서 그 문장 바로 뒤, 즉 Scientists ... 문장 앞이 맞습니다. B는 progress가 나오기 전이라 연결어가 맞지 않습니다.
+
+@V shmii4
+invest heavily: 많이 투자하다
+unlock potential: 잠재력을 끌어내다
+accelerate: 빨라지다, 가속하다
+error-correcting code: 오류 정정 코드
+stable: 안정적인

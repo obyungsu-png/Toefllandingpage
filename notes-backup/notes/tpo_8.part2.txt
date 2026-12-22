@@ -1,0 +1,606 @@
+@Q 118wr08
+[보기별]
+A (정답): 지원 방법을 묻자 국제처 웹사이트에서 신청서를 내면 된다고 방법을 알려 줍니다.
+B (오답): 해외 연수 경험에 대한 감상이라 방법을 알려 주지 않습니다. 질문의 Study Abroad를 반복한 함정입니다.
+C (오답): 시작 시기를 말하는 답이라 When 질문에 어울립니다.
+D (오답): 해외여행 경험을 말할 뿐 질문과 관계없습니다. abroad에서 떠올린 overseas로 유도합니다.
+[근거]
+근거 문장: How can I apply for the Study Abroad program?
+구조: 의문사 How (방법) / 조동사 can / 주어 I / 동사 apply for (~에 지원하다) / 목적어 the Study Abroad program
+해석: 해외 연수 프로그램에는 어떻게 지원하나요?
+[메모]
+How로 방법을 묻는 질문이라 "어디서 무엇을 내면 된다"는 절차를 말한 A가 맞습니다. B는 질문의 단어를 그대로 들려주는 소리 함정이고, C는 질문 첫 단어를 놓치면 고르기 쉬운 시점 답입니다.
+
+@Q wgkgov
+[보기별]
+A (정답): 실력을 늘리는 방법을 묻자 동아리에 들어가 꾸준히 연습하라고 조언합니다.
+B (오답): 팀의 우승 소식이라 방법을 알려 주지 않습니다.
+C (오답): 배를 보관하는 장소라 질문과 관계없습니다.
+D (오답): 자기 경험이 적다는 말뿐이고 방법을 알려 주지 않습니다.
+[근거]
+근거 문장: How can I improve my rowing skills?
+구조: 의문사 How / 조동사 can / 주어 I / 동사 improve / 목적어 my rowing skills
+해석: 조정 실력을 어떻게 늘릴 수 있을까요?
+[메모]
+실력을 늘리는 방법을 물으면 "I would recommend ~"처럼 조언하는 답이 자연스럽습니다. B와 C는 rowing team, boats처럼 조정과 관련된 단어만 넣은 연상 함정입니다.
+
+@Q 1t5jywo
+[보기별]
+A (오답): 사무실 위치를 말하므로 Where 질문에 어울리는 답입니다.
+B (오답): 온라인으로도 서류를 낼 수 있다는 정보일 뿐 여는 시각을 알려 주지 않습니다.
+C (정답): 몇 시에 여는지 묻자 오전 9시라고 시각을 말합니다.
+D (오답): 직원들이 친절하다는 감상이라 질문과 관계없습니다.
+[근거]
+근거 문장: What time does the Registrar's Office open tomorrow?
+구조: 의문사 What time / 조동사 does / 주어 the Registrar's Office (학적과) / 동사 open / 때 tomorrow
+해석: 내일 학적과는 몇 시에 문을 여나요?
+[메모]
+What time은 시각을 묻는 말이라 at 9 a.m.이 들어간 C만 질문에 맞습니다. B는 사무실 업무와 관련된 내용이라 그럴듯하지만 묻는 것에 답하지 않습니다. 시각을 물을 때 It opens at ~처럼 질문의 동사를 받아 답하는 경우가 많습니다.
+
+@Q 10ruade
+[보기별]
+A (오답): 책을 빌린 적이 없다는 말은 조용한 공부 공간과 관계없습니다.
+B (정답): 조용한 공부 공간이 있다는 말에 "시험 준비에 딱이겠네요"라고 그 정보에 맞게 반응합니다.
+C (오답): 사서가 책을 추천했다는 말은 library에서 떠올린 연상 함정입니다.
+D (오답): 자기 취향만 말해 상대가 알려 준 정보와 자연스럽게 이어지지 않습니다.
+[근거]
+근거 문장: The library has a quiet study area.
+구조: 주어 The library / 동사 has / 목적어 a quiet study area
+해석: 도서관에 조용한 공부 공간이 있어요.
+[메모]
+질문이 아닌 평서문에는 그 정보에 대해 반응하는 답이 정답이 됩니다. B의 That이 quiet study area를 받아 쓸모를 말해 줍니다. A와 C는 library에서 떠올리는 borrow, librarian으로 유도하는 함정입니다.
+
+@Q c2kf2a
+[보기별]
+A (오답): 장비가 쓰기 쉽다는 말이라 일정 제안에 대한 답이 아닙니다.
+B (오답): 실험실을 써 본 적이 있다는 말로, lab을 반복한 함정입니다.
+C (오답): 결과에 대한 걱정이라 일정과 관계없습니다.
+D (정답): Yes로 제안을 받아들이고 tomorrow works well이라며 일정이 괜찮다고 답합니다.
+[근거]
+근거 문장: If you're comfortable with the schedule, we can book the lab for tomorrow.
+구조: 조건 If you're comfortable with the schedule / 주어 we / 동사 can book (예약하다) / 목적어 the lab / 때 for tomorrow
+해석: 일정이 괜찮으시면 내일로 실험실을 예약할 수 있어요.
+[메모]
+제안에는 받아들이거나 거절하는 답이 와야 합니다. D는 "일정이 괜찮으면"이라는 조건에 tomorrow works well로 정확히 답합니다. work는 일정 이야기에서 "괜찮다, 맞다"라는 뜻으로 자주 쓰입니다.
+
+@Q x9jpp3
+[보기별]
+A (오답): 기차가 다니는 간격이라 위치를 알려 주지 않습니다.
+B (오답): 자기는 버스를 탄다는 말이라 질문에 답하지 않습니다.
+C (정답): 여기서 동쪽으로 두 블록쯤이라고 위치를 알려 줍니다.
+D (오답): 표를 먼저 사야 한다는 말이라 위치와 관계없습니다.
+[근거]
+근거 문장: Where is the nearest train station?
+구조: 의문사 Where / be동사 is / 주어 the nearest train station (최상급 nearest가 station을 수식)
+해석: 가장 가까운 기차역이 어디예요?
+[메모]
+Where 질문에는 위치를 말하는 답이 와야 하고, two blocks east of here가 바로 위치입니다. A와 D는 trains, ticket처럼 기차와 관련된 말로 유도하는 함정이니 의문사부터 확실히 들으세요.
+
+@Q zjh0my
+[보기별]
+A (오답): 수업 내용을 말하는 답이라 시점을 알려 주지 않습니다.
+B (오답): 교수에 대한 평판이라 질문과 맞지 않습니다.
+C (오답): 들어야 할 선수 과목이라 수강 조건일 뿐 언제 열리는지 말하지 않습니다.
+D (정답): 언제 열리는지 묻자 다음 학기에 시작한다고 시점을 말합니다.
+[근거]
+근거 문장: When is the next class in advanced data analysis being offered?
+구조: 의문사 When / be동사 is / 주어 the next class (in advanced data analysis가 수식) / 동사 being offered (진행형 수동태: 개설되다)
+해석: 고급 데이터 분석 수업은 다음에 언제 열리나요?
+[메모]
+When으로 시점을 묻기 때문에 next semester라는 때를 말한 D가 정답입니다. C는 수강과 관련된 내용이라 가장 그럴듯하지만 질문이 묻는 시점과 어긋납니다. offer a class는 "수업을 개설하다"라는 뜻으로 자주 나오니 기억해 두세요.
+
+@Q 1im6lju
+[보기별]
+A (오답): 산길이 아름답다는 말은 하이킹을 갈 것처럼 이어져 상대의 말과 맞지 않습니다.
+B (오답): 등산화를 가져왔다는 말도 계획대로 가는 상황에 어울립니다.
+C (정답): 못 간다는 말에 아쉬움을 표하고 다른 날 가자고 제안합니다.
+D (오답): 날씨가 좋다는 말은 상대가 못 간다는 말에 대한 반응이 아닙니다.
+[근거]
+근거 문장: I don't think I'll be able to go hiking today.
+구조: 주어 I / 동사 don't think (부정을 think 쪽에 둠) / 목적어 (that) I'll be able to go hiking today
+해석: 오늘은 하이킹을 못 갈 것 같아요.
+[메모]
+계획을 취소하는 말에는 아쉬움(That's too bad)과 대안(another day)을 말하는 C가 가장 자연스럽습니다. A, B, D는 모두 hiking과 관련된 단어를 넣었지만 하이킹을 그대로 간다는 흐름이라 상대의 말을 무시합니다.
+
+@Q vs8kan
+[보기별]
+A (오답): 마감일을 말하므로 When 질문에 어울립니다.
+B (정답): 누가 하는지 묻자 스터디 모임 학생 대부분이 한다고 사람을 말합니다.
+C (오답): 점수 비중을 말하는 답이라 질문과 맞지 않습니다.
+D (오답): 자기가 이미 끝냈다는 말이라 지금 누가 하고 있는지에 대한 직접적인 답이 아닙니다.
+[근거]
+근거 문장: Who is doing the extra credit assignment?
+구조: 의문사 Who (주어 역할) / 동사 is doing (현재진행) / 목적어 the extra credit assignment (추가 점수 과제)
+해석: 추가 점수 과제는 누가 하고 있어요?
+[메모]
+Who 질문에는 사람을 말하는 답이 와야 합니다. B의 are 뒤에는 doing it이 생략되어 "대부분이 하고 있어요"라는 뜻입니다. A와 C는 과제의 마감과 비중을 말하는 연상 함정입니다.
+
+@Q blploj
+[보기별]
+A (오답): 학기 내내 앉아 있었다는 말이라 해결책이 아닙니다.
+B (오답): 작년에 의자를 바꿨다는 과거 이야기라 지금 무엇을 할지 답하지 않습니다.
+C (오답): 구석으로 옮기자는 말은 행동을 제안하지만 고장 문제를 해결하지 못합니다.
+D (정답): 어떻게 할지 묻자 시설 관리팀에 알리자고 해결 방법을 제시합니다.
+[근거]
+근거 문장: What should we do about the broken desk chair?
+구조: 의문사 What / 조동사 should / 주어 we / 동사 do / 수식어 about the broken desk chair
+해석: 고장 난 책상 의자는 어떻게 해야 할까요?
+[메모]
+"What should we do about ~?"는 해결책을 묻는 질문이라 report it to maintenance가 정답입니다. C도 Let's로 제안하는 형식이라 끌리지만, 고장 난 의자를 그대로 두는 것이라 문제를 풀지 못합니다.
+
+@Q 1efdkhz
+[보기별]
+A (오답): 가격 대비 성능에 대한 감상이라 구입처를 알려 주지 않습니다.
+B (오답): 노트북의 용도라 질문과 맞지 않습니다.
+C (오답): 배터리 시간이라 질문과 관계없습니다.
+D (정답): 어디서 샀는지 묻자 큰 소매업체에서 온라인으로 주문했다고 구입처를 말합니다.
+[근거]
+근거 문장: Where did you buy your laptop?
+구조: 의문사 Where / 조동사 did / 주어 you / 동사 buy / 목적어 your laptop
+해석: 노트북은 어디서 샀어요?
+[메모]
+Where 질문에는 장소가 필요하고, online from a major retailer가 구입처입니다. A는 what I paid라는 말이 buy와 연결되어 끌리지만 묻는 내용과 다릅니다.
+
+@Q n96ea9
+[보기별]
+A (오답): 기록 보관소에 무엇이 있는지 말할 뿐 이용 방법을 알려 주지 않습니다.
+B (오답): 작년에 옮겨졌다는 정보라 방법을 묻는 질문에 맞지 않습니다.
+C (오답): 담당자가 언제 있는지 말해 그럴듯하지만 이용 절차 자체는 알려 주지 않습니다.
+D (정답): 이용 방법을 묻자 도서관에서 신청서를 작성해야 한다고 절차를 알려 줍니다.
+[근거]
+근거 문장: How can I access the local archives?
+구조: 의문사 How / 조동사 can / 주어 I / 동사 access (이용하다, 접근하다) / 목적어 the local archives
+해석: 지역 기록 보관소는 어떻게 이용할 수 있나요?
+[메모]
+How로 이용 방법을 묻고, D가 "신청서를 써야 한다"는 구체적인 절차를 알려 줍니다. B와 C는 archives, archivist처럼 질문과 관련된 말을 넣어 그럴듯하게 만든 함정입니다.
+
+@Q 1x87lex
+[보기별]
+A (오답): 비나 진흙길에 대한 말은 없습니다. trails를 듣고 떠올린 함정입니다.
+B (정답): 늘 사람들 뒤에 갇히거나 부딪힌다고 했으므로 공원이 사람들로 붐비는 것이 문제입니다.
+C (오답): 부상에서 회복 중이라는 말은 없습니다.
+D (오답): 날씨 이야기는 나오지 않습니다.
+[근거]
+근거 문장: I feel like I'm always getting stuck behind people or bumping into them.
+구조: 주어 I / 동사 feel like / 목적어절 I'm always getting stuck behind people or bumping into them (getting stuck과 bumping이 or로 병렬)
+해석: 늘 사람들 뒤에 갇히거나 사람들과 부딪히는 것 같아.
+[메모]
+여자의 첫 대답에서 though 뒤가 문제점입니다. stuck behind people, bumping into them이 보기 B의 crowded with other people로 바뀌었습니다. Overall great 다음의 though처럼 앞의 좋은 말을 뒤집는 연결어 뒤에 정답이 나오는 경우가 많습니다.
+
+@Q rhnhiu
+[보기별]
+A (오답): 시간이 충분한지에 대한 말은 없습니다.
+B (오답): 참가비 이야기는 나오지 않습니다.
+C (오답): 주말 여행 계획은 없습니다.
+D (정답): 이번이 첫 대회라서 아직 결정을 못 했다고 했습니다.
+[근거]
+근거 문장: It'll be my first, so that's why I'm still undecided.
+구조: 주어 It (= the 5K race) / 동사 will be / 보어 my first + so + that's why (그래서 ~인 것이다) + I'm still undecided
+해석: 이번이 처음이라서 아직 결정을 못 했어.
+[메모]
+남자가 Have you done one before?라고 묻자 여자가 처음이라고 답합니다. my first가 보기 D의 never participated in a race before로, undecided가 질문의 uncertain으로 바뀌었습니다. 시간이나 돈은 대화에 없는 이유를 지어낸 보기입니다.
+
+@Q 1hng8kw
+[보기별]
+A (정답): 고등학교 때 토론 팀이었던 남자가 생각나서 토론 동아리 이야기를 꺼냈습니다.
+B (오답): 남자에게 의견을 들으려는 것이 아니라 가입을 권하는 것입니다.
+C (오답): 동아리가 급하게 회원을 찾는다는 말은 없습니다.
+D (오답): 모임 시간에 대한 이야기는 없습니다.
+[근거]
+근거 문장: You were on the debate team in high school, weren't you?
+구조: 주어 You / 동사 were / 보어 on the debate team / 때 in high school + 부가의문문 weren't you? (알고 있는 사실을 확인하는 말투)
+해석: 너 고등학교 때 토론 팀이었지, 그렇지?
+[메모]
+여자는 토론 동아리 부스를 보고 남자가 생각났다(I thought of you)고 한 뒤 남자의 과거를 확인합니다. 이것이 보기 A의 used to be on a debate team으로 바뀌었습니다. C와 D처럼 동아리 사정에 관한 이유는 대화에 전혀 나오지 않습니다.
+
+@Q 1wyso5q
+[보기별]
+A (오답): 하이킹이라는 말 때문에 끌리지만, 남자는 야외 활동을 좋아한다고 말하지 않았습니다.
+B (오답): 토론 동아리의 모임 시간에 대한 말은 없습니다.
+C (오답): 하이킹 동아리 회원을 안다는 말은 없습니다.
+D (정답): 이번 학기 수업이 정말 어려울 거라서 머리를 덜 쓰는 활동을 원한다고 했습니다.
+[근거]
+근거 문장: My classes this semester are going to be really difficult.
+구조: 주어 My classes this semester / 동사 are going to be / 보어 really difficult
+해석: 이번 학기 수업이 정말 어려울 거야.
+[메모]
+바로 앞의 I'd like something that requires a little less brain power와 함께 들어야 이유가 완성됩니다. really difficult와 brain power가 보기 D의 intellectually demanding으로 바뀌었습니다. up my alley는 "내 취향에 맞는"이라는 뜻의 표현입니다.
+
+@Q eg103p
+[보기별]
+A (오답): 정오라는 시각은 나오지 않습니다.
+B (오답): 오후 1시는 대화에 없습니다.
+C (오답): 오후 2시는 대화에 없습니다.
+D (정답): 여자가 오후 3시에 시작한다(kicks off at 3 p.m.)고 했습니다.
+[근거]
+근거 문장: It kicks off at 3 p.m.
+구조: 주어 It (= the rock festival) / 동사 kicks off (시작하다) / 때 at 3 p.m.
+해석: 오후 3시에 시작해.
+[메모]
+남자가 몇 시에 시작하는지 묻자 여자가 바로 답합니다. kick off는 축구 경기를 시작할 때 쓰는 말에서 나온 표현으로 start와 같은 뜻이라, 질문의 start로 바꿔 들을 수 있어야 합니다.
+
+@Q gvpje9
+[보기별]
+A (오답): 표를 미리 사자는 말은 없습니다.
+B (정답): 좋은 자리를 잡게 일찍 가자고 제안했습니다.
+C (오답): 번갈아 가며 자리를 맡자는 말은 없습니다.
+D (오답): 푸드 트럭이 온다고 했으므로 음식을 가져가자는 제안과 맞지 않습니다.
+[근거]
+근거 문장: Let's get there early so we can get a good spot.
+구조: 제안 Let's + 동사원형 get there early / 목적 so (that) we can get a good spot
+해석: 좋은 자리를 잡을 수 있게 일찍 가자.
+[메모]
+여자의 마지막 말 Let's ~가 제안입니다. get there early가 보기 B의 Arrive early로 바뀌었습니다. D는 food trucks를 듣고 음식과 연결한 함정입니다.
+
+@Q q5k6b8
+[보기별]
+A (오답): 주말 운행에 대한 말은 없습니다.
+B (정답): 아침 운행 시간을 늘려 오전 7시부터 운행한다고 했으므로 더 일찍 시작합니다.
+C (오답): extended(늘어난)를 듣고 고르기 쉽지만, 늘어난 것은 운행 횟수가 아니라 아침 운행 시간입니다.
+D (오답): 밤 운행을 멈춘다는 말은 없습니다.
+[근거]
+근거 문장: Beginning next Monday, the shuttle service will operate on a new extended schedule in the mornings, starting at 7 a.m.
+구조: 때 Beginning next Monday / 주어 the shuttle service / 동사 will operate / 수식어 on a new extended schedule in the mornings / 분사구 starting at 7 a.m.
+해석: 다음 주 월요일부터 셔틀은 아침 운행 시간을 늘린 새 일정에 따라 오전 7시부터 운행합니다.
+[메모]
+extended schedule in the mornings와 starting at 7 a.m.이 보기 B의 start earlier in the morning으로 바뀌었습니다. 또 하나의 변경 사항인 정류장 두 곳 추가는 보기에 없으니, C처럼 그럴듯한 변화를 지어낸 보기에 끌리지 않도록 주의하세요.
+
+@Q ytlycc
+[보기별]
+A (정답): 이번 변경은 학생들의 의견에 따른 것이라고 했습니다.
+B (오답): 노선이 너무 길었다는 말은 없고, 오히려 정류장을 두 곳 더한다고 했습니다.
+C (오답): 캠퍼스 밖에 사는 학생이 늘었다는 말은 없습니다.
+D (오답): 교통처는 일정을 확인할 웹사이트로만 나오고 새 예산 이야기는 없습니다.
+[근거]
+근거 문장: These changes are in response to student feedback.
+구조: 주어 These changes / 동사 are / 보어 in response to student feedback (~에 대한 대응으로)
+해석: 이번 변경은 학생 여러분의 의견을 반영한 것입니다.
+[메모]
+in response to student feedback이 보기 A의 Students requested them으로 바뀌었습니다. 안내 방송에서 이유는 because 대신 in response to, due to 같은 표현으로 나오는 경우가 많습니다. D는 Transportation Office라는 이름만 빌려 온 함정입니다.
+
+@Q 1hfvncr
+[보기별]
+A (정답): 수업 자료를 모두 새 온라인 플랫폼에서 볼 수 있다는 안내입니다.
+B (오답): 도서관 웹사이트 이야기는 없습니다. homepage라는 말로 유도합니다.
+C (오답): 수업 일정이 바뀐다는 말은 없습니다.
+D (오답): 새 교수가 온다는 말은 없습니다.
+[근거]
+근거 문장: Starting next week, all our course readings, assignments, and lecture slides will be available through our new online platform.
+구조: 때 Starting next week / 주어 all our course readings, assignments, and lecture slides (세 개 병렬) / 동사 will be / 보어 available / 수식어 through our new online platform
+해석: 다음 주부터 우리 수업의 모든 읽기 자료, 과제, 강의 슬라이드를 새 온라인 플랫폼에서 볼 수 있습니다.
+[메모]
+교수가 something exciting이라고 운을 뗀 뒤 바로 다음 문장에서 주제를 밝힙니다. readings, assignments, lecture slides를 보기 A에서는 course materials로 묶어 말했습니다. 여러 항목을 하나의 넓은 말로 묶는 것이 대표적인 바꿔 말하기입니다.
+
+@Q 7jmy0a
+[보기별]
+A (오답): 첫 과제를 끝내라는 말은 없습니다. assignments는 플랫폼에 올라올 자료로만 나옵니다.
+B (정답): 금요일까지 계정을 만들라고 했습니다.
+C (오답): 홈페이지의 사용법 영상을 강의 녹화로 바꾼 함정입니다.
+D (오답): 주제 제안서 이야기는 없습니다.
+[근거]
+근거 문장: Please create your account by Friday and take some time to explore the layout and features.
+구조: 명령문 동사 create / 목적어 your account / 기한 by Friday + and + 명령문 take some time to explore the layout and features
+해석: 금요일까지 계정을 만들고 화면 구성과 기능을 천천히 살펴보세요.
+[메모]
+by Friday 바로 앞의 create your account가 답입니다. C의 영상은 시작을 돕는 안내(tutorial video)일 뿐 금요일까지 볼 강의가 아닙니다. by(~까지)는 기한을 나타내므로 마감 관련 문제에서 꼭 잡아야 할 단서입니다.
+
+@Q ek9y4p
+[보기별]
+A (정답): 지역 대학 토론 대회(Debate Championship)에 초대하는 안내입니다.
+B (오답): 영화 상영은 안내가 이루어지는 자리일 뿐, 상영이 바뀐다는 말은 없습니다.
+C (오답): 초청 강연 이야기는 없습니다.
+D (오답): 동문회 이야기는 없습니다. second year in a row는 행사를 연속으로 연다는 뜻입니다.
+[근거]
+근거 문장: Before we begin our film screening, I want to invite you all to the Regional University Debate Championship on Thursday at 7 p.m. in the Student Center Auditorium.
+구조: 때 Before we begin our film screening / 주어 I / 동사 want to invite / 목적어 you all / 수식어 to the Regional University Debate Championship / 시간·장소 on Thursday at 7 p.m. in the Student Center Auditorium
+해석: 영화 상영을 시작하기 전에, 목요일 오후 7시 학생회관 강당에서 열리는 지역 대학 토론 대회에 여러분 모두를 초대하고 싶습니다.
+[메모]
+첫 문장의 invite you all to 뒤에 주제가 나오고, Debate Championship이 보기 A의 debate competition으로 바뀌었습니다. B는 첫머리에 들리는 film screening으로 유도하는 함정이니, Before 절은 배경일 뿐이라는 것을 기억하세요.
+
+@Q 1nfciff
+[보기별]
+A (오답): 자원봉사를 부탁하지 않았습니다.
+B (오답): 이긴 팀에 투표하라는 말은 없습니다.
+C (오답): 참가 신청은 무료(Registration is free)라서 표를 살 필요가 없습니다.
+D (정답): 토론 팀 웹사이트에서 곧 신청하라고 했습니다.
+[근거]
+근거 문장: Remember to sign up on the Debate Team website soon.
+구조: 명령문 동사 Remember / 목적어 to sign up (앞으로 할 일이라 to부정사) / 장소 on the Debate Team website / 때 soon
+해석: 토론 팀 웹사이트에서 서둘러 신청하는 것을 잊지 마세요.
+[메모]
+마지막 문장의 sign up이 보기 D의 Register로 바뀌었습니다. 바로 앞 문장의 Registration is free로 C를 지울 수 있습니다. 안내 방송의 요청 사항은 Remember to, Please, Be sure to 같은 표현 뒤에 나옵니다.
+
+@Q 1kgjeby
+[보기별]
+A (오답): 교역에서 도자기가 한 역할은 지난 시간에 다룬 내용입니다.
+B (정답): 오늘은 시간에 따른 도자기의 발전을 다룬다고 하고 물레와 가마 같은 기술을 설명합니다.
+C (오답): 예술로서의 도자기도 지난 시간(Previously)에 다룬 내용입니다.
+D (오답): 재료가 아니라 도자기를 만드는 도구와 가마의 발전을 다룹니다.
+[근거]
+근거 문장: Today, we will focus on the development of pottery over time.
+구조: 때 Today / 주어 we / 동사 will focus on / 목적어 the development of pottery / 수식어 over time (시간이 흐르면서)
+해석: 오늘은 시간에 따른 도자기의 발전에 초점을 맞추겠습니다.
+[메모]
+Previously로 지난 시간 내용을 정리한 뒤 Today로 오늘의 주제를 밝힙니다. 물레, 상승식 가마, 고온 가마가 이어지므로 development가 보기 B의 technological development가 됩니다. A와 C는 강의에 들리지만 지난 시간 내용이라는 점이 함정입니다.
+
+@Q 19d5dfx
+[보기별]
+A (오답): 물레는 중국이 아니라 메소포타미아에서 발명되었습니다.
+B (오답): 큰 그릇에만 쓰였다는 말은 없습니다.
+C (정답): 물레 덕분에 점토를 더 빠르고 고르게 돌리고 빚을 수 있었다고 했습니다.
+D (오답): 가마는 물레와 별개로 소개되며, 물레가 가마를 대신했다는 말은 없습니다.
+[근거]
+근거 문장: The potter's wheel allowed artisans to spin and shape clay more quickly and evenly.
+구조: 주어 The potter's wheel / 동사 allowed / 목적어 artisans / 목적격 보어 to spin and shape clay (allow + 사람 + to부정사) / 수식어 more quickly and evenly
+해석: 물레 덕분에 장인들은 점토를 더 빠르고 고르게 돌리며 빚을 수 있었습니다.
+[메모]
+보기 C가 강의 문장을 거의 그대로 옮겼습니다. A는 발명 장소를 바꾼 함정으로, 강의에서는 around 3500 BCE in Mesopotamia라고 했습니다. allowed A to B는 "A가 B할 수 있게 해 주었다"로 해석하면 쉽습니다.
+
+@Q 1f60ke
+[보기별]
+A (오답): 도자기의 크기에 대한 말은 없습니다.
+B (정답): 굽는 동안 산소를 조절할 수 있게 되어 도자기의 최종 색깔에 영향을 주었다고 했습니다.
+C (오답): 방수에 대한 이야기는 없습니다.
+D (오답): 빨리 만들 수 있게 한 것은 가마가 아니라 물레(more quickly)입니다.
+[근거]
+근거 문장: Updraft kilns helped potters control oxygen during firing, which affected the final color of the pottery.
+구조: 주어 Updraft kilns / 동사 helped / 목적어 potters / 보어 control oxygen during firing (help + 사람 + 동사원형) / 관계절 , which affected the final color of the pottery (앞 내용 전체를 받음)
+해석: 상승식 가마 덕분에 도공들은 굽는 동안 산소를 조절할 수 있었고, 이것이 도자기의 최종 색깔에 영향을 주었습니다.
+[메모]
+콤마 뒤 which가 "산소를 조절한 것"을 받아 그 결과가 색깔이라고 말합니다. affected the final color가 보기 B의 control the final color로 바뀌었습니다. D는 바로 앞 물레의 장점을 가마에 붙인 함정입니다.
+
+@Q 1f4cz5t
+[보기별]
+A (오답): 스케이트 장비가 어떻게 바뀌어 왔는지는 다루지 않습니다.
+B (오답): 정상급 스케이터가 마찰을 조절한다는 말은 한 문장의 세부 내용일 뿐입니다.
+C (오답): 빙하는 마지막에 비슷한 원리가 나타나는 예로만 나옵니다.
+D (정답): 스케이트가 매끄럽게 미끄러지는 이유를 압력과 얇은 물층으로 설명하므로 물리적 원리가 주제입니다.
+[근거]
+근거 문장: Today we are investigating why ice skating feels so smooth and fluid.
+구조: 때 Today / 주어 we / 동사 are investigating / 목적어 why ice skating feels so smooth and fluid (간접의문문: why + 주어 + 동사)
+해석: 오늘은 아이스 스케이팅이 왜 그렇게 매끄럽고 부드럽게 느껴지는지 알아보겠습니다.
+[메모]
+도입부의 Today we are investigating 뒤에 주제가 나오고, 압력과 얇은 물층이라는 과학적 설명이 이어지므로 보기 D의 physics가 맞습니다. B와 C는 강의에 나오는 세부 내용이라 주제로 고르면 범위가 너무 좁습니다.
+
+@Q 3rrkff
+[보기별]
+A (오답): 체온 조절에 대한 말은 없습니다.
+B (정답): 정상급 스케이터들은 마찰(friction)을 조절하는 기술을 익힌다고 했습니다.
+C (오답): 심박수 이야기는 없습니다.
+D (오답): skate blade라는 말은 나오지만 날을 날카롭게 한다는 내용은 없습니다.
+[근거]
+근거 문장: Elite skaters develop techniques to control friction.
+구조: 주어 Elite skaters / 동사 develop / 목적어 techniques / 수식어 to control friction (techniques를 꾸미는 to부정사)
+해석: 정상급 스케이터들은 마찰을 조절하는 기술을 익힙니다.
+[메모]
+질문이 강의 문장을 거의 그대로 가져왔으므로 control 뒤의 friction만 들으면 됩니다. 스케이트 날이 얼음을 누르며 생기는 미끄러운 물층이 마찰을 줄여 준다는 앞 내용과도 이어집니다. D는 강의 앞부분의 blade를 이용한 함정입니다.
+
+@Q wdia8g
+[보기별]
+A (오답): 참석한 적이 없다는 말은 재미있었다는 감상과 이어지지 않습니다.
+B (정답): 재미있었다는 말에 too를 써서 자기도 즐거웠다고 공감합니다.
+C (오답): 이미 끝난 행사(was)를 다음 주에 열린다고 해서 시제가 맞지 않습니다.
+D (오답): 교장이 오래 말했다는 것은 지루했다는 불평에 가까워 감상과 어긋납니다.
+[근거]
+근거 문장: The school assembly was very engaging.
+구조: 주어 The school assembly / 동사 was / 보어 very engaging (흥미를 끄는)
+해석: 학교 전체 모임이 정말 재미있었어요.
+[메모]
+감상을 말하는 평서문에는 공감하거나 다른 의견을 말하는 답이 자연스럽고, B의 too가 같은 생각임을 보여 줍니다. C는 assembly를 반복하지만 과거에 끝난 일을 미래로 말해 시제가 어긋나는 함정입니다.
+
+@Q 1kke8k2
+[보기별]
+A (정답): 위치를 묻자 중앙 잔디 광장 옆이라고 답합니다.
+B (오답): 옛 도서관 공사 이야기라 새 도서관의 위치를 알려 주지 않습니다. library를 반복한 함정입니다.
+C (오답): 온라인으로 책을 빌릴 수 있다는 말이라 위치와 관계없습니다.
+D (오답): 가 본 적이 없다는 말이라 위치를 알려 주지 않습니다.
+[근거]
+근거 문장: Any idea where the new science library is?
+구조: (Do you have) Any idea가 줄어든 형태 / 간접의문문 where the new science library is (where + 주어 + 동사의 평서문 어순)
+해석: 새 과학 도서관이 어디 있는지 알아요?
+[메모]
+Any idea로 시작하지만 핵심은 where, 즉 위치를 묻는 것입니다. A의 next to the main quad가 위치를 알려 줍니다. quad는 대학 건물들로 둘러싸인 중앙 광장을 말합니다.
+
+@Q 1xrhgwi
+[보기별]
+A (오답): 자기는 늘 필기한다는 말이라 상대의 기억에 대한 반응이 아닙니다.
+B (정답): 선택 과제를 언급한 것 같다는 말에 자기도 들은 기억이 있다고 동의합니다.
+C (오답): 강의 계획서 위치를 알려 주는 듯하지만 상대의 말에 동의하거나 반박하지 않아 B보다 어색합니다.
+D (오답): 교수가 꼼꼼하다는 평가라 선택 과제 이야기와 이어지지 않습니다.
+[근거]
+근거 문장: I was sure the professor mentioned an optional assignment.
+구조: 주어 I / 동사 was / 보어 sure / 목적어절 (that) the professor mentioned an optional assignment
+해석: 교수님이 선택 과제를 말씀하신 게 분명했는데요.
+[메모]
+자기 기억이 맞는지 확인하려는 말이라 "나도 들었어"라고 맞장구치는 B가 가장 자연스럽습니다. B의 that이 "교수가 선택 과제를 언급한 것"을 받습니다. A와 D는 professor, class에서 떠올린 연상 함정입니다.
+
+@Q 102elmv
+[보기별]
+A (오답): 운동이 부족하다고 인정하지 않았습니다. 오히려 지금이 최고의 몸 상태라고 했습니다.
+B (오답): 새 운동 계획을 시작하겠다는 말은 없습니다.
+C (정답): 마라톤을 세 번 뛰었고 지금보다 몸 상태가 좋았던 적이 없다고 했으니, 운동을 더 하라는 말에 놀란 것입니다.
+D (오답): 건강을 걱정하는 것이 아니라 의사가 다른 환자와 헷갈렸다고 생각합니다.
+[근거]
+근거 문장: I have never been in better shape.
+구조: 주어 I / 동사 have never been (현재완료 경험) / 보어 in better shape (never + 비교급 = 지금이 최고)
+해석: 지금보다 몸 상태가 좋았던 적이 없어.
+[메모]
+Get a load of this(이것 좀 들어 봐)라는 말투와 never been in better shape에서 여자가 의사의 말에 어이없어한다는 것을 알 수 있습니다. never + 비교급은 "지금이 가장 좋다"는 뜻이므로 A와는 정반대입니다.
+
+@Q 16q3379
+[보기별]
+A (오답): 운동을 더 하라는 것은 남자가 아니라 의사의 말입니다.
+B (정답): 남자가 새 의사를 찾을 때가 됐다고 했습니다.
+C (오답): 의사에게 사과하라는 말은 없습니다.
+D (오답): 다시 예약하라는 말은 같은 의사에게 다시 가라는 뜻이라 흐름과 반대입니다.
+[근거]
+근거 문장: Time to find a new doctor.
+구조: (It's) Time + to부정사 to find a new doctor (~할 때다)
+해석: 새 의사를 찾을 때가 됐네.
+[메모]
+남자의 마지막 말이 제안이고, It's time to ~는 "이제 ~해야 할 때다"라는 권유 표현입니다. 여자가 Agreed라고 바로 동의하는 것도 정답을 확인해 줍니다. A는 화자를 바꾼 함정입니다.
+
+@Q 1q760em
+[보기별]
+A (오답): 대여료를 물어보기는 했지만 비쌀까 봐 걱정한다는 말은 없습니다.
+B (오답): 가게가 부족하다는 말은 없고, 대학 근처에 한 곳이 있다고 했습니다.
+C (정답): 부모님이 연세가 좀 있으셔서 자전거 타기를 감당하실 수 있을지 걱정합니다.
+D (오답): 날씨 이야기는 없습니다.
+[근거]
+근거 문장: They are both in good shape, but they are a little older. Do you think they could handle it?
+구조: 주어 They / 동사 are / 보어 in good shape + but + they are a little older · 의문문 Do you think + (that) they could handle it (it = 자전거 타기)
+해석: 두 분 다 건강하시긴 한데 연세가 좀 있으셔. 부모님이 감당하실 수 있을까?
+[메모]
+but 뒤의 a little older와 handle it이 걱정의 핵심이고, 보기 C가 그대로 옮겼습니다. A는 여자가 대여료를 물어본 데서 나온 함정인데, 가격은 걱정이 아니라 단순한 질문입니다.
+
+@Q ebxdbl
+[보기별]
+A (오답): 학생 할인 이야기는 없습니다.
+B (오답): 주말 영업시간이 짧다는 말은 없습니다.
+C (정답): 그 가게는 늘 정말 붐빈다고 했습니다.
+D (오답): 대학 근처(near the university)에 있다고 했으므로 정반대입니다.
+[근거]
+근거 문장: They are always very busy.
+구조: 주어 They (= 대학 근처 자전거 대여점) / 동사 are / 빈도 always / 보어 very busy
+해석: 거기는 늘 정말 붐벼.
+[메모]
+always very busy가 보기 C의 very popular and often busy로 바뀌었습니다. 붐빈다는 말을 듣고 여자가 "서둘러 알아봐(get on it)"라고 답하는 것도 같은 내용을 뒷받침합니다. D는 near를 반대로 바꾼 함정입니다.
+
+@Q 4vtly8
+[보기별]
+A (오답): dormant microbes라는 말 때문에 끌리지만, 미생물이 추위에서 살아남는 방법은 다루지 않습니다.
+B (정답): 영구 동토층이 녹고 미생물이 깨어나 온실가스를 내놓는 과정이 강의의 중심입니다.
+C (오답): 북극 탐험의 역사는 나오지 않습니다.
+D (오답): 바다의 역할은 언급되지 않습니다.
+[근거]
+근거 문장: These microbes decompose organic material and release greenhouse gases such as carbon dioxide and methane.
+구조: 주어 These microbes / 동사 decompose (organic material) and release (greenhouse gases) 병렬 / 예시 such as carbon dioxide and methane
+해석: 이 미생물들은 유기물을 분해하고 이산화탄소와 메탄 같은 온실가스를 내놓습니다.
+[메모]
+강의는 동토층이 녹고, 미생물이 깨어나고, 온실가스가 나오는 순서로 진행되며, 이 흐름 전체를 담은 것이 보기 B입니다. 주제 문제는 한 문장의 세부(A)가 아니라 강의 전체를 꿰는 보기를 골라야 합니다.
+
+@Q j2sii1
+[보기별]
+A (정답): 영구 동토층이 녹으면 잠들어 있던 미생물이 활동을 시작한다고 했습니다.
+B (오답): 흙이 더 비옥해진다는 말은 없습니다.
+C (오답): 녹는 이야기인데 얼음이 늘어난다는 것은 정반대입니다.
+D (오답): 생물 다양성이 줄어든다는 말은 없습니다.
+[근거]
+근거 문장: As global temperatures rise, permafrost thaws and dormant microbes become active.
+구조: 때·이유 As global temperatures rise / 주어1 permafrost / 동사1 thaws + and + 주어2 dormant microbes / 동사2 become / 보어 active
+해석: 지구 기온이 오르면서 영구 동토층이 녹고 잠들어 있던 미생물이 활동을 시작합니다.
+[메모]
+thaws 바로 뒤에 결과가 이어지고 보기 A가 그 부분을 그대로 옮겼습니다. dormant(휴면 중인)와 active(활동하는)가 반대말이라는 것을 알면 "깨어난다"는 뜻이 바로 잡힙니다.
+
+@Q egjo49
+[보기별]
+A (오답): 산소와 수소는 강의에 나오지 않습니다.
+B (오답): 질소와 오존은 강의에 나오지 않습니다.
+C (정답): 온실가스의 예로 이산화탄소와 메탄을 들었습니다.
+D (오답): 황과 헬륨은 강의에 나오지 않습니다.
+[근거]
+근거 문장: These microbes decompose organic material and release greenhouse gases such as carbon dioxide and methane.
+구조: 주어 These microbes / 동사 decompose and release 병렬 / 목적어 greenhouse gases / 예시 such as carbon dioxide and methane
+해석: 이 미생물들은 유기물을 분해하고 이산화탄소와 메탄 같은 온실가스를 내놓습니다.
+[메모]
+such as 뒤에 온실가스의 예가 나오고 보기 C가 그대로 옮겼습니다. 나머지 보기는 그럴듯한 기체 이름을 짝지었을 뿐입니다. 이름이나 숫자를 묻는 세부 문제는 such as, for example 뒤를 집중해서 들으세요.
+
+@Q 9z6arr
+[보기별]
+A (오답): microbial species라는 말을 그대로 써서 새 종을 찾는다고 바꾼 함정입니다.
+B (정답): 되먹임 고리와 대기 중 온실가스가 늘어날 가능성을 파악하려고 모델을 쓴다고 했습니다.
+C (오답): 빙판의 움직임은 나오지 않습니다.
+D (오답): 메탄 배출을 직접 줄인다는 말은 없고, 모델은 이해하고 예측하는 도구입니다.
+[근거]
+근거 문장: Permafrost stores roughly twice as much carbon as the atmosphere, so researchers use sophisticated models and data about microbial species to understand the feedback loops and the possible rise in atmospheric greenhouse gases.
+구조: 주어 Permafrost / 동사 stores / 목적어 roughly twice as much carbon as the atmosphere (배수 비교) + so + 주어 researchers / 동사 use / 목적어 sophisticated models and data about microbial species / 목적 to understand the feedback loops and the possible rise in atmospheric greenhouse gases
+해석: 영구 동토층에는 대기보다 약 두 배 많은 탄소가 저장되어 있어서, 연구자들은 정교한 모델과 미생물 종에 관한 자료를 활용해 되먹임 고리와 대기 중 온실가스가 늘어날 가능성을 파악합니다.
+[메모]
+to understand 뒤가 목적이고, the possible rise가 보기 B의 predict greenhouse gas increases로 바뀌었습니다. 영구 동토층에 탄소가 아주 많다는 앞부분이 왜 예측이 중요한지 설명해 줍니다.
+
+@Q 3utcg0
+[보기별]
+A (정답): 외적 보상이 내적 동기를 떨어뜨릴 때 나타난다고 정의했습니다.
+B (오답): 사람들이 점점 더 큰 보상을 요구한다는 말은 없습니다.
+C (오답): 보상이 없을 때 동기가 커진다는 것은 정의를 거꾸로 비튼 보기입니다.
+D (오답): 보상이 행동을 더 일정하게 만든다는 말은 없습니다.
+[근거]
+근거 문장: The over-justification effect occurs when external rewards reduce intrinsic motivation.
+구조: 주어 The over-justification effect / 동사 occurs / 때 when external rewards reduce intrinsic motivation (주어 external rewards / 동사 reduce / 목적어 intrinsic motivation)
+해석: 과잉 정당화 효과는 외적 보상이 내적 동기를 떨어뜨릴 때 나타납니다.
+[메모]
+첫 문장에 정의가 나오고 보기 A가 그대로 옮겼습니다. external(외적)과 intrinsic(내적)이 반대 개념이라는 것을 알아 두면 C처럼 방향을 뒤집은 보기를 쉽게 거를 수 있습니다.
+
+@Q 1oof1xb
+[보기별]
+A (정답): 그림을 그리면 보상을 받으리라 기대한 아이들이 실험에 참여했습니다.
+B (오답): 상금을 두고 경쟁한 어른들이 아니라 아이들입니다.
+C (오답): 퍼즐을 풀어 성적을 받은 학생들은 나오지 않습니다. education이라는 말에서 떠올린 함정입니다.
+D (오답): 보너스를 받는 직원은 business라는 말에서 떠올린 함정입니다.
+[근거]
+근거 문장: In a 1970s experiment, children who expected rewards for drawing later spent less time drawing during free time.
+구조: 때 In a 1970s experiment / 주어 children (who expected rewards for drawing이 수식) / 동사 spent / 목적어 less time / 분사 drawing (spend + 시간 + -ing) / 때 later, during free time
+해석: 1970년대의 한 실험에서, 그림을 그리면 보상을 받으리라 기대한 아이들은 나중에 자유 시간에 그림 그리는 시간이 줄었습니다.
+[메모]
+실험 참가자는 children이고, who 관계절이 어떤 아이들인지 설명합니다. C와 D는 강의 마지막의 education and business를 실험 참가자로 바꾼 함정입니다.
+
+@Q 1x8t2l8
+[보기별]
+A (오답): 더 정성스러운 그림을 그렸다는 말은 없고, 오히려 그림 그리는 시간이 줄었습니다.
+B (정답): 보상을 기대한 아이들은 나중에 자유 시간에 그림 그리는 시간이 줄었다고 했습니다.
+C (오답): 더 큰 보상을 요구했다는 말은 없습니다.
+D (오답): 모든 학교 활동으로 범위를 지나치게 넓힌 보기입니다.
+[근거]
+근거 문장: In a 1970s experiment, children who expected rewards for drawing later spent less time drawing during free time.
+구조: 주어 children (who expected rewards for drawing이 수식) / 동사 spent / 목적어 less time / 분사 drawing / 때 later, during free time
+해석: 1970년대의 한 실험에서, 그림을 그리면 보상을 받으리라 기대한 아이들은 나중에 자유 시간에 그림 그리는 시간이 줄었습니다.
+[메모]
+같은 문장의 동사 spent less time drawing이 결과이고 보기 B가 그대로 옮겼습니다. 다음 문장의 The decrease(감소)도 그림 그리는 시간이 줄었다는 것을 확인해 줍니다. D처럼 all, every가 들어가 범위를 넓힌 보기는 의심하세요.
+
+@Q 6c7ocg
+[보기별]
+A (오답): 스포츠와 여가는 강의에 나오지 않습니다.
+B (정답): 이 개념이 교육과 사업에 시사점을 준다고 했습니다.
+C (오답): 정치와 법은 강의에 나오지 않습니다.
+D (오답): 의학과 연구는 강의에 나오지 않습니다.
+[근거]
+근거 문장: The idea has implications for education and business because rewarding people for activities they already enjoy can reduce their natural enthusiasm over time.
+구조: 주어 The idea / 동사 has / 목적어 implications for education and business / 이유 because + 주어 rewarding people for activities (they already enjoy가 수식) / 동사 can reduce / 목적어 their natural enthusiasm / 때 over time
+해석: 이미 즐기는 활동에 보상을 주면 시간이 지나면서 타고난 열의가 줄어들 수 있기 때문에, 이 개념은 교육과 사업 분야에 시사점을 줍니다.
+[메모]
+implications for 바로 뒤가 답이며 보기 B가 그대로 옮겼습니다. implication은 "함축, 시사점"이라는 뜻으로, 어떤 개념이 영향을 미치는 분야를 말할 때 자주 쓰입니다. 교실에서 칭찬 스티커나 회사의 성과급을 떠올리면 이유도 쉽게 이해됩니다.
+
+@S 1sxnms2
+우리말로는 "그녀가 시간이 안 될 것 같아요"지만, 영어는 보통 부정을 think 쪽에 두어 I don't think + 주어 she + will be + 형용사 available 순서로 씁니다. think 뒤의 접속사 that은 생략되었습니다.
+
+@S isiwhw
+주어 The beach를 관계절 that is close to my hometown이 뒤에서 꾸며 주어가 길어졌습니다. 진짜 동사 is는 관계절이 끝난 뒤에 오고, 보어 my favorite spot이 이어집니다.
+
+@S j3djyr
+Can you tell me 뒤에 whether절(~인지)이 목적어로 옵니다. whether 뒤는 will it affect가 아니라 주어 it + 동사 will affect의 평서문 어순이고, 목적어 our project deadlines가 이어집니다.
+
+@S 1a65lcb
+Do you know 뒤의 if절은 "~인지"라는 뜻의 간접의문문이라 are tickets가 아니라 tickets are 순서입니다. 부사 already는 be동사 뒤에 오고, on sale은 "판매 중인"이라는 표현입니다.
+
+@S 12nr6h2
+There was + 주어 nothing 구조입니다. nothing처럼 -thing으로 끝나는 말은 형용사 positive가 뒤에서 꾸미고, 과거분사 mentioned가 그 뒤에 붙어 "언급된 좋은 것이 없었다"는 뜻이 됩니다.
+
+@S 9ra1ze
+부정문 don't need 뒤에서는 some이 아니라 any를 써서 any assistance가 됩니다. 시간 표현 right now는 문장 맨 끝에 옵니다.
+
+@S r47jbe
+want to know 뒤에 간접의문문이 오는데, 여기서는 what key points가 주어 역할을 하므로 바로 동사 were discussed가 이어집니다. 요점은 "논의되는" 대상이라 수동태 were discussed를 씁니다.
+
+@S 15vi6n3
+Do you know + if절(~인지) 구조이고, if 뒤는 주어 the recording + 동사 will be + 형용사 available의 평서문 어순입니다. online은 부사로 맨 끝에 붙습니다.
+
+@S 1zue6s
+have nothing to say는 "할 말이 없다"라는 뜻으로, to부정사 to say가 nothing을 뒤에서 꾸밉니다. 무엇에 대해서인지는 about the survey questions로 끝에 붙입니다.
+
+@V 9igpno
+measure: (길이·크기를) 재다
+saw: 톱질하다 (명사로는 톱)
+sand: 사포로 문지르다 (명사로는 모래)
+edge: 가장자리, 모서리
+smooth: 매끄러운
+entrance: 입구

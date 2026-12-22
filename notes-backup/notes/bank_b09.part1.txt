@@ -1,0 +1,318 @@
+@Q 14qis7a
+[보기별]
+A (정답): prevailing은 "널리 퍼진, 지배적인"이라는 뜻이라 dominant와 같습니다.
+B (오답): successful(성공적인)은 그 견해가 옳았다는 평가라서 "당시 주류였다"는 뜻과 다릅니다.
+C (오답): traditional(전통적인)은 오래되었다는 뜻이라 "가장 널리 받아들여진"이라는 핵심이 빠집니다.
+D (오답): scientific(과학적인)은 견해의 성격을 말할 뿐 얼마나 널리 퍼졌는지와 관계없습니다.
+[근거]
+근거 문장: When American psychologist Carl Rogers first introduced person-centered therapy in the midtwentieth century, the prevailing view was that therapists should be experts in diagnosis and treatment.
+구조: 때 When American psychologist Carl Rogers first introduced person-centered therapy in the midtwentieth century / 주어 the prevailing view / 동사 was / 보어 that절(therapists should be experts in diagnosis and treatment)
+해석: 미국 심리학자 칼 로저스가 20세기 중반에 내담자 중심 치료를 처음 내놓았을 때, 지배적인 견해는 치료사가 진단과 치료의 전문가여야 한다는 것이었습니다.
+[메모]
+첫 문장에서 로저스 이전에 "대부분이 받아들이던" 견해를 소개하는 자리입니다. 바로 다음 문장이 Instead로 시작해 이 주류 견해와 로저스의 새 방식을 대비합니다. 옛 견해라는 점 때문에 C traditional이 끌리지만, prevailing의 핵심은 오래됨이 아니라 우세함입니다.
+
+@V 14qis7a
+prevailing: 널리 퍼진, 지배적인
+dominant: 우세한, 지배적인
+diagnosis: 진단
+collaborative: 협력적인
+effect change: 변화를 일으키다
+
+@Q 1x33bkg
+[보기별]
+A (정답): 환자가 성장의 주체이긴 하지만 환자가 "진단 전문성"을 가진다는 말은 없습니다. 진단은 오히려 예전 방식의 치료사가 하던 일입니다.
+B (오답): 둘째 문단의 a nonjudgmental environment가 지지적인 환경에 해당하므로 언급된 특징입니다.
+C (오답): listening actively가 그대로 나오므로 언급된 특징입니다.
+D (오답): 환자가 개인적 성장을 스스로 찾아간다는 첫 문단 내용과 맞습니다.
+[근거]
+근거 문장: Instead, in his new approach, Rogers centered the patient as an individual who is able to discover and take steps toward personal growth.
+구조: 연결어 Instead / 수식어 in his new approach / 주어 Rogers / 동사 centered / 목적어 the patient / 수식어 as an individual (who is able to discover and take steps toward personal growth가 수식)
+해석: 대신 로저스는 새로운 방식에서 환자를, 스스로 개인적 성장을 발견하고 그쪽으로 나아갈 수 있는 개인으로 중심에 두었습니다.
+[메모]
+EXCEPT 문제이므로 B, C, D를 지문에서 하나씩 지워 나갑니다. 환자의 역할은 personal growth이지 diagnosis가 아니며, 진단은 셋째 문단에서 earlier clinical approaches의 치료사가 하던 일로 나옵니다. patient와 expertise라는 낯익은 단어를 섞어 만든 보기라 그럴듯해 보이는 것이 함정입니다.
+
+@V 1x33bkg
+expertise: 전문 지식
+supportive: 지지하는, 힘이 되는
+nonjudgmental: 판단하지 않는, 비난하지 않는
+self-development: 자기 계발
+take steps toward: ~을 향해 나아가다
+
+@Q emibv3
+[보기별]
+A (오답): 치료사가 상담 중에 필기한다는 말은 없습니다.
+B (정답): 대시(—) 사이의 세 단어는 바로 앞의 reflection이 무엇인지 풀어 주는 설명입니다.
+C (오답): 이것은 환자가 아니라 치료사가 쓰는 기법입니다.
+D (오답): 로저스의 연구는 문단 끝에 따로 나오고, 이 세 단어와는 관계없습니다.
+[근거]
+근거 문장: The therapist acts as an empathetic facilitator, listening actively and using reflection—paraphrasing, summarizing, and clarifying the client's words—to elicit the client's feelings.
+구조: 주어 The therapist / 동사 acts / 수식어 as an empathetic facilitator / 분사구 listening actively and using reflection (대시 안 paraphrasing, summarizing, and clarifying the client's words가 reflection을 풀이) / 목적 to elicit the client's feelings
+해석: 치료사는 공감하는 조력자로서 적극적으로 경청하고, 내담자의 말을 바꿔 말하고 요약하고 명확히 해 주는 반영 기법을 사용해 내담자의 감정을 끌어냅니다.
+[메모]
+대시 안의 내용은 바로 앞 단어를 정의하거나 예를 드는 장치라는 점이 핵심입니다. 지문의 using reflection과 대시 설명이 보기 B의 clarify the concept of reflection으로 정리되었습니다. C는 행동의 주체를 환자로 바꾼 함정입니다.
+
+@V emibv3
+facilitator: 조력자, 진행자
+paraphrase: 다른 말로 바꿔 말하다
+clarify: 명확히 하다
+elicit: 끌어내다
+reflection: 반영(상대의 말을 되돌려 주는 기법)
+
+@Q jsok2l
+[보기별]
+A (오답): 예전 방식이 완전히 버려졌다는 말은 없습니다.
+B (오답): 중증 환자에게 효과가 의심된다는 비판은 예전 방식이 아니라 로저스의 방식에 대한 것입니다.
+C (오답): 예전 방식의 연구 근거가 부족했다는 내용은 없습니다.
+D (정답): 예전 방식은 문제 행동과 진단·처방에 집중했다고 하므로, 로저스처럼 공감을 핵심 방법으로 보지 않았다고 추론할 수 있습니다.
+[근거]
+근거 문장: Unlike Rogers' model, earlier clinical approaches foregrounded issues and behaviors of concern, with the therapist diagnosing them and specifying treatment courses.
+구조: 대조 Unlike Rogers' model / 주어 earlier clinical approaches / 동사 foregrounded / 목적어 issues and behaviors of concern / 부대상황 with the therapist diagnosing them and specifying treatment courses (with + 명사 + -ing)
+해석: 로저스의 모델과 달리, 이전의 임상적 접근법은 우려되는 문제와 행동을 전면에 내세웠고, 치료사가 그것을 진단하고 치료 과정을 정해 주었습니다.
+[메모]
+셋째 문단 첫 문장의 Unlike가 대비 신호이고, 둘째 문단에서 로저스가 공감(empathy)을 강조한 내용과 합쳐 보면 답이 나옵니다. 지문에 "공감을 쓰지 않았다"는 말은 직접 없으므로 대비를 통해 추론해야 합니다. B는 Critics 문장의 대상을 바꿔 놓은 함정입니다.
+
+@V jsok2l
+foreground: 전면에 내세우다, 강조하다
+of concern: 우려되는
+specify: 명시하다, 정하다
+treatment course: 치료 과정
+abandon: 버리다, 포기하다
+
+@Q ytbrg0
+[보기별]
+A (오답): 비판 없는 환경이라는 조건(수단)을 말할 뿐 환자가 얻는 결과는 아닙니다.
+B (오답): 치료사가 하는 행동을 설명하는 문장입니다.
+C (정답): 자기 인식과 자기 수용을 얻어 개인적으로 성장하고 문제를 해결한다는, 환자가 얻을 결과를 직접 밝힙니다.
+D (오답): 연구 결과로 성공한 환자의 특징을 말할 뿐 치료가 목표로 하는 결과는 아닙니다.
+[근거]
+근거 문장: Rogers claimed this approach allows individuals to gain the self-awareness and self-acceptance needed to grow personally and resolve issues.
+구조: 주어 Rogers / 동사 claimed / 목적어 (that) this approach allows individuals to gain the self-awareness and self-acceptance (needed to grow personally and resolve issues가 수식, allow + 목적어 + to부정사)
+해석: 로저스는 이 방식이 사람들이 개인적으로 성장하고 문제를 해결하는 데 필요한 자기 인식과 자기 수용을 얻게 해 준다고 주장했습니다.
+[메모]
+질문의 intended outcomes(의도된 결과)는 "치료를 받은 뒤 환자에게 생기는 변화"를 뜻합니다. C의 allows individuals to gain ... to grow personally and resolve issues가 바로 그 결과입니다. D도 successful patients라는 결과 같은 말이 있지만 연구에서 나온 상관관계이지 치료의 목표가 아닙니다.
+
+@V ytbrg0
+self-awareness: 자기 인식
+self-acceptance: 자기 수용
+resolve: 해결하다
+intended outcome: 의도된 결과
+empathy: 공감
+
+@Q otrhrf
+[보기별]
+A (오답): accepted(받아들였다)는 불안정을 "만들어 냈다"는 인과 관계를 나타내지 못합니다.
+B (오답): revealed(드러냈다)는 이미 있던 것을 보여 준다는 뜻이라 키웠다는 뜻과 다릅니다.
+C (오답): preceded(앞섰다)는 시간 순서만 말합니다.
+D (정답): fostered는 "조장하다, 키우다"라는 뜻이라 promoted와 같습니다.
+[근거]
+근거 문장: This decentralization fostered chronic instability, as seen in the frequent conflicts among the Franks, Visigoths, and Lombards.
+구조: 주어 This decentralization / 동사 fostered / 목적어 chronic instability / 수식어 as seen in the frequent conflicts among the Franks, Visigoths, and Lombards (as seen in = ~에서 보이듯)
+해석: 이러한 분권화는 프랑크족, 서고트족, 롬바르드족 사이의 잦은 분쟁에서 보이듯 만성적인 불안정을 키웠습니다.
+[메모]
+분권화가 원인이고 만성적 불안정이 결과인 인과 문장입니다. foster는 좋은 것뿐 아니라 이 문장처럼 나쁜 상태를 "키우다"에도 쓰입니다. 결과를 보여 주는 예시가 뒤에 나와서 B revealed가 끌리지만, 분권화가 불안정을 드러낸 것이 아니라 만들어 낸 것입니다.
+
+@V otrhrf
+foster: 조장하다, 키우다
+decentralization: 분권화
+chronic: 만성적인
+instability: 불안정
+devolve: (권력이) 넘어가다, 이양되다
+
+@Q vf3q5x
+[보기별]
+A (오답): 카롤링거 르네상스 같은 문화적 성과는 반론을 뒷받침하는 예시로 나올 뿐 문단 전체의 목적이 아닙니다.
+B (오답): 로마의 몰락이 지형을 "크게" 바꿨다고 했으므로 영향이 거의 없었다는 말과 반대입니다.
+C (정답): 널리 받아들여지는 가설(행정·군사 구조 붕괴 → 권력 분산)을 소개하고 그에 대한 반론까지 다루므로 정치적 분열에 대한 일반적인 설명을 제시하는 문단입니다.
+D (오답): 로마의 쇠퇴와 지방 왕국의 등장을 대조하는 것이 아니라 인과 관계로 연결합니다.
+[근거]
+근거 문장: One widely accepted hypothesis is that the collapse of Roman administrative and military structures led to the fragmentation of centralized authority.
+구조: 주어 One widely accepted hypothesis / 동사 is / 보어 that절(주어 the collapse of Roman administrative and military structures / 동사 led to / 목적어 the fragmentation of centralized authority)
+해석: 널리 받아들여지는 한 가지 가설은 로마의 행정 및 군사 구조가 무너지면서 중앙 권력이 분열되었다는 것입니다.
+[메모]
+둘째 문장의 widely accepted hypothesis가 보기 C의 a common explanation으로 바뀌었습니다. 문단 후반에 반론과 예시가 길게 나오지만 모두 이 가설을 중심으로 한 논의입니다. 뒷부분의 문화적 번영 예시에 끌려 A를 고르지 않도록 문단 전체의 흐름을 봐야 합니다.
+
+@V vf3q5x
+hypothesis: 가설
+fragmentation: 분열, 파편화
+centralized authority: 중앙 집권적 권력
+administrative: 행정의
+geopolitical: 지정학적인
+
+@Q 1bn4sk9
+[보기별]
+A (정답): For instance로 시작해 지방 통치 아래서도 문화·지적 번영이 가능했다는 앞 문장의 주장을 뒷받침하는 예시입니다.
+B (오답): 샤를마뉴가 로마 제국의 국경을 되살리려 했다는 말은 없습니다.
+C (오답): 봉건제는 앞 문장에서 권력 분산의 결과로 나올 뿐 카롤링거 르네상스와는 관계없습니다.
+D (오답): 군사적 충돌은 분권화의 부정적인 면에서 나온 내용이라 이 예시의 목적과 반대입니다.
+[근거]
+근거 문장: For instance, the Carolingian Renaissance under Charlemagne suggests that localized rule could still produce cultural and intellectual flourishing.
+구조: 연결어 For instance / 주어 the Carolingian Renaissance (under Charlemagne가 수식) / 동사 suggests / 목적어 that절(localized rule could still produce cultural and intellectual flourishing)
+해석: 예를 들어 샤를마뉴 치하의 카롤링거 르네상스는 지방 중심의 통치도 여전히 문화적·지적 번영을 낳을 수 있었음을 보여 줍니다.
+[메모]
+However 뒤의 반론(분열이 꼭 해롭지만은 않았다)을 뒷받침하는 예시입니다. 지문의 localized rule이 보기의 political fragmentation으로, cultural flourishing이 cultural growth로 바뀌었습니다. 샤를마뉴라는 이름만 보고 제국 재건을 떠올려 B를 고르면 함정에 걸립니다.
+
+@V 1bn4sk9
+flourishing: 번영, 번성
+localized: 지역에 국한된, 지방의
+adaptability: 적응력
+detrimental: 해로운
+despite: ~에도 불구하고
+
+@Q 1s5hgxz
+[보기별]
+A (오답): paving the way for feudalism and a mosaic of competing kingdoms로 언급되었습니다.
+B (정답): 비잔틴 제국은 동쪽에서 로마의 통치를 유지했다고만 했고, 서유럽으로 확장했다는 말은 없습니다.
+C (오답): 수도원 공동체가 고전 지식을 보존했다는 내용이 첫 문단 끝에 나옵니다.
+D (오답): power devolved to local warlords and tribal leaders로 언급되었습니다.
+[근거]
+근거 문장: Another compelling example is the Byzantine Empire, which retained Roman governance in the East and acted as a stabilizing force for centuries.
+구조: 주어 Another compelling example / 동사 is / 보어 the Byzantine Empire / 관계절 which retained Roman governance in the East and acted as a stabilizing force for centuries
+해석: 또 다른 설득력 있는 예는 비잔틴 제국인데, 비잔틴 제국은 동쪽에서 로마의 통치 체제를 유지했고 수세기 동안 안정을 주는 세력 역할을 했습니다.
+[메모]
+EXCEPT 문제는 지문에 없는 내용이나 지문과 어긋나는 내용을 찾으면 됩니다. 지문은 in the East라고 했는데 보기 B는 into Western Europe이라 방향과 내용이 모두 바뀌었습니다. C는 문단 끝에 짧게 나와 놓치기 쉬우니 끝까지 확인해야 합니다.
+
+@V 1s5hgxz
+retain: 유지하다, 보유하다
+governance: 통치, 관리 체제
+stabilizing force: 안정을 주는 세력
+monastic: 수도원의
+warlord: 군벌
+
+@Q 1nxx0nw
+[보기별]
+A (정답): [■1] 바로 앞에 카롤링거 르네상스와 수도원 공동체의 지식 보존이 나오므로 Such developments가 이것을 가리키고, 분권화가 지적 전통의 토대가 되었다는 정리로 자연스럽게 이어집니다.
+B (오답): [■2] 앞은 비잔틴 제국이 로마의 통치를 유지했다는 내용이라 분권화의 결과(developments)로 볼 수 없습니다.
+C (오답): [■3] 앞은 제국 붕괴가 반드시 무질서로 이어지지 않는다는 내용이라 지적 전통과 연결되지 않습니다.
+D (오답): [■4]는 글 전체를 마무리한 결론 뒤라서 지적 전통 이야기를 덧붙이기에 어색합니다.
+[근거]
+근거 문장: The emergence of monastic communities during this period also played a crucial role in preserving classical knowledge and fostering educational continuity across fragmented territories.
+구조: 주어 The emergence of monastic communities (during this period가 수식) / 동사 played / 목적어 a crucial role / 수식어 in preserving classical knowledge and fostering educational continuity across fragmented territories
+해석: 이 시기 수도원 공동체의 등장 또한 분열된 영토 전반에서 고전 지식을 보존하고 교육의 연속성을 키우는 데 중요한 역할을 했습니다.
+[메모]
+삽입 문장의 Such developments와 intellectual tradition이 단서입니다. 바로 앞 두 문장(카롤링거 르네상스, 수도원의 지식 보존)이 지적 발전의 예이므로 이것을 묶어 정리하는 자리가 [■1]입니다. 마지막 문장에도 resilient가 나와 D가 끌리지만, 결론 뒤에 새 정리를 붙이면 흐름이 끊깁니다.
+
+@V 1nxx0nw
+inadvertently: 의도치 않게
+lay the groundwork for: ~의 토대를 마련하다
+pluralistic: 다원적인
+resilient: 회복력 있는, 잘 버티는
+continuity: 연속성
+
+@Q dsjr79
+[보기별]
+A (오답): impulsivity 같은 성격 특성이 길게 다뤄집니다.
+B (오답): Social influences further complicate the picture에서 사회적 영향이 나옵니다.
+C (오답): heavy traffic 같은 environmental cues와 road design이 환경 조건에 해당합니다.
+D (정답): 차량 정비는 지문 어디에도 나오지 않습니다.
+[근거]
+근거 문장: By integrating insights from personality psychology, social dynamics, and environmental design, traffic psychology offers a nuanced framework for improving road safety.
+구조: 방법 By integrating insights from personality psychology, social dynamics, and environmental design / 주어 traffic psychology / 동사 offers / 목적어 a nuanced framework (for improving road safety가 수식)
+해석: 성격 심리학, 사회적 역학, 환경 설계에서 얻은 통찰을 통합함으로써 교통 심리학은 도로 안전을 높이기 위한 정교한 틀을 제시합니다.
+[메모]
+마지막 문장이 성격, 사회, 환경 세 요소를 한 번에 정리해 주어서 A, B, C를 빠르게 지울 수 있습니다. 보기 D의 vehicle maintenance는 운전과 관련 있어 보이지만 지문에 없는 내용입니다. 구조적 요인(road design, law enforcement)을 차량 문제로 착각하지 않도록 주의합니다.
+
+@V dsjr79
+impulsivity: 충동성
+integrate: 통합하다
+nuanced: 미묘한 차이까지 고려한, 정교한
+framework: 틀, 체계
+maintenance: 정비, 유지 보수
+
+@Q 587d4w
+[보기별]
+A (정답): vigilant는 "경계하는, 주의 깊게 지켜보는"이라는 뜻이라 watchful과 같습니다.
+B (오답): considerate(배려심 있는)는 남을 생각해 주는 태도라서 주의 깊게 살핀다는 뜻과 다릅니다.
+C (오답): experienced(경험 많은)는 부모 같은 예에서 떠올리기 쉽지만 단어 뜻이 아닙니다.
+D (오답): assertive(단호한, 자기주장이 강한)는 말하는 태도이지 지켜보는 태도가 아닙니다.
+[근거]
+근거 문장: The presence of a vigilant passenger—such as a parent or responsible friend—can counteract impulsive tendencies and promote safer driving.
+구조: 주어 The presence of a vigilant passenger (대시 안 such as a parent or responsible friend가 예시) / 동사 can counteract ... and promote / 목적어 impulsive tendencies, safer driving
+해석: 부모나 책임감 있는 친구처럼 주의 깊게 지켜보는 동승자가 있으면 충동적인 성향을 억누르고 더 안전한 운전을 이끌 수 있습니다.
+[메모]
+지켜보는 동승자가 있으면 충동을 억제한다는 맥락이라 "주의 깊게 살피는"이라는 뜻이 맞습니다. 예시로 나온 parent 때문에 C experienced를 고르기 쉽지만, 경험이 많다는 뜻은 vigilant에 없습니다. 동승자의 성격이 아니라 운전자를 "지켜본다"는 점에 집중하면 됩니다.
+
+@V 587d4w
+vigilant: 경계하는, 주의 깊은
+counteract: 상쇄하다, 대응하다
+assertive: 단호한, 자기주장이 강한
+considerate: 배려심 있는
+tendency: 성향, 경향
+
+@Q 1tybqr6
+[보기별]
+A (오답): 또래와 함께일 때 위험해질 수 있다고만 했지, 동승자가 "대개" 위험한 운전을 부추긴다고 하지 않았습니다.
+B (정답): 또래는 위험한 운전을 부추길 수 있지만 지켜보는 동승자는 안전 운전을 이끈다고 했으므로, 긍정적인 영향은 경우에 따라 다릅니다.
+C (오답): 구조적 요인이 더 강할 수 있다는 의견은 셋째 문단에 나오며, 동승자와 비교하지 않았습니다.
+D (오답): 동승자가 운전에 분명한 영향을 준다는 내용과 반대입니다.
+[근거]
+근거 문장: Young drivers, for example, may engage in riskier maneuvers when accompanied by peers, driven by a desire to impress or conform.
+구조: 주어 Young drivers / 동사 may engage in / 목적어 riskier maneuvers / 때 when accompanied by peers (분사구문) / 이유 driven by a desire to impress or conform
+해석: 예를 들어 젊은 운전자는 또래와 함께 탈 때 잘 보이고 싶거나 어울리고 싶은 마음에 더 위험한 운전을 할 수 있습니다.
+[메모]
+또래 동승자(부정적 영향)와 지켜보는 동승자(긍정적 영향)가 However로 대비됩니다. 두 경우를 합치면 "긍정적일 수도 있지만 항상 그런 것은 아니다"라는 B가 됩니다. A는 부정적인 예만 보고 usually로 일반화한 함정입니다.
+
+@V 1tybqr6
+maneuver: (차량의) 조작, 움직임
+accompany: 동행하다
+peer: 또래, 동료
+conform: 순응하다, 따르다
+undertake: (일을) 하다, 떠맡다
+
+@Q 1uma5ac
+[보기별]
+A (오답): 구조적 요인이 사고의 "주된 원인"이라고 단정하지 않았고, 더 큰 영향을 줄 수도 있다(may)고만 했습니다.
+B (정답): 일부 연구자는 구조적 요인이 더 중요하다고 주장하지만 바로 뒤에 Yet으로 심리 연구도 중요하다고 하므로 그 중요성이 논쟁 중입니다.
+C (오답): 젊은 운전자는 또래 동승자 이야기에서 나오며 구조적 요인과는 관계없습니다.
+D (오답): 교통 심리학의 토대는 성격·사회·환경 요인의 통합이지 구조적 요인만이 아닙니다.
+[근거]
+근거 문장: Some researchers argue that focusing too heavily on personality overlooks structural factors like road design or traffic law enforcement, which may exert a stronger influence on safety outcomes.
+구조: 주어 Some researchers / 동사 argue / 목적어 that절(주어 focusing too heavily on personality / 동사 overlooks / 목적어 structural factors like road design or traffic law enforcement) / 관계절 which may exert a stronger influence on safety outcomes
+해석: 일부 연구자들은 성격에 너무 치중하면 도로 설계나 교통법 집행 같은 구조적 요인을 놓치게 되는데, 이런 요인이 안전 결과에 더 큰 영향을 줄 수 있다고 주장합니다.
+[메모]
+셋째 문단 첫 두 문장이 근거입니다. Some researchers argue와 이어지는 Yet이 서로 다른 입장을 보여 주므로 보기 B의 debated로 바뀌었습니다. A는 may exert a stronger influence를 단정적으로 키운 함정입니다.
+
+@V 1uma5ac
+structural factor: 구조적 요인
+overlook: 간과하다
+enforcement: (법의) 집행
+exert an influence: 영향을 미치다
+underpinning: 토대, 기반
+
+@Q i2pge6
+[보기별]
+A (오답): [■1] 앞은 글의 주제 소개라서 These findings가 가리킬 연구 결과가 아직 없습니다.
+B (오답): [■2] 앞은 충동성과 위험 운전의 관계가 단순하지 않다는 말뿐이라 구체적인 findings가 부족하고, 뒤의 For instance 예시와 끊깁니다.
+C (오답): [■3]에 넣으면 익숙한 환경 예시와 environmental cues를 다루는 Moreover 문장 사이가 끊어집니다.
+D (정답): [■4] 앞에 상황과 환경 단서가 성격 특성을 바꾸거나 키운다는 결과가 모두 나왔으므로 이를 "행동이 성격에만 뿌리를 두지 않는다"고 정리하기에 알맞습니다.
+[근거]
+근거 문장: Moreover, environmental cues—such as heavy traffic or aggressive drivers—can amplify underlying character traits.
+구조: 연결어 Moreover / 주어 environmental cues (대시 안 such as heavy traffic or aggressive drivers가 예시) / 동사 can amplify / 목적어 underlying character traits
+해석: 게다가 교통 체증이나 공격적인 운전자 같은 환경적 단서는 내재된 성격 특성을 증폭할 수 있습니다.
+[메모]
+삽입 문장의 These findings는 앞의 여러 결과를 묶는 말이고, not solely rooted in personality는 성격 외의 요인(상황, 환경)이 나온 뒤에야 할 수 있는 결론입니다. 그 두 요인이 모두 나온 자리가 [■4]이고, 뒤 문장이 Social influences further로 새 요인을 꺼내며 이어집니다. C는 환경 이야기가 나오기 전이라 근거가 덜 모인 자리입니다.
+
+@V i2pge6
+solely: 오로지, 단지
+be rooted in: ~에 뿌리를 두다
+amplify: 증폭하다, 키우다
+underlying: 근본적인, 내재된
+cue: 단서, 신호
+
+@T 148ry4
+내담자 중심 치료: 초점의 전환
+
+미국 심리학자 칼 로저스가 20세기 중반에 내담자 중심 치료를 처음 소개했을 때, 지배적인 견해는 치료사가 진단과 치료의 전문가여야 한다는 것이었습니다. 하지만 로저스는 새로운 방식에서 환자를, 스스로 개인적 성장을 발견하고 그쪽으로 나아갈 수 있는 개인으로 중심에 두었습니다. 상담은 전문가와 환자 사이의 협력적인 상호 작용으로 여겨졌고, 변화를 이끌어 내는 데에는 환자가 핵심적인 역할을 했습니다.
+
+로저스의 핵심 신념 가운데 하나는 비판하지 않는 환경이 자기 발견을 돕는다는 것이었습니다. 치료사는 공감하는 조력자로서 적극적으로 경청하고, 반영 기법, 즉 내담자의 말을 바꿔 말하고 요약하고 명확히 해 주는 방법을 사용해 내담자의 감정을 끌어냅니다. 로저스는 이 방식이 개인이 개인적으로 성장하고 문제를 해결하는 데 필요한 자기 인식과 자기 수용을 얻게 해 준다고 주장했습니다. 로저스의 연구에 따르면 가장 성공적인 환자는 치료에서 가장 높은 수준의 공감을 경험한 사람들이었습니다.
+
+로저스의 모델과 달리, 이전의 임상적 접근법은 우려되는 문제와 행동을 전면에 내세웠고, 치료사가 그것을 진단하고 치료 과정을 정해 주었습니다. 비판자들은 전문가의 지도를 원하는 환자, 특히 체계적인 개입이 필요한 심각한 정신 건강 문제를 가진 환자에게 로저스의 방식이 효과적인지 의문을 제기합니다. 그렇지만 로저스의 이론은 여전히 영향력이 있습니다. 내담자 중심 패러다임은 다양한 치료 접근법에서 찾아볼 수 있습니다.
+
+@T 1l7pigo
+로마 제국의 몰락은 유럽과 지중해의 지정학적 지형을 근본적으로 바꾸어 놓았습니다. 널리 받아들여지는 한 가지 가설은 로마의 행정 및 군사 구조가 무너지면서 중앙 권력이 분열되었다는 것입니다. 로마의 통합적인 법 체계가 사라지자 권력은 지방의 군벌과 부족 지도자에게 넘어갔고, 이는 봉건제와, 서로 경쟁하는 왕국들이 모자이크처럼 뒤섞인 상태로 이어졌습니다. 이러한 분권화는 프랑크족, 서고트족, 롬바르드족 사이의 잦은 분쟁에서 보이듯 만성적인 불안정을 키웠습니다. 하지만 일부 학자들은 이러한 분열이 해롭기만 한 것은 아니었다고 주장합니다. 지배적인 제국이 없었기 때문에 지역의 혁신과 적응력이 오히려 촉진되었을 수 있다는 것입니다. 예를 들어 샤를마뉴 치하의 카롤링거 르네상스는 지방 중심의 통치도 여전히 문화적·지적 번영을 낳을 수 있었음을 보여 줍니다. 이 시기 수도원 공동체의 등장 또한 분열된 영토 전반에서 고전 지식을 보존하고 교육의 연속성을 키우는 데 중요한 역할을 했습니다. [A]
+
+또 다른 설득력 있는 예는 비잔틴 제국으로, 비잔틴 제국은 동쪽에서 로마의 통치 체제를 유지했고 수세기 동안 안정을 주는 세력 역할을 했습니다. [B] 비잔틴 제국이 살아남았다는 사실은 제국의 붕괴가 반드시 무질서로 이어진다는 생각에 의문을 던집니다. [C] 로마의 몰락은 중앙 집권 체제를 해체했지만, 동시에 다양한 정치적 실험을 할 여지도 열어 주었습니다. 그중 일부는 혼란스러웠고, 다른 일부는 놀라울 만큼 회복력이 있었습니다. [D]
+
+@T 18vow8x
+교통 심리학은 개인차와 사회적 맥락이 운전 행동을 어떻게 형성하는지를 탐구하는데, 그 결과는 흔히 직관과 어긋납니다. [■1] 충동성 같은 특성은 위험한 운전과 자주 연결되지만, 연구에 따르면 이 관계가 늘 단순하지는 않습니다. [■2] 예를 들어 충동적인 사람도 익숙한 환경에서는 조심스럽게 운전하다가 낯설거나 스트레스를 주는 상황에서는 무모해질 수 있습니다. [■3] 게다가 교통 체증이나 공격적인 운전자 같은 환경적 단서는 내재된 성격 특성을 증폭할 수 있습니다. [■4] 사회적 영향은 상황을 더 복잡하게 만듭니다. 예를 들어 젊은 운전자는 또래와 함께 탈 때 잘 보이고 싶거나 어울리고 싶은 마음에 더 위험한 운전을 할 수 있습니다. 하지만 이 효과가 모두에게 나타나는 것은 아닙니다. 부모나 책임감 있는 친구처럼 주의 깊게 지켜보는 동승자가 있으면 충동적인 성향을 억누르고 더 안전한 운전을 이끌 수 있습니다. 이는 사회적 역할과 기대가 행동을 어떻게 조절하는지에 대한 질문을 던집니다.
+
+일부 연구자들은 성격에 너무 치중하면 도로 설계나 교통법 집행 같은 구조적 요인을 놓치게 되는데, 이런 요인이 안전 결과에 더 큰 영향을 미칠 수 있다고 주장합니다. 그렇지만 운전의 심리적 토대를 이해하는 것은 효과적인 개입 방안을 설계하는 데 여전히 매우 중요합니다. 성격 심리학, 사회적 역학, 환경 설계에서 얻은 통찰을 통합함으로써 교통 심리학은 도로 안전을 높이기 위한 정교한 틀을 제공합니다.

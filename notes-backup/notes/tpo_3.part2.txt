@@ -1,0 +1,484 @@
+@Q 1fpg4wn
+[보기별]
+A (오답): 의문사 What time으로 묻는 질문에 Yes로 답할 수 없습니다.
+B (오답): play와 관련된 theater로 유도하지만 시간이 아니라 장소입니다.
+C (정답): 시작 시각이 기억나지 않는다고 솔직하게 답합니다. 모른다는 답도 자연스러운 응답입니다.
+D (오답): I hope so는 Yes/No 질문에 어울리는 답이라 시간을 묻는 질문과 맞지 않습니다.
+[근거]
+근거 문장: What time does the play start?
+구조: 의문사 What time / 조동사 does / 주어 the play / 동사 start
+해석: 연극이 몇 시에 시작해요?
+[메모]
+의문사 의문문에는 Yes나 so로 받는 답이 어울리지 않으므로 A와 D를 먼저 지웁니다. B는 질문의 play에서 떠올리는 theater로 유도하는 함정입니다. "기억이 안 나요", "잘 모르겠어요" 같은 답은 거의 모든 질문에 어울려 정답이 되는 경우가 많습니다.
+
+@Q mqtzf2
+[보기별]
+A (정답): Garcia 씨에게 물어보라는 말에 그를 어디서 만날 수 있는지 되묻습니다.
+B (오답): need more를 반복한 함정이고, 정보가 아니라 시간 이야기입니다.
+C (오답): 소장품이 많다는 말이라 관계없습니다.
+D (오답): Garcia와 소리가 비슷한 garage를 이용한 함정이고, it이 가리킬 것도 없습니다.
+[근거]
+근거 문장: If you need more information, ask Mr Garcia.
+구조: 조건 If you need more information / 명령문 동사 ask / 목적어 Mr Garcia
+해석: 정보가 더 필요하면 Garcia 씨에게 물어보세요.
+[메모]
+사람에게 물어보라는 안내를 들으면 그 사람이 어디 있는지 묻는 것이 자연스러운 흐름이고, A의 him이 Mr Garcia를 가리킵니다. 평서문에는 이렇게 질문으로 되받는 답도 정답이 될 수 있습니다. D는 소리가 비슷한 단어로 혼동을 노린 함정입니다.
+
+@Q vx1wvp
+[보기별]
+A (정답): 둘 중 커피를 더 좋아한다고 하나를 골라 답합니다.
+B (오답): "커피 드실래요?" 같은 권유에 어울리는 답입니다.
+C (오답): I do로 답하면 둘 중 무엇을 좋아하는지 알 수 없습니다.
+D (오답): 찾아보겠다는 말은 정보를 묻는 질문에 어울립니다.
+[근거]
+근거 문장: Do you prefer coffee or tea?
+구조: 조동사 Do / 주어 you / 동사 prefer / 목적어 coffee or tea (A or B 선택 의문문)
+해석: 커피랑 차 중에 뭘 더 좋아해요?
+[메모]
+A or B로 묻는 선택 의문문에는 둘 중 하나를 고르는 답이 정답입니다. Do로 시작해서 Yes/No 질문처럼 들리지만 or가 있으면 선택 의문문이라 B와 C처럼 답하면 어색합니다. 질문 끝의 or tea까지 들어야 합니다.
+
+@Q 4rlsuh
+[보기별]
+A (오답): Yes, please는 권유나 제안을 받아들일 때 쓰는 말입니다.
+B (오답): No, you may not은 허락을 구하는 질문에 거절하는 말입니다.
+C (오답): Why not?은 제안에 동의하거나 되묻는 말이라 제출 여부에 대한 답이 아닙니다.
+D (정답): 제출하는 걸 잊었다고 답하므로 사실상 "아니요"라는 뜻입니다.
+[근거]
+근거 문장: Did you submit the form?
+구조: 조동사 Did / 주어 you / 동사 submit / 목적어 the form
+해석: 양식 제출했어요?
+[메모]
+D의 forgot to 뒤에는 submit it이 생략되어 있습니다(대부정사). No라고 하지 않아도 내용으로 부정의 뜻을 전하는 답입니다. A와 B는 Yes, No로 시작하지만 쓰임이 다른 상황의 정해진 표현이라 함정입니다.
+
+@Q 19vshh5
+[보기별]
+A (오답): No, I really shouldn't는 음식 같은 권유를 사양할 때 쓰는 말입니다.
+B (오답): 시점을 말하는 답이라 관계없습니다.
+C (정답): "응, 늘 그랬어"라고 수영을 더 좋아한다고 답합니다.
+D (오답): running을 반복한 함정으로, prefer A to B는 선택 의문문이 아니라 Yes/No 질문입니다.
+[근거]
+근거 문장: Do you prefer swimming to running?
+구조: 조동사 Do / 주어 you / 동사 prefer / 목적어 swimming / 비교 to running (prefer A to B = B보다 A를 더 좋아하다)
+해석: 달리기보다 수영을 더 좋아해요?
+[메모]
+prefer A to B는 "B보다 A를 더 좋아하다"라는 뜻으로, 이 질문에는 Yes나 No로 답합니다. C의 I always have는 I always have preferred swimming을 줄인 말입니다. 앞 문제의 coffee or tea와 달리 or가 없다는 점을 구분하세요.
+
+@Q t8psx4
+[보기별]
+A (오답): now가 나오지만 상대의 의견을 묻는 말이라 관계없습니다.
+B (오답): they를 반복하지만 기다리는 장소를 말하고 있습니다.
+C (오답): when과 they를 그대로 쓰지만 쉬는 때가 아니라 일을 시작하는 때를 묻겠다는 말입니다.
+D (정답): 지금 쉴 준비가 됐다고 시점을 알려 줍니다.
+[근거]
+근거 문장: When will they want to take a break?
+구조: 의문사 When / 조동사 will / 주어 they / 동사 want / 목적어 to take a break
+해석: 그 사람들은 언제 쉬고 싶어 할까요?
+[메모]
+When 질문에 now라는 시점으로 답한 D가 정답이고, ready 뒤에는 to take a break가 생략되어 있습니다. C는 질문 단어를 많이 반복해 그럴듯하지만 take a break와 begin working은 정반대 상황입니다.
+
+@Q h8dxbf
+[보기별]
+A (오답): 가을 수업이 마감됐다는 말이라 관계없습니다.
+B (오답): Mr. Lee라는 사람이 나오지만 집을 샀다는 엉뚱한 내용입니다.
+C (정답): Who 질문에 학과장이라는 직책으로 답합니다.
+D (오답): 위치를 알려 주겠다는 말이라 Where 질문에 어울립니다.
+[근거]
+근거 문장: Who's leading the banking webinar?
+구조: 의문사 Who / be동사 's(is) / 동사 leading (현재진행형으로 예정) / 목적어 the banking webinar
+해석: 은행 업무 웨비나는 누가 진행해요?
+[메모]
+Who 질문에는 사람 이름뿐 아니라 직책이나 부서로 답하는 경우도 많습니다. B는 사람 이름이 들어 있어 형식은 맞아 보이지만 내용이 질문과 관계없습니다. 이름이 들린다고 바로 고르지 말고 동사까지 확인하세요.
+
+@Q 1la1s1i
+[보기별]
+A (정답): 시작 시각이 오후 7시로 바뀌었다고 알려 줍니다.
+B (오답): 공연과 어울리는 장소(auditorium)로 유도하지만 Where 질문의 답입니다.
+C (오답): 요리법 이야기라 관계없습니다.
+D (오답): 주문한 물건 이야기라 관계없습니다.
+[근거]
+근거 문장: What time does the dance performance start?
+구조: 의문사 What time / 조동사 does / 주어 the dance performance / 동사 start
+해석: 무용 공연은 몇 시에 시작해요?
+[메모]
+A는 시각뿐 아니라 시간이 바뀌었다는 새 정보까지 담고 있습니다. was changed to(~으로 바뀌었다)라는 수동태 표현도 함께 익혀 두세요. 의문사를 정확히 들어야 B 같은 장소 답을 지울 수 있습니다.
+
+@Q 1dezs1k
+[보기별]
+A (오답): 기차를 놓쳤다는 말은 없습니다.
+B (오답): history seminar라는 말에서 교수를 떠올리게 하지만 교수를 만났다는 말은 없습니다.
+C (오답): 교통 체증 이야기는 없습니다.
+D (정답): 역사 세미나 리포트를 끝내느라 생각보다 오래 걸렸다고 했습니다.
+[근거]
+근거 문장: I had to finish up a paper for my history seminar and it took longer than I expected.
+구조: 주어 I / 동사 had to finish up / 목적어 a paper (for my history seminar가 수식) + and + 주어 it / 동사 took / 수식어 longer than I expected (비교급)
+해석: 역사 세미나 리포트를 마무리해야 했는데 생각보다 오래 걸렸어.
+[메모]
+남자가 running a bit behind(조금 늦는다)라고 한 바로 뒤에 이유가 나옵니다. finish up a paper가 보기 D의 finishing an assignment로 바뀌었습니다. 늦는 이유로 흔히 나오는 A와 C는 상식으로 고르기 쉬운 함정입니다.
+
+@Q 1l20xr8
+[보기별]
+A (오답): 친구에게 전화한다는 말은 없습니다.
+B (정답): 먼저 가서 로비에서 기다리겠다고 했으므로 박물관으로 갑니다.
+C (오답): 리뷰를 읽는다는 말은 없습니다.
+D (오답): 사진을 찍는다는 말은 없습니다.
+[근거]
+근거 문장: No worries, I'll head over and wait for you in the lobby.
+구조: 감탄 No worries (괜찮아) / 주어 I / 동사 'll head over and wait (병렬) / 대상 for you / 장소 in the lobby
+해석: 괜찮아, 내가 먼저 가서 로비에서 기다릴게.
+[메모]
+다음 행동 문제는 I'll ~로 말하는 부분에 답이 있습니다. head over(그쪽으로 가다)의 목적지는 대화 첫 문장의 the museum이라서 보기 B가 됩니다. 나머지 보기는 대화에 전혀 나오지 않습니다.
+
+@Q yth9dz
+[보기별]
+A (오답): 특별한 날을 기념한다는 말은 없습니다.
+B (정답): 오늘 점심 도시락을 싸 오는 것을 잊었다고 했습니다.
+C (오답): 새로 생긴 카페 이야기 때문에 끌리지만 새로운 음식을 먹어 보고 싶다는 말은 없습니다.
+D (오답): 친구를 만난다는 말은 없습니다.
+[근거]
+근거 문장: I forgot to pack my lunch today.
+구조: 주어 I / 동사 forgot / 목적어 to pack my lunch (forget + to부정사 = ~할 것을 잊다) / 때 today
+해석: 오늘 점심 도시락 싸 오는 걸 깜빡했어.
+[메모]
+첫 문장에 이유가 바로 나옵니다. pack my lunch가 보기 B의 bring his lunch로 바뀌었습니다. forget to do(할 일을 잊다)와 forget doing(한 일을 잊다)의 차이도 함께 기억하세요.
+
+@Q 1kwc3kq
+[보기별]
+A (오답): lunch break라는 말 때문에 끌리지만 시간이 부족하다는 말은 없습니다.
+B (오답): 사무실(office) 근처 식당을 찾고 점심시간에 간다고 했으므로 일하는 중입니다.
+C (정답): 채식 메뉴가 있는지 따로 물었으므로 먹지 않는 음식이 있다고 추론할 수 있습니다.
+D (오답): 점심시간에 운동한다는 말은 없습니다.
+[근거]
+근거 문장: Do they have vegetarian options?
+구조: 조동사 Do / 주어 they(= 카페) / 동사 have / 목적어 vegetarian options
+해석: 거기 채식 메뉴 있어?
+[메모]
+채식 메뉴가 있는지 확인한다는 것은 고기 같은 특정 음식을 먹지 않는다는 뜻입니다. vegetarian이 보기 C의 does not eat certain foods로 넓게 바뀌었습니다. 추론 문제에서는 화자가 굳이 확인하는 질문이 단서가 되는 경우가 많습니다.
+
+@Q faeh5a
+[보기별]
+A (오답): 학생 모임 이야기는 없습니다.
+B (오답): drama와 관련된 theater로 유도하지만 워크숍이 아니라 축제입니다.
+C (정답): 다음 주 금요일에 열릴 연례 연극 축제를 알립니다.
+D (오답): annual(매년 하는) 행사이고 수업 이야기도 없습니다.
+[근거]
+근거 문장: We are pleased to announce that the university's annual drama festival will be held next Friday at six PM in the auditorium.
+구조: 주어 We / 동사 are pleased / to announce + 목적어 that절(주어 the university's annual drama festival / 동사 will be held 수동태 / 때 next Friday at six PM / 장소 in the auditorium)
+해석: 우리 대학의 연례 연극 축제가 다음 주 금요일 오후 6시에 강당에서 열린다는 것을 알려 드리게 되어 기쁩니다.
+[메모]
+안내 방송의 주제는 "We are pleased to announce that ~" 바로 뒤에 나옵니다. will be held next Friday가 보기 C의 upcoming으로 바뀌었습니다. B와 D는 같은 분야의 단어로 유도하는 함정입니다.
+
+@Q 2xf1jh
+[보기별]
+A (오답): 대본을 내라는 말은 없습니다.
+B (오답): 여러 학생 단체가 공연한다는 말에서 나온 함정으로, 단체에 가입하라는 말은 없습니다.
+C (오답): 공연하는 쪽은 학생 단체이고 청취자에게 공연을 준비하라고 하지 않았습니다.
+D (정답): 마지막에 그곳에서 보기를 바란다고 했으므로 축제에 와 주기를 바랍니다.
+[근거]
+근거 문장: We hope to see you there!
+구조: 주어 We / 동사 hope / 목적어 to see you there (there = 축제가 열리는 강당)
+해석: 그곳에서 뵙기를 바랍니다!
+[메모]
+질문의 hope가 마지막 문장에 그대로 나옵니다. see you there는 "축제에 와 달라"는 뜻이라 보기 D의 Attend the festival로 바뀌었습니다. there가 앞에 나온 in the auditorium을 가리킨다는 것도 알아 두세요.
+
+@Q 7k6r1l
+[보기별]
+A (오답): annual(매년 하는) 행사라고 했으므로 새 계획이 아닙니다.
+B (오답): 학생회관에서 모인다는 말 때문에 끌리지만 오리엔테이션 이야기는 없습니다.
+C (오답): 모이는 것은 하이킹을 떠나기 위해서이고 모임 자체가 주제가 아닙니다.
+D (정답): 이번 토요일에 있을 연례 하이킹 여행을 다시 알립니다.
+[근거]
+근거 문장: Just a reminder that our annual hiking trip will be this Saturday.
+구조: 생략된 앞부분 (This is) Just a reminder / 동격 that절(주어 our annual hiking trip / 동사 will be / 때 this Saturday)
+해석: 우리 동아리의 연례 하이킹 여행이 이번 토요일이라는 것을 다시 알려 드립니다.
+[메모]
+"Just a reminder that ~" 뒤에 안내의 주제가 나옵니다. C는 We will meet의 meet에 이끌린 함정이고, A는 annual이라는 단어 하나로 지울 수 있습니다.
+
+@Q elm7nn
+[보기별]
+A (오답): 책과 공책은 수업에 어울리는 물건이라 관계없습니다.
+B (오답): 하이킹에서 떠올리기 쉬운 지도와 자외선 차단제지만 언급되지 않았습니다.
+C (오답): 텐트와 침낭은 캠핑 물건이라 당일 하이킹과 맞지 않고 언급되지도 않았습니다.
+D (정답): 물, 간식, 편한 신발을 꼭 챙기라고 했습니다.
+[근거]
+근거 문장: Make sure to bring water, snacks and comfortable shoes.
+구조: 명령문 동사 Make sure / 목적어 to bring water, snacks and comfortable shoes (세 명사 병렬)
+해석: 물과 간식, 편한 신발을 꼭 챙겨 오세요.
+[메모]
+Make sure to ~는 "꼭 ~하세요"라는 당부 표현이고, 뒤의 세 가지가 보기 D와 그대로 같습니다. B와 C처럼 상황에 그럴듯한 물건이라도 들리지 않았다면 정답이 될 수 없습니다.
+
+@Q 1ce20
+[보기별]
+A (오답): 재생 에너지는 CSR의 한 예로 나올 뿐입니다.
+B (오답): 공정한 임금도 또 다른 예(Another example)일 뿐입니다.
+C (정답): CSR을 기업이 사회적, 환경적 문제를 운영에 반영하는 경영 모델이라고 정의하고 설명합니다.
+D (오답): 지역 사회 참여는 CSR의 초점 중 하나로 나오고, 강의가 말한 어려움은 비용과 성과 측정입니다.
+[근거]
+근거 문장: CSR is a business model in which companies integrate social and environmental concerns into how they operate.
+구조: 주어 CSR / 동사 is / 보어 a business model / 관계절 in which companies integrate social and environmental concerns into how they operate (integrate A into B = A를 B에 통합하다)
+해석: CSR은 기업이 사회적, 환경적 문제를 운영 방식에 녹여 내는 경영 모델입니다.
+[메모]
+도입에서 CSR을 정의하는 문장이 주제입니다. social and environmental concerns가 보기 C의 social and environmental factors로 바뀌었습니다. A와 B는 One example, Another example로 소개된 예시라 주제가 되기에는 범위가 좁습니다.
+
+@Q 1hlncct
+[보기별]
+A (오답): 법적 요건을 지키는 것 "이상"이라고 했으므로 핵심 특징이 아닙니다.
+B (정답): 사회에 도움이 되는 자발적인 행동이 CSR의 핵심이라고 했습니다.
+C (오답): 장기적 이익이 단기 비용보다 크다고 했으므로 단기 이익 극대화와 반대입니다.
+D (오답): 운영 비용이 오히려 늘 수 있다(higher operational costs)고 했습니다.
+[근거]
+근거 문장: It's more than just to comply with legal requirements, it's about voluntary actions that benefit society.
+구조: 주어 It(= CSR) / 동사 's(is) / 보어 more than just to comply with legal requirements + 주어 it / 동사 's about / 목적어 voluntary actions (that benefit society가 수식)
+해석: CSR은 단지 법적 요건을 지키는 것 이상이며, 사회에 도움이 되는 자발적인 행동에 관한 것입니다.
+[메모]
+"more than just A, it's about B"는 A보다 B가 핵심이라는 뜻입니다. A는 more than just 뒤의 comply만 듣고 고르기 쉬운 함정입니다. C와 D는 강의 끝부분의 costs 이야기를 거꾸로 바꾼 보기입니다.
+
+@Q 1h3rxym
+[보기별]
+A (정답): 재생 에너지로 탄소 배출을 줄이는 회사를 CSR을 실천하는 한 예로 소개했습니다.
+B (오답): 태양광과 풍력이 함께 나오지만 둘을 비교하지 않았습니다.
+C (오답): 비용 문제는 나중에 어려움을 이야기할 때 따로 나옵니다.
+D (오답): 성과 측정의 어려움도 강의 끝부분에 따로 나오는 내용입니다.
+[근거]
+근거 문장: One example of CSR in action is a company that reduces its carbon gas emissions by adopting renewable energy sources such as solar or wind power.
+구조: 주어 One example of CSR in action / 동사 is / 보어 a company / 관계절 that reduces its carbon gas emissions / 수단 by adopting renewable energy sources (such as solar or wind power가 예시)
+해석: CSR을 실천하는 한 예는 태양광이나 풍력 같은 재생 에너지원을 도입해 탄소 배출을 줄이는 회사입니다.
+[메모]
+"One example of ~"라는 신호가 예시임을 바로 알려 줍니다. CSR in action(실천되는 CSR)이 보기 A의 one way a company could be socially responsible로 바뀌었습니다. Why mention 문제에서 예시 신호가 들리면 "무엇을 보여 주려는 예인가"를 생각하세요.
+
+@Q 1hjvwyy
+[보기별]
+A (오답): 지역 사회 참여의 어려움은 예고되지 않았습니다.
+B (오답): 소비자 신뢰는 CSR의 목적으로 앞에서 잠깐 나왔을 뿐입니다.
+C (정답): 다음에 CSR 전략을 성공적으로 실행한 기업들의 사례 연구를 살펴보겠다고 했습니다.
+D (오답): CSR의 어려움은 이미 강의 끝부분에서 다뤘습니다.
+[근거]
+근거 문장: Next, we will explore some case studies of companies that have successfully implemented CSR strategies.
+구조: 연결어 Next / 주어 we / 동사 will explore / 목적어 some case studies of companies / 관계절 that have successfully implemented CSR strategies
+해석: 다음으로 CSR 전략을 성공적으로 실행한 기업들의 사례 연구를 살펴보겠습니다.
+[메모]
+"Next, we will ~"는 다음 내용을 예고하는 정해진 표현입니다. case studies of companies가 보기 C의 Studies of companies로 바뀌었습니다. D는 바로 앞에서 다룬 내용을 다음 내용처럼 보이게 만든 함정입니다.
+
+@Q 1eccgqy
+[보기별]
+A (오답): opening과 비슷한 open으로 유도하지만 무언가를 열자는 엉뚱한 말입니다.
+B (정답): "놓칠 리가 없지"라는 뜻으로 꼭 가겠다고 답합니다.
+C (오답): 잘되기를 바란다는 말이라 본인이 갈지는 말하지 않습니다.
+D (오답): 날짜만 말할 뿐 갈지 말지는 답하지 않습니다.
+[근거]
+근거 문장: Will I see you at the opening ceremony?
+구조: 조동사 Will / 주어 I / 동사 see / 목적어 you / 장소 at the opening ceremony
+해석: 개막식에서 볼 수 있을까?
+[메모]
+(I) Wouldn't miss it은 주어가 생략된 관용 표현으로 "절대 빠지지 않을 거야", 즉 꼭 간다는 강한 긍정입니다. A는 opening과 소리가 비슷한 open을 이용한 함정입니다. 부정어(Wouldn't)가 들어 있어도 뜻은 긍정이라는 점에 주의하세요.
+
+@Q 1lsjnjw
+[보기별]
+A (오답): free를 "무료"로 알아들으면 고르게 되는 함정으로, 가격 이야기는 엉뚱합니다.
+B (정답): 그렇다면 내일로 일정을 잡겠다고 대안을 제시합니다.
+C (오답): 산책하기 좋은 날이라는 말이라 약속 취소와 관계없습니다.
+D (오답): 아침 교통 이야기라 관계없습니다.
+[근거]
+근거 문장: I'm not free this evening after all.
+구조: 주어 I / 동사 'm(am) not / 보어 free (시간이 있는) / 때 this evening / 부사 after all (결국, 예상과 달리)
+해석: 오늘 저녁에 결국 시간이 안 되겠어.
+[메모]
+after all은 "결국, 원래 생각과 달리"라는 뜻이라 잡혀 있던 약속을 취소하는 상황입니다. B의 then(그렇다면)과 it(약속)이 앞 말을 자연스럽게 받습니다. free에는 "무료의"와 "시간이 있는"이라는 두 뜻이 있다는 점을 노린 A에 주의하세요.
+
+@Q 3kipna
+[보기별]
+A (오답): 도와주겠다는 말은 설명하는 쪽이 할 말이라 대화가 겹칩니다.
+B (오답): understand를 반복했지만 무엇을 모르는지 빠져 있어 대화가 이어지지 않습니다.
+C (정답): 정확히 어떤 부분이 이해가 안 된다는 것인지 구체적으로 되묻는 말입니다.
+D (오답): 상대가 질문을 했다고 가정하는 말이라 상황과 맞지 않습니다.
+[근거]
+근거 문장: Just tell me if you don't understand.
+구조: 부사 Just / 명령문 동사 tell / 목적어 me / 조건 if you don't understand
+해석: 이해가 안 되면 그냥 말해 주세요.
+[메모]
+C의 What is it (that) you don't understand?는 what을 강조하는 it is ~ that 구문에서 that이 생략된 형태로, 모르는 부분을 콕 집어 말해 보라는 뜻입니다. B는 질문의 understand를 그대로 반복해 귀에 익게 만든 보기입니다. 같은 단어가 반복된다고 정답이 되는 것은 아닙니다.
+
+@Q mdewe3
+[보기별]
+A (오답): 콘서트 이야기는 없습니다.
+B (오답): 연극 공연 이야기는 없습니다.
+C (정답): 미술관에서 현대 작가 여섯 명의 새 전시회가 열린다고 했습니다.
+D (오답): 책 낭독회 이야기는 없습니다.
+[근거]
+근거 문장: I heard they have a new exhibition by six contemporary artists.
+구조: 주어 I / 동사 heard / 목적어 (that) they have a new exhibition (by six contemporary artists가 수식)
+해석: 현대 작가 여섯 명의 새 전시회가 열린다고 들었어.
+[메모]
+첫 문장의 art gallery와 이 문장의 exhibition이 보기 C의 art exhibition으로 이어집니다. 화제를 묻는 문제는 대화 첫 두 문장에서 답이 나오는 경우가 대부분입니다.
+
+@Q xzg8qt
+[보기별]
+A (정답): 토요일 오후 4시에 문을 연다고 했습니다.
+B (오답): 5시는 남자가 여자를 데리러 가는 시각입니다.
+C (오답): 작가 수(six contemporary artists)에서 나온 숫자 함정입니다.
+D (오답): 7시는 대화에 나오지 않습니다.
+[근거]
+근거 문장: They open at four PM on Saturday.
+구조: 주어 They(= the gallery) / 동사 open / 시간 at four PM / 요일 on Saturday
+해석: 토요일 오후 4시에 문을 열어.
+[메모]
+질문의 begin이 대화의 open으로 바뀌었습니다. 숫자가 여러 번 나오는 대화에서는 4(문 여는 시각), 5(데리러 가는 시각), 6(작가 수)처럼 각 숫자가 무엇을 가리키는지 구분해서 들어야 합니다.
+
+@Q 1q47t23
+[보기별]
+A (오답): 축제 이야기는 없습니다.
+B (오답): 콘서트 이야기는 없습니다.
+C (정답): 이번 주말 농산물 장터에 가는지 묻는 것으로 대화가 시작됩니다.
+D (오답): market과 소리가 비슷한 marketing을 이용한 함정입니다.
+[근거]
+근거 문장: Are you going to the farmer's market this weekend?
+구조: be동사 Are / 주어 you / 동사 going (현재진행형으로 예정) / 수식어 to the farmer's market this weekend
+해석: 이번 주말에 농산물 장터 갈 거야?
+[메모]
+첫 문장의 farmer's market과 이어지는 fresh produce, vendor, stalls가 모두 장터를 가리킵니다. 소리가 비슷한 단어(market, marketing)로 만든 함정은 듣기에서 자주 나옵니다.
+
+@Q nb8489
+[보기별]
+A (정답): 그곳에서 신선한 농산물과 직접 만든 물건을 사는 걸 정말 좋아한다고 했습니다.
+B (오답): 새 사람을 만나고 싶다는 말은 없습니다.
+C (오답): vendor(판매자) 이야기가 나오지만 일자리를 찾는다는 말은 없습니다.
+D (오답): 라이브 음악 이야기는 없습니다.
+[근거]
+근거 문장: I love buying fresh produce and homemade goods there.
+구조: 주어 I / 동사 love / 목적어 buying fresh produce and homemade goods (love + 동명사) / 장소 there
+해석: 거기서 신선한 농산물이랑 직접 만든 물건 사는 걸 정말 좋아하거든.
+[메모]
+여자가 장터에 가는 이유를 직접 말한 문장입니다. buying이 보기 A의 making purchases로 바뀌었습니다. produce가 여기서는 동사 "생산하다"가 아니라 명사 "농산물"이라는 점도 기억하세요.
+
+@Q 158ih11
+[보기별]
+A (오답): 감정 조절은 회복력을 높이는 요소 중 하나일 뿐입니다.
+B (정답): 역경이나 스트레스에 적응하고 회복하는 능력, 즉 회복력을 다룹니다.
+C (오답): 유전 요인은 회복력에 영향을 주는 요인으로 한 번 언급될 뿐입니다.
+D (오답): 사회적 관계도 회복력의 한 요소로 나오는 일부 내용입니다.
+[근거]
+근거 문장: Resilience refers to the ability to adapt and recover from adversity or stress.
+구조: 주어 Resilience / 동사 refers to (~을 가리키다) / 목적어 the ability (to adapt and recover from adversity or stress가 수식)
+해석: 회복력이란 역경이나 스트레스에 적응하고 거기서 회복하는 능력을 말합니다.
+[메모]
+첫 문장의 정의가 주제입니다. adapt and recover from adversity가 보기 B의 respond to difficulties로 바뀌었습니다. A, C, D는 강의에 나오지만 회복력의 한 측면만 다룬 보기입니다.
+
+@Q tgcivm
+[보기별]
+A (오답): 어려움을 피한다는 말은 없습니다.
+B (오답): 실질적인 도움은 가족과 친구에게서 받는 것이지 남에게 주는 습관이 아닙니다.
+C (정답): 긍정적인 사람은 어려움을 일시적이고 극복할 수 있는 것으로 본다고 했습니다.
+D (오답): 가족, 친구와의 관계가 중요하다고 했으므로 반대입니다.
+[근거]
+근거 문장: For instance, people who maintain a positive outlook are better equipped to handle setbacks because they tend to see challenges as temporary and surmountable.
+구조: 연결어 For instance / 주어 people (who maintain a positive outlook가 수식) / 동사 are better equipped / to handle setbacks / 이유 because they tend to see challenges as temporary and surmountable (see A as B = A를 B로 여기다)
+해석: 예를 들어 긍정적인 시각을 지닌 사람들은 어려움을 일시적이고 극복할 수 있는 것으로 보는 경향이 있어 좌절에 더 잘 대처합니다.
+[메모]
+see challenges as temporary가 보기 C의 view of problems as being temporary로 바뀌었습니다(see A as B = view A as B). B는 강의의 practical assistance를 거꾸로 "남을 돕는 습관"으로 바꾼 함정입니다.
+
+@Q khj6k6
+[보기별]
+A (정답): 사회적 유대가 강한 공동체일수록 집단 회복력이 높다며 사회적 관계와 회복력의 관계를 보여 줍니다.
+B (오답): 유전 요인과 집단 회복력의 관계는 말하지 않았습니다.
+C (오답): 신체 건강 이야기는 없습니다.
+D (오답): 실질적인 도움(practical assistance)을 돈 문제로 좁혀 바꾼 함정입니다.
+[근거]
+근거 문장: Communities with strong social bonds typically exhibit higher levels of collective resilience, which is the ability of a group to recover from crises.
+구조: 주어 Communities (with strong social bonds가 수식) / 동사 typically exhibit / 목적어 higher levels of collective resilience / 관계절 which is the ability of a group to recover from crises (collective resilience를 설명)
+해석: 사회적 유대가 강한 공동체는 대개 집단 회복력, 즉 집단이 위기에서 회복하는 능력이 더 높게 나타납니다.
+[메모]
+바로 앞의 social connections play a crucial role in resilience를 공동체 차원의 예로 보여 주는 문장입니다. strong social bonds(원인)와 higher levels of collective resilience(결과)의 연결이 보기 A와 맞습니다.
+
+@Q ek1q0l
+[보기별]
+A (오답): 유전적 바탕은 강의 초반에 잠깐 나온 요인일 뿐 다음 내용이 아닙니다.
+B (정답): 다음에 개인이 회복력을 기르고 강화하는 여러 전략을 이야기하겠다고 했습니다.
+C (오답): 정신 건강이 회복력에 미치는 영향은 예고되지 않았습니다.
+D (오답): 스트레스의 종류는 예고되지 않았습니다.
+[근거]
+근거 문장: Next, we will discuss various strategies that individuals can use to build and strengthen their resilience over time.
+구조: 연결어 Next / 주어 we / 동사 will discuss / 목적어 various strategies / 관계절 that individuals can use to build and strengthen their resilience over time
+해석: 다음으로 개인이 시간을 두고 회복력을 기르고 강화하는 데 쓸 수 있는 여러 전략을 이야기하겠습니다.
+[메모]
+"Next, we will ~"가 다음 내용을 예고하는 신호입니다. strategies ... to build and strengthen their resilience가 보기 B의 Ways that people can increase their resilience로 바뀌었습니다. 강의 마지막 문장은 끝까지 들어야 합니다.
+
+@Q 1r4r8fu
+[보기별]
+A (오답): 전통 방식은 폴리네시아 문신을 설명할 때 잠깐 나옵니다.
+B (정답): 여러 문화에서 문신이 지위, 정신적 의미, 개성 등 무엇을 나타내는지 설명합니다.
+C (오답): 서양의 문신은 여러 문화 중 하나로 나오는 일부 내용입니다.
+D (오답): 일본 문신의 양식도 일부 내용입니다.
+[근거]
+근거 문장: Today we're examining the intriguing practice of tattooing in different cultures around the world.
+구조: 때 Today / 주어 we / 동사 're examining / 목적어 the intriguing practice of tattooing / 수식어 in different cultures around the world
+해석: 오늘은 전 세계 여러 문화의 흥미로운 문신 풍습을 살펴보겠습니다.
+[메모]
+첫 문장이 "여러 문화의 문신"을 주제로 밝히고, 이어서 폴리네시아, 일본, 북미 원주민, 서양의 문신이 각각 무엇을 뜻하는지 차례로 설명합니다. 이것이 보기 B의 cultural significance입니다. A, C, D는 한 문화나 한 측면만 다룬 보기입니다.
+
+@Q xl21vb
+[보기별]
+A (오답): 신화 속 존재는 일본 문신의 소재입니다.
+B (오답): 정신적 보호는 북미 원주민 문신의 의미입니다.
+C (정답): 폴리네시아 문신은 사회적 지위, 가문의 유산, 개인의 업적을 나타낸다고 했습니다.
+D (오답): 개인의 추억은 현대 서양 문신의 의미입니다.
+[근거]
+근거 문장: In Polynesian cultures, tattoos known as tatau are deeply rooted in tradition and signify social status, family heritage and personal achievements.
+구조: 장소 In Polynesian cultures / 주어 tattoos (known as tatau가 수식) / 동사 are deeply rooted (in tradition) and signify (social status, family heritage and personal achievements) 병렬
+해석: 폴리네시아 문화에서 타타우라고 불리는 문신은 전통에 깊이 뿌리내리고 있으며 사회적 지위, 가문의 유산, 개인의 업적을 나타냅니다.
+[메모]
+질문의 signify가 강의에 그대로 나옵니다. 나머지 보기는 모두 다른 문화의 문신에 대한 설명이라, 여러 대상을 비교하는 강의에서는 문화별로 특징을 짝지어 메모해야 헷갈리지 않습니다.
+
+@Q uwabpo
+[보기별]
+A (정답): 한때 정부가 금지했지만 지금은 점점 인기를 얻고 있다며 태도의 변화를 보여 줍니다.
+B (오답): 문신을 정치적 표현으로 다루지 않습니다.
+C (오답): 폴리네시아 문신과 대조하려고 금지 이야기를 꺼낸 것이 아닙니다.
+D (오답): 젊은 층의 인기가 언급되지만 금지를 말한 이유는 과거와 현재의 차이를 보여 주기 위해서입니다.
+[근거]
+근거 문장: Meanwhile in Japan, irezumi tattoos are recognized for their bold and vivid designs, and while they were once banned by the Japanese government, they are now increasingly popular, especially among young people.
+구조: 연결어 Meanwhile / 장소 in Japan / 주어 irezumi tattoos / 동사 are recognized for their bold and vivid designs + and + 양보 while they were once banned by the Japanese government / 주어 they / 동사 are / 보어 now increasingly popular / 수식어 especially among young people
+해석: 한편 일본의 이레즈미 문신은 대담하고 선명한 디자인으로 알려져 있는데, 한때 일본 정부가 금지했지만 지금은 특히 젊은 층 사이에서 점점 인기를 얻고 있습니다.
+[메모]
+once banned(한때 금지)와 now increasingly popular(지금은 인기)의 대비가 태도의 변화를 보여 줍니다. once ... now ...처럼 과거와 현재를 맞세우는 표현이 들리면 "변화"를 묻는 보기를 찾으세요.
+
+@Q 1eped4s
+[보기별]
+A (오답): solely(오로지)처럼 범위를 좁혔지만 인류학자들은 더 넓은 주제에 관심을 둡니다.
+B (정답): 인류학자들은 문신 풍습이 문화적 정체성 등을 어떻게 보여 주는지에 매료되어 있다고 했습니다.
+C (오답): 사회 규범(societal norms)을 보여 준다고 했으므로 반대입니다.
+D (오답): 현대 서양 문신도 강의에서 함께 다뤘으므로 무시한다는 근거가 없습니다.
+[근거]
+근거 문장: Anthropologists are fascinated by how these varying practices of tattooing illustrate the broader themes of cultural identity, societal norms and individual expression.
+구조: 주어 Anthropologists / 동사 are fascinated by / 목적어 how these varying practices of tattooing illustrate the broader themes of cultural identity, societal norms and individual expression (how 간접의문문)
+해석: 인류학자들은 이처럼 다양한 문신 풍습이 문화적 정체성, 사회 규범, 개인의 표현이라는 더 큰 주제를 어떻게 보여 주는지에 매료되어 있습니다.
+[메모]
+cultural identity가 보기 B에 그대로 나오고, fascinated by(~에 매료된)는 그것을 연구한다는 뜻으로 이어집니다. A의 solely, C의 no처럼 극단적인 말이 들어간 보기는 지문의 broader themes와 맞지 않습니다.
+
+@S q8thte
+want to find out 뒤에 간접의문문이 목적어로 옵니다. where 뒤는 "주어 they + 조동사 can + register"의 평서문 어순이고(where can they register가 아님), register for는 "~에 등록하다"라는 짝 표현입니다.
+
+@S vn1geu
+현재완료 부정문은 have not + 과거분사 had 순서입니다. to read it은 time을 꾸미는 to부정사(읽을 시간)이고, "아직"이라는 뜻의 yet은 부정문의 맨 끝에 옵니다.
+
+@S 28romg
+부사 Unfortunately가 맨 앞에서 콤마와 함께 문장 전체를 꾸밉니다. no longer(더 이상 ~않다)는 be동사 were 뒤, 형용사 available 앞에 오고, online은 맨 끝에 붙습니다.
+
+@S f34z1e
+주어 The diner 바로 뒤에 관계절 that opened last week가 와서 주어를 꾸미고, 문장의 진짜 동사는 serves입니다. 관계절 속 opened를 동사로 착각하지 말고, 주어가 단수이므로 serve가 아니라 serves를 씁니다.
+
+@S 1eluaxq
+The desk 뒤에 목적격 관계대명사가 생략된 관계절 you ordered on Friday가 와서 주어를 꾸밉니다. 진짜 동사는 is scheduled이고, be scheduled to + 동사원형은 "~할 예정이다"라는 수동태 표현입니다.
+
+@S 19rlm06
+The bookstore 뒤에 관계대명사가 생략된 I stopped by가 주어를 꾸미며, stop by(~에 들르다)의 by가 관계절 끝에 그대로 남습니다. 동사는 had이고 have A in stock은 "A의 재고가 있다"라는 표현입니다.
+
+@S 1ywqcwm
+This coffee 뒤에 관계대명사가 생략된 I've tried가 오고, 진짜 동사는 tastes입니다. 감각동사 taste 뒤에는 부사가 아니라 형용사가 오므로 good의 비교급 better를 쓰고, than all of the other brands로 비교 대상을 밝힙니다.
+
+@S 1o4y4m2
+주어 The store를 전치사구 next to the post office가 뒤에서 꾸미고, 동사는 단수 주어에 맞춘 sells입니다. all types of + 명사는 "모든 종류의 ~"라는 뜻이라 winter apparel이 그 뒤에 옵니다.
+
+@S 1rhfpia
+the only + 명사(유일한 ~) 뒤에 장소 in town이 붙어 주어가 됩니다. be동사 is와 과거분사 closed 사이에 부사 temporarily가 들어가고, 이유를 나타내는 for renovations(보수 공사로)는 맨 끝에 옵니다.
+
+@S 1ph60wa
+조동사 can + 동사원형 suggest 순서이고, one은 질문의 a good book을 대신하는 대명사입니다. that might interest you는 one을 꾸미는 주격 관계절이며, 여기서 interest는 "관심을 끌다"라는 동사입니다.

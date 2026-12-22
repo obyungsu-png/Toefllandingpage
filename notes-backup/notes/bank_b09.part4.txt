@@ -1,0 +1,348 @@
+@Q 1elzurz
+[보기별]
+A (오답): 유성 영화의 등장은 시기를 나타내는 배경일 뿐, 그 영향을 설명하는 문단이 아닙니다.
+B (오답): 오히려 몸짓만으로 복잡한 이야기를 표현했다고 했으므로 표현이 제한되었다는 말과 반대입니다.
+C (오답): 현대 영화의 연기 기법을 비판하는 내용은 없습니다.
+D (정답): 첫 문장에서 몸짓이 늘 연기에 필수적이었다고 주장하고, 무성 영화를 그 대표적인 예로 듭니다.
+[근거]
+근거 문장: Gestures have always been integral to acting, serving as silent yet powerful tools for conveying emotions and intentions.
+구조: 주어 Gestures / 동사 have always been / 보어 integral to acting / 분사구 serving as silent yet powerful tools (for conveying emotions and intentions가 수식)
+해석: 몸짓은 언제나 연기에 없어서는 안 될 요소였으며, 감정과 의도를 전달하는 조용하지만 강력한 도구 역할을 해 왔습니다.
+[메모]
+문단의 첫 문장이 주장이고, 무성 영화는 그 주장을 뒷받침하는 예시입니다. always been integral이 보기 D의 have always been crucial로 바뀌었습니다. B는 "소리가 없으니 표현이 제한되었을 것"이라는 상식에 기대는 함정인데, 지문은 몸짓만으로도 복잡한 이야기를 표현했다고 합니다.
+
+@V 1elzurz
+integral: 없어서는 안 될, 필수적인
+advent: 등장, 출현
+exaggerated: 과장된
+transcend: 초월하다, 넘어서다
+narrative: 이야기, 서사
+
+@Q 1yhkxrr
+[보기별]
+A (정답): overt는 "드러난, 노골적인"이라는 뜻이라 direct(직접적인)와 가깝습니다.
+B (오답): clever(영리한)는 관계없습니다.
+C (오답): concise(간결한)는 짧다는 뜻이라 다릅니다.
+D (오답): nuanced는 같은 문장에 나오는 단어로 overt와 오히려 반대되는 "미묘한"이라는 뜻입니다.
+[근거]
+근거 문장: A nuanced gesture, such as the slight arch of an eyebrow or a lingering touch, can reveal a character's inner conflict or emotional transitions, adding layers of meaning without overt expression.
+구조: 주어 A nuanced gesture (such as the slight arch of an eyebrow or a lingering touch가 예시) / 동사 can reveal / 목적어 a character's inner conflict or emotional transitions / 분사구 adding layers of meaning without overt expression
+해석: 눈썹을 살짝 치켜올리거나 손길을 오래 머무르게 하는 것 같은 미묘한 몸짓은 인물의 내적 갈등이나 감정 변화를 드러내, 겉으로 드러난 표현 없이도 의미를 여러 겹 더해 줍니다.
+[메모]
+미묘한(nuanced) 몸짓이 "드러내 놓고 표현하지 않아도" 의미를 더한다는 대비 구조입니다. without overt expression은 subtle과 반대되는 말이라 "직접적인, 대놓고 하는"이 됩니다. 같은 문장의 nuanced를 고르는 D는 정반대 뜻이라 함정입니다.
+
+@V 1yhkxrr
+overt: 드러난, 노골적인
+subtle: 미묘한
+arch: (눈썹을) 치켜올리다, 아치 모양
+lingering: 오래 머무르는
+inner conflict: 내적 갈등
+
+@Q 1ft0ryg
+[보기별]
+A (오답): 사실성을 높이고 authenticity가 가장 중요하다고 했으므로 연기를 더 진짜답게 만든다는 내용이 있습니다.
+B (오답): adding layers of meaning이 더 많은 의미 전달에 해당합니다.
+C (오답): complement spoken dialogue가 그대로 나옵니다.
+D (정답): 실력이 부족한 배우에게 특히 중요하다는 말은 없습니다. 노련한 배우(adept performers)는 셋째 문단의 다른 이야기입니다.
+[근거]
+근거 문장: In modern theater and film, gestures have evolved into subtler devices, designed to complement spoken dialogue and enhance realism.
+구조: 수식어 In modern theater and film / 주어 gestures / 동사 have evolved into / 목적어 subtler devices / 분사구 designed to complement spoken dialogue and enhance realism
+해석: 현대 연극과 영화에서 몸짓은 대사를 보완하고 사실감을 높이도록 고안된 더 미묘한 장치로 발전했습니다.
+[메모]
+둘째 문단 첫 문장에서 C와 A(enhance realism)가, 둘째 문장에서 B(layers of meaning)가 확인됩니다. 보기 A의 genuine은 지문의 realism, authenticity를 바꾼 말입니다. D는 셋째 문단의 adept performers를 거꾸로 비튼 보기로, 둘째 문단에는 배우 실력 이야기가 없습니다.
+
+@V 1ft0ryg
+evolve into: ~으로 발전하다
+complement: 보완하다
+realism: 사실성, 사실주의
+genuine: 진짜의
+device: 장치, 수단
+
+@Q 1rqtn88
+[보기별]
+A (오답): 몸짓을 줄인 것이 아니라 더 미묘하게 바꾼 것이고, 구식으로 보이지 않으려 한다는 말도 없습니다.
+B (오답): 현대의 몸짓은 대사를 보완하는 역할이라 대사보다 몸짓에 더 의존한다는 말과 맞지 않습니다.
+C (정답): 진정성이 가장 중요하고 아주 작은 몸짓도 의도적이라고 했으므로, 감정의 진정성을 위해 몸짓을 신중하게 쓴다고 볼 수 있습니다.
+D (오답): 배우는 관객에 맞게 몸짓을 바꿔야 한다고 했지, 여러 문화에 공통된 몸짓만 고른다는 말은 없습니다.
+[근거]
+근거 문장: This transformation reflects a broader shift toward naturalism in acting, where authenticity is paramount, and even the smallest gesture is deliberate.
+구조: 주어 This transformation / 동사 reflects / 목적어 a broader shift toward naturalism in acting / 관계부사절 where authenticity is paramount, and even the smallest gesture is deliberate
+해석: 이러한 변화는 연기에서 자연주의로 향하는 더 넓은 흐름을 반영하는데, 자연주의에서는 진정성이 가장 중요하고 아주 작은 몸짓조차 의도된 것입니다.
+[메모]
+둘째 문단 마지막 문장이 근거입니다. deliberate(의도적인)가 보기 C의 thoughtfully로, authenticity is paramount가 enhance emotional authenticity로 바뀌었습니다. D는 셋째 문단의 문화 이야기를 끌어와 과장한 함정입니다.
+
+@V 1rqtn88
+naturalism: 자연주의
+authenticity: 진정성
+paramount: 가장 중요한
+deliberate: 의도적인, 신중한
+contemporary: 현대의
+
+@Q mmkkx3
+[보기별]
+A (정답): 몸짓이 문화마다 다르게 해석될 수 있으므로 관객에 맞게 몸짓을 바꾸는 능력, 즉 여러 문화의 해석을 미리 헤아리는 능력이 필요합니다.
+B (오답): 오히려 관객에 따라 몸짓을 조정하라고 했으므로 일관성을 유지하라는 말과 반대입니다.
+C (오답): 감정이 강한 몸짓을 피하라는 말은 없습니다.
+D (오답): 말만으로 감정을 전달할 수 없을 때를 아는 능력은 언급되지 않습니다.
+[근거]
+근거 문장: Actors must adapt and modify their gestures to resonate with diverse audiences, a skill that distinguishes adept performers.
+구조: 주어 Actors / 동사 must adapt and modify / 목적어 their gestures / 목적 to resonate with diverse audiences / 동격 a skill (that distinguishes adept performers가 수식)
+해석: 배우는 다양한 관객의 공감을 얻도록 몸짓을 조정하고 바꿔야 하는데, 이것이 노련한 배우를 돋보이게 하는 능력입니다.
+[메모]
+셋째 문단의 a skill that distinguishes adept performers가 질문의 skill에 해당합니다. 몸짓을 관객에 맞게 바꾸려면 먼저 그 문화에서 어떻게 해석될지 알아야 하므로 보기 A의 anticipating audience interpretations가 됩니다. B는 adapt and modify와 정반대 방향인 consistency를 넣은 함정입니다.
+
+@V mmkkx3
+resonate with: ~의 공감을 얻다
+adept: 노련한, 능숙한
+dismissive: 무시하는
+misinterpret: 잘못 해석하다
+anticipate: 예상하다, 미리 헤아리다
+
+@Q 1t7e54d
+[보기별]
+A (오답): Location 1 앞은 꽃가루 매개 동물과 생태계 균형이라는 장점이라 Additionally로 단점을 덧붙일 수 없습니다.
+B (오답): Location 2 앞은 식량 재배라는 장점이고, 비용이라는 첫 단점은 그 뒤에 나옵니다.
+C (정답): Location 3 바로 앞에서 설치 비용이 비싸다는 첫 단점이 나오므로, Additionally로 유지 관리 부담이라는 두 번째 단점을 덧붙이기에 알맞습니다.
+D (오답): Location 4는 도시가 장려책을 준다는 However 문장 뒤라서, 단점을 다시 꺼내면 해결책으로 마무리한 흐름이 깨집니다.
+[근거]
+근거 문장: Despite these advantages, green roofs can be costly to install.
+구조: 양보 Despite these advantages / 주어 green roofs / 동사 can be / 보어 costly / 수식어 to install (형용사를 꾸미는 to부정사)
+해석: 이러한 장점에도 불구하고 녹색 지붕은 설치 비용이 많이 들 수 있습니다.
+[메모]
+삽입 문장은 Additionally로 시작하고 ongoing maintenance라는 단점을 말하므로, 앞에 같은 종류의 내용(단점)이 있어야 합니다. 첫 단점인 설치 비용이 Location 3 앞에 있고, 뒤의 However가 두 단점을 모두 받아 장려책으로 이어집니다. 마지막 자리 D는 해결책 뒤에 단점을 붙이는 셈이라 어색합니다.
+
+@V 1t7e54d
+ongoing: 계속되는
+maintenance: 유지 관리
+drainage: 배수
+structural integrity: 구조적 안정성
+incentive: 장려책, 혜택
+costly: 비용이 많이 드는
+
+@Q 17790m5
+[보기별]
+A (오답): mysterious(신비한)는 알 수 없다는 뜻이라 다릅니다.
+B (오답): abundant(풍부한)는 양이 많다는 뜻입니다.
+C (오답): analyzed(분석된)는 뜻이 다릅니다.
+D (정답): remarkable은 "놀라운, 주목할 만한"이라는 뜻이라 extraordinary와 같습니다.
+[근거]
+근거 문장: Spider silk is one of nature's most remarkable materials, known for its strength and elasticity.
+구조: 주어 Spider silk / 동사 is / 보어 one of nature's most remarkable materials / 분사구 known for its strength and elasticity
+해석: 거미줄은 자연에서 가장 놀라운 소재 가운데 하나로, 강도와 탄성으로 잘 알려져 있습니다.
+[메모]
+바로 다음 문장에서 강철보다 강하고 잘 늘어난다고 했으므로 "보통이 아닌, 놀라운"이라는 뜻입니다. remark(주목하다)에 -able이 붙어 "주목할 만한"이 된다고 기억하면 쉽습니다. A mysterious는 자연의 신비를 떠올리게 하는 함정입니다.
+
+@V 17790m5
+remarkable: 놀라운, 주목할 만한
+extraordinary: 비범한, 놀라운
+elasticity: 탄성
+stretchable: 잘 늘어나는
+
+@Q 42wvtd
+[보기별]
+A (정답): 대시 뒤의 a material's ability to interact with the human body ...가 biocompatibility라는 용어를 정의합니다.
+B (오답): this criterion은 앞에서 정의한 기준을 가리킬 뿐 새로운 정의가 아닙니다.
+C (오답): 거미줄이 조직과 잘 어울린다는 특징을 설명할 뿐 용어 정의가 아닙니다.
+D (오답): 탄성의 장점을 설명할 뿐 용어를 정의하지 않습니다.
+[근거]
+근거 문장: Researchers have experimented with spider silk as a surgical suture material for use in stitching wounds, praising its strength and biocompatibility—a material's ability to interact with the human body without causing adverse reactions, such as inflammation or rejection.
+구조: 주어 Researchers / 동사 have experimented with / 목적어 spider silk / 수식어 as a surgical suture material (for use in stitching wounds) / 분사구 praising its strength and biocompatibility / 대시 뒤 동격 a material's ability to interact with the human body without causing adverse reactions (= biocompatibility의 정의)
+해석: 연구자들은 거미줄을 상처를 꿰매는 수술용 봉합사로 실험해 왔으며, 그 강도와 생체 적합성, 즉 염증이나 거부 반응 같은 부작용 없이 인체와 상호 작용하는 소재의 능력을 높이 평가했습니다.
+[메모]
+어려운 용어 바로 뒤에 대시나 콤마로 "즉 ~하는 것"을 붙이는 것이 정의의 전형적인 형태입니다. 보기 A의 biocompatibility—a material's ability ...가 그 예입니다. B의 criterion도 정의처럼 보이지만 앞의 정의를 다시 가리키는 지시어일 뿐입니다.
+
+@V 42wvtd
+suture: 봉합사, 봉합
+biocompatibility: 생체 적합성
+adverse reaction: 부작용, 이상 반응
+inflammation: 염증
+rejection: 거부 반응
+criterion: 기준
+
+@Q 1y7u5ss
+[보기별]
+A (오답): 염증 같은 부작용 없이 인체와 상호 작용한다고 했으므로 언급된 내용입니다.
+B (오답): integrates smoothly with human tissues가 그대로 나옵니다.
+C (정답): 기존 봉합사보다 싸다는 비용 이야기는 지문에 없습니다.
+D (오답): 탄성 덕분에 긴장 상태에서 봉합사가 끊어질 위험이 줄어든다고 했습니다.
+[근거]
+근거 문장: Additionally, its natural elasticity helps the sutures adapt to bodily movements, reducing the risk of sutures rupturing under tension.
+구조: 연결어 Additionally / 주어 its natural elasticity / 동사 helps / 목적어 the sutures / 목적격 보어 adapt to bodily movements (help + 목적어 + 동사원형) / 분사구 reducing the risk of sutures rupturing under tension
+해석: 게다가 거미줄의 자연스러운 탄성은 봉합사가 몸의 움직임에 맞춰 늘어나도록 도와, 긴장 상태에서 봉합사가 끊어질 위험을 줄여 줍니다.
+[메모]
+A, B, D는 둘째 문단 앞부분에서 모두 확인됩니다. 보기 D의 less likely to fail when placed under stress는 지문의 reducing the risk of sutures rupturing under tension을 바꾼 말입니다. 비용 이야기는 셋째 문단의 대량 생산 어려움과 엮어 추측하기 쉽지만 봉합사 가격 비교는 나오지 않습니다.
+
+@V 1y7u5ss
+rupture: 파열되다, 끊어지다
+under tension: 긴장 상태에서, 당겨진 상태에서
+integrate with: ~와 통합되다, 잘 어울리다
+immune response: 면역 반응
+incorporate: 포함하다, 통합하다
+
+@Q 1dq3zpf
+[보기별]
+A (오답): 회복을 빠르게 한다(accelerate recovery)고 나옵니다.
+B (정답): 준비하고 붙이기 쉽다는 말은 지문에 없습니다.
+C (오답): 수분을 유지하는 능력(ability to retain moisture)이 있다고 했으므로 잘 마르지 않는다는 뜻입니다.
+D (오답): 약을 넣어 국소 약물 전달을 할 수 있다고 했습니다.
+[근거]
+근거 문장: Spider silk-based bandages can also be infused with medications for localized drug delivery, reducing infection risk and improving treatment outcomes.
+구조: 주어 Spider silk-based bandages / 동사 can also be infused with (수동태) / 목적어 medications / 목적 for localized drug delivery / 분사구 reducing infection risk and improving treatment outcomes
+해석: 거미줄 기반 붕대에는 약물을 스며들게 해 국소적으로 약을 전달할 수도 있으며, 이는 감염 위험을 줄이고 치료 결과를 높여 줍니다.
+[메모]
+상처 드레싱의 장점은 둘째 문단 후반 세 문장에 나옵니다. 보기 C의 do not dry out은 retain moisture를 바꾼 말이라 헷갈리기 쉬우니 같은 뜻인지 꼭 확인합니다. 사용 편의성은 어디에도 없으므로 B가 답입니다.
+
+@V 1dq3zpf
+dressing: (상처) 드레싱
+accelerate: 가속하다, 빠르게 하다
+retain moisture: 수분을 유지하다
+infuse: 스며들게 하다, 주입하다
+localized drug delivery: 국소 약물 전달
+
+@Q k14nt8
+[보기별]
+A (오답): [■1]은 대량 생산이 어렵다는 문장 바로 뒤라서, 거미가 왜 기르기 어려운지 나오기 전에 By contrast로 누에를 비교할 수 없습니다.
+B (정답): [■2] 바로 앞에서 거미가 영역을 지키고 서로 잡아먹어 사육이 어렵다고 했으므로, By contrast로 길들여져 관리하기 쉬운 누에와 대비하기에 알맞습니다.
+C (오답): [■3] 앞은 유전자 변형 세균과 효모를 이용한 합성 방법이라 누에와의 대비가 어색합니다.
+D (오답): [■4]는 연구가 계속된다는 마무리 문장 뒤라서 흐름에 맞지 않습니다.
+[근거]
+근거 문장: Spiders are territorial and cannibalistic, making farming them for silk impractical.
+구조: 주어 Spiders / 동사 are / 보어 territorial and cannibalistic / 분사구 making farming them for silk impractical (make + 목적어 farming them for silk + 목적격 보어 impractical)
+해석: 거미는 영역을 지키려 하고 서로 잡아먹기 때문에 실을 얻으려고 거미를 기르는 것은 현실적이지 않습니다.
+[메모]
+By contrast는 바로 앞 내용과 반대되는 것을 소개할 때 쓰므로, "기르기 어려운 거미" 뒤에 "길들여져 관리하기 쉬운 누에"가 와야 합니다. domesticated and easy to manage가 territorial and cannibalistic과 정확히 반대입니다. C는 silk 생산 이야기라 비슷해 보이지만 대비 대상이 거미가 아니라 합성 기술입니다.
+
+@V k14nt8
+territorial: 영역을 지키려는
+cannibalistic: 동족을 잡아먹는
+impractical: 비현실적인
+domesticated: 길들여진
+synthetic: 합성의
+scale up: 규모를 키우다
+
+@Q 6h4dim
+[보기별]
+A (오답): 화학적 변화가 오랜 매장과 일치한다고 했으므로 자연적으로 생길 수 없었다는 말과 반대입니다.
+B (오답): 과학자들의 검사 때문에 생겼다는 말은 없습니다.
+C (오답): 양식의 불일치는 별개의 논거이며 화학적 변화가 그것을 설명하지 않습니다.
+D (정답): 표면의 화학적 변화가 오랜 기간 땅속에 묻혀 있던 것과 일치한다고 했으므로 대리석이 오래되었음을 시사할 수 있습니다.
+[근거]
+근거 문장: Supporters cited scientific analyses suggesting that the statue's marble is consistent with marble known to have come from ancient Greek quarries and that its surface shows chemical changes consistent with long-term burial.
+구조: 주어 Supporters / 동사 cited / 목적어 scientific analyses / 분사구 suggesting 두 개의 that절(① the statue's marble is consistent with marble known to have come from ancient Greek quarries ② its surface shows chemical changes consistent with long-term burial)
+해석: 지지자들은 조각상의 대리석이 고대 그리스 채석장에서 나온 것으로 알려진 대리석과 일치하고, 표면에 오랜 매장과 일치하는 화학적 변화가 나타난다는 과학적 분석을 근거로 들었습니다.
+[메모]
+첫 문단의 지지자 주장에서 chemical changes consistent with long-term burial이 근거입니다. 오랫동안 묻혀 있었다는 것은 오래된 조각상이라는 뜻이므로 보기 D의 ancient origin으로 이어집니다. 둘째 문단의 "위조자가 대리석을 인공적으로 오래되어 보이게 할 수 있다"는 내용 때문에 A를 고르기 쉽지만, 그것은 자연적으로 생길 수 없다는 뜻이 아닙니다.
+
+@V 6h4dim
+authenticity: 진품 여부, 진위
+quarry: 채석장
+consistent with: ~와 일치하는
+burial: 매장, 묻힘
+acquire: 취득하다, 손에 넣다
+
+@Q z5ld5o
+[보기별]
+A (오답): 6세기 쿠로스에 대한 주장을 반박하려는 것이 아닙니다.
+B (정답): 일부 학자들이 조각상의 뒤섞인 양식을 그리스 조각의 과도기를 반영한 것으로 설명한다는 내용입니다.
+C (오답): 아르카익 시대의 전형적인 조각을 묘사하려는 것이 아니라 이 조각상의 특이한 점을 설명하려는 것입니다.
+D (오답): 예술 양식이 시대에 따라 변한다는 일반론을 펴려는 것이 아닙니다.
+[근거]
+근거 문장: Some scholars also argue that peculiar inconsistencies in the statue's style—it incorporates features from different regions and periods—could reflect a transitional moment in Greek sculpture.
+구조: 주어 Some scholars / 동사 also argue / 목적어 that절(주어 peculiar inconsistencies in the statue's style, 대시 안 it incorporates features from different regions and periods가 설명 / 동사 could reflect / 목적어 a transitional moment in Greek sculpture)
+해석: 일부 학자들은 또한 조각상 양식의 특이한 불일치, 즉 여러 지역과 시대의 특징이 섞여 있는 점이 그리스 조각의 과도기를 반영한 것일 수 있다고 주장합니다.
+[메모]
+주어 Some scholars와 동사 argue에서 보듯, 이 표현은 지지자들이 양식의 불일치를 어떻게 설명하는지 보여 주는 부분입니다. 보기 B의 how some people explain the style이 이를 정리합니다. D는 transitional(과도기의)에서 "양식이 변한다"는 일반론을 떠올리게 하는 함정입니다.
+
+@V z5ld5o
+peculiar: 특이한
+inconsistency: 불일치, 모순
+incorporate: 포함하다
+transitional: 과도기의
+characterize: 특징을 묘사하다
+
+@Q r16h0p
+[보기별]
+A (오답): 6세기에 그리스인이 조각을 적게 만들었다는 말은 없습니다.
+B (오답): 위조자가 대리석을 인공적으로 오래되어 보이게 할 수 있다고 했을 뿐 비슷한 조각을 만든 적이 있다는 말은 없습니다.
+C (오답): 회의론자들은 조각상이 아르카익 요소를 혼란스럽게 모방했다고 봅니다. 관찰자들이 오해했다는 것이 아닙니다.
+D (정답): 여러 쿠로스의 특징이 지나치게 뒤섞여 진품으로 보기 어렵다는 것이 의심의 핵심 이유입니다.
+[근거]
+근거 문장: The Kouros combines traits from several other known sixth-century B.C.E. kouroi in a way that appears too eclectic to be genuine.
+구조: 주어 The Kouros / 동사 combines / 목적어 traits (from several other known sixth-century B.C.E. kouroi가 수식) / 방식 in a way (that appears too eclectic to be genuine이 수식, too ~ to ... = 너무 ~해서 …할 수 없다)
+해석: 이 쿠로스는 알려진 기원전 6세기의 다른 여러 쿠로스의 특징을 섞어 놓았는데, 그 방식이 너무 절충적이어서 진품으로 보기 어렵습니다.
+[메모]
+둘째 문단의 too eclectic to be genuine이 보기 D의 combines styles that are too diverse로 바뀌었습니다. 첫 문단의 양식 불일치(inconsistencies)도 같은 문제를 가리킵니다. B는 마지막 문장의 modern forgers를 이용했지만, 그것은 과학적 증거를 약화하는 보조 논거일 뿐입니다.
+
+@V r16h0p
+skeptic: 회의론자
+contend: 주장하다
+undermine: 약화시키다
+eclectic: 절충적인, 여러 가지가 섞인
+forger: 위조자
+
+@Q zyp4yw
+[보기별]
+A (오답): 대리석을 빨리, 많이 만들 수 있다는 말은 없습니다.
+B (오답): 오히려 위조자가 대리석을 인공적으로 오래되어 보이게 할 수 있다고 했으므로 반대입니다.
+C (정답): 현대 위조자가 대리석을 인공적으로 오래되어 보이게 할 수 있다고 했으므로 실제보다 오래되어 보이게 만들 수 있습니다.
+D (오답): 대리석의 성질이 조각 양식에 영향을 준다는 내용은 없습니다.
+[근거]
+근거 문장: Furthermore, scientists recognize that modern forgers can artificially age marble.
+구조: 연결어 Furthermore / 주어 scientists / 동사 recognize / 목적어 that절(주어 modern forgers / 동사 can artificially age / 목적어 marble)
+해석: 게다가 과학자들은 현대의 위조자가 대리석을 인공적으로 오래되어 보이게 할 수 있다는 것을 인정합니다.
+[메모]
+둘째 문단 마지막 문장이 근거입니다. 여기서 age는 명사 "나이"가 아니라 동사 "오래되어 보이게 하다"라는 점을 알아야 합니다. artificially age가 보기 C의 made to appear older than it actually is로 바뀌었습니다.
+
+@V zyp4yw
+artificially: 인공적으로
+age: (동사) 오래되어 보이게 하다, 나이 들게 하다
+recognize: 인정하다
+imitate: 모방하다
+
+@Q 14wsdnu
+[보기별]
+A (정답): 여러 양식이 뒤섞여 전형적인 쿠로스와 다르고, 과학과 양식 분석 모두 결론을 내지 못해 진품인지 아닌지 알 수 없다는 글 전체의 요지입니다.
+B (오답): 인공적으로 오래되게 할 수 있다는 가능성만 말했지, 실제로 그랬을 것이라고 하지 않았습니다.
+C (오답): 그리스산이지만 아르카익 시대 것이 아닐 것이라는 주장은 없습니다.
+D (오답): 위조되었을 것이라는 회의론자의 한쪽 입장일 뿐, 글은 결론을 내리지 않습니다.
+[근거]
+근거 문장: Because neither scientific analysis nor stylistic evaluation yields decisive results, the question of the Kouros's authenticity remains unresolved.
+구조: 이유 Because neither scientific analysis nor stylistic evaluation yields decisive results (neither A nor B = A도 B도 아닌) / 주어 the question of the Kouros's authenticity / 동사 remains / 보어 unresolved
+해석: 과학적 분석도 양식 평가도 결정적인 결과를 내놓지 못하기 때문에, 쿠로스가 진품인지에 대한 문제는 여전히 풀리지 않은 채 남아 있습니다.
+[메모]
+마지막 한 문장짜리 문단이 결론입니다. remains unresolved가 보기 A의 may or may not be genuine으로, 양식이 뒤섞였다는 점이 not typical로 정리되었습니다. D는 회의론자의 의견만 결론처럼 내세운 보기라 요지 문제의 함정입니다.
+
+@V 14wsdnu
+yield: (결과를) 내다
+decisive: 결정적인
+unresolved: 해결되지 않은
+stylistic: 양식의
+typical: 전형적인
+
+@T 1oduuj4
+몸짓은 언제나 연기에 없어서는 안 될 요소였으며, 감정과 의도를 전달하는 조용하지만 강력한 도구 역할을 해 왔습니다. 영화에 소리가 도입되기 전에 배우들은 과장된 몸짓에 의존해 소통했고, 이는 말을 넘어서는 보편적인 언어가 되었습니다. 이러한 시각적 소통은 무성 영화에서 꼭 필요했으며, 배우들은 움직임만으로 복잡한 이야기를 표현할 수 있었습니다.
+
+현대 연극과 영화에서 몸짓은 대사를 보완하고 사실감을 높이도록 고안된 더 미묘한 장치로 발전했습니다. 눈썹을 살짝 치켜올리거나 손길을 오래 머무르게 하는 것 같은 미묘한 몸짓은 인물의 내적 갈등이나 감정 변화를 드러내, 겉으로 드러난 표현 없이도 의미를 여러 겹 더해 줍니다. 이러한 변화는 연기에서 자연주의로 향하는 더 넓은 흐름을 반영합니다. 자연주의에서는 진정성이 가장 중요하며, 아주 작은 몸짓조차 의도된 것입니다.
+
+흔히 말하듯 큰 표현력에는 큰 책임이 따릅니다. 몸짓에 대한 문화적 해석은 다문화적 상황에서 연기를 더 복잡하게 만듭니다. 한 문화에서 정중하다고 여겨지는 몸짓이 다른 문화에서는 무례하거나 무시하는 것으로 잘못 해석될 수 있습니다. 배우는 다양한 관객의 공감을 얻도록 몸짓을 조정하고 바꿔야 하며, 이것이 노련한 배우를 돋보이게 하는 능력입니다. 이러한 적응력은 몸짓이 단순한 신체 움직임이 아니라 문화적 이해와 공감에 깊이 뿌리내리고 있음을 보여 줍니다.
+
+@T sgbihb
+녹색 지붕, 또는 살아 있는 지붕은 환경적 이점 덕분에 도시 지역에서 점점 주목받고 있습니다. 녹색 지붕은 식물로 덮인 지붕으로, 빗물을 흡수해 유출수를 줄이고 홍수 위험을 최소화함으로써 빗물 관리를 돕습니다. 녹색 지붕의 또 다른 장점은 공기 질을 개선하는 능력입니다. 지붕 위의 식물은 오염 물질을 걸러 내고 먼지를 붙잡습니다. 또한 녹색 지붕은 도시 열섬 현상을 줄여 줍니다. 일반 지붕은 열을 흡수했다가 내뿜어 도시의 기온을 높입니다. 반면 녹색 지붕은 단열을 제공하고 식물과 흙을 통해 수분을 내보내 건물을 더 시원하게 유지합니다. 녹색 지붕은 에너지 효율 면에서도 이점이 있습니다. 흙과 식물이 제공하는 단열 덕분에 겨울에는 난방, 여름에는 냉방의 필요가 줄어 에너지가 절약됩니다. 녹색 지붕은 자외선과 극한의 온도로부터 지붕 자재를 보호해, 그 아래 구조를 더 오랫동안 튼튼하게 유지함으로써 지붕의 수명을 늘릴 수도 있습니다.
+
+마지막으로 녹색 지붕은 도시의 생물 다양성을 지원합니다. 녹색 지붕의 식물층은 녹지가 부족한 도시에서 곤충과 새의 서식지를 만들어 줍니다. 이러한 작은 서식지는 꽃가루 매개 동물의 개체 수를 유지하고 생태계 균형을 촉진하는 데 도움이 됩니다. [A] 녹색 지붕에서는 식량을 재배할 수도 있어 도시 환경의 식량 안보에 기여합니다. [B] 이러한 장점에도 불구하고 녹색 지붕은 설치 비용이 많이 들 수 있습니다. [C] 하지만 많은 도시가 녹색 지붕 도입을 장려하기 위해 혜택을 제공합니다. [D]
+
+@T zjcxpz
+의학 속의 거미줄
+
+거미줄은 강도와 탄성으로 잘 알려진, 자연에서 가장 놀라운 소재 가운데 하나입니다. 강철보다 강하고 잘 늘어나는 거미줄은 연구자들이 그 의학적 가능성을 탐구하도록 영감을 주었습니다.
+
+연구자들은 거미줄을 상처를 꿰매는 수술용 봉합사로 실험해 왔으며, 그 강도와 생체 적합성을 높이 평가했습니다. 생체 적합성이란 염증이나 거부 반응 같은 부작용 없이 인체와 상호 작용하는 소재의 능력을 말합니다. 거미줄은 이 기준을 매우 잘 충족합니다. 거미줄은 인체 조직과 자연스럽게 어우러져 면역 반응을 최소화하고 더 빠른 치유를 돕습니다. 게다가 자연스러운 탄성 덕분에 봉합사가 몸의 움직임에 맞춰 늘어나므로, 긴장 상태에서 봉합사가 끊어질 위험이 줄어듭니다. 거미줄은 회복을 앞당기는 첨단 상처 드레싱으로도 짜여 왔습니다. 생체 적합성과 수분을 유지하는 능력 덕분에 거미줄은 만성 상처와 관절 부상 치료에 이상적입니다. 거미줄 기반 붕대에는 약물을 스며들게 해 국소적으로 약을 전달할 수도 있으며, 이는 감염 위험을 줄이고 치료 결과를 높여 줍니다.
+
+하지만 대량 생산은 어렵습니다. [A] 거미는 영역을 지키려 하고 서로 잡아먹기 때문에 실을 얻으려고 거미를 기르는 것은 현실적이지 않습니다. [B] 과학자들은 유전자를 변형한 세균과 효모를 이용해 거미줄을 합성하는 방법으로 눈을 돌렸지만, 이 기술의 규모를 키우는 일은 여전히 어렵습니다. [C] 연구자들은 거미줄을 더 쉽게 이용할 수 있도록 기술을 계속 다듬고 있습니다. [D]
+
+@T 1avtaqn
+1985년, J. 폴 게티 미술관은 아르카익 시대(기원전 650~480년)의 그리스 쿠로스(벌거벗은 청년의 조각상)라고 믿은 작품을 사들였고, 제작 연대를 대략 기원전 530년으로 추정했습니다. 하지만 게티 쿠로스의 진위는 곧 의문에 부쳐졌습니다. 지지자들은 조각상의 대리석이 고대 그리스 채석장에서 나온 것으로 알려진 대리석과 일치하고, 표면에 오랜 매장과 일치하는 화학적 변화가 나타난다는 과학적 분석을 근거로 들었습니다. 일부 학자들은 또한 조각상 양식의 특이한 불일치, 즉 여러 지역과 시대의 특징이 섞여 있는 점이 그리스 조각의 과도기를 반영한 것일 수 있다고 주장합니다.
+
+회의론자들은 이러한 불일치가 진품이라는 주장을 약화한다고 반박합니다. 이 쿠로스는 알려진 기원전 6세기의 다른 여러 쿠로스의 특징을 섞어 놓았는데, 그 방식이 너무 절충적이어서 진품으로 보기 어렵다는 것입니다. 이들이 보기에 이 조각상은 현대 위조자의 작품, 즉 일관된 조각 전통에서 나온 진짜 작품이 아니라 그리스 아르카익 요소를 어설프게 모방한 것처럼 보입니다. 게다가 과학자들은 현대의 위조자가 대리석을 인공적으로 오래되어 보이게 할 수 있다는 것을 인정합니다.
+
+과학적 분석도 양식 평가도 결정적인 결과를 내놓지 못하기 때문에, 쿠로스의 진위 문제는 여전히 풀리지 않은 채 남아 있습니다.

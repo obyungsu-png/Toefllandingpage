@@ -1,0 +1,397 @@
+@Q 1z0147u
+[보기별]
+A (오답): educational은 "교육적인"으로, 훈련 분야 문맥에서 연상되는 함정입니다.
+B (오답): practical은 "실용적인"으로 새로움이라는 의미가 없습니다.
+C (정답): groundbreaking은 "획기적인, 새 길을 연"이라는 뜻이라 revolutionary와 같습니다.
+D (오답): interesting은 "흥미로운"으로 뜻이 약합니다.
+[근거]
+근거 문장: Augmented reality (AR) has emerged as a groundbreaking tool in the field of human performance technology, particularly in training environments.
+구조: 주어 Augmented reality (AR) / 동사 has emerged (현재완료) / 보어 역할 as a groundbreaking tool / 수식어 in the field of human performance technology, particularly in training environments
+해석: 증강 현실(AR)은 인간 수행 기술 분야, 특히 훈련 환경에서 획기적인 도구로 떠올랐습니다.
+[메모]
+첫 문장이 근거이고, 이어지는 문장들이 AR이 기존 훈련 방식을 크게 바꾼 점을 설명합니다. ground(땅)를 break(깨다), 즉 "처음으로 땅을 파고 새로 시작하다"에서 "획기적인"이라는 뜻이 나왔습니다. A는 training이라는 문맥 단어에 끌리게 만드는 함정입니다.
+
+@Q jjp9zu
+[보기별]
+A (오답): AR은 학습과 기술 습득을 돕는 것이지 인간 능력을 인위적으로 높이는 장치가 아닙니다.
+B (정답): 디지털 정보를 현실에 겹쳐 몰입형 경험을 주어 학습을 돕는다고 했습니다.
+C (오답): 훈련생이 가상 부품을 다룬다고 했지, 미숙한 사람이 실제 복잡한 기계를 다루게 해 준다는 말은 없습니다.
+D (오답): 현실 내용을 디지털로 기록한다는 말은 없고, 반대로 디지털 정보를 현실에 겹칩니다.
+[근거]
+근거 문장: AR overlays digital information on the real world, providing immersive experiences that enhance learning and skill acquisition.
+구조: 주어 AR / 동사 overlays / 목적어 digital information / 수식어 on the real world / 분사구 providing immersive experiences (that enhance learning and skill acquisition이 experiences 수식)
+해석: AR은 현실 세계 위에 디지털 정보를 겹쳐 보여 주어, 학습과 기술 습득을 높이는 몰입형 경험을 제공합니다.
+[메모]
+첫 문단 둘째 문장이 AR의 기능을 정의합니다. immersive experiences가 보기 B의 realistic experiences로, enhance learning이 in a learning environment로 바뀌었습니다. C는 simulate complex machinery operations를 과장해서 실제 기계 조작으로 바꾼 함정입니다.
+
+@Q 1defmy4
+[보기별]
+A (오답): AR이 실제 같은 경험을 준다고 했지, 기존 훈련이 실제 경험을 못 준다는 문제를 말하지는 않았습니다.
+B (정답): 실제 연습에 따르는 위험(risks) 없이 복잡한 과정을 익히게 해 준다고 했습니다.
+C (오답): 많은 학습자가 접근하기 어렵다는 문제는 나오지 않습니다.
+D (오답): 비용 문제는 오히려 AR을 도입할 때의 어려움으로 나옵니다.
+[근거]
+근거 문장: This hands-on approach helps learners understand intricate processes without the risks associated with real-world practice.
+구조: 주어 This hands-on approach / 동사 helps / 목적어 learners / 목적격 보어 understand intricate processes / 수식어 without the risks (associated with real-world practice가 risks 수식)
+해석: 이렇게 직접 해 보는 방식은 실제 연습에 따르는 위험 없이 학습자가 복잡한 과정을 이해하도록 돕습니다.
+[메모]
+첫 문단 넷째 문장이 근거입니다. the risks associated with real-world practice가 보기 B의 physical dangers로 바뀌었고, 항공의 safe yet realistic training environment도 같은 점을 뒷받침합니다. D는 둘째 문단의 substantial investment를 거꾸로 적용한 함정입니다.
+
+@Q 3628w4
+[보기별]
+A (오답): 비상 절차 연습은 항공 분야의 예일 뿐이고, 연구 결과는 여러 활용 전체에 대한 것입니다.
+B (오답): 적응성(adaptability)의 예는 의료와 항공 사례이고, 연구 결과는 그 효과를 뒷받침합니다.
+C (오답): 다른 분야가 늦게 도입한다는 말은 없습니다.
+D (정답): 여러 산업에서 쓰이는 AR이 기억률과 성과를 높인다는 연구로 AR이 산업에 유용하다는 주장을 뒷받침합니다.
+[근거]
+근거 문장: Studies have shown that these AR applications significantly improve retention rates and performance outcomes.
+구조: 주어 Studies / 동사 have shown (현재완료) / 목적어 that절(주어 these AR applications / 동사 improve / 목적어 retention rates and performance outcomes / 부사 significantly)
+해석: 연구에 따르면 이런 AR 활용은 기억률과 성과를 크게 높여 줍니다.
+[메모]
+The adaptability of AR makes it suitable for various industries 뒤에 의료, 항공 예가 나오고, 이어서 연구 결과로 그 효과를 증명하는 흐름입니다. these AR applications는 여러 산업의 활용을 모두 가리키므로 D가 맞습니다. B는 바로 앞 문장의 adaptability를 가져온 함정입니다.
+
+@Q 1w6ulai
+[보기별]
+A (정답): 하드웨어와 소프트웨어 개발에 큰 투자가 필요하고 정확한 맞춤형 콘텐츠를 만들려면 전문 지식이 필요하다고 했습니다.
+B (오답): 전문가들 사이에 정확성을 두고 의견이 갈린다는 말은 없습니다.
+C (오답): 효과가 측정되지 않는다는 말은 없고, 오히려 이점이 undeniable(부인할 수 없다)하다고 했습니다.
+D (오답): 기존 훈련 프로그램이 없다는 말은 없고, 훈련 프로그램에 통합하는 일이 어렵다고 했습니다.
+[근거]
+근거 문장: The technology requires substantial investment in hardware and software development.
+구조: 주어 The technology / 동사 requires / 목적어 substantial investment / 수식어 in hardware and software development
+해석: 이 기술은 하드웨어와 소프트웨어 개발에 상당한 투자가 필요합니다.
+[메모]
+둘째 문단의 However 이후가 문제점입니다. substantial investment가 보기 A의 costs로 바뀌었고, 첫 문단의 customize training scenarios based on individual needs가 making it useful to particular clients와 연결됩니다. D는 integrating AR into training programs라는 표현을 비튼 함정입니다.
+
+@Q o5q2oe
+[보기별]
+A (오답): monitoring은 "감시하다"로 뜻이 다릅니다.
+B (오답): postponing은 "미루다"로 뜻이 다릅니다.
+C (오답): controlling은 "통제하다"로 비슷해 보이지만 "줄인다"는 방향이 분명하지 않습니다.
+D (정답): minimize는 "최소화하다"라는 뜻이라 lowering과 같습니다.
+[근거]
+근거 문장: These are roofs covered with vegetation to help manage stormwater by absorbing rainfall, decreasing runoff, and minimizing flooding risks.
+구조: 주어 These / 동사 are / 보어 roofs (covered with vegetation이 수식) / 목적 to help manage stormwater / 방법 by absorbing rainfall, decreasing runoff, and minimizing flooding risks (동명사 세 개 병렬)
+해석: 이것은 식물로 덮인 지붕으로, 빗물을 흡수하고 유출수를 줄이며 홍수 위험을 최소화해 빗물 관리를 돕습니다.
+[메모]
+첫 문단 둘째 문장이 근거입니다. minimizing이 decreasing runoff와 나란히 놓여 "줄이다"라는 뜻임을 확인할 수 있습니다. C의 controlling은 manage stormwater와 비슷해 보여 고르기 쉽지만, 단어 자체의 뜻은 lowering이 정확합니다.
+
+@Q 1rxjszs
+[보기별]
+A (정답): 일반 지붕이 열을 흡수하고 내뿜어 도시 기온을 높인다고 했으므로 기존 지붕의 특성이 문제를 키웁니다.
+B (오답): 녹색 지붕은 건물을 더 시원하게 한다고 했으므로 반대입니다.
+C (오답): 농촌 지역에 대한 말은 없습니다.
+D (오답): 건물 사이 공간에만 영향을 준다는 말은 없습니다.
+[근거]
+근거 문장: Conventional roofs absorb and radiate heat, increasing urban temperatures.
+구조: 주어 Conventional roofs / 동사 absorb and radiate (두 동사 병렬) / 목적어 heat / 분사구 increasing urban temperatures (결과)
+해석: 일반 지붕은 열을 흡수하고 내뿜어 도시의 기온을 높입니다.
+[메모]
+둘째 문단 넷째 문장이 근거입니다. Conventional roofs가 보기 A의 traditional roofs로, increasing urban temperatures가 add to the problem으로 바뀌었습니다. 다음 문장의 In contrast가 녹색 지붕은 반대로 열을 낮춘다는 것을 보여 주므로 B는 정반대 함정입니다.
+
+@Q xmrts1
+[보기별]
+A (오답): 냉난방 필요를 줄인다(reduces)고 했지 완전히 없앤다(eliminate)는 말은 없습니다.
+B (오답): 꽃가루 매개 곤충의 서식지는 생물 다양성 문단의 내용입니다.
+C (정답): 흙과 식물의 단열 효과와 수분 방출로 건물을 시원하게 하고 냉난방 필요를 줄인다고 했습니다.
+D (오답): 자외선으로부터 지붕 재료를 보호한다고 했지 자외선 대부분을 흡수한다는 말은 없습니다.
+[근거]
+근거 문장: In contrast, green roofs keep buildings cooler by providing insulation and emitting moisture through their plants and soil.
+구조: 연결어 In contrast / 주어 green roofs / 동사 keep / 목적어 buildings / 목적격 보어 cooler / 방법 by providing insulation and emitting moisture (through their plants and soil)
+해석: 반면 녹색 지붕은 식물과 흙을 통해 단열 효과를 주고 수분을 내보내 건물을 더 시원하게 유지합니다.
+[메모]
+둘째 문단 마지막 문장과 셋째 문단의 The insulation provided by soil and plants reduces the need for heating and cooling이 함께 근거입니다. providing insulation and emitting moisture가 보기 C의 offering natural insulation and releasing moisture로 바뀌었습니다. A는 reduce를 eliminate로 과장한 함정입니다.
+
+@Q ak4mxo
+[보기별]
+A (오답): 꽃가루 매개 곤충 수가 늘고 있다는 말은 없고, 유지를 돕는다(sustain)고만 했습니다.
+B (정답): 식물층이 곤충과 새의 서식지를 만든다고 했습니다.
+C (오답): 식량 재배는 그 뒤에 덧붙인 별도의 이점입니다.
+D (오답): 비용 문제는 마지막 문단의 내용이고 식물층과 관계없습니다.
+[근거]
+근거 문장: Their vegetative layers create habitats for insects and birds in cities where green spaces are limited.
+구조: 주어 Their vegetative layers / 동사 create / 목적어 habitats / 수식어 for insects and birds in cities / 관계절 where green spaces are limited (cities 수식)
+해석: 녹색 지붕의 식물층은 녹지가 부족한 도시에서 곤충과 새의 서식지를 만들어 줍니다.
+[메모]
+넷째 문단은 Finally, green roofs support urban biodiversity로 시작하고, 식물층 문장이 그 근거를 보여 줍니다. create habitats for insects and birds가 보기 B의 insect and bird populations can be supported로 바뀌었습니다. A는 sustain을 increase로 바꾼 함정입니다.
+
+@Q 8z9x47
+[보기별]
+A (오답): [A] 자리는 생물 다양성의 이점을 이야기하는 중간이라 유지 관리라는 단점이 끼어들 수 없습니다.
+B (오답): [B]에 넣으면 Additionally가 첫 번째 단점보다 먼저 나와서, 무엇에 덧붙이는지 알 수 없습니다.
+C (정답): 설치 비용이 비싸다는 첫 번째 단점 뒤에 Additionally로 유지 관리라는 두 번째 단점을 더하고, 이어서 However로 도시의 지원책이 나오는 흐름이 자연스럽습니다.
+D (오답): 지원책으로 단점을 정리한 뒤에 다시 단점을 덧붙이면 흐름이 끊깁니다.
+[근거]
+근거 문장: Despite these advantages, green roofs can be costly to install.
+구조: 양보 Despite these advantages / 주어 green roofs / 동사 can be / 보어 costly / 수식어 to install (설치하기에)
+해석: 이런 장점이 있지만 녹색 지붕은 설치 비용이 많이 들 수 있습니다.
+[메모]
+삽입 문장의 Additionally는 같은 성격의 내용을 하나 더 붙일 때 씁니다. 비용(costly to install)과 유지 관리(ongoing maintenance)가 모두 단점이므로 [C]에 들어가야 하고, 그 뒤 However가 두 단점에 대한 해결책을 이어 줍니다. D는 문단 끝이라 무난해 보이지만 However 문장 뒤에 다시 단점이 나오면 논리가 어색해집니다.
+
+@Q ebvf3e
+[보기별]
+A (오답): 행동을 자주 바꿨다고 본 것이 아니라 수동적이라고 보았습니다.
+B (오답): 뿌리 삼출물의 양에 대한 옛 견해는 나오지 않습니다.
+C (오답): 예전에도 식물이 환경 변화에 반응한다고는 보았으므로 생태 요인의 영향을 받지 않았다는 것은 틀립니다.
+D (정답): 식물은 주변과 적극적으로 교류하지 않는 수동적인 생물로 여겨졌다고 했습니다.
+[근거]
+근거 문장: Traditionally, plants were considered passive organisms, reacting to environmental changes rather than actively engaging with their surroundings.
+구조: 부사 Traditionally / 주어 plants / 동사 were considered (수동태) / 보어 passive organisms / 분사구 reacting to environmental changes rather than actively engaging with their surroundings (A rather than B: B가 아니라 A)
+해석: 전통적으로 식물은 주변과 적극적으로 교류하기보다는 환경 변화에 반응만 하는 수동적인 생물로 여겨졌습니다.
+[메모]
+첫 문단 둘째 문장의 Traditionally가 옛 견해를, 다음 문장의 However가 새 발견을 알려 줍니다. rather than actively engaging with their surroundings가 보기 D의 did not actively interact로 바뀌었습니다. C는 reacting to environmental changes를 거꾸로 읽은 함정입니다.
+
+@Q e0csnp
+[보기별]
+A (오답): 애벌레가 해로운 화학 물질을 낸다는 말은 없습니다. 화학 물질을 내는 것은 공격받은 옥수수입니다.
+B (오답): 전기 신호는 식물 몸속을 지나가는 것이며 MBOA와 연결되지 않습니다.
+C (오답): 인간 활동은 나오지 않습니다.
+D (정답): 공격받은 옥수수가 뿌리 삼출물로 경고 화학 물질을 내보내고, 이웃 옥수수가 그에 반응해 MBOA를 만듭니다.
+[근거]
+근거 문장: In response, the neighboring corn plants may release a chemical known as MBOA into their tissues, which makes them less palatable to the caterpillars.
+구조: 연결어 In response / 주어 the neighboring corn plants / 동사 may release / 목적어 a chemical (known as MBOA가 수식) / 수식어 into their tissues / 관계절 , which makes them less palatable to the caterpillars (make + 목적어 + 형용사)
+해석: 이에 반응해 이웃 옥수수는 MBOA라는 화학 물질을 자기 조직 안에 내보내는데, 이것이 애벌레에게 덜 맛있게 만듭니다.
+[메모]
+In response가 무엇에 대한 반응인지 앞 문장을 봐야 합니다. 공격받은 옥수수가 내보낸 화학 물질이고, 문단 첫 문장에서 이 신호가 root exudates에 실려 전달된다고 했으므로 D가 됩니다. A는 caterpillars와 chemicals를 잘못 연결한 함정입니다.
+
+@Q mep9t4
+[보기별]
+A (오답): 이로운 동물을 끌어들인다는 말은 없습니다.
+B (오답): 애벌레 공격을 막는 것은 화학 신호와 MBOA의 역할입니다.
+C (정답): 전기 신호가 식물 안을 지나며 자원 배분을 조절하게 한다고 했으므로 자원을 잘 쓰도록 돕는 것입니다.
+D (오답): 전기 신호는 식물 몸속(through the plant)을 지나가며, 먼 거리의 다른 식물과 소통한다는 말은 없습니다.
+[근거]
+근거 문장: These signals travel through the plant, allowing it to adjust resource allocation.
+구조: 주어 These signals / 동사 travel / 수식어 through the plant / 분사구 allowing it to adjust resource allocation (allow + 목적어 + to부정사, it = the plant)
+해석: 이 신호는 식물 안을 이동하며 식물이 자원 배분을 조절할 수 있게 해 줍니다.
+[메모]
+둘째 문단 중간의 전기 신호 문장 두 개가 근거입니다. adjust resource allocation이 보기 C의 make the best use of available resources로 바뀌었습니다. D는 신호가 식물 밖으로 나간다고 착각하게 만드는 함정입니다.
+
+@Q 1q2b46a
+[보기별]
+A (정답): 다른 식물이 있는 것을 알면 성장 방식을 바꿔 직접적인 경쟁을 피한다고 했습니다.
+B (오답): 뿌리 손상을 막는다는 말은 없습니다. 뿌리는 감지하는 수단일 뿐입니다.
+C (오답): 추가 자원을 찾는다는 말은 없습니다.
+D (오답): 어떤 화학 물질을 낼지 정한다는 말은 없습니다.
+[근거]
+근거 문장: This allows them to alter their growth patterns to avoid direct competition.
+구조: 주어 This (= 뿌리로 다른 식물을 감지하는 것) / 동사 allows / 목적어 them / 목적격 보어 to alter their growth patterns / 목적 to avoid direct competition
+해석: 이를 통해 식물은 성장 방식을 바꿔 직접적인 경쟁을 피할 수 있습니다.
+[메모]
+둘째 문단 마지막 두 문장이 근거입니다. alter their growth patterns to avoid direct competition이 보기 A의 change its growth in a way that reduces competition으로 거의 그대로 바뀌었습니다. B는 through their roots의 roots만 가져온 함정입니다.
+
+@Q 4z2t0d
+[보기별]
+A (오답): highly controversial은 "논란이 많은"으로 뜻이 다릅니다.
+B (오답): in a difficult period는 "힘든 시기"로 뜻이 다릅니다.
+C (오답): looking for funding은 "자금을 찾는"으로 지문에 근거가 없습니다.
+D (정답): in its infancy는 "아기 시절에", 즉 "초기 단계에"라는 뜻이라 at an early stage와 같습니다.
+[근거]
+근거 문장: Despite these discoveries, the study of plant communication is still in its infancy.
+구조: 양보 Despite these discoveries / 주어 the study of plant communication / 동사 is / 보어 still in its infancy (아직 초기 단계에)
+해석: 이런 발견에도 불구하고 식물 소통 연구는 아직 초기 단계입니다.
+[메모]
+마지막 문단 첫 문장이 근거이고, 다음 문장의 continuously uncovering new ways(새로운 방식을 계속 밝혀내는 중)가 아직 시작 단계라는 뜻을 뒷받침합니다. infancy(유아기)가 비유적으로 "초기"를 뜻한다는 점을 기억하세요.
+
+@Q 9eg2xn
+[보기별]
+A (오답): 기존 장비가 쉽게 손상된다는 말은 없습니다.
+B (정답): 전파 망원경은 먼지에 가려진 천체의 신호도 잡는다고 했으므로, 광학 망원경은 먼지 때문에 관측이 방해받는다는 뜻입니다.
+C (오답): 무거운 별을 찾는 데 가장 좋다는 말은 없습니다.
+D (오답): 우주 배경 복사를 찾은 것은 전파 천문학의 성과입니다.
+[근거]
+근거 문장: Unlike optical telescopes, radio telescopes can detect signals from sources obscured by dust or too faint to be seen with traditional instruments.
+구조: 대조 Unlike optical telescopes / 주어 radio telescopes / 동사 can detect / 목적어 signals / 수식어 from sources (obscured by dust or too faint to be seen with traditional instruments가 sources 수식)
+해석: 광학 망원경과 달리 전파 망원경은 먼지에 가려져 있거나 너무 희미해서 기존 장비로는 보이지 않는 천체의 신호도 잡아낼 수 있습니다.
+[메모]
+첫 문단 둘째 문장의 Unlike 비교가 근거입니다. 전파 망원경이 먼지에 가려진(obscured by dust) 천체를 볼 수 있다는 말은 곧 광학 망원경은 그렇지 못하다는 뜻이고, 이를 보기 B가 interferes with optical detection으로 표현했습니다. D는 전파 천문학의 성과를 광학 망원경에 붙인 함정입니다.
+
+@Q bouk6j
+[보기별]
+A (정답): transformative는 "크게 바꿔 놓는"이라는 뜻이라 획기적이라는 groundbreaking과 가장 가깝습니다.
+B (오답): exciting은 "신나는"으로 감정을 나타낼 뿐 변화의 크기를 뜻하지 않습니다.
+C (오답): concerning은 "걱정스러운"으로 뜻이 다릅니다.
+D (오답): startling은 "깜짝 놀라게 하는"으로 뜻이 다릅니다.
+[근거]
+근거 문장: This branch of astronomy has led to transformative discoveries, including the detection of cosmic microwave background radiation, a faint glow left over from the Big Bang, which has enabled scientists to reconstruct the universe's early conditions.
+구조: 주어 This branch of astronomy / 동사 has led to / 목적어 transformative discoveries / 수식어 including the detection of cosmic microwave background radiation / 동격 a faint glow (left over from the Big Bang이 수식) / 관계절 which has enabled scientists to reconstruct the universe's early conditions
+해석: 천문학의 이 분야는 빅뱅 뒤에 남은 희미한 빛인 우주 마이크로파 배경 복사의 발견을 비롯해 판도를 바꾼 발견들로 이어졌고, 이 발견 덕분에 과학자들은 우주의 초기 상태를 재구성할 수 있게 되었습니다.
+[메모]
+첫 문단 마지막 문장이 근거입니다. 우주의 초기 상태를 재구성하게 해 준 발견이므로 "이해를 크게 바꾼"이라는 뜻입니다. B와 D도 대단한 발견이라는 느낌을 주지만, transform(바꾸다)의 핵심 의미인 "큰 변화"를 담은 것은 groundbreaking입니다.
+
+@Q 13h9a3t
+[보기별]
+A (오답): 우주 배경 복사로 우주의 초기 상태를 재구성한다고 했습니다.
+B (정답): 폭발한 별의 잔해인 펄서를 연구한다고 했을 뿐, 별의 폭발을 막는 방법은 나오지 않습니다.
+C (오답): 펄서 관측이 별의 마지막 단계를 이해하는 데 도움이 된다고 했습니다.
+D (오답): 극한 조건에서 물질이 어떻게 행동하는지 이해하는 데 도움이 된다고 했습니다.
+[근거]
+근거 문장: Observing pulsars helps scientists understand the end stages of stellar life and the behavior of matter under extreme conditions.
+구조: 주어 Observing pulsars (동명사구) / 동사 helps / 목적어 scientists / 목적격 보어 understand the end stages of stellar life and the behavior of matter under extreme conditions (두 목적어 병렬)
+해석: 펄서를 관측하면 과학자들이 별의 생애 마지막 단계와 극한 조건에서 물질이 어떻게 행동하는지 이해하는 데 도움이 됩니다.
+[메모]
+첫 문단 끝과 둘째 문단 셋째 문장에 연구 대상 세 가지가 모두 나옵니다. 펄서는 massive stars that have exploded(이미 폭발한 별)의 잔해이므로, 폭발을 "막는" 연구와는 관계가 없습니다. 지문의 exploded라는 단어를 보고 B를 지문에 있는 내용으로 착각하지 않도록 주의하세요.
+
+@Q gm6zfx
+[보기별]
+A (정답): 외딴 곳과 전파 정숙 지역으로 대응하지만 무선 기술의 확산이 계속 위협이 된다고 했으므로 문제가 곧 끝나지 않는다는 뜻입니다.
+B (오답): 생각보다 심각하지 않다는 것이 아니라 serious threat라고 했으므로 반대입니다.
+C (오답): 광학 망원경이 더 믿을 만하다는 주장은 없습니다.
+D (오답): 천문학자의 정교한 장비를 강조하려는 것이 아닙니다.
+[근거]
+근거 문장: To combat this, observatories are often located in remote areas and protected by radio quiet zones, but the global spread of wireless technology continues to pose a serious threat.
+구조: 목적 To combat this / 주어 observatories / 동사 are located ... and protected (수동태 두 개 병렬) / 수식어 in remote areas, by radio quiet zones + 대조 but + 주어 the global spread of wireless technology / 동사 continues / 목적어 to pose a serious threat
+해석: 이에 맞서기 위해 관측소는 흔히 외딴 지역에 세워지고 전파 정숙 지역으로 보호받지만, 전 세계적인 무선 기술의 확산은 여전히 심각한 위협이 되고 있습니다.
+[메모]
+마지막 문장의 but 뒤가 근거입니다. continues to pose a serious threat가 보기 A의 not likely to end soon으로 바뀌었습니다. 대책을 소개한 뒤 but으로 한계를 말하는 구조라서, 대책만 보고 B를 고르면 안 됩니다.
+
+@Q 1izpy2i
+[보기별]
+A (오답): 광학 망원경을 다시 쓰자는 말은 없습니다.
+B (오답): 무선 공유기의 주파수를 제한한다는 말은 없습니다.
+C (정답): 관측소를 외딴 지역에 세운다고 했으므로 도시에서 멀리 두는 것입니다.
+D (오답): 전파 정숙 지역은 공간을 보호하는 것이지, 무선 기기 사용을 금지하는 시간을 정한다는 말은 없습니다.
+[근거]
+근거 문장: To combat this, observatories are often located in remote areas and protected by radio quiet zones, but the global spread of wireless technology continues to pose a serious threat.
+구조: 목적 To combat this (this = 전파 오염) / 주어 observatories / 동사 are located and protected / 수식어 in remote areas, by radio quiet zones / but 이하 대조
+해석: 이에 맞서기 위해 관측소는 흔히 외딴 지역에 세워지고 전파 정숙 지역으로 보호받지만, 전 세계적인 무선 기술의 확산은 여전히 심각한 위협이 되고 있습니다.
+[메모]
+To combat this가 해결책을 알려 주는 신호입니다. located in remote areas가 보기 C의 far away from urban areas로 바뀌었습니다. D는 radio quiet zones의 quiet를 "조용한 시간"으로 바꾼 함정입니다.
+
+@V 1z0147u
+augmented reality: 증강 현실
+groundbreaking: 획기적인
+revolutionary: 혁명적인, 획기적인
+emerge as: ~로 떠오르다
+
+@V jjp9zu
+overlay: 겹쳐 놓다
+immersive: 몰입하게 하는
+skill acquisition: 기술 습득
+simulate: 모의로 재현하다
+interact with: ~와 상호 작용하다
+
+@V 1defmy4
+hands-on: 직접 해 보는, 실습의
+intricate: 복잡한
+associated with: ~와 관련된
+authentic: 진짜의, 실제와 같은
+inaccessibility: 접근하기 어려움
+
+@V 3628w4
+adaptability: 적응성, 여러 상황에 맞출 수 있는 성질
+anatomy: 해부학적 구조
+emergency protocol: 비상 대응 절차
+retention rate: 기억 유지율
+performance outcome: 성과
+
+@V 1w6ulai
+integrate A into B: A를 B에 통합하다
+substantial: 상당한
+investment: 투자
+expertise: 전문 지식
+hurdle: 장애물
+undeniable: 부인할 수 없는
+
+@V o5q2oe
+vegetation: 식물, 초목
+stormwater: 빗물
+runoff: 유출수 (땅에 스며들지 않고 흘러가는 물)
+minimize: 최소화하다
+
+@V 1rxjszs
+urban heat island effect: 도시 열섬 현상
+conventional: 일반적인, 기존의
+radiate: 내뿜다, 방출하다
+add to: ~을 더 크게 만들다
+
+@V xmrts1
+insulation: 단열
+emit moisture: 수분을 내보내다
+energy savings: 에너지 절약
+lifespan: 수명
+shield A from B: A를 B로부터 보호하다
+UV radiation: 자외선
+
+@V ak4mxo
+biodiversity: 생물 다양성
+vegetative layer: 식물층
+habitat: 서식지
+pollinator: 꽃가루 매개 동물
+ecological balance: 생태계 균형
+
+@V 8z9x47
+ongoing maintenance: 지속적인 유지 관리
+drainage: 배수
+structural integrity: 구조적 안전성
+costly: 비용이 많이 드는
+incentive: 혜택, 장려책
+adoption: 도입
+
+@V ebvf3e
+passive: 수동적인
+organism: 생물
+engage with: ~와 관계를 맺다
+surroundings: 주변 환경
+mistaken view: 잘못된 견해
+
+@V e0csnp
+root exudate: 뿌리 삼출물 (뿌리에서 흘러나오는 물질)
+caterpillar: 애벌레
+tissue: (생물의) 조직
+palatable: 맛있는, 먹기 좋은
+in response: 반응하여
+
+@V mep9t4
+electrical signal: 전기 신호
+resource allocation: 자원 배분
+adjust: 조절하다
+make the best use of: ~을 최대한 활용하다
+
+@V 1q2b46a
+detect: 감지하다
+presence: 존재
+alter: 바꾸다
+growth pattern: 성장 방식
+direct competition: 직접적인 경쟁
+
+@V 4z2t0d
+in its infancy: 초기 단계에
+uncover: 밝혀내다
+continuously: 계속해서
+controversial: 논란이 많은
+
+@V 9eg2xn
+celestial object: 천체
+optical telescope: 광학 망원경
+obscured by: ~에 가려진
+faint: 희미한
+susceptible to: ~에 취약한
+
+@V bouk6j
+transformative: 큰 변화를 가져오는
+cosmic microwave background radiation: 우주 마이크로파 배경 복사
+left over from: ~에서 남은
+reconstruct: 재구성하다
+startling: 깜짝 놀라게 하는
+
+@V 13h9a3t
+pulsar: 펄서 (빠르게 도는 중성자별)
+neutron star: 중성자별
+remnant: 잔해, 남은 것
+stellar: 별의
+at regular intervals: 일정한 간격으로
+
+@V gm6zfx
+interference: 간섭, 방해
+overwhelm: 압도하다, 묻어 버리다
+pose a threat: 위협이 되다
+global spread: 전 세계적인 확산
+
+@V 1izpy2i
+combat: 맞서다, 대처하다
+observatory: 관측소, 천문대
+remote area: 외딴 지역
+radio quiet zone: 전파 정숙 지역
+mandate: 의무화하다
+prohibit: 금지하다

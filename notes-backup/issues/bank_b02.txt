@@ -1,0 +1,7 @@
+fcm136, 1z0zb70, 1f3jusz, buhbkd, 1qnee15, 7e8b8s, 1qhm4d3, hdawuo (sets ttm-118 ~ ttm-126): passage text is cut off mid-sentence at the end (2m7oed ends without a period). Translations end with "…".
+1pwne0e (2026-07-07 social-structures): broken words in passage "show casing", "stu dying", "research ers".
+9eh7sr (2026-07-11 fungi-in-ecosystems): "fungi obtain by decomposing" is missing the object (nutrients); the other version l2j833 has it.
+1w0q8bp (ttm-202 sodium-ion-batteries): "where ... widely availability matters" is ungrammatical (wide availability).
+14rsa1b (conservation-ecology): last sentence "Corridor creation connects fragmented habitats, while monitoring local ecosystems and wildlife populations." has no subject for "monitoring".
+1v3gxfs (tpo2-vibrio-bacteria-risks, P=64ondd): question says "paragraph 3", but this version of the passage has only 2 paragraphs (the climate-change sentences are in paragraph 2). Not yet written.
+c9plu "black-andwhite", 1pxwbax "eighteenthcentury", onnuxk "lowpressure", 1v8z8u4 "longterm": missing hyphen/space typos in passages.

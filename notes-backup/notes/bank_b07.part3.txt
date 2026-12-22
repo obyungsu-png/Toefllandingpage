@@ -1,0 +1,259 @@
+@Q e4awzp
+[보기별]
+A (정답): pivotal은 '중심이 되는, 아주 중요한'이라는 뜻이라 critical과 같습니다.
+B (오답): unexpected(예상치 못한)는 변화가 얼마나 중요한지가 아니라 의외성을 말합니다.
+C (오답): temporary(일시적인)는 독자와의 소통이 현대 글쓰기의 핵심 요소가 되었다는 결론과 맞지 않습니다.
+D (오답): positive(긍정적인)는 좋고 나쁨을 말할 뿐이고, 지문은 이 변화가 끊임없는 조정을 요구한다는 부담도 함께 말합니다.
+[근거]
+근거 문장: A pivotal change is the heightened focus on audience interactivity.
+구조: 주어 A pivotal change / 동사 is / 보어 the heightened focus on audience interactivity
+해석: 중요한 변화 하나는 독자와의 상호 작용에 더 많은 관심을 기울이게 되었다는 것입니다.
+[메모]
+둘째 문단 마지막 문장 "Interaction between writers and readers thus becomes a crucial element"의 crucial이 pivotal을 다시 말해 줍니다. 문단 끝의 정리 문장이 앞의 어려운 단어를 풀어 주는 경우가 많으니 함께 읽으세요.
+
+@V e4awzp
+pivotal: 중심이 되는, 매우 중요한
+heightened: 높아진, 강화된
+interactivity: 상호 작용성
+crucial: 결정적인, 매우 중요한
+critical: 결정적인, 중대한
+
+@Q y6gmlo
+[보기별]
+A (오답): 어조와 내용을 함께 바꿔야 한다고 했을 뿐, 어조가 내용보다 중요해진다는 말은 없습니다.
+B (오답): 독자가 좋아하는 작가의 문체를 흉내 낸다는 내용은 없습니다.
+C (정답): 독자 반응에 맞춰 문체를 바꾸면 더 역동적인 글이 된다고 했으므로, 반응을 잘 반영하는 글이 좋은 결과를 얻는다는 뜻입니다.
+D (오답): 쉬운 비격식 언어는 셋째 문단의 언어 변화 이야기이고, 상호 작용의 효과가 아닙니다.
+[근거]
+근거 문장: This can lead to more dynamic writing but requires constant shifts in tone and content.
+구조: 주어 This (독자 반응에 맞춰 문체를 조정하는 것) / 동사1 can lead to / 목적어1 more dynamic writing / but / 동사2 requires / 목적어2 constant shifts in tone and content
+해석: 이렇게 하면 글이 더 역동적이 될 수 있지만, 어조와 내용을 끊임없이 바꿔야 합니다.
+[메모]
+둘째 문단에서 작가는 독자 반응에 따라 문체를 조정하고(adjusting their style in response to audience feedback), 그 결과 글이 더 역동적이 됩니다. 이것이 보기 C의 dynamic and responsive material로 바뀌었습니다. A는 tone and content를 서로 비교하는 것처럼 비튼 함정입니다.
+
+@V y6gmlo
+be mindful of: ~을 신경 쓰다, 유념하다
+in response to: ~에 반응하여
+dynamic: 역동적인
+responsive: 반응을 잘 반영하는
+imitate: 흉내 내다
+
+@Q 1gjep54
+[보기별]
+A (정답): 인쇄 매체의 문체가 더 격식을 갖추게 되었다는 말은 없습니다. 인쇄 매체는 디지털 매체와 대조하려고 한 번 나올 뿐입니다.
+B (오답): 작가가 온라인에서 독자의 반응을 살피며 소통한다고 했습니다.
+C (오답): 줄임말, 속어, 이모지가 새로 들어오고 있다고 했습니다.
+D (오답): 비격식 언어와 명확성 사이의 균형이 과제라고 했으므로 온라인 글이 덜 격식적으로 변하고 있습니다.
+[근거]
+근거 문장: Unlike traditional print media, digital platforms enable instantaneous sharing, forcing writers to adapt their craft.
+구조: 대조 Unlike traditional print media / 주어 digital platforms / 동사 enable / 목적어 instantaneous sharing / 분사구 forcing writers to adapt their craft (결과)
+해석: 기존의 인쇄 매체와 달리 디지털 플랫폼은 즉각적인 공유를 가능하게 해, 작가들이 글 쓰는 기술을 바꿀 수밖에 없게 만듭니다.
+[메모]
+print media는 첫 문단에서 대조 대상으로만 나오고 그 변화는 다루지 않습니다. B는 둘째 문단, C와 D는 셋째 문단의 abbreviations, slang, emojis와 informal language에서 확인됩니다. 지문에 나온 단어(print media, formal)를 섞어 만든 보기를 조심하세요.
+
+@V 1gjep54
+instantaneous: 즉각적인
+craft: (글쓰기 등의) 기술, 솜씨
+abbreviation: 줄임말, 약어
+slang: 속어
+informal: 격식 없는, 비공식적인
+
+@Q lc1m2x
+[보기별]
+A (오답): 전통적인 문체를 지켜 준다는 말은 없습니다. 오히려 텍스트를 넘어서는 이야기를 만든다고 했습니다.
+B (정답): 시각·청각 효과의 매력 때문에 핵심 메시지가 가려질 수 있다고 했으므로 독자의 주의를 흩뜨릴 수 있습니다.
+C (오답): 이해를 '보장한다'는 지나친 표현이고, 지문은 오히려 신중한 평가가 필요하다고 했습니다.
+D (오답): 글쓰기 과정이 단순해진다는 내용은 없습니다. seamlessly(매끄럽게)를 쉽다는 뜻으로 오해하게 만드는 함정입니다.
+[근거]
+근거 문장: However, this integration calls for careful evaluation of how these elements impact the core message, which can sometimes be overshadowed by the allure of visual and auditory effects.
+구조: 연결어 However / 주어 this integration / 동사 calls for / 목적어 careful evaluation of how these elements impact the core message (간접의문문) / 관계절 which can sometimes be overshadowed by the allure of visual and auditory effects (the core message를 수식)
+해석: 하지만 이런 결합은 이 요소들이 핵심 메시지에 어떤 영향을 주는지 신중하게 평가할 것을 요구하는데, 핵심 메시지가 때로는 시각적·청각적 효과의 매력에 가려질 수 있기 때문입니다.
+[메모]
+마지막 문장의 overshadowed by the allure(매력에 가려지다)가 보기 B의 become a distraction으로 바뀌었습니다. C의 guarantees처럼 지나치게 강한 표현은 대부분 오답입니다.
+
+@V lc1m2x
+seamlessly: 매끄럽게
+immersive: 몰입감 있는
+overshadow: 가리다, 무색하게 하다
+allure: 매력
+distraction: 주의를 흩뜨리는 것
+
+@Q 17rww3t
+[보기별]
+A (오답): [A] 앞은 디지털 플랫폼이 작가에게 적응을 강요한다는 내용이라, 아직 such limitations가 가리킬 구체적인 제약(짧게 쓰기)이 나오지 않았습니다.
+B (정답): 바로 앞의 '블로그와 트윗은 간결함을 우선한다'는 제약을 such limitations가 받고, On the other hand로 그 제약의 좋은 면을 말합니다.
+C (오답): [C] 앞은 독자와의 상호 작용이 중요해졌다는 문장이라 제약(limitations)과 이어지지 않습니다.
+D (오답): [D] 앞은 독자 반응에 따라 문체를 조정한다는 내용이라 창의성 이야기가 들어갈 흐름이 아닙니다.
+[근거]
+근거 문장: Blogs, tweets, and other forms prioritize brevity.
+구조: 주어 Blogs, tweets, and other forms / 동사 prioritize / 목적어 brevity
+해석: 블로그, 트윗 같은 형식은 간결함을 가장 중요하게 여깁니다.
+[메모]
+such limitations처럼 앞 내용을 가리키는 말이 있으면 그 말이 받을 대상을 먼저 찾아야 합니다. 간결함을 우선한다는 것은 길게 쓸 수 없다는 제약이고, On the other hand가 그 단점과 장점을 대조합니다. [A]는 adapt their craft 때문에 끌리지만 아직 구체적인 제약이 나오기 전입니다.
+
+@V 17rww3t
+brevity: 간결함
+prioritize: 우선시하다
+limitation: 제약, 한계
+encourage: 북돋우다, 장려하다
+
+@T 1kmj7dl
+디지털 매체가 떠오르면서 글쓰기 방식이 바뀌었고, 새로운 장르와 과제가 생겨났습니다. 기존의 인쇄 매체와 달리 디지털 플랫폼은 즉각적인 공유를 가능하게 해, 작가들이 글 쓰는 기술을 바꿀 수밖에 없게 만듭니다. 블로그, 트윗 같은 형식은 간결함을 가장 중요하게 여깁니다.
+
+중요한 변화 하나는 독자와의 상호 작용에 더 많은 관심을 기울이게 되었다는 것입니다. 이제 작가는 자기 글이 온라인에서 어떻게 받아들여지고 논의되는지 신경 쓰면서, 독자 반응에 따라 문체를 조정해야 합니다. 이렇게 하면 글이 더 역동적이 될 수 있지만, 어조와 내용을 끊임없이 바꿔야 합니다. 따라서 작가와 독자 사이의 상호 작용은 현대 글쓰기에서 매우 중요한 요소가 됩니다.
+
+디지털 매체는 언어의 변화에도 영향을 미쳐, 줄임말과 속어, 이모지를 의사소통 도구로 들여옵니다. 작가는 격식 없는 언어를 쓰면서도 명확성과 전문성을 유지해야 하는 과제를 안고 있습니다. 이런 언어 변화는 글을 풍성하게 하지만 언어 규범을 지키는 문제에 대한 우려도 낳습니다.
+
+이 모든 혼란과 함께 디지털 매체는 혁신의 길도 열어 줍니다. 작가는 멀티미디어 요소를 매끄럽게 결합해 텍스트를 넘어서는 몰입감 있는 이야기를 만들 수 있습니다. 하지만 이런 결합은 이 요소들이 핵심 메시지에 어떤 영향을 주는지 신중하게 평가할 것을 요구하는데, 핵심 메시지가 때로는 시각적·청각적 효과의 매력에 가려질 수 있기 때문입니다.
+
+@Q rvaqz0
+[보기별]
+A (오답): cost(비용)는 언급되지 않았고, 실험 단계라는 이유와도 맞지 않습니다.
+B (정답): feasibility는 '실현 가능성'이라는 뜻이라 실제로 작동하고 쓸 수 있는지를 뜻하는 workability와 같습니다.
+C (오답): specialty(전문 분야)는 문맥과 관계가 없습니다.
+D (오답): risk(위험)는 뒤에 나오는 unintended consequences와 관련된 말이라 끌리지만 feasibility의 뜻은 아닙니다.
+[근거]
+근거 문장: Technological feasibility is a concern, as many techniques are experimental.
+구조: 주어 Technological feasibility / 동사 is / 보어 a concern / 이유 as many techniques are experimental (as = ~때문에)
+해석: 많은 기술이 아직 실험 단계라서 기술적 실현 가능성이 우려됩니다.
+[메모]
+이유절 as many techniques are experimental이 단서입니다. 아직 실험 중이라서 걱정되는 것은 '실제로 될지'이므로 workability가 맞습니다. 형용사 feasible(실현 가능한)과 함께 기억하세요.
+
+@V rvaqz0
+feasibility: 실현 가능성
+experimental: 실험 단계의
+concern: 우려, 걱정
+workability: 실행 가능성
+
+@Q kf4v0q
+[보기별]
+A (오답): [A] 앞은 어려움이 있다고 문제를 소개하는 문장이라 장기적 영향 평가가 나오기에는 이릅니다.
+B (오답): [B] 앞은 기술적 실현 가능성의 문제라 impacts(영향)와 바로 이어지지 않습니다.
+C (오답): [C] 앞은 누가 통제하고 영향을 어떻게 감시하느냐는 관리 문제이고, 바로 뒤 Additionally가 새 문제를 덧붙이므로 이 사이에 넣으면 흐름이 끊깁니다.
+D (정답): 의도하지 않은 결과가 오히려 해를 끼칠 수 있다는 경고 바로 뒤에, 그러니 장기적 영향을 신중하게 평가해야 한다는 말이 자연스럽게 이어집니다.
+[근거]
+근거 문장: Additionally, unintended consequences may arise, causing more harm than good.
+구조: 연결어 Additionally / 주어 unintended consequences / 동사 may arise / 분사구 causing more harm than good (결과)
+해석: 또한 의도하지 않은 결과가 생겨 득보다 실이 더 클 수도 있습니다.
+[메모]
+unintended consequences(뜻밖의 결과)와 넣을 문장의 long-term impacts가 짝을 이룹니다. 문제를 말한 뒤 '신중한 고려가 필요하다'는 대응이 오고, 다음 문장 Despite these challenges로 문단이 전환됩니다. [C]는 how impacts are monitored의 impacts 때문에 끌리지만 뒤의 Additionally 문장과 흐름이 끊깁니다.
+
+@V kf4v0q
+unintended consequence: 의도하지 않은 결과
+more harm than good: 득보다 실이 많은
+assess: 평가하다
+long-term: 장기적인
+
+@Q 12ogypv
+[보기별]
+A (오답): 밝은 색 병(brightly colored bottles)과 독특한 색이 눈길을 끄는 포장입니다.
+B (오답): memorable labels가 기억하기 쉬운 라벨입니다.
+C (정답): 할인을 해 준다는 말은 1문단에 없습니다.
+D (오답): 눈높이 진열과 계산대 근처 배치가 눈에 잘 띄는 위치에 두는 방법입니다.
+[근거]
+근거 문장: Producers rely on behavioral economics to influence customer choice, and for soft drinks, distinctive colors and memorable labels have been shown to generate customer interest.
+구조: 주어1 Producers / 동사1 rely on / 목적어1 behavioral economics / 목적 to influence customer choice + and + 주어2 distinctive colors and memorable labels / 동사2 have been shown (현재완료 수동태) / 보어 to generate customer interest
+해석: 생산자들은 소비자의 선택에 영향을 주려고 행동 경제학을 활용하는데, 청량음료의 경우 독특한 색과 기억에 남는 라벨이 소비자의 관심을 끄는 것으로 밝혀졌습니다.
+[메모]
+A와 B는 1문단 첫째·둘째 문장, D는 셋째 문장의 at eye level ... near checkout areas에서 확인됩니다. 가격이나 할인은 지문 어디에도 없어 C가 답입니다. spontaneous purchasing(충동구매)이라는 말 때문에 할인을 떠올리기 쉬우니 조심하세요.
+
+@V 12ogypv
+behavioral economics: 행동 경제학
+distinctive: 독특한, 눈에 띄는
+memorable: 기억에 남는
+eye level: 눈높이
+checkout area: 계산대
+spontaneous purchasing: 충동구매
+
+@Q fgzkzd
+[보기별]
+A (오답): success(성공)는 반대 상황입니다. 같은 방법이 건강 음료에서는 성과가 좋지 않다고 했습니다.
+B (오답): promotion(홍보)은 앞 문장의 promote에서 떠올린 함정입니다.
+C (오답): strategy(전략)는 approaches를 다시 말한 것일 뿐 '차이'를 뜻하지 않습니다.
+D (정답): discrepancy는 '차이, 불일치'라는 뜻으로, 청량음료에서는 통하는 방법이 건강 음료에서는 통하지 않는 차이를 가리킵니다.
+[근거]
+근거 문장: However, the same approaches often underperform when used to promote healthier beverage options like low-sugar drinks and sports beverages.
+구조: 연결어 However / 주어 the same approaches / 동사 underperform (often이 수식) / 조건 when used to promote healthier beverage options (like low-sugar drinks and sports beverages가 예시)
+해석: 그러나 같은 방법을 저당 음료나 스포츠 음료 같은 더 건강한 음료를 홍보하는 데 쓰면 성과가 떨어지는 경우가 많습니다.
+[메모]
+this discrepancy는 바로 앞 문장의 내용, 즉 같은 방법이 청량음료와 건강 음료에서 다른 결과를 낸다는 점을 가리킵니다. 그래서 '차이'입니다. 이어지는 문장도 While 구문으로 둘을 대조하므로 뜻을 확인할 수 있습니다.
+
+@V fgzkzd
+discrepancy: 차이, 불일치
+underperform: 기대만큼 성과를 못 내다
+promote: 홍보하다
+low-sugar: 저당의
+
+@Q 1au1bfm
+[보기별]
+A (오답): 건강 음료도 즐거움과 연결된다고 바꿔 원문과 다릅니다. 원문에서 건강 음료는 기능적이거나 의무적인 것으로 여겨집니다.
+B (오답): 청량음료가 즐거움과 기능 둘 다와 연결된다는 말은 없습니다. function은 건강 음료에 대한 설명입니다.
+C (오답): 건강 음료와의 대조라는 핵심 정보가 빠졌습니다.
+D (정답): 청량음료는 즐거움과 연결되어 충동적 행동과 맞고, 건강 음료는 기능적으로 여겨져 같은 반응을 끌어내지 못한다는 원문의 대조를 그대로 담았습니다.
+[근거]
+근거 문장: While soft drinks are associated with pleasure, making them naturally align with the impulsive tendencies that behavioral economics seeks to activate, health-oriented beverages are often viewed as functional or even obligatory—associations that do not elicit the same automatic, emotion-driven response.
+구조: 대조 While soft drinks are associated with pleasure (making them naturally align with the impulsive tendencies ...: 결과 분사구, that behavioral economics seeks to activate가 tendencies 수식) / 주어 health-oriented beverages / 동사 are viewed (often이 수식, 수동태) / 보어 as functional or even obligatory / 대시 뒤 동격 associations that do not elicit the same automatic, emotion-driven response
+해석: 청량음료는 즐거움과 연결되어 행동 경제학이 자극하려는 충동적 성향과 자연스럽게 맞아떨어지지만, 건강 지향 음료는 흔히 기능적이거나 심지어 의무적인 것으로 여겨지는데, 이런 연상은 똑같이 자동적이고 감정에 이끌린 반응을 끌어내지 못합니다.
+[메모]
+문장 요약 문제는 While로 나뉜 두 부분(청량음료와 건강 음료)을 모두 담아야 합니다. D는 pleasure와 functional의 대조, do not elicit the same response까지 빠짐없이 옮겼습니다. C처럼 한쪽만 말하는 보기는 핵심 정보를 빠뜨린 오답입니다.
+
+@V 1au1bfm
+be associated with: ~과 연결되다
+impulsive: 충동적인
+obligatory: 의무적인
+elicit: 끌어내다
+health-oriented: 건강 지향의
+align with: ~과 맞아떨어지다
+
+@Q 1avo18v
+[보기별]
+A (오답): 광고하기 어려운 제품의 예가 아니라, 이성적인 정보로 광고하는 제품의 예입니다.
+B (정답): '건강 음료 매출을 어떻게 늘릴까?'라는 질문 바로 뒤에 자외선 차단제를 들어, 기능성 제품을 파는 방법을 보여 줍니다.
+C (오답): 건강 제품이 잘 안 팔리는 이유는 2문단에서 이미 설명했고, 자외선 차단제는 해결 방향을 보여 주려는 예입니다.
+D (오답): 감정적인 이야기는 부차적인 역할만 한다고 했으므로 반대입니다.
+[근거]
+근거 문장: How, then, can producers boost sales figures of health-oriented drinks?
+구조: 의문사 How / 연결어 then / 조동사 can / 주어 producers / 동사 boost / 목적어 sales figures of health-oriented drinks
+해석: 그렇다면 생산자는 건강 지향 음료의 매출을 어떻게 늘릴 수 있을까요?
+[메모]
+3문단 첫 문장의 질문 바로 뒤에 Consider sunscreen이 나오므로, 자외선 차단제는 질문에 대한 답을 보여 주는 비유입니다. 둘 다 기능적인 제품이라는 공통점이 연결 고리입니다. D는 Emotional storytelling이라는 단어를 그대로 썼지만 secondary role이라는 말과 반대입니다.
+
+@V 1avo18v
+boost: 늘리다, 끌어올리다
+sales figures: 매출액
+sunscreen: 자외선 차단제
+functional: 기능적인
+
+@Q 1f8vaxu
+[보기별]
+A (오답): 청량음료와 같은 충동 유도 전략은 건강 음료에서 성과가 떨어진다고 했으므로 반대입니다.
+B (정답): 자외선 차단제처럼 지속 시간, 안전성 같은 이성적 기준에 맞춘 명확한 정보 전달이 효과적이라는 점을 암시합니다.
+C (오답): 감정적인 이야기는 부차적인 역할(secondary role)이라고 했습니다.
+D (오답): 건강 음료는 즐거움보다 기능과 연결되어 있다는 것이 글의 요지라, 즐거움을 강조하라는 말은 지문과 맞지 않습니다.
+[근거]
+근거 문장: As a result, sunscreen advertising typically emphasizes clear, informational messaging.
+구조: 연결어 As a result / 주어 sunscreen advertising / 동사 emphasizes (typically가 수식) / 목적어 clear, informational messaging
+해석: 그 결과 자외선 차단제 광고는 보통 명확하고 정보 중심적인 메시지를 강조합니다.
+[메모]
+작가는 건강 음료를 어떻게 팔라고 직접 말하지 않고, 같은 기능성 제품인 자외선 차단제의 광고 방식을 보여 줍니다. rational criteria와 clear, informational messaging이 보기 B에 그대로 모여 있어 이것이 암시된 결론입니다. A는 1문단의 방법이 여전히 통한다고 착각하게 만드는 함정입니다.
+
+@V 1f8vaxu
+rational: 이성적인
+criteria: 기준(criterion의 복수)
+informational: 정보 중심의
+emphasize: 강조하다
+secondary: 부차적인
+
+@T lr8mdc
+여러분은 아마 청량음료(탄산음료 등 알코올이 없고 대개 단맛이 나는 음료) 광고에서 밝은 색 병에 담긴 음료를 본 적이 있을 것입니다. 생산자들은 소비자의 선택에 영향을 주려고 행동 경제학을 활용하는데, 청량음료의 경우 독특한 색과 기억에 남는 라벨이 소비자의 관심을 끄는 것으로 밝혀졌습니다. 슈퍼마켓에서 청량음료가 통로의 눈높이 선반이나 계산대 근처에 자주 놓이는 것도 우연이 아닙니다. 이런 위치는 충동구매를 확실하게 늘려 줍니다.
+
+그러나 같은 방법을 저당 음료나 스포츠 음료 같은 더 건강한 음료를 홍보하는 데 쓰면 성과가 떨어지는 경우가 많습니다. 이런 차이의 이유는 무엇일까요? 청량음료는 즐거움과 연결되어 행동 경제학이 자극하려는 충동적 성향과 자연스럽게 맞아떨어지지만, 건강 지향 음료는 흔히 기능적이거나 심지어 의무적인 것으로 여겨지는데, 이런 연상은 똑같이 자동적이고 감정에 이끌린 반응을 끌어내지 못합니다.
+
+그렇다면 생산자는 건강 지향 음료의 매출을 어떻게 늘릴 수 있을까요? 자외선 차단제를 생각해 봅시다. 해를 막기 위해 만들어진 기능성 제품인 자외선 차단제는 소비자들이 보호 지속 시간이나 안전성 같은 이성적인 기준으로 평가하는 경향이 있습니다. 그 결과 자외선 차단제 광고는 보통 명확하고 정보 중심적인 메시지를 강조합니다. 감정에 호소하는 이야기는 부차적인 역할만 합니다.
+
+@T 7t8356
+식물은 주변과 적극적으로 교류하기보다는 환경 변화에 반응만 하는 수동적인 생물로 여겨졌습니다. 그러나 연구에 따르면 식물은 흙을 통해 화학 신호를 보낼 수 있습니다.
+
+이 신호는 흔히 뿌리 삼출물(식물의 뿌리에서 흙으로 내보내는 물질)에 실려 전달되며, 초식 동물이나 병을 일으키는 요인 같은 위협을 이웃 식물에게 알릴 수 있습니다. 예를 들어 옥수수가 애벌레의 공격을 받으면 특정 화학 물질을 내보내 근처의 옥수수에게 경고할 수 있습니다. 이에 반응해 이웃 옥수수는 MBOA라는 화학 물질을 자기 조직 안에 내보내는데, 이 물질 때문에 애벌레에게 덜 맛있어집니다. 식물은 또 전기 신호를 이용해 환경 변화에 빠르게 반응합니다. 이 신호는 식물 안을 이동하며 식물이 자원 배분을 조절할 수 있게 해 줍니다. 어떤 식물은 뿌리를 통해 다른 식물이 있다는 것까지 감지할 수 있습니다. 이를 통해 식물은 성장 방식을 바꿔 직접적인 경쟁을 피할 수 있습니다.
+
+이런 발견에도 불구하고 식물 소통 연구는 아직 초기 단계입니다. 연구자들은 식물이 서로, 그리고 환경과 상호 작용하는 새로운 방식을 계속 밝혀내고 있습니다.

@@ -1,0 +1,259 @@
+@Q 19pse8x
+[보기별]
+A (오답): bed를 침대로 오해하게 만든 함정입니다. garden bed는 "화단"이라는 뜻입니다.
+B (오답): 4단계의 frame은 화단의 틀을 말하며 사진 액자(picture frame)가 아닙니다.
+C (정답): 제목이 Build a Raised Garden Bed이므로 정원에 화단을 만들기 위한 안내입니다.
+D (오답): 판자에 페인트를 칠하는 단계는 없습니다.
+[근거]
+근거 문장: Build a Raised Garden Bed
+구조: 명령문 동사 Build / 목적어 a Raised Garden Bed (Raised가 Garden Bed를 꾸밈: 땅보다 높게 올린 화단)
+해석: 높이 올린 화단 만들기
+[메모]
+제목에 목적이 그대로 나옵니다. garden bed(화단)가 보기 C의 prepare a garden으로 바뀌었습니다. bed와 frame이라는 단어 때문에 A와 B가 그럴듯해 보이지만 모두 단어의 다른 뜻을 이용한 함정입니다.
+
+@Q 1ksqpvt
+[보기별]
+A (오답): 1단계는 원하는 크기에 맞춰 판자를 준비하는 단계입니다.
+B (오답): 2단계는 판자를 직사각형으로 놓기만 하는 단계로 아직 연결하지 않습니다.
+C (오답): 3단계는 판자가 만나는 곳에 구멍을 뚫는 단계입니다. where they meet(만나는 곳)라는 말에 속기 쉽습니다.
+D (정답): 4단계에서 나사로 판자를 연결(attach)해 틀을 만듭니다.
+[근거]
+근거 문장: Step 4: Attach the boards with screws to form a frame.
+구조: 명령문 동사 Attach / 목적어 the boards / 수단 with screws / 목적 to form a frame (틀을 만들기 위해)
+해석: 4단계: 나사로 판자를 연결해 틀을 만드세요.
+[메모]
+질문의 connected가 지문의 attach를 바꿔 말한 것입니다. 3단계의 "where they meet"는 판자가 맞닿는 위치를 말할 뿐이고, 실제로 판자를 이어 붙이는 것은 나사를 박는 4단계입니다.
+
+@Q 1t80idp
+[보기별]
+A (오답): every Saturday라고 했으므로 한 달에 두 번이 아니라 매주 열립니다.
+B (오답): 다른 주말 수업보다 일찍 시작한다는 말만 있고, 그 수업을 듣는 사람이 반드시 참석해야 한다는 말은 없습니다.
+C (오답): Free for residents!라고 했으므로 누구나가 아니라 주민에게만 무료입니다.
+D (정답): Due to popular demand(많은 요청에 따라)가 community interest로 바뀌었습니다.
+[근거]
+근거 문장: Due to popular demand, guided stretching sessions will take place in Central Park every Saturday at 8:00 A.M., well before the start time of other weekend classes.
+구조: 이유 Due to popular demand / 주어 guided stretching sessions / 동사 will take place / 장소 in Central Park / 때 every Saturday at 8:00 A.M. / 덧붙임 well before the start time of other weekend classes (well이 before를 강조: 훨씬 전에)
+해석: 많은 요청에 따라 지도자가 이끄는 스트레칭 수업이 매주 토요일 오전 8시에 센트럴 파크에서 열리며, 다른 주말 수업이 시작하기 훨씬 전입니다.
+[메모]
+첫 문장 맨 앞의 Due to popular demand가 근거입니다. popular demand(많은 사람의 요구)가 보기 D의 community interest로 바뀌었습니다. C는 Free라는 단어만 보고 고르기 쉬운데, for residents라는 조건이 붙어 있어 anyone과 맞지 않습니다.
+
+@Q btgmni
+[보기별]
+A (오답): boosts flexibility가 improves flexibility로 바뀌어 나옵니다.
+B (오답): reduces tension이 relieve tension으로 바뀌어 나옵니다.
+C (정답): 근력(muscle strength)을 키운다는 말은 포스터에 없습니다.
+D (오답): improves circulation이 enhances circulation으로 바뀌어 나옵니다.
+[근거]
+근거 문장: Stretching boosts flexibility, reduces tension, and improves circulation.
+구조: 주어 Stretching / 동사 boosts · reduces · improves (세 동사가 and로 병렬) / 목적어 flexibility · tension · circulation
+해석: 스트레칭은 유연성을 높이고, 긴장을 줄이며, 혈액 순환을 좋게 합니다.
+[메모]
+NOT 문제는 지문의 효과 세 가지를 보기와 하나씩 맞춰 지우면 됩니다. boosts → improves, reduces → relieve, improves → enhances처럼 동사만 바뀌었습니다. 스트레칭이 운동이라 근력에도 좋을 것 같지만, 지문에 없는 상식은 답이 될 수 없습니다.
+
+@Q 1qmga7u
+[보기별]
+A (오답): 운동(exercise)을 기록하는 데 쓴다고 했을 뿐 온라인 수업이 아닙니다.
+B (오답): 수면 요령을 올리는 블로그가 아니라 수면을 측정하는 기기입니다.
+C (정답): 밤에 손목 밴드를 차고 자면 데이터가 휴대폰 앱으로 올라가므로 손목에 차는 기기입니다.
+D (오답): 잡지가 아닙니다. 건강과 관련된 이름 때문에 끌릴 수 있습니다.
+[근거]
+근거 문장: Wear the wristband at night.
+구조: 명령문 동사 Wear / 목적어 the wristband / 때 at night
+해석: 밤에 손목 밴드를 착용하세요.
+[메모]
+첫 문단의 track your exercise, monitor your sleep, Wear the wristband를 종합하면 손목에 차는 측정 기기입니다. wristband가 보기 C의 goes on the wrist로 풀어 쓰였습니다. A는 exercise라는 단어를 이용한 함정입니다.
+
+@Q 1hgsiah
+[보기별]
+A (오답): 눈의 움직임은 REM 수면의 특징으로 나올 뿐 측정 방법이 아닙니다.
+B (오답): 체온은 지문에 나오지 않습니다.
+C (오답): 호흡이 느려진다는 것은 얕은 잠의 특징이지 측정 방법이 아닙니다.
+D (정답): 심박수와 움직임으로 수면 패턴을 계산한다고 했습니다.
+[근거]
+근거 문장: Heart rate and movement are used to calculate your sleep pattern.
+구조: 주어 Heart rate and movement / 동사 are used (수동태) / 목적 to calculate your sleep pattern
+해석: 심박수와 움직임을 이용해 수면 패턴을 계산합니다.
+[메모]
+그래프 아래 둘째 문장이 근거입니다. 질문의 estimated가 지문의 calculate로, 보기 D의 monitoring이 are used로 연결됩니다. A와 C는 각 수면 단계 설명(eyes move quickly, breathing slow down)에서 단어를 가져온 함정입니다.
+
+@Q rfmusf
+[보기별]
+A (정답): About half(약 절반)는 50퍼센트이고, 그래프에서도 얕은 잠은 약 50%입니다.
+B (오답): 25%는 REM 수면의 비율입니다.
+C (오답): 15%는 깊은 잠과 깨어 있는 시간의 비율입니다.
+D (오답): 10%는 그래프에 나오지 않습니다.
+[근거]
+근거 문장: About half of sleeping time is usually spent in light sleep.
+구조: 주어 About half of sleeping time / 동사 is spent (수동태, 사이에 빈도 부사 usually) / 수식어 in light sleep
+해석: 보통 잠자는 시간의 약 절반을 얕은 잠으로 보냅니다.
+[메모]
+Light Sleep 설명의 마지막 문장이 근거이고, 그래프 수치와도 맞습니다. half가 50 percent로 바뀌었습니다. 그래프 문제는 다른 항목의 수치를 보기로 넣어 헷갈리게 하므로 항목 이름을 꼭 맞춰 보세요.
+
+@Q 1dho7t5
+[보기별]
+A (오답): 어제 강연에 갔다고 했을 뿐 학점을 위해 출석을 확인하는 내용이 아닙니다.
+B (오답): 연구 보조직에 지원한다는 말은 없습니다.
+C (오답): 추천서를 부탁하는 말은 없습니다.
+D (정답): 상대가 주 위원회에 조언한 경험에 대해 이야기하려고 통화 일정을 잡고 싶다고 했습니다.
+[근거]
+근거 문장: Could we schedule a brief call next week to discuss your experience advising state commissions on drilling permits?
+구조: 조동사 Could / 주어 we / 동사 schedule / 목적어 a brief call / 때 next week / 목적 to discuss your experience (advising state commissions on drilling permits가 experience 수식)
+해석: 주 위원회에 시추 허가와 관련해 조언하신 경험에 대해 다음 주에 잠깐 통화할 수 있을까요?
+[메모]
+이메일 중간의 Could we schedule ~? 요청 문장이 목적입니다. schedule a brief call이 arrange a conversation으로, your experience advising ~이 an expert's professional experience로 바뀌었습니다. 첫 문장이 강연 이야기라 A를 고르기 쉽지만, 첫 문장은 인사와 배경일 뿐입니다.
+
+@Q mk2t2v
+[보기별]
+A (오답): 업계 문제(industry challenges)에 대한 분석이 솔직했다고 칭찬했을 뿐, 규제가 그 문제를 해결하는지 궁금하다는 말은 아닙니다.
+B (정답): 규제가 에너지 시장에 어떤 영향을 주는지 알고 싶다고 했습니다.
+C (오답): 기존 연료를 비판한다는 말은 없습니다. alternative fuels라는 단어에서 만든 함정입니다.
+D (오답): future infrastructure는 강연에서 대체 연료의 역할로 나온 말이지 규제에 대한 Serena의 관심사가 아닙니다.
+[근거]
+근거 문장: As a junior majoring in political science, I'm eager to understand how regulation affects energy markets.
+구조: 자격 As a junior (majoring in political science가 수식) / 주어 I / 동사 am eager / to understand + 목적어 how절(주어 regulation / 동사 affects / 목적어 energy markets: 간접의문문이라 평서문 어순)
+해석: 정치학을 전공하는 3학년으로서 저는 규제가 에너지 시장에 어떤 영향을 주는지 꼭 알고 싶습니다.
+[메모]
+둘째 문장의 I'm eager to understand가 관심사를 직접 밝힙니다. how regulation affects energy markets가 보기 B의 Its relation to markets로 짧게 바뀌었습니다. D는 뒷부분의 shaping future infrastructure를 이용했지만, 그것은 대체 연료에 대한 강연 내용입니다.
+
+@Q 1re7thb
+[보기별]
+A (오답): 월요일과 수요일 오후가 된다고 했지만 상대 일정에 맞추겠다고 했으므로 다시 고집할 이유가 없습니다.
+B (오답): 주말 이야기는 없습니다.
+C (정답): can adjust to your schedule이라고 했으므로 화요일 오전으로 자기 일정을 맞출 것입니다.
+D (오답): 절충안을 내는 것이 아니라 상대에게 맞추겠다고 했습니다.
+[근거]
+근거 문장: I'm available Monday or Wednesday afternoons but can adjust to your schedule if needed.
+구조: 주어 I / 동사 am / 보어 available / 때 Monday or Wednesday afternoons + but + (주어 I 생략) 동사 can adjust to your schedule / 조건 if needed
+해석: 저는 월요일이나 수요일 오후에 시간이 되지만, 필요하시면 일정을 맞출 수 있습니다.
+[메모]
+but 뒤의 can adjust to your schedule if needed가 추론 근거입니다. 보기 C의 change her own schedule이 adjust to your schedule을 바꿔 말한 것입니다. A는 but 앞부분만 읽으면 고르기 쉬운 함정입니다.
+
+@Q 11eu74a
+[보기별]
+A (오답): limit은 "제한하다"라서 바람 자원을 쓸 수 있게 된다는 문맥과 반대입니다.
+B (오답): distribute는 "나누어 주다"로 뜻이 다릅니다.
+C (오답): release는 "풀어 주다, 내보내다"로 뜻이 다릅니다.
+D (정답): harness는 "자연의 힘을 활용하다"라는 뜻이고, exploit도 "자원을 이용하다"라는 뜻입니다.
+[근거]
+근거 문장: The deeper placement means the wind turbines can harness untapped wind resources that traditional turbines cannot access.
+구조: 주어 The deeper placement / 동사 means / 목적어 (that) the wind turbines can harness untapped wind resources / 관계절 that traditional turbines cannot access (resources 수식)
+해석: 더 깊은 곳에 설치할 수 있다는 것은 풍력 터빈이 기존 터빈은 닿을 수 없는, 아직 쓰이지 않은 바람 자원을 활용할 수 있다는 뜻입니다.
+[메모]
+harness는 원래 말에 씌우는 마구이고, 동사로는 "자연의 힘을 이용하다"라는 뜻입니다. 목적어 untapped wind resources(아직 쓰이지 않은 바람 자원)와 어울리는 것은 exploit뿐입니다. exploit에는 "착취하다"뿐 아니라 "자원을 활용하다"라는 뜻도 있다는 것을 기억하세요.
+
+@Q imwppq
+[보기별]
+A (오답): 크기나 날개 길이를 비교한 말은 없습니다. 첫 문장의 long blades는 풍력 터빈 전체에 대한 설명입니다.
+B (오답): 오히려 설계와 유지 보수가 복잡하다고 했습니다.
+C (정답): 해저에 고정되지 않아 더 깊은 바다(deeper waters)에 설치할 수 있다는 것이 특별한 점입니다.
+D (오답): 설계가 복잡하다(design ... complex)고 했으므로 반대입니다.
+[근거]
+근거 문장: Floating wind turbines are a special type of wind turbines because they are not fixed to the seabed but are anchored using advanced mooring systems, allowing placement in deeper waters where winds are more consistent.
+구조: 주어 Floating wind turbines / 동사 are / 보어 a special type of wind turbines / 이유 because they are not fixed to the seabed but are anchored (not A but B, 둘 다 수동태) / 분사구 allowing placement in deeper waters (where winds are more consistent가 waters 수식)
+해석: 부유식 풍력 터빈은 해저에 고정되지 않고 첨단 계류 장치로 붙잡혀 있다는 점에서 특별한 종류의 풍력 터빈이며, 덕분에 바람이 더 꾸준히 부는 깊은 바다에 설치할 수 있습니다.
+[메모]
+첫 문단 둘째 문장의 allowing placement in deeper waters가 근거이고, 문단 마지막 문장의 The deeper placement에서 다시 확인됩니다. B와 D는 둘째 문단의 design and maintenance complex를 뒤집어 만든 보기입니다.
+
+@Q 1ywekmr
+[보기별]
+A (정답): 바로 앞 문장의 unique challenges를 뒷받침하는 이유로 부력 원리를 들었습니다.
+B (오답): 앞으로의 연구는 셋째 문단의 내용이며 부력 원리와 연결되지 않습니다.
+C (오답): 유연성이 크다는 장점이 아니라 설계를 복잡하게 만드는 어려움으로 나옵니다.
+D (오답): 비용 절감이 아니라 다음 문장에서 오히려 비용이 늘어난다(increased costs)고 했습니다.
+[근거]
+근거 문장: They rely on buoyancy principles rather than on solid ground, making their design and maintenance complex.
+구조: 주어 They / 동사 rely on / 목적어 buoyancy principles / 대조 rather than on solid ground / 분사구 making their design and maintenance complex (make + 목적어 + 형용사: 결과)
+해석: 이 터빈들은 단단한 땅이 아니라 부력의 원리에 의존하기 때문에 설계와 유지 보수가 복잡해집니다.
+[메모]
+둘째 문단 첫 문장 Engineering floating turbines involves unique challenges가 주제이고, 부력 원리는 그 어려움의 예입니다. making ~ complex라는 결과 표현이 보기 A의 challenge와 이어집니다. C는 땅에 고정되지 않는다는 점을 장점으로 잘못 읽게 만드는 함정입니다.
+
+@Q 63mat0
+[보기별]
+A (오답): 연구가 계속되고 있다고 했을 뿐 실패할 것이라는 말은 없습니다. 지나친 추론입니다.
+B (정답): 마모 문제에 대해 전문가들이 내구성을 높이는 재료와 설계를 연구하고 있다고 했습니다.
+C (오답): 해안 가까이 옮긴다는 말은 없습니다. 오히려 먼 바다(distant offshore)에 놓을 수 있다는 것이 장점입니다.
+D (오답): 시각 공해를 줄인다고 했으므로 반대입니다.
+[근거]
+근거 문장: Some experts are investigating materials and designs to enhance durability.
+구조: 주어 Some experts / 동사 are investigating (현재진행) / 목적어 materials and designs / 목적 to enhance durability
+해석: 일부 전문가들은 내구성을 높이기 위해 재료와 설계를 연구하고 있습니다.
+[메모]
+둘째 문단 끝의 wear and tear 문제 다음에 셋째 문단이 Research continues to explore solutions for these problems로 이어집니다. enhance durability(내구성 강화)가 보기 B의 control it으로, materials and designs가 better designs and materials로 바뀌었습니다. D는 reduce visual pollution을 뒤집은 함정입니다.
+
+@Q 1k8qv24
+[보기별]
+A (오답): 첫째 자리는 둘째 문단이 시작되는 곳이라 Others가 받을 Some이 앞에 없습니다.
+B (오답): unique challenges 뒤에는 어려움 설명이 이어져야 하는데, 해결책 연구가 끼어들면 흐름이 끊깁니다.
+C (오답): 셋째 자리 앞뒤에도 Some ~이 없고, 비용 이야기는 그다음 문장의 Despite the increased costs에서 처음 나옵니다.
+D (정답): 셋째 문단의 Some experts ~ 연구와 짝을 이루어 Others ~ 연구를 덧붙이는 자리이고, 둘째 문단의 비용 문제에 대한 해결책이 됩니다.
+[근거]
+근거 문장: Some experts are investigating materials and designs to enhance durability.
+구조: 주어 Some experts / 동사 are investigating / 목적어 materials and designs / 목적 to enhance durability (→ 넣을 문장의 Others와 Some ~, Others ~로 짝을 이룸)
+해석: 일부 전문가들은 내구성을 높이기 위해 재료와 설계를 연구하고 있습니다.
+[메모]
+넣을 문장의 Others는 앞의 Some과 짝을 이루는 표현이므로 Some experts가 있는 셋째 문단에 들어가야 합니다. 또 offset higher initial expenses는 둘째 문단의 increased costs에 대한 해결책이라 Research continues to explore solutions 문단과 어울립니다. 문장 삽입 문제는 연결어와 지시어를 먼저 찾는 것이 핵심입니다.
+
+@Q 4rij7
+[보기별]
+A (오답): NASA는 이론을 제안한 과학자의 소속으로 나올 뿐, 연구가 늘어난다는 말은 없습니다.
+B (정답): 특정 궤도 영역을 쓸 수 없게 된다는 것은 위성이 안전하게 돌 수 있는 곳이 제한된다는 뜻입니다.
+C (오답): 위성 발사 증가는 잔해가 늘어난 다른 원인(대안 설명)으로 나온 것이지 증후군의 결과가 아닙니다.
+D (오답): 잔해가 지구로 떨어진다는 말은 없습니다.
+[근거]
+근거 문장: This feedback loop could render certain orbital regions unusable for decades.
+구조: 주어 This feedback loop / 동사 could render / 목적어 certain orbital regions / 목적격 보어 unusable (render + 목적어 + 형용사: ~을 ...하게 만들다) / 기간 for decades
+해석: 이런 되먹임 고리 때문에 특정 궤도 영역을 수십 년 동안 쓸 수 없게 될 수도 있습니다.
+[메모]
+첫 문단 둘째 문장이 근거입니다. render certain orbital regions unusable이 보기 B의 a limitation on where satellites could safely orbit으로 바뀌었습니다. C는 둘째 문단 끝의 a greater number of satellite launches를 그대로 가져왔지만, 원인으로 나온 말을 결과처럼 바꾼 함정입니다.
+
+@Q 4p6ntf
+[보기별]
+A (오답): 오히려 연쇄 충돌의 범위를 제한할 수 있다(limiting the scope)고 했으므로 충돌이 늘어나는 이유가 아닙니다.
+B (오답): 되먹임 고리를 설명하는 예가 아니라 이론의 가정을 비판하는 내용입니다.
+C (정답): 앞 문장 some assumptions merit scrutiny의 예로, 잔해가 고르게 퍼져 있다는 가정에 반대되는 근거입니다.
+D (오답): 잔해 추적 기술은 다음 문단에서 따로 나오는 내용입니다.
+[근거]
+근거 문장: For instance, it presumes a uniform distribution of debris and constant collision probability, yet orbital mechanics suggest that debris clusters in specific altitudes and orbital paths, potentially limiting the scope of cascading events.
+구조: 연결어 For instance / 주어 it(= the model) / 동사 presumes / 목적어 a uniform distribution of debris and constant collision probability + 역접 yet + 주어 orbital mechanics / 동사 suggest / 목적어 that절(주어 debris / 동사 clusters) / 분사구 potentially limiting the scope of cascading events
+해석: 예를 들어 이 모형은 잔해가 고르게 분포하고 충돌 확률이 일정하다고 가정하지만, 궤도 역학에 따르면 잔해는 특정 고도와 궤도 경로에 몰려 있어서 연쇄 충돌의 범위가 제한될 수 있습니다.
+[메모]
+인용 부분 바로 앞의 yet(그러나)과 그 앞 문장의 some assumptions merit scrutiny(일부 가정은 따져 볼 만하다)가 핵심입니다. 이론의 uniform distribution 가정과 반대되는 사실이므로 보기 C의 objection이 됩니다. A는 clusters(몰려 있다)를 보고 충돌이 더 많아진다고 착각하게 만드는 함정입니다.
+
+@Q iz6hpg
+[보기별]
+A (정답): resilience는 충격을 견디고 회복하는 힘이라 strength(강인함, 견고함)와 가장 가깝습니다.
+B (오답): threat(위협)는 반대 방향의 말입니다.
+C (오답): knowledge(지식)는 뜻이 다릅니다.
+D (오답): supervision(감독)은 뜻이 다릅니다.
+[근거]
+근거 문장: Critics argue that the syndrome underestimates the resilience of orbital infrastructure and overstates the inevitability of runaway collisions.
+구조: 주어 Critics / 동사 argue / 목적어 that절(주어 the syndrome / 동사 underestimates · overstates 병렬 / 목적어 the resilience of orbital infrastructure · the inevitability of runaway collisions)
+해석: 비판하는 사람들은 이 증후군이 궤도 기반 시설의 회복력은 과소평가하고, 걷잡을 수 없는 충돌이 불가피하다는 점은 과장한다고 주장합니다.
+[메모]
+underestimates(과소평가하다)와 overstates(과장하다)가 대조를 이룹니다. 충돌 위험은 부풀리고 기반 시설이 "버티는 힘"은 낮춰 본다는 흐름이라 strength가 자연스럽습니다. 어휘 문제는 이렇게 문장 안의 대조 구조를 보면 뜻을 짐작하기 쉽습니다.
+
+@Q i2btlv
+[보기별]
+A (오답): 첫 문단 끝에서 잔해가 특정 고도와 경로에 몰려 있다며 균일 분포 가정을 반박했습니다.
+B (오답): 잔해 추적과 능동적 제거 기술이 위험을 줄일 수 있다고 했습니다.
+C (정답): 궤도 기반 시설의 회복력(resilience)은 나오지만, NASA가 충돌을 피하려고 새 기반 시설을 만들었다는 말은 없습니다.
+D (오답): 잔해 증가에 대한 다른 설명(Alternative explanations)이 있다고 했습니다.
+[근거]
+근거 문장: Moreover, technological advancements in debris tracking and active removal may mitigate the risk more effectively than Kessler originally envisioned.
+구조: 연결어 Moreover / 주어 technological advancements (in debris tracking and active removal이 수식) / 동사 may mitigate / 목적어 the risk / 비교 more effectively than Kessler originally envisioned
+해석: 게다가 잔해 추적과 능동적 제거 기술의 발전은 케슬러가 처음 예상했던 것보다 더 효과적으로 위험을 줄일 수 있습니다.
+[메모]
+반론은 첫 문단 끝(잔해의 쏠림), 둘째 문단 첫 문장(기술 발전), 둘째 문단 끝(다른 설명) 세 곳에 나오고 각각 보기 A, B, D와 맞습니다. C는 지문의 NASA와 orbital infrastructure를 섞어 만든 보기로, 익숙한 단어끼리 짜 맞춘 대표적인 함정입니다.
+
+@Q 8l47yl
+[보기별]
+A (오답): 예측을 받아들이기 전에 신중히 따져 봐야 한다는 것은 비판하는 쪽의 태도이지 이론이 주는 경고가 아닙니다.
+B (정답): Its는 the Kessler Syndrome을 가리키고, 이 이론의 경고는 저궤도에서 연쇄 충돌이 일어나 위성이 온전히 남기 어렵다는 것입니다.
+C (오답): 국제 협력이 필요하다고 강조했을 뿐, 협력이 더 어려워진다는 말은 없습니다.
+D (오답): 잔해 추적과 제거는 위험을 줄이는 방법으로 나왔지 새로운 위험이 아닙니다.
+[근거]
+근거 문장: Its cautionary implications are profound—especially as commercial constellations dramatically increase the number of active satellites in LEO.
+구조: 주어 Its cautionary implications (Its = the Kessler Syndrome의) / 동사 are / 보어 profound / 덧붙임 especially as절(주어 commercial constellations / 동사 increase / 목적어 the number of active satellites in LEO)
+해석: 이 이론이 주는 경고의 의미는 매우 큽니다. 특히 상업용 위성군이 저궤도에서 활동하는 위성 수를 크게 늘리고 있는 지금은 더욱 그렇습니다.
+[메모]
+Its는 앞 문장의 주어 the Kessler Syndrome을 가리키고, cautionary(경고하는)는 첫 문단에서 설명한 연쇄 충돌 예측을 말합니다. 위성이 늘어날수록 충돌 위험이 커지므로 especially as 이하도 B와 맞습니다. C는 바로 앞 문장의 international cooperation을 이용한 함정입니다.

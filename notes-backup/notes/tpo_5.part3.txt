@@ -1,0 +1,436 @@
+@Q 1qiha7d
+[보기별]
+A (오답): 그림이 많은 교과서가 아니라 그림이 그려진 주사위 이야기입니다.
+B (오답): 흔한 상징을 이해하는 법이 아니라 상징을 이용해 이야기를 떠올리는 법입니다.
+C (정답): 이야기 주사위를 창작의 벽을 깨는 간단한 방법이라고 소개하므로 아이디어를 만들어 내는 도구입니다.
+D (오답): 추리 소설 모음 이야기는 없습니다.
+[근거]
+근거 문장: Storytelling dice are a simple way to break through that creative block.
+구조: 주어 Storytelling dice / 동사 are / 보어 a simple way / to break through that creative block (way를 꾸미는 to부정사)
+해석: 이야기 주사위는 그런 창작의 벽을 뚫는 간단한 방법입니다.
+[메모]
+첫 질문(빈 종이 앞에서 영감을 기다려 본 적 있나요?)이 문제를 꺼내고, 둘째 문단 첫 문장이 해결책으로 주사위를 소개합니다. break through that creative block이 보기 C의 generating ideas로 바뀌었습니다. B는 pictorial symbols에서 나온 함정입니다.
+
+@Q 1x3gbtd
+[보기별]
+A (오답): 보통 세트는 6면 주사위 아홉 개라고 했으므로 면의 수는 보통 주사위와 같습니다.
+B (정답): 숫자 대신 나무, 열쇠, 번개 같은 그림 기호가 그려져 있다고 했습니다.
+C (오답): 재질 이야기는 없습니다.
+D (오답): 사람마다 맞게 바꿀 수 있다는 말은 없습니다.
+[근거]
+근거 문장: But instead of numbers, each die is covered with pictorial symbols, like a tree, a key, or a lightning bolt.
+구조: 연결어 But / 수식어 instead of numbers (숫자 대신) / 주어 each die / 동사 is covered with (수동태) / 목적어 pictorial symbols / 예시 like a tree, a key, or a lightning bolt
+해석: 하지만 숫자 대신 각 주사위에는 나무, 열쇠, 번개 같은 그림 기호가 그려져 있습니다.
+[메모]
+강의의 instead of numbers가 보기 B에 그대로 나옵니다. A는 nine six-sided dice라는 숫자를 듣고 면이 많다고 착각하게 만드는 함정인데, six-sided는 보통 주사위와 같은 6면입니다.
+
+@Q sydnar
+[보기별]
+A (오답): 슬픈 분위기가 아니라 사람들이 웃는 장면입니다.
+B (오답): 무작위 그림을 엮은 엉뚱한 이야기라 전통적인 이야기가 아닙니다.
+C (오답): 용과 폭풍이 나오지만 무서운 이야기로 소개하지 않았습니다.
+D (정답): 사람들이 웃으며 이야기를 엮고, 화자가 우스꽝스럽고(silly) 즉흥적이라고 했으므로 재미있다고 봅니다.
+[근거]
+근거 문장: It's silly, spontaneous, and gets everyone talking.
+구조: 주어 It (= 주사위로 엉뚱한 이야기를 만드는 놀이) / 동사 is (silly, spontaneous) and gets (everyone talking) 병렬 (get + 목적어 + -ing = ~가 ...하게 만들다)
+해석: 우스꽝스럽고 즉흥적이며, 모두가 이야기를 나누게 만듭니다.
+[메모]
+silly(우스꽝스러운)와 바로 앞의 people are laughing이 보기 D의 funny로 이어집니다. C는 dragon, storm, thunderstorm 같은 단어가 주는 느낌에 기댄 함정입니다. 화자가 직접 내린 평가 표현을 찾으세요.
+
+@Q 78fdcv
+[보기별]
+A (오답): 학기 말 과제 이야기는 없습니다. last semester는 학생이 이야기를 쓴 때입니다.
+B (오답): 모임은 주사위 쓰임새를 설명하려고 상상해 본 예입니다.
+C (오답): 유명 단편 작가가 아니라 예전 수강생이 쓴 이야기입니다.
+D (정답): 지난 학기에 예전 학생이 쓴 단편 소설을 이야기하겠다고 했습니다.
+[근거]
+근거 문장: But now, let's get back to creative writing and talk about a short story that a previous student of mine wrote last semester.
+구조: 연결어 But now / 청유 let's get back to creative writing and talk about a short story (that a previous student of mine wrote last semester가 story 수식)
+해석: 하지만 이제 창작 이야기로 돌아가서, 지난 학기에 제 예전 학생이 쓴 단편 소설에 대해 이야기해 봅시다.
+[메모]
+But now, let's ~는 화제를 바꿔 다음 활동을 알리는 신호입니다. a previous student of mine wrote가 보기 D의 a student wrote로 바뀌었습니다. C는 short story라는 말에서 유명 작가를 떠올리게 하는 함정입니다.
+
+@Q 18gaijr
+[보기별]
+A (정답): 동굴 벽화처럼 오래된 예술과 대비해 훨씬 최근에 생긴 데칼코마니를 소개하고 그 과정과 특징을 설명합니다.
+B (오답): Max Ernst는 이 기법을 좋아한 예술가로 잠깐 나올 뿐 그의 생애를 다루지 않습니다.
+C (오답): 종이와 캔버스는 과정을 설명하려고 나온 예일 뿐입니다.
+D (오답): 구상 미술(figurative art)은 술라웨시 동굴 벽화를 소개할 때 한 번 나올 뿐입니다.
+[근거]
+근거 문장: Some forms of art, though, have much more recent origins.
+구조: 주어 Some forms of art / 삽입 though (하지만) / 동사 have / 목적어 much more recent origins (much가 비교급 강조)
+해석: 하지만 어떤 예술 형식은 기원이 훨씬 최근입니다.
+[메모]
+강의는 오래된 동굴 벽화로 시작하지만, though가 대조를 이끌며 진짜 주제인 최근 예술로 넘어갑니다. 바로 뒤의 Take, for example, decalcomania가 그 예를 밝히고, 나머지 강의는 모두 데칼코마니 설명입니다. D는 도입부의 figurative art를 주제로 착각하게 만드는 함정입니다.
+
+@Q j86trk
+[보기별]
+A (오답): 고대 도자기를 칭찬하는 말이 아닙니다. 도자기는 데칼코마니가 처음 쓰인 곳으로 나옵니다.
+B (오답): 데칼코마니가 발명된 곳은 나오지 않습니다. 인도네시아는 동굴 벽화가 있는 곳입니다.
+C (오답): Max Ernst에게 영감을 준 곳이라는 말은 없습니다.
+D (정답): 인도네시아 술라웨시의 동굴을 오래된 동굴 벽화가 있는 곳의 예로 들었습니다.
+[근거]
+근거 문장: Caves in Sulawesi, Indonesia, that include figurative art are an example of this.
+구조: 주어 Caves in Sulawesi, Indonesia (that include figurative art가 수식) / 동사 are / 보어 an example of this (this = 4만 년이 넘은 고대 동굴 벽화)
+해석: 구상 미술이 있는 인도네시아 술라웨시의 동굴이 그 예입니다.
+[메모]
+an example of this가 질문의 답을 그대로 알려 줍니다. this는 앞 문장의 ancient cave paintings ... more than 40,000 years old를 가리킵니다. B는 강의가 곧 기법 이야기로 넘어가서 인도네시아를 그 발명지로 착각하게 만드는 함정입니다.
+
+@Q dstgx1
+[보기별]
+A (오답): 한 이미지를 여러 표면에 옮기는 과정이 아닙니다.
+B (오답): 종이에 그린 그림을 캔버스에 베끼는 것이 아니라, 물감을 펴 바른 뒤 맞대어 눌렀다 떼어 냅니다.
+C (정답): 두 표면을 맞대어 누른 뒤 물감이 마르기 전에 떼어 내는 것이 핵심 과정입니다.
+D (오답): 물감이 아직 젖어 있을 때 떼어 낸다고 했으므로 말린다는 것은 반대입니다.
+[근거]
+근거 문장: At this point, you pull them apart while the paint is still wet.
+구조: 시점 At this point / 주어 you / 동사 pull apart (목적어 them이 사이에 들어감) / 목적어 them (= 두 표면) / 때 while the paint is still wet
+해석: 이때 물감이 아직 젖어 있는 상태에서 두 면을 떼어 냅니다.
+[메모]
+앞 문장의 So you press the two surfaces together와 이 문장이 순서대로 이어집니다. press together와 pull apart가 보기 C에 그대로 나옵니다. D는 still wet(아직 젖은)을 거꾸로 바꾼 함정입니다.
+
+@Q vrhqvw
+[보기별]
+A (오답): 색과 재료는 예술가가 고르는 부분이라고 했고, Ernst가 좋아한 점으로 나오지 않습니다.
+B (정답): Ernst는 예술가가 완전히 통제할 수 없는 모양을 만들어 내는 과정에 매료되었다고 했습니다.
+C (오답): 초현실주의 운동과 함께 유행한 것은 사실이지만 Ernst가 좋아한 이유가 아닙니다.
+D (오답): 비슷한 무늬를 만든다는 말은 없습니다. 오히려 결과가 대부분 우연에 달려 있다고 했습니다.
+[근거]
+근거 문장: Ernst was enchanted by the process that allowed him to create shapes that the artist could not fully control.
+구조: 주어 Ernst / 동사 was enchanted by (수동태: ~에 매료되다) / 목적어 the process (that allowed him to create shapes가 수식) / 관계절 that the artist could not fully control (shapes 수식)
+해석: Ernst는 예술가가 완전히 통제할 수 없는 모양을 만들어 낼 수 있게 해 주는 이 과정에 매료되었습니다.
+[메모]
+enchanted by(~에 매료된)가 질문의 particularly appreciate와 짝을 이룹니다. could not fully control이 보기 B의 a lack of control로 바뀌었습니다. C는 사실인 내용이지만 질문이 묻는 Ernst의 이유가 아니라는 점에서 함정입니다.
+
+@Q 18f4jnk
+[보기별]
+A (오답): 우유와 설탕이 떨어져 간다는 말이라 관계없습니다.
+B (정답): 누가 맡고 있느냐는 질문에 Ivan에게 맡겼다고 담당자를 알려 줍니다.
+C (오답): 무료 배송 이야기라 관계없습니다.
+D (오답): registration과 비슷한 register를 쓴 함정이고, 담당자를 알려 주지 않습니다.
+[근거]
+근거 문장: Who is handling the registration for the upcoming career fair?
+구조: 의문사 Who(주어 역할) / 동사 is handling (맡고 있다) / 목적어 the registration / 수식어 for the upcoming career fair
+해석: 다가오는 취업 박람회 등록은 누가 맡고 있어요?
+[메모]
+Who 질문에는 사람 이름이 들어간 답이 가장 확실합니다. take care of it의 it은 the registration을 가리킵니다. D는 질문의 단어를 동사형으로 바꿔 친숙하게 들리게 하는 함정입니다.
+
+@Q c3l2ph
+[보기별]
+A (정답): 복습 모임에 가면 내용을 알려 달라는 부탁에 필기해서 보내 주겠다고 받아들입니다.
+B (오답): review를 "평론, 후기"라는 뜻으로 바꾼 함정입니다.
+C (오답): 공부 장소 취향이라 부탁에 대한 답이 아닙니다.
+D (오답): share를 되풀이했지만 자기 생각을 모임에서 나누겠다는 말이라 상대의 부탁과 맞지 않습니다.
+[근거]
+근거 문장: If you attend the review session, could you share what was discussed?
+구조: 조건 If you attend the review session / 조동사 could (부탁) / 주어 you / 동사 share / 목적어 what was discussed (what절 = 논의된 것)
+해석: 복습 모임에 가면 무슨 이야기가 오갔는지 알려 줄 수 있어요?
+[메모]
+Could you ~?는 부탁이므로 수락이나 거절을 찾습니다. 정답은 "그래"라는 말 없이 필기해서 보내 주겠다는 구체적인 행동으로 수락합니다. D는 share를 되풀이해 그럴듯하지만 누구에게 무엇을 나누는지가 다릅니다.
+
+@Q xsis4a
+[보기별]
+A (오답): 빈도를 말하는 답이라 How often 질문에 어울립니다.
+B (정답): 다음 주에 연주회가 있지 않느냐는 확인에 "사실은 지난주였어요"라고 잘못 안 정보를 바로잡아 줍니다.
+C (오답): campus를 되풀이했지만 캠퍼스 규모 이야기라 관계없습니다.
+D (오답): Yes로 시작하지만 식사 이야기라 연주회와 관계없습니다.
+[근거]
+근거 문장: There's a concert on campus next week, isn't there?
+구조: There is + 주어 a concert / 장소 on campus / 시간 next week / 부가의문문 isn't there? (사실을 확인할 때)
+해석: 다음 주에 캠퍼스에서 연주회가 있죠, 그렇죠?
+[메모]
+부가의문문은 내용을 확인하는 질문이라 맞다, 아니다로 답하거나 정답처럼 정보를 바로잡을 수 있습니다. actually는 상대의 생각과 다른 사실을 말할 때 자주 쓰는 신호입니다. D는 Yes로 시작해도 뒷말이 엉뚱한 함정입니다.
+
+@Q hktcpf
+[보기별]
+A (오답): 록은 남자가 요즘 빠져 있는 펑크 록 밴드 이야기입니다.
+B (오답): 재즈는 남자가 추천한 음악입니다.
+C (정답): 늘 듣던 팝 가수들에 질렸다고 했으므로 지금은 팝을 듣고 있습니다.
+D (오답): 오페라는 재즈 가수가 예전에 했던 일로 나옵니다.
+[근거]
+근거 문장: Hey, I'm getting bored listening to the same old pop singers.
+구조: 감탄사 Hey / 주어 I / 동사 am getting bored (점점 지루해지다) / 분사구 listening to the same old pop singers (get bored -ing = ~하는 데 싫증 나다)
+해석: 있잖아, 맨날 듣던 팝 가수들 노래 듣는 게 지겨워지고 있어.
+[메모]
+여자의 첫 문장이 근거입니다. 대화에 록, 재즈, 오페라가 모두 나오지만 여자가 지금 듣는 음악은 the same old pop singers뿐입니다. 장르가 여러 개 나오는 대화는 누가 어떤 음악과 연결되는지 나눠 들어야 합니다.
+
+@Q w0uak7
+[보기별]
+A (오답): 펑크 록 밴드는 어젯밤 이야기와 따로 나왔습니다.
+B (정답): 어젯밤 카페에서 들은 재즈 사중주의 가수를 소개하며 "너도 좋아할 거야"라고 했으므로 그 가수를 추천하려는 것입니다.
+C (오답): 그 카페에서 음악을 자주 연주한다는 말은 없습니다.
+D (오답): 남자 자신의 취향을 강조하려는 것이 아니라, 차분한 음악을 원하는 여자에게 맞춰 추천한 것입니다.
+[근거]
+근거 문장: If you're looking for something relaxed, you'll love her.
+구조: 조건 If you're looking for something relaxed (something + 형용사 어순) / 주어 you / 동사 will love / 목적어 her (= 재즈 사중주의 가수)
+해석: 편안한 음악을 찾는다면 그 가수를 정말 좋아할 거야.
+[메모]
+어젯밤 데이트 이야기는 가수를 소개하기 위한 배경입니다. 마지막 문장 you'll love her가 추천이라는 목적을 분명히 하고, something relaxed는 여자가 말한 something more mellow를 받은 말입니다. A는 바로 앞에 나온 punk rock band와 연결하게 만드는 함정입니다.
+
+@Q 1l4340n
+[보기별]
+A (오답): 그림을 사고 싶다는 말은 없습니다.
+B (정답): 새 아파트로 이사하느라 여가 시간을 다 썼다고 했으므로 그동안 바빴던 이유를 설명합니다.
+C (오답): 미술관 가까이 산다는 말은 없습니다.
+D (오답): 여자에게 도와 달라고 하지 않았습니다.
+[근거]
+근거 문장: Moving to my new apartment has taken up all of my free time recently.
+구조: 주어 Moving to my new apartment (동명사구) / 동사 has taken up (현재완료, take up = 시간을 차지하다) / 목적어 all of my free time / 시간 recently
+해석: 요즘 새 아파트로 이사하느라 여가 시간을 전부 써 버렸어.
+[메모]
+전시를 봤느냐는 질문에 바로 답하지 않고 이사 이야기를 하는 것은 "못 봤다, 바빴다"는 뜻입니다. taken up all of my free time이 보기 B의 very busy로 바뀌었고, packing and unpacking도 바쁜 이유를 덧붙입니다. D는 이사에서 도움 요청을 떠올리게 하는 함정입니다.
+
+@Q 15yoen3
+[보기별]
+A (정답): 우리 지역 화가들의 작품도 좀 있었으면 좋겠다고 했으므로 지역 화가 작품이 없는 점이 아쉬웠습니다.
+B (오답): 그림이 다양하다(a good variety)고 칭찬했습니다.
+C (오답): 배치가 정말 창의적이라고 칭찬했습니다.
+D (오답): 전시 일정에 대한 불만은 없습니다. 끝나기 전에 가겠다는 말은 남자가 했습니다.
+[근거]
+근거 문장: I just wish it featured some stuff from artists in our area.
+구조: 주어 I / 동사 just wish / 목적어 (that) it featured some stuff from artists in our area (wish + 과거형: 현재 사실과 반대되는 바람)
+해석: 우리 지역 화가들의 작품도 좀 전시했으면 좋았을 텐데.
+[메모]
+I wish + 과거형은 "실제로는 그렇지 않아서 아쉽다"는 뜻이라 불만을 나타냅니다. artists in our area가 보기 A의 local artists로 바뀌었습니다. B와 C는 여자가 오히려 칭찬한 부분을 뒤집은 함정입니다.
+
+@Q 138ekw5
+[보기별]
+A (오답): 비눗방울 속 화학 반응 이야기가 아니라 빛의 반사와 간섭 이야기입니다.
+B (정답): 얇은 막 간섭으로 빛이 비눗방울 같은 얇은 표면에서 계속 바뀌는 무지개색을 만드는 원리를 설명합니다.
+C (오답): 빛 연구의 역사적 변화는 다루지 않습니다.
+D (오답): 실험에 비눗방울을 쓰는 장단점은 나오지 않습니다.
+[근거]
+근거 문장: Thin-film interference explains how this shimmering display occurs.
+구조: 주어 Thin-film interference / 동사 explains / 목적어 how this shimmering display occurs (간접의문문: how + 주어 + 동사, this shimmering display = 비눗방울에서 바뀌는 무지개색)
+해석: 얇은 막 간섭은 이렇게 반짝이며 색이 바뀌는 현상이 어떻게 일어나는지 설명해 줍니다.
+[메모]
+강의는 thin-film interference를 "빛이 아주 얇은 표면과 만날 때 생기는 광학 현상"으로 정의하고 비눗방울의 shifting rainbow colors로 설명합니다. very thin surfaces가 보기 B의 certain surfaces로, shifting rainbow colors가 shifting colors로 바뀌었습니다. A는 soap라는 단어에서 화학을 떠올리게 하는 함정입니다.
+
+@Q a0tang
+[보기별]
+A (오답): 서로 없애는 것(cancel each other out)은 상쇄 간섭으로, 보강 간섭과 반대입니다.
+B (오답): 빛이 흡수된다는 말은 없습니다. 바깥면과 안쪽 면에서 반사된다고 했습니다.
+C (정답): 파동이 만나 "함께 작용하는(work together)" 경우가 보강 간섭이므로, 파동이 맞춰져 효과를 키워야 합니다.
+D (오답): 빛은 바깥면과 안쪽 면 양쪽에서 반사된다고 했습니다.
+[근거]
+근거 문장: As these waves meet, they can either work together or cancel each other out depending on their wavelengths and the thickness of the soap layer.
+구조: 때 As these waves meet / 주어 they / 동사 can either work together or cancel each other out (either A or B) / 수식어 depending on their wavelengths and the thickness of the soap layer
+해석: 이 파동들이 만나면 파장과 비누막의 두께에 따라 서로 힘을 합치기도 하고 서로를 없애기도 합니다.
+[메모]
+either A or B에서 A(work together)가 보강 간섭, B(cancel each other out)가 상쇄 간섭입니다. constructive(보강하는, 쌓아 올리는)라는 단어 뜻에서 "함께 키운다"는 쪽을 골라야 하고, A는 반대쪽 경우를 그대로 가져온 함정입니다.
+
+@Q rs7q8i
+[보기별]
+A (오답): 공기 흐름이 빛을 흩뜨린다는 말은 없습니다.
+B (오답): 비눗방울은 투명한 액체로 되어 있다고 했고 색소 이야기는 없습니다.
+C (오답): 비눗방울이 커지며 색을 흡수한다는 말은 없습니다.
+D (정답): 색은 빛의 파장과 비누막의 두께에 따라 달라지므로, 이런 빛과 막의 특성이 계속 바뀌면 색도 계속 바뀝니다.
+[근거]
+근거 문장: As these waves meet, they can either work together or cancel each other out depending on their wavelengths and the thickness of the soap layer.
+구조: 주절 they can either work together or cancel each other out / 조건 depending on + 두 요인 their wavelengths (빛의 특성) and the thickness of the soap layer (막의 특성)
+해석: 이 파동들이 만나면 파장과 비누막의 두께에 따라 서로 힘을 합치기도 하고 서로를 없애기도 합니다.
+[메모]
+depending on 뒤의 두 요인이 보기 D의 certain features of the light and the bubble입니다. 파장과 두께에 따라 결과가 달라진다는 말에서, 이 값이 바뀌면 색도 바뀐다는 것을 추론합니다. B는 clear liquid(투명한 액체)라는 말과 어긋나는 함정입니다.
+
+@Q 1grolbq
+[보기별]
+A (정답): 정답 키는 비눗방울이 쉽게 터진다는 점을 비눗방울의 구조를 흉내 내려 할 때 부딪히는 어려움으로 봅니다. 색을 만드는 막이 아주 얇은 만큼 약해서 그대로 본떠 만들기 어렵다는 뜻입니다.
+B (오답): 연약함 하나를 자연의 설계 전체가 비효율적이라는 주장으로 넓힌 보기입니다.
+C (오답): 연약함은 비눗방울을 실험에 쓰는 이유가 아니라 오히려 다루기 어려운 점입니다.
+D (오답): 연약함은 튼튼한 재료를 만들 수 있다는 근거가 아니라 그 반대 방향의 특성입니다.
+[근거]
+근거 문장: This is an optical effect that occurs when light interacts with very thin surfaces.
+구조: 주어 This (= thin-film interference) / 동사 is / 보어 an optical effect / 관계절 that occurs when light interacts with very thin surfaces (very thin이 비눗방울이 연약한 까닭과 연결됨)
+해석: 이것은 빛이 아주 얇은 표면과 만날 때 생기는 광학 효과입니다.
+[메모]
+지금 실린 강의 원문에는 비눗방울이 연약하다(fragility)는 부분이 빠져 있어, 위 근거는 그 바탕이 되는 "아주 얇은 막"을 설명한 문장입니다. 정답 A의 mimicking으로 보아 원문 뒷부분은 비눗방울의 색 구조를 본뜨는 연구를 다룬 것으로 보입니다. 음원을 들을 때는 화자가 약점을 말한 뒤 But이나 however로 어떤 어려움과 연결하는지 확인하세요.
+[정답 이유]
+정답 키 A에 따르면 화자는 비눗방울의 연약함을 그 구조를 본뜰 때의 어려움(a challenge in mimicking soap bubble designs)으로 언급합니다. 색을 만드는 막이 very thin surfaces일 만큼 얇아 쉽게 터지기 때문입니다.
+
+@Q oj26vl
+[보기별]
+A (정답): 같은 강의의 다른 문제들이 몸을 공처럼 마는 방어 행동, 개미와 흰개미를 많이 먹는 식습관, 흙을 파헤쳐 식물이 잘 자라게 하는 일을 묻고 있어, 인도천산갑의 독특한 행동과 그 이로움이 강의의 중심입니다.
+B (오답): 비늘 동물이 사는 환경 전반을 다룬다는 근거는 다른 문제들에 없습니다. 강의는 인도천산갑 한 종에 집중합니다.
+C (오답): 서식지 파괴로부터 보호하려는 노력은 다른 문제들에서 전혀 다루지 않습니다.
+D (오답): 식습관은 여러 행동 중 하나일 뿐이고, 그것이 어떻게 발달했는지를 묻는 문제도 없습니다.
+[근거]
+근거 문장: What does the speaker mainly discuss?
+구조: 의문사 What(목적어 역할) / 조동사 does / 주어 the speaker / 부사 mainly (주로) / 동사 discuss
+해석: 화자는 주로 무엇에 대해 이야기하나요?
+[메모]
+이 강의는 원문과 음원이 아직 없어서, 같은 강의의 다른 문제(고슴도치, 개미와 흰개미, 흙 파헤치기)를 바탕으로 설명합니다. 세부 문제가 모두 인도천산갑의 행동과 그 효과를 묻고 있으므로 주제는 A입니다. 주제 문제는 세부 문제들이 공통으로 가리키는 내용으로 다시 확인할 수 있습니다.
+[정답 이유]
+세부 문제의 정답들(몸을 말아 자신을 지킴, 개미와 흰개미를 많이 먹음, 흙을 건강하게 만듦)이 모두 an animal's unusual behaviors와 그 benefits에 해당합니다.
+
+@Q ttlqrh
+[보기별]
+A (오답): 고슴도치가 천산갑을 공격한다는 근거는 없습니다. 고슴도치는 비교 대상으로 나옵니다.
+B (정답): 고슴도치처럼 몸을 둥글게 말아 자신을 지키는 방어 방법을 쉽게 보여 주려고 친숙한 동물을 든 것입니다.
+C (오답): 가까운 친척이라서 언급한 것이 아닙니다. 둘은 비슷한 행동을 할 뿐입니다.
+D (오답): 몸 크기를 비교하려는 것이 아닙니다.
+[근거]
+근거 문장: Why does the speaker mention hedgehogs?
+구조: 의문사 Why(이유) / 조동사 does / 주어 the speaker / 동사 mention / 목적어 hedgehogs
+해석: 화자는 왜 고슴도치를 언급하나요?
+[메모]
+강의 원문이 아직 없어 문항과 보기로 설명합니다. 고슴도치는 위험할 때 몸을 공처럼 말아 가시로 자신을 지키는 동물로 잘 알려져 있고, 인도천산갑도 위협을 받으면 비늘 덮인 몸을 둥글게 맙니다. A는 spikes(가시)라는 단어로 고슴도치를 공격자로 착각하게 만드는 함정입니다.
+[정답 이유]
+보기 B의 illustrate the technique that the Indian pangolin uses to protect itself처럼, 고슴도치는 몸을 말아 자신을 지키는 방법을 보여 주는 비교 대상입니다.
+
+@Q 1mmyyt1
+[보기별]
+A (오답): 먹이 때문에 생태계가 불균형해진다는 부정적인 내용은 강의의 방향(행동이 주는 이로움)과 맞지 않습니다.
+B (오답): 낮 내내 곤충을 찾아다닌다는 근거는 없습니다. 천산갑은 주로 밤에 먹이를 찾는 동물로 알려져 있습니다.
+C (오답): 사는 환경에 따라 먹이가 달라진다는 내용은 문제들에서 다루지 않습니다.
+D (정답): 인도천산갑이 개미와 흰개미를 아주 많이 먹는다는 것이 식습관에 대한 화자의 요점입니다.
+[근거]
+근거 문장: What point does the speaker make about the Indian pangolin's diet?
+구조: 의문사 What point / 조동사 does / 주어 the speaker / 동사 make (make a point = 요점을 말하다) / 수식어 about the Indian pangolin's diet
+해석: 화자는 인도천산갑의 먹이에 대해 어떤 요점을 말하나요?
+[메모]
+강의 원문이 아직 없어 문항과 보기로 설명합니다. 천산갑은 이빨이 없고 긴 혀로 개미와 흰개미를 핥아 먹는 동물이라 D가 대표적인 특징입니다. B는 밤에 먹이를 찾는 습성과 어긋나고, A는 강의 전체의 방향과 반대되는 함정입니다.
+[정답 이유]
+정답 키 D의 a large number of ants and termites가 요점입니다. 개미와 흰개미를 엄청나게 많이 먹는다는 점이 인도천산갑 식습관의 핵심입니다.
+
+@Q yq6i83
+[보기별]
+A (정답): 천산갑이 먹이를 찾아 땅을 파헤치면 흙이 뒤섞이고 공기가 통해 식물이 자라기 좋은 건강한 흙이 됩니다.
+B (오답): 파낸 흙이 주변 식물을 덮는다는 부정적인 결과는 근거가 없습니다.
+C (오답): 지역 농부들이 바뀐 흙을 이용한다는 말은 근거가 없습니다.
+D (오답): 천산갑은 개미를 잡아먹으려고 땅을 파는 것이지, 그 굴이 개미 군집을 이어 주는 것이 아닙니다.
+[근거]
+근거 문장: According to the speaker, what is the effect of Indian pangolin's disturbing the soil?
+구조: 수식어 According to the speaker / 의문사 what / be동사 is / 주어 the effect (of Indian pangolin's disturbing the soil이 수식, 동명사 disturbing 앞의 소유격은 의미상 주어)
+해석: 화자에 따르면 인도천산갑이 흙을 파헤치면 어떤 효과가 있나요?
+[메모]
+강의 원문이 아직 없어 문항과 기존 해설로 설명합니다. 땅을 파는 동물은 흙을 뒤집고 공기를 통하게 해 영양분이 잘 돌게 하므로 식물에 이롭습니다. disturb는 보통 "방해하다"라는 부정적인 뜻이라 B 같은 나쁜 결과를 고르기 쉬운데, 여기서는 "흙을 파헤치다"라는 뜻입니다.
+
+@V oj26vl
+pangolin: 천산갑 (비늘로 덮인 포유동물)
+scaled: 비늘이 있는
+habitat loss: 서식지 감소
+feeding habits: 먹이 습관, 식습관
+unusual: 특이한, 흔치 않은
+
+@V ttlqrh
+hedgehog: 고슴도치
+spike: 가시, 뾰족한 것
+roll up into a ball: 몸을 공처럼 둥글게 말다
+protect oneself: 자신을 지키다
+approximate: 대략의
+
+@V 1mmyyt1
+diet: 먹이, 식단
+termite: 흰개미
+ecosystem: 생태계
+unbalanced: 균형이 깨진
+depend on: ~에 달려 있다
+
+@V yq6i83
+disturb the soil: 흙을 파헤치다, 뒤집다
+burrow: 굴, 굴을 파다
+aerate: (흙에) 공기를 통하게 하다
+take advantage of: ~을 이용하다
+colony: (개미 같은 동물의) 군집
+
+@P b0v9iu
+Topic: The man's job at the campus bookstore
+1. Last week was hectic → the semester is just starting
+2. Woman avoided all that by ordering her books online ("a smart move")
+3. Things have calmed down now
+4. Man: this may be his last semester at the bookstore
+   - the tutoring center is looking for biology tutors; biology is his major
+   → he might change jobs soon
+
+@P 1lxniq3
+Topic: Returning a sweater
+1. Man bought it yesterday → too small
+2. He has the receipt → the return can be processed
+3. Exchange or refund? → exchange for a larger size
+4. Woman will get another in that color from stock
+
+@P 1icrc7d
+Topic: Getting ready for the Astronomy Club's first meeting
+1. Woman: has he bought the food and drinks yet?
+2. Man: not yet → busy setting up the outdoor space behind the student center for stargazing
+3. Woman has a few more items to add to the list
+4. Man: jot them down → he'll take care of the shopping now
+
+@P svldwq
+Topic: Environmental Club events
+1. Campus cleanup: Saturday, starting at 9:00 AM
+   - still time to sign up; open to all
+   - two hours picking up trash → free T-shirts and refreshments
+2. Next weekend: the first-ever multi-university symposium
+   - student leaders from four schools → working together to improve recycling
+   - full agenda on the club webpage
+
+@P 86368f
+Topic: Shared kitchen rules for residents
+1. Everyone shares responsibility for the kitchen
+2. From this week: dirty dishes left in the sink on Sunday → thrown out
+3. Sponges and dish soap: refilled daily by the custodial staff
+4. Refrigerator
+   - remove anything past its expiration date
+   - put your name on your things; no name → communal property
+
+@P 1012ey1
+Topic: Corrected assignment deadlines
+1. Apology for the confusion: the syllabus dates are wrong (see this morning's email)
+2. Research paper: Wednesday the 31st
+3. Group presentations: the following Friday
+4. Upside: extra time to finish (→ real deadlines are later than the syllabus)
+5. Questions → office hours
+
+@P 1l45wyn
+Topic: Storytelling dice for creative writing
+1. Problem: staring at a blank page, waiting for inspiration
+2. Storytelling dice: pictures instead of numbers
+   - e.g., a tree, a key, a lightning bolt; a typical set = nine six-sided dice
+   → unpredictability sparks stories (dragon + locked door + storm → a tale)
+3. Also icebreakers at social gatherings
+   - everyone rolls three → people laugh while linking images into a silly story
+4. Next: a short story a former student wrote last semester
+   - guess which three images inspired it
+
+@P eg9mdh
+Topic: Decalcomania, a relatively recent art technique
+1. Art is ancient: cave paintings over 40,000 years old
+   - e.g., caves in Sulawesi, Indonesia
+2. Decalcomania: originated in the 18th century
+3. Process: spread paint on paper → press another surface onto it → pull apart while wet
+   → organic, abstract patterns
+4. History: first used to decorate pottery; took off in the 20th century with surrealism
+   - Max Ernst: loved shapes the artist could not fully control
+5. Balance of control and chaos: artist picks colors and materials, result mostly up to chance
+
+@P 1danbc
+Topic: Music recommendations
+1. Woman is bored with the same old pop singers
+2. Man is into a punk rock band → woman wants something more mellow
+3. Man: a jazz quartet at a café last night (on a date)
+   - singer: a smooth baritone, maybe a former opera singer
+   → "If you're looking for something relaxed, you'll love her."
+
+@P 1rggl3d
+Topic: The new painting exhibition at the art museum
+1. Man hasn't gone → busy moving into a new apartment
+2. Woman: good variety, creative arrangement
+   - but wishes it featured local artists
+   - overall: quite awesome
+3. Man will go this weekend before it closes
+
+@P ls5uxz
+Topic: Thin-film interference
+1. Optical effect when light interacts with very thin surfaces
+2. Example: a soap bubble (clear liquid) shines with shifting rainbow colors
+3. Light reflects off both the outer and the inner surface
+4. Reflected waves meet → work together (constructive) or cancel out (destructive)
+   - depends on wavelength and the thickness of the soap layer
+
+@P 1j97f1p
+Topic: The Indian pangolin's unusual behaviors and their benefits
+(script not yet available; notes based on the questions)
+1. Defense: rolls into a ball when threatened, like a hedgehog
+2. Diet: eats a large number of ants and termites
+3. Digging: disturbs the soil → healthier soil for plants to grow in

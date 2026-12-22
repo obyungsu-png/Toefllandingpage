@@ -1,0 +1,691 @@
+@Q hxqrm0
+[보기별]
+A (정답): Would you mind ~?는 "~해도 괜찮을까요?"라는 부탁이라 Not at all(전혀 상관없어요)은 기꺼이 하겠다는 뜻입니다.
+B (오답): 어제 거기 있었다는 말이라 창문을 열어 달라는 부탁과 관계없습니다.
+C (오답): 보지 못했다는 말이라 질문과 이어지지 않습니다.
+D (오답): 기간을 말하는 답이라 How long이나 Until when 질문에 어울립니다.
+[근거]
+근거 문장: Would you mind opening the window?
+구조: 조동사 Would / 주어 you / 동사 mind (꺼리다) / 목적어 opening the window (mind 뒤에는 동명사)
+해석: 창문 좀 열어 주시겠어요?
+[메모]
+mind는 "꺼리다"라는 뜻이라 승낙할 때 No나 Not at all처럼 부정으로 답합니다. Yes라고 하면 "꺼린다", 즉 거절이 되니 한국어 감각과 반대라는 점을 꼭 기억하세요. 나머지 보기는 질문과 내용이 이어지지 않습니다.
+
+@Q 3tha48
+[보기별]
+A (오답): 첫 번째나 두 번째 중 하나라는 말은 순서를 고르는 질문에 어울립니다.
+B (오답): 시점을 말하는 답이라 When 질문에 어울립니다.
+C (정답): 누가 도와줄 수 있냐는 질문에 Donna가 사람을 잘 대한다며 적임자를 추천합니다.
+D (오답): Josh라는 이름이 나오지만 카메라 초점 이야기라 관계없습니다. focus를 이용한 함정입니다.
+[근거]
+근거 문장: Who can help me lead the focus group?
+구조: 의문사 Who(주어 역할) / 조동사 can / 동사 help / 목적어 me / 동사원형 lead the focus group (help + 사람 + 동사원형)
+해석: 포커스 그룹 진행을 누가 도와줄 수 있어요?
+[메모]
+Who 질문이라 사람 이름이 나오는 C와 D 중에서 골라야 합니다. great with people(사람을 잘 대한다)이 모임을 이끄는 데 알맞은 이유가 되므로 C가 답입니다. D는 질문의 focus를 out of focus(초점이 안 맞는)로 바꾼 소리 함정입니다.
+
+@Q 2o3v8f
+[보기별]
+A (오답): 춥다는 말이라 알람을 끄는 방법과 관계없습니다.
+B (정답): 끄는 방법을 묻자 "자동이에요"라고 해서 따로 끌 필요가 없다는 뜻을 전합니다.
+C (오답): 생선 요리를 먹어 보자는 말이라 관계없습니다.
+D (오답): 음악을 틀자는 제안이라 질문과 이어지지 않습니다. 소리와 관련된 연상 함정입니다.
+[근거]
+근거 문장: How do you turn off the alarm?
+구조: 의문사 How(방법) / 조동사 do / 주어 you (일반적인 사람) / 동사 turn off (끄다) / 목적어 the alarm
+해석: 알람은 어떻게 꺼요?
+[메모]
+How 질문이지만 정답은 단계를 설명하지 않고 "자동으로 꺼진다"는 사실로 답합니다. 이렇게 질문의 전제를 바꾸는 답도 자주 정답이 됩니다. 여기서 you는 상대가 아니라 일반적인 사람을 가리킵니다.
+
+@Q 1gb7nzt
+[보기별]
+A (오답): 마감이 금요일로 바뀌었다는 말이라 관계없습니다.
+B (정답): Brown 씨가 다시(again) 진행한다는 말에 "뭘 기대하면 될지 알겠네요"라고 지난번 경험을 떠올리며 반응합니다.
+C (오답): No로 부정할 내용이 없고, 피드백 이야기는 웨비나 진행자와 관계없습니다.
+D (오답): 파일이 너무 커서 메일로 못 보낸다는 말이라 관계없습니다.
+[근거]
+근거 문장: Mr Brown has agreed to host the webinar again.
+구조: 주어 Mr Brown / 동사 has agreed (현재완료: 동의했다) / 목적어 to host the webinar (agree + to부정사) / 부사 again
+해석: Brown 씨가 웨비나를 다시 진행하기로 했어요.
+[메모]
+again이 핵심입니다. 이미 한 번 진행해 본 사람이라 "어떨지 안다"는 반응이 자연스럽습니다. Well, I guess는 좋다 싫다를 분명히 말하지 않는 말투라 약간 아쉬움이 섞인 반응으로도 들립니다.
+
+@Q ry3h8p
+[보기별]
+A (오답): 시간을 알려 주는 말이라 초대한 사람이 할 말에 가깝습니다.
+B (오답): 이미 먹은 식사에 대한 감상이라 시제가 맞지 않습니다.
+C (오답): 예약을 받느냐는 질문은 식당 직원에게 할 말입니다.
+D (정답): 저녁을 함께하자는 제안에 선약이 있다며 정중하게 거절합니다.
+[근거]
+근거 문장: How about joining us for dinner tonight?
+구조: 제안 How about + 동명사 joining / 목적어 us / 수식어 for dinner tonight (How about -ing: ~하는 게 어때요?)
+해석: 오늘 저녁에 우리랑 같이 식사하는 거 어때요?
+[메모]
+How about -ing?는 제안이라 받아들이거나 거절하는 답이 옵니다. prior commitments(선약)는 No라는 말 없이 거절하는 대표 표현입니다. A와 C는 dinner와 관련된 말을 쓴 연상 함정입니다.
+
+@Q i9jk6r
+[보기별]
+A (오답): 나도 그게 걱정됐다는 말이라 부탁과 맞지 않습니다.
+B (오답): 라디오 듣기를 좋아한다는 말이라 관계없습니다. 음악과 관련된 연상 함정입니다.
+C (오답): 일정에서 빼겠다는 말이라 기타를 가져와 달라는 부탁과 이어지지 않습니다.
+D (정답): 기타를 가져와 달라는 말에 "그러고 싶지만 아직 수리점에 있어요"라고 못 가져가는 이유를 댑니다.
+[근거]
+근거 문장: We'd love it if you brought your guitar tomorrow.
+구조: 주어 We / 동사 would love / 가목적어 it / 조건 if you brought your guitar tomorrow (가정법 과거로 공손하게 부탁)
+해석: 내일 기타를 가져와 주면 정말 좋겠어요.
+[메모]
+We'd love it if ~는 공손한 부탁입니다. 정답의 I would는 "I would bring it"을 줄인 말이고, in the shop은 "수리점에 맡겨져 있는"이라는 뜻입니다. 부탁에는 승낙, 거절, 조건을 붙인 답이 모두 가능하다는 점을 기억하세요.
+
+@Q 15kuynt
+[보기별]
+A (오답): 연극 배우 이야기라 관계없습니다. movie와 관련된 actors로 유도합니다.
+B (오답): 부엌 공사 이야기라 관계없습니다.
+C (정답): 영화관이 오늘 여는지 확실하지 않으니 전화해서 알아보자고 제안합니다.
+D (오답): 의자가 편하다는 말은 극장 안에서 할 감상이라 질문과 맞지 않습니다.
+[근거]
+근거 문장: Isn't the movie theater open today?
+구조: 부정 의문문 Isn't / 주어 the movie theater / 보어 open / 때 today (~하지 않나요? 놀람이나 확인을 나타냄)
+해석: 영화관 오늘 문 열지 않아요?
+[메모]
+부정 의문문은 "열 거라고 생각했는데 아닌가요?"라는 확인입니다. 정답처럼 "모르니 알아보자"는 답은 거의 모든 확인 질문에 어울려 자주 정답이 됩니다. 정답의 them은 영화관 사람들을 가리킵니다.
+
+@Q 1btx9zy
+[보기별]
+A (정답): 인쇄본과 디지털본 중 무엇을 원하냐는 질문에 "더 편한 쪽으로요"라고 선택을 상대에게 맡깁니다.
+B (오답): 흑백이었다는 과거의 설명이라 선택 질문과 맞지 않습니다. printed와 관련된 연상 함정입니다.
+C (오답): 둘 중 하나를 고르라는 질문에 Yes로 답할 수 없습니다.
+D (오답): 늦을 수도 있다는 말이라 관계없습니다.
+[근거]
+근거 문장: Would you prefer the printed or digital version?
+구조: 조동사 Would / 주어 you / 동사 prefer / 목적어 the printed or digital version (A or B 선택 의문문)
+해석: 인쇄본이 좋으세요, 디지털본이 좋으세요?
+[메모]
+A or B 선택 의문문에는 Yes/No로 답할 수 없어서 C를 먼저 지웁니다. 둘 중 하나를 고르는 답 말고도 "아무거나요", "편한 쪽으로요"처럼 선택을 맡기는 답이 자주 정답이 됩니다.
+
+@Q 13q4voh
+[보기별]
+A (오답): 다음 주에 다른 일정이 없다는 말이라 학회를 빠진 이유가 아닙니다.
+B (정답): 학회에 정말 빠졌냐는 질문에 집에서 할 일이 너무 많았다고 빠진 이유를 댑니다.
+C (오답): 계획을 검토하자는 말이라 질문과 이어지지 않습니다.
+D (오답): 올해 좋은 논문이 많았다는 말은 학회에 갔던 사람의 감상이라 빠졌다는 사실과 맞지 않습니다.
+[근거]
+근거 문장: Did you really skip the conference?
+구조: 조동사 Did / 주어 you / 부사 really (놀람) / 동사 skip (빠지다) / 목적어 the conference
+해석: 정말 학회에 안 갔어요?
+[메모]
+really가 들어가 놀라움을 나타내므로 "왜 빠졌는지" 설명하는 답이 자연스럽습니다. 정답은 Yes를 생략하고 바로 이유를 말했습니다. D는 conference와 어울리는 papers를 넣은 연상 함정입니다.
+
+@Q 1b4acmg
+[보기별]
+A (오답): 어제는 더 멀었다는 말이라 관계없습니다.
+B (오답): 대체품이 있다는 말이라 수영장이 여는지와 관계없습니다.
+C (오답): it이 가리키는 것이 없어 질문과 이어지지 않습니다.
+D (정답): 수영장이 열지 않느냐는 말에 "수영하러 가고 싶었어요?"라고 상대의 의도를 되묻는 자연스러운 반응입니다.
+[근거]
+근거 문장: Isn't the pool open today?
+구조: 부정 의문문 Isn't / 주어 the pool / 보어 open / 때 today
+해석: 수영장 오늘 문 열지 않아요?
+[메모]
+질문에 바로 답하지 않고 되묻는 형태가 정답인 문제입니다. 수영장이 여는지 묻는 이유가 수영하고 싶어서라고 보고 그 의도를 확인합니다. 정답의 swim이 pool과 자연스럽게 이어지는 반면 다른 보기는 내용이 맞지 않습니다.
+
+@Q xv6x9z
+[보기별]
+A (오답): Yes로 답했지만 주문 이야기라 차를 세운 곳과 관계없습니다. parked와 placed의 비슷한 소리를 이용한 함정입니다.
+B (정답): Tom은 보통 버스를 탄다고 해서 차를 가져오지 않았을 것이라는 뜻을 돌려 전합니다.
+C (오답): 내 차가 없다는 말이라 Tom의 차를 묻는 질문과 맞지 않습니다.
+D (오답): park(공원)는 parked(주차했다)와 소리가 같은 단어 함정입니다.
+[근거]
+근거 문장: Do you know where Tom parked his car?
+구조: Do you know + 간접의문문 where Tom parked his car (where 뒤는 평서문 어순: 주어 Tom / 동사 parked / 목적어 his car)
+해석: Tom이 차를 어디에 세웠는지 알아요?
+[메모]
+Do you know where ~?는 Yes/No 질문 형태지만 실제로는 장소를 묻습니다. 정답은 장소 대신 "차를 안 가져왔을 것"이라고 전제를 바꾸는 답입니다. D의 park처럼 질문 단어와 소리가 같은 보기는 대표적인 오답입니다.
+
+@Q 1cuact
+[보기별]
+A (오답): 마감이 어제였다는 말이라 보내 달라는 부탁에 대한 답이 아닙니다.
+B (오답): 재무팀과 함께 쓰고 있다는 말은 보고서 정보일 뿐 부탁에 답하지 않습니다.
+C (정답): 보고서를 메일로 보내 달라는 부탁에 회의가 끝나면 하겠다고 승낙하며 시점을 알려 줍니다.
+D (오답): 나중에 돈을 갚겠다는 말이라 관계없습니다.
+[근거]
+근거 문장: Can you email me the report?
+구조: 조동사 Can / 주어 you / 동사 email (메일로 보내다) / 간접목적어 me / 직접목적어 the report
+해석: 그 보고서 메일로 보내 줄 수 있어요?
+[메모]
+Can you ~?는 부탁이므로 승낙이나 거절이 답입니다. 정답의 do it은 email the report를 받습니다. A와 B는 report와 관련된 말(due, co-writing)로 유도하는 연상 함정입니다.
+
+@Q 17lqqtc
+[보기별]
+A (오답): 남자가 영어 수업 강의를 준비 중이라는 말은 있지만 학생들이 요청한 일은 아닙니다.
+B (정답): 여자가 내일 비가 온다며 오늘이 마지막 기회일 수 있다고 했습니다.
+C (오답): 책 반납 기한 이야기는 없습니다. 수업에서 떠올리기 쉬운 연상 함정입니다.
+D (오답): 내일 중요한 회의가 있다는 말은 없습니다.
+[근거]
+근거 문장: Well, it's supposed to rain tomorrow.
+구조: 연결어 Well / 주어 it (날씨) / 동사 is supposed to (~할 예정이다) / 동사원형 rain / 때 tomorrow
+해석: 음, 내일 비가 온대.
+[메모]
+남자가 "Maybe tomorrow."라고 미루자 여자가 바로 내일 날씨를 이유로 듭니다. supposed to rain이 보기 B의 weather will be bad로 바뀌었고, 이어지는 "It might be your last chance before everything gets soggy"가 오늘 해야 하는 이유를 분명히 합니다.
+
+@Q nt5qu0
+[보기별]
+A (오답): 이웃이 일을 도와준다는 말은 없습니다.
+B (오답): 이웃이 관리 업체를 불렀다는 말은 없습니다.
+C (오답): 이웃이 며칠 동안 집을 비운다는 말은 없습니다. 남자는 전화해 보겠다고 했습니다.
+D (정답): 지난달 이웃 Sarah에게 갈퀴를 빌려준 것 같다고 했으므로 이웃이 물건을 빌려 갔습니다.
+[근거]
+근거 문장: I'm pretty sure I lent it to Sarah, our neighbor, last month.
+구조: 주어 I / 동사 am pretty sure / 목적어 (that) I lent it to Sarah (lend + 물건 + to + 사람) / 동격 our neighbor / 때 last month
+해석: 지난달에 이웃 Sarah한테 빌려준 게 거의 확실해.
+[메모]
+남자가 lent it to Sarah(Sarah에게 빌려주었다)라고 했으므로 이웃 입장에서는 borrowed(빌렸다)가 됩니다. lend와 borrow는 주어에 따라 서로 바뀌니 누가 누구에게 빌려줬는지 확인하세요. it은 앞 문장의 rake(갈퀴)를 가리킵니다.
+
+@Q 1qx8vlv
+[보기별]
+A (오답): 생일 선물은 맞지만 카드 이야기는 없습니다. birthday라는 단어로 유도하는 함정입니다.
+B (정답): 여동생이 책 읽기를 좋아하는데 어떤 책을 사야 할지 모르겠다고 했으므로 책을 찾고 있습니다.
+C (오답): 영화 이야기는 없습니다.
+D (오답): 게임 이야기는 없습니다.
+[근거]
+근거 문장: She loves reading, but I'm not sure which book to get her.
+구조: 주어 She / 동사 loves / 목적어 reading + but + 주어 I / 동사 am not sure / 목적어 which book to get her (의문사 + to부정사: 어떤 책을 사 줄지)
+해석: 여동생이 책 읽는 걸 정말 좋아하는데, 어떤 책을 사 줘야 할지 모르겠어.
+[메모]
+대화 첫 부분에서 남자의 고민이 바로 나옵니다. which book to get her의 book이 보기 B와 그대로 연결됩니다. 이어지는 mystery novel, popular titles도 모두 책이라는 답을 뒷받침합니다.
+
+@Q 7rqbdk
+[보기별]
+A (오답): 로맨스 이야기는 없습니다.
+B (오답): 공상 과학 소설 이야기는 없습니다.
+C (정답): 여자가 최신 추리 소설을 사 주라며 여동생이 그 장르를 정말 좋아한다고 했습니다.
+D (오답): 역사 소설 이야기는 없습니다.
+[근거]
+근거 문장: Why don't you get her the latest mystery novel?
+구조: 제안 Why don't you ~? (~하는 게 어때?) / 동사 get / 간접목적어 her / 직접목적어 the latest mystery novel (get + 사람 + 물건)
+해석: 최신 추리 소설을 사 주는 게 어때?
+[메모]
+Why don't you ~?는 이유를 묻는 말이 아니라 제안입니다. 다음 문장의 that genre가 mystery를 가리켜 다시 확인해 줍니다. 제안 문제는 Why don't you, How about, You should 같은 표현 뒤를 잘 들으세요.
+
+@Q 16jn790
+[보기별]
+A (오답): 부드러운 요가가 아니라 강도 높은(intense) 수업입니다.
+B (오답): 근력 운동 이야기는 없습니다.
+C (정답): Cardio Blast라는 강도 높은 유산소 운동(cardio) 수업이라고 했습니다.
+D (오답): 필라테스 이야기는 없습니다.
+[근거]
+근거 문장: It's an intense cardio class called Cardio Blast.
+구조: 주어 It (= the new fitness class) / 동사 is / 보어 an intense cardio class (called Cardio Blast가 class를 뒤에서 수식)
+해석: Cardio Blast라는 이름의 강도 높은 유산소 운동 수업이야.
+[메모]
+남자의 첫 말에 수업 종류가 직접 나오고, 수업 이름(Cardio Blast)에도 cardio가 들어 있습니다. A의 Gentle은 intense(강도 높은)와 정반대인 말이라 바로 지울 수 있습니다.
+
+@Q e1thrb
+[보기별]
+A (오답): 지루하다는 말은 없습니다. 오히려 정말 재미있다고 했습니다.
+B (오답): 경험이 부족하다는 말은 없습니다. 강사들이 훌륭하다고 했습니다.
+C (정답): 강사들이 훌륭하고 모두가 계속 의욕을 갖게 해 준다고 했습니다.
+D (오답): 엄격하다는 말은 없습니다. intense는 수업의 강도를 말한 것입니다.
+[근거]
+근거 문장: The instructors are great and keep everyone motivated.
+구조: 주어 The instructors / 동사 are (great) and keep (everyone motivated) 병렬 / keep + 목적어 + 과거분사 (~을 ...한 상태로 유지하다)
+해석: 강사들이 훌륭하고 모두가 계속 의욕을 갖게 해 줘.
+[메모]
+keep everyone motivated가 보기 C의 motivating으로 바뀌었습니다. motivated(의욕이 생긴)는 사람의 상태이고 motivating(의욕을 북돋우는)은 그렇게 만드는 쪽을 꾸미는 말입니다. D는 intense를 강사의 성격으로 잘못 연결한 함정입니다.
+
+@Q 1gxyq0b
+[보기별]
+A (오답): 새 회원 소개는 없습니다.
+B (오답): 운동 경기가 아니라 자선 빵 판매입니다.
+C (정답): 다음 주 금요일에 열릴 연례 모금 행사, 즉 자선 빵 판매를 안내합니다.
+D (오답): 동아리 모임 일정이 바뀐다는 말은 없습니다.
+[근거]
+근거 문장: This year we'll be hosting a charity bake sale next Friday in the student center.
+구조: 때 This year / 주어 we / 동사 will be hosting (미래진행형: 열 예정이다) / 목적어 a charity bake sale / 때 next Friday / 장소 in the student center
+해석: 올해는 다음 주 금요일에 학생회관에서 자선 빵 판매를 엽니다.
+[메모]
+둘째 문장의 annual fund raising event와 셋째 문장의 charity bake sale next Friday가 보기 C의 upcoming charity event로 묶였습니다. next Friday가 upcoming(다가오는)으로, charity bake sale이 charity event로 넓게 바뀐 패러프레이즈입니다.
+
+@Q mhx1t5
+[보기별]
+A (오답): 음식을 기부하라는 말은 없습니다. 수익금이 푸드 뱅크로 간다는 말에서 나온 함정입니다.
+B (오답): 동아리에 가입하라는 말은 없습니다.
+C (오답): 학생회관은 행사 장소일 뿐, 방문 자체를 권한 것이 아닙니다.
+D (정답): 빵 판매를 소개한 뒤 모두 참여해 주기를 바란다고 했습니다.
+[근거]
+근거 문장: We hope you all can participate and make a difference!
+구조: 주어 We / 동사 hope / 목적어 (that) you all can participate and make a difference (make a difference: 변화를 만들다, 도움이 되다)
+해석: 여러분 모두 참여해서 의미 있는 변화를 만들어 주시기 바랍니다!
+[메모]
+안내 방송의 마지막 문장이 권유입니다. participate의 대상은 앞에 나온 bake sale이므로 보기 D와 맞습니다. A는 food banks의 food를 이용해 기부하라는 말로 바꾼 함정입니다.
+
+@Q qig48w
+[보기별]
+A (오답): 참가비 이야기는 없습니다.
+B (오답): 모임 일정이 바뀐 것이 아니라 다음 주 모임에 초청 연사가 온다는 소식입니다.
+C (오답): 봉사 활동 이야기는 없습니다.
+D (정답): 다음 주 모임에 Dr. Rivera가 초청 연사로 와서 강연한다고 알립니다.
+[근거]
+근거 문장: Welcome everyone, today I'm pleased to announce that our club has arranged a guest speaker for next week's meeting.
+구조: 인사 Welcome everyone / 주어 I / 동사 am pleased / to announce + 목적어 that절(주어 our club / 동사 has arranged / 목적어 a guest speaker / 수식어 for next week's meeting)
+해석: 여러분, 환영합니다. 오늘은 우리 동아리가 다음 주 모임에 초청 연사를 모셨다는 소식을 기쁜 마음으로 알려 드립니다.
+[메모]
+I'm pleased to announce that ~ 뒤에 주제가 나옵니다. a guest speaker for next week's meeting이 보기 D의 upcoming guest lecture로 바뀌었습니다. B는 meeting이라는 단어와 요일, 시간 정보 때문에 끌리지만 일정이 바뀐 것이 아니라 처음 알리는 것입니다.
+
+@Q 1aklnuz
+[보기별]
+A (오답): 강연에 등록하라는 말은 없습니다.
+B (오답): 105호는 강연 장소일 뿐, 그곳에 가 보라고 권한 것이 아닙니다.
+C (오답): 질문을 준비하라는 말은 없습니다.
+D (정답): 마지막에 달력에 표시해 두라고 했습니다.
+[근거]
+근거 문장: Please mark your calendars.
+구조: 명령문 Please + 동사 mark / 목적어 your calendars (mark one's calendar: 일정을 달력에 표시해 두다)
+해석: 달력에 꼭 표시해 두세요.
+[메모]
+마지막 문장의 Please ~가 권유입니다. mark your calendars는 "날짜를 기억해 두라", 즉 꼭 오라는 뜻의 정해진 표현입니다. B는 room 105라는 장소 정보를 할 일로 바꾼 함정입니다.
+
+@Q 1t4g4d9
+[보기별]
+A (정답): 대학의 연례 기술 박람회가 다음 주 목요일에 열린다는 안내입니다.
+B (오답): 학생 모임 이야기는 없습니다.
+C (오답): computer science는 작품을 내놓는 학생들의 전공으로 나올 뿐 강의가 아닙니다.
+D (오답): 새로운 기술 강좌 이야기는 없습니다.
+[근거]
+근거 문장: We are excited to announce that the university's annual technology expo will be held next Thursday from nine AM to three PM in the convention center.
+구조: 주어 We / 동사 are excited / to announce + 목적어 that절(주어 the university's annual technology expo / 동사 will be held 수동태 / 때 next Thursday from nine AM to three PM / 장소 in the convention center)
+해석: 우리 대학의 연례 기술 박람회가 다음 주 목요일 오전 9시부터 오후 3시까지 컨벤션 센터에서 열린다는 소식을 알려 드리게 되어 기쁩니다.
+[메모]
+We are excited to announce that ~ 뒤에 주제가 나옵니다. annual technology expo ... next Thursday가 보기 A의 upcoming technology expo로 바뀌었습니다. C와 D는 technology, computer science 같은 단어를 다른 행사로 바꾼 함정입니다.
+
+@Q afci17
+[보기별]
+A (오답): 작품을 제출하라는 말은 없습니다. 작품을 내놓는 사람은 공대와 컴퓨터 공학과 학생들입니다.
+B (오답): 강의 준비와는 관계없습니다.
+C (정답): 와서 최신 혁신 작품을 보라고 했으므로 박람회에 참석하기를 바랍니다.
+D (오답): 공학 동아리에 가입하라는 말은 없습니다.
+[근거]
+근거 문장: Come and see the latest innovations from our engineering and computer science students.
+구조: 명령문 동사 Come and see (와서 보세요) / 목적어 the latest innovations / 수식어 from our engineering and computer science students
+해석: 오셔서 우리 공대와 컴퓨터 공학과 학생들의 최신 혁신 작품을 보세요.
+[메모]
+Come and see는 행사에 오라는 권유 표현이라 보기 C의 Attend the expo로 바뀌었습니다. A는 학생들이 작품을 내놓는다는 내용을 듣는 사람이 할 일로 바꾼 함정입니다.
+
+@Q 17notij
+[보기별]
+A (오답): 새 서점이 문을 여는 것이 아니라 도서전입니다. book이라는 단어를 이용한 함정입니다.
+B (오답): 행사 장소가 바뀌었다는 말은 없습니다.
+C (오답): 워크숍은 도서전에서 열리는 프로그램 중 하나일 뿐입니다.
+D (정답): 대학의 연례 도서전이 다음 주 금요일에 열린다는 안내입니다.
+[근거]
+근거 문장: We are excited to announce that the university's annual book fair will be held next Friday from 10 AM to four PM in the student center.
+구조: 주어 We / 동사 are excited / to announce + 목적어 that절(주어 the university's annual book fair / 동사 will be held 수동태 / 때 next Friday from 10 AM to four PM / 장소 in the student center)
+해석: 우리 대학의 연례 도서전이 다음 주 금요일 오전 10시부터 오후 4시까지 학생회관에서 열린다는 소식을 알려 드리게 되어 기쁩니다.
+[메모]
+첫 문장 뒤의 that절이 주제입니다. C는 "author signings, book sales, and workshops"에서 하나만 골라 주제처럼 만든 보기로, 세부 내용을 주제로 내세우는 전형적인 함정입니다.
+
+@Q 1cr4pl4
+[보기별]
+A (오답): 서점을 방문하라는 말은 없습니다.
+B (정답): "그곳에서 뵙기를 기대합니다"는 도서전에 와 달라는 뜻입니다.
+C (오답): 원고를 제출하라는 말은 없습니다.
+D (오답): 워크숍은 도서전 안의 프로그램 중 하나일 뿐, 워크숍에 참여하라고 따로 권한 것은 아닙니다.
+[근거]
+근거 문장: We look forward to seeing you there!
+구조: 주어 We / 동사 look forward to (~을 기대하다, to는 전치사) / 목적어 seeing you there (동명사)
+해석: 그곳에서 여러분을 뵙기를 기대합니다!
+[메모]
+there는 앞에 나온 도서전 장소(student center)를 가리킵니다. look forward to 뒤에는 동명사 seeing이 온다는 점도 기억하세요. D는 행사 프로그램 중 하나만 떼어 낸 함정입니다.
+
+@Q bq69zk
+[보기별]
+A (오답): King John은 문서에 서명한 사람으로 잠깐 나올 뿐, 그의 통치가 주제가 아닙니다.
+B (정답): 마그나 카르타가 어떤 원칙을 담았고 후대에 어떤 영향을 주었는지, 즉 특정 문서의 중요성을 설명합니다.
+C (오답): 반란 귀족들의 불만은 문서가 처음 만들어진 이유로 잠깐 나옵니다.
+D (오답): 1215년 이후 영국의 역사가 아니라 한 문서와 그 영향을 다룹니다.
+[근거]
+근거 문장: It was a pivotal document that limited the power of the monarchy and laid the groundwork for constitutional law.
+구조: 주어 It (= the Magna Carta) / 동사 was / 보어 a pivotal document + 관계절 that limited (the power of the monarchy) and laid (the groundwork for constitutional law) 병렬
+해석: 마그나 카르타는 왕권을 제한하고 헌법의 토대를 놓은 아주 중요한 문서였습니다.
+[메모]
+pivotal document(아주 중요한 문서)가 보기 B의 importance of a specific document로 이어집니다. 강의 전체가 마그나 카르타의 원칙과 영향력을 설명하므로 주제는 이 문서의 중요성입니다. A, C, D는 강의에 나오는 단어를 썼지만 일부만 다룬 보기입니다.
+
+@Q 1cfuq4s
+[보기별]
+A (정답): 마그나 카르타가 왕권을 제한했다고 했으므로 왕의 권력이 더는 무제한이 아니게 되었습니다.
+B (오답): 적법 절차 없이 재산을 빼앗을 수 없다는 원칙은 있지만, 사유 재산을 얻기 쉬워졌다는 말은 없습니다.
+C (오답): 공정한 재판을 받을 권리가 생겼다는 것이지, 중요한 사람들이 재판을 받게 되었다는 뜻이 아닙니다.
+D (오답): 감옥에서 사람들이 풀려났다는 말은 없습니다. free men(자유민)의 free를 이용한 함정입니다.
+[근거]
+근거 문장: It was a pivotal document that limited the power of the monarchy and laid the groundwork for constitutional law.
+구조: 주어 It / 동사 was / 보어 a pivotal document / 관계절 that limited the power of the monarchy (왕권을 제한했다) and laid the groundwork for constitutional law
+해석: 마그나 카르타는 왕권을 제한하고 헌법의 토대를 놓은 아주 중요한 문서였습니다.
+[메모]
+limited the power of the monarchy가 보기 A의 The king's power was no longer unlimited로 바뀌었습니다. 질문의 immediate effect(즉각적인 효과)는 수백 년 뒤의 영향(미국 헌법 등)과 구분해야 합니다. D는 all free men의 free를 "석방된"으로 바꾼 단어 함정입니다.
+
+@Q 10k7rpo
+[보기별]
+A (정답): 두 문서는 마그나 카르타가 영감을 준 많은 법률 문서의 예로, 그 영향이 멀리까지 미쳤음을 보여 줍니다.
+B (오답): 적법 절차 원칙은 앞에서 따로 설명했고, 두 문서는 그 원칙을 설명하려고 나온 것이 아닙니다.
+C (오답): 두 문서의 중요성을 비교하지 않았습니다.
+D (오답): 두 문서가 서로 모순된다는 말은 없습니다.
+[근거]
+근거 문장: Over the centuries, it has inspired numerous legal documents, including the United States Constitution and the Universal Declaration of Human Rights.
+구조: 때 Over the centuries / 주어 it (= the Magna Carta) / 동사 has inspired (현재완료) / 목적어 numerous legal documents / 예시 including the United States Constitution and the Universal Declaration of Human Rights
+해석: 수 세기에 걸쳐 마그나 카르타는 미국 헌법과 세계 인권 선언을 비롯한 수많은 법률 문서에 영감을 주었습니다.
+[메모]
+including 뒤에 나오는 것은 앞 명사(numerous legal documents)의 예입니다. 바로 앞 문장의 "its influence has extended far"가 보기 A의 far-reaching influence로 바뀌었습니다. 두 문서가 나란히 나와서 C(비교)가 끌리지만 비교하는 말은 없습니다.
+
+@Q decoab
+[보기별]
+A (오답): 인권 사상의 역사를 다루겠다는 말은 없습니다.
+B (정답): 마지막에 이 역사적 문서의 구체적인 내용을 이야기하자고 했습니다.
+C (오답): 오래된 문서를 보존하는 방법 이야기는 없습니다.
+D (오답): 인권의 다른 예를 들겠다는 말은 없습니다.
+[근거]
+근거 문장: Let's now talk about some of the specifics of this historic document.
+구조: 제안 Let's talk about / 부사 now / 목적어 some of the specifics (of this historic document가 수식)
+해석: 이제 이 역사적 문서의 구체적인 내용 몇 가지를 이야기해 봅시다.
+[메모]
+강의 마지막 문장이 다음 내용을 예고합니다. the specifics of this historic document가 보기 B의 Details about the Magna Carta's contents로 바뀌었습니다. A와 D는 강의 후반의 human rights를 가져온 함정입니다.
+
+@Q lz1jmr
+[보기별]
+A (정답): 내일 강의에 가냐는 질문에 끝내야 할 프로젝트가 있다고 해서 못 간다는 뜻을 돌려 전합니다.
+B (오답): Yes로 시작하지만 일주일에 두 번이라는 빈도는 How often 질문에 어울립니다.
+C (오답): 필기를 많이 했다는 말은 이미 강의를 들은 뒤에 할 말이라 시제가 맞지 않습니다.
+D (오답): 강당 정문이라는 장소는 Where 질문에 어울립니다.
+[근거]
+근거 문장: Are you going to the lecture tomorrow?
+구조: be동사 Are / 주어 you / 동사 going (현재진행형으로 예정) / 수식어 to the lecture tomorrow
+해석: 내일 강의에 갈 거예요?
+[메모]
+Yes/No 질문에 No 없이 이유만 말해 거절하는 답이 정답입니다. B와 C는 Yes, Sure로 시작해 맞는 것처럼 보이지만 뒤의 내용(빈도, 과거 경험)이 질문과 어긋납니다.
+
+@Q yyj5du
+[보기별]
+A (정답): 밖은 바람이 부는 것 같지 않냐고 해서 안에서 마시고 싶다는 뜻을 돌려 전합니다.
+B (오답): 장소를 고르는 선택 질문에 Yes로 답할 수 없고, 커피를 마시자는 제안에 어울리는 답입니다.
+C (오답): 크림과 설탕은 커피를 어떻게 마실지에 대한 답입니다.
+D (오답): would rather를 반복하지만 장소가 아니라 순서 이야기라 맞지 않습니다.
+[근거]
+근거 문장: Would you rather have your coffee inside or outside?
+구조: 조동사 Would rather (차라리 ~하겠다) / 주어 you / 동사 have / 목적어 your coffee / 선택 inside or outside
+해석: 커피는 안에서 드실래요, 밖에서 드실래요?
+[메모]
+선택 의문문에 한쪽을 직접 고르지 않고 이유로 돌려 답하는 형태입니다. windy out there는 밖이 별로라는 뜻이라 결국 inside를 고른 것입니다. C는 coffee와 관련된 말, D는 would rather를 반복한 함정입니다.
+
+@Q v61jff
+[보기별]
+A (정답): Who 질문에 Zhou 씨가 예전부터 늘 해 왔다고 답해 이번에도 그 사람일 것임을 알려 줍니다.
+B (오답): 지난 분기가 3월에 끝났다는 시점 정보일 뿐입니다. quarter를 이용한 함정입니다.
+C (오답): Rick이라는 사람이 나오지만 발표자가 아니라 분기 실적이 힘들었다는 말을 전할 뿐입니다.
+D (오답): 보고서가 이번 주 안건에 있다는 말이라 누가 발표하는지 알려 주지 않습니다.
+[근거]
+근거 문장: Who will present the quarterly report?
+구조: 의문사 Who(주어 역할) / 조동사 will / 동사 present / 목적어 the quarterly report
+해석: 분기 보고서는 누가 발표하나요?
+[메모]
+Who 질문이라 사람 이름이 나오는 A와 C 중에서 골라야 합니다. C의 Rick은 발표자가 아니라 말을 전한 사람일 뿐입니다. 정답 A의 done it은 present the report를 받습니다.
+
+@Q eoaah2
+[보기별]
+A (정답): 분기 보고서를 끝낸 뒤에야 가겠다고 했으므로 먼저 할 일이 있어서 저녁에 갑니다.
+B (오답): 친구들과 약속을 잡았다는 말은 없습니다. 같이 운동하자는 이야기는 그 뒤에 나왔습니다.
+C (오답): 체육관이 행사 때문에 문을 닫았다는 말은 없습니다.
+D (오답): 낮에 붐빈다는 말은 없습니다. 여자는 보통 더 일찍 간다고 했습니다.
+[근거]
+근거 문장: I am, but only after I wrap up the quarterly report.
+구조: 주어 I / 동사 am (= am planning to hit the gym) + but + 시간 only after I wrap up the quarterly report (wrap up: 마무리하다)
+해석: 갈 건데, 분기 보고서를 마무리한 다음에야 갈 수 있어.
+[메모]
+only after(~한 뒤에야)가 이유를 보여 주고, 이어서 보고서가 생각보다 오래 걸려 저녁에 갈 것 같다고 했습니다. wrap up the quarterly report가 보기 A의 finish some work로 바뀌었습니다. B는 대화 뒷부분의 "do a session together"를 이미 잡힌 약속으로 오해하게 만드는 함정입니다.
+
+@Q wan7yw
+[보기별]
+A (오답): 다시 운동 습관을 들이고 싶다고 했으므로 관심이 없는 것이 아닙니다.
+B (오답): 혼자 하는 것을 좋아한다는 말은 없고, 같이 하자는 제안에 좋다고 했습니다.
+C (정답): 운동을 다시 시작하고 싶지만 의욕을 북돋워 줄 무언가가 필요하다고 했습니다.
+D (오답): 마지막으로 운동한 지 몇 주가 지났다고 했으므로 자주 운동하지 않습니다.
+[근거]
+근거 문장: I could use a bit of motivation.
+구조: 주어 I / 동사 could use (~이 있으면 좋겠다) / 목적어 a bit of motivation
+해석: 의욕을 좀 북돋워 줄 게 있으면 좋겠어.
+[메모]
+could use는 "쓸 수 있다"가 아니라 "~이 있으면 좋겠다, ~이 필요하다"라는 뜻의 구어 표현입니다. 앞의 "getting back into a routine"(다시 운동 습관을 들이다)과 합치면 보기 C의 wants to, but he needs encouragement가 됩니다. D는 "It's been weeks since I last worked out"으로 바로 지울 수 있습니다.
+
+@Q opt4hl
+[보기별]
+A (오답): 소프트웨어 출시 일정은 취소된 원래 발표의 주제로 잠깐 나올 뿐입니다.
+B (오답): 이메일은 안건 변경을 알게 된 수단일 뿐, 이메일 홍보 이야기가 아닙니다.
+C (정답): 초청 연사가 취소되고 마케팅팀 사람이 다른 주제로 발표하게 된 회의 발표 변경을 이야기합니다.
+D (오답): 새 팀원 이야기는 없습니다. 마케팅팀 사람은 발표자가 바뀐 것입니다.
+[근거]
+근거 문장: But they've replaced her with someone from the marketing team.
+구조: 연결어 But / 주어 they / 동사 have replaced (replace A with B: A를 B로 바꾸다) / 목적어 her / 수식어 with someone from the marketing team
+해석: 그런데 그분 대신 마케팅팀 사람이 하기로 했대.
+[메모]
+대화 첫 문장의 "updated the meeting agenda"와 연사 교체 이야기가 보기 C의 changes to a presentation으로 묶였습니다. A는 원래 발표 주제(software release)를, B는 소식을 알게 된 수단(email)을 가져온 함정입니다.
+
+@Q 1gmdgdh
+[보기별]
+A (정답): 남자가 텔레비전 광고가 자기와 더 직접 관련된다고 했으므로 광고 부서에서 일할 가능성이 큽니다.
+B (오답): 소프트웨어 출시 일정은 중요하다고만 했고, 자기 일과 더 직접 관련된다고 한 것은 광고입니다.
+C (오답): 인사 업무에 관한 말은 없습니다.
+D (오답): 프로젝트 계획은 product strategy team의 일정 발표에서 떠올리기 쉬운 함정입니다.
+[근거]
+근거 문장: I hope it covers our television ads, too. That concerns me more directly.
+구조: 주어 I / 동사 hope / 목적어 (that) it covers our television ads, too (cover: 다루다) · 주어 That / 동사 concerns (~와 관련되다) / 목적어 me / 부사 more directly
+해석: 우리 텔레비전 광고도 다뤘으면 좋겠어. 그게 나랑 더 직접 관련이 있거든.
+[메모]
+추론 문제의 단서는 마지막 말 "That concerns me more directly"입니다. our television ads(우리 텔레비전 광고)가 자기 일이라는 뜻이므로 보기 A의 Advertising으로 이어집니다. 대화에 software, marketing, strategy 같은 부서 관련 단어가 많으니 "나와 관련된다"는 말이 무엇을 가리키는지 정확히 잡으세요.
+
+@Q uc3n1x
+[보기별]
+A (정답): 실크로드는 하나의 길이 아니라 여러 교역로가 이어진 연결망이라고 했습니다.
+B (오답): 나라마다 이름이 달랐다는 말은 없습니다. 이름은 비단 교역에서 따왔다고만 했습니다.
+C (오답): 향신료뿐 아니라 귀금속, 예술품, 비단 등 다양한 물건과 지식까지 오갔고, 이름도 비단에서 왔습니다.
+D (오답): 중국과 인도를 지나 유럽까지 이어졌다고 했으므로 인도에서 끝나지 않습니다.
+[근거]
+근거 문장: The Silk Road was not a single path, but a network of trade routes that spanned thousands of miles, going through the modern-day countries of China and India and further into Europe.
+구조: 주어 The Silk Road / 동사 was / 보어 not a single path, but a network of trade routes (not A but B: A가 아니라 B) / 관계절 that spanned thousands of miles / 분사구 going through ... China and India and further into Europe
+해석: 실크로드는 하나의 길이 아니라 수천 마일에 걸친 교역로의 연결망으로, 오늘날의 중국과 인도를 지나 더 멀리 유럽까지 이어졌습니다.
+[메모]
+not A but B 구조에서 강조점은 B(a network of trade routes)이고, 이것이 보기 A의 multiple routes rather than one single road로 바뀌었습니다. D는 같은 문장의 India에서 멈춰 들으면 고르게 되는 함정이니 further into Europe까지 들어야 합니다.
+
+@Q 1yfz2fm
+[보기별]
+A (오답): 교류에 지식도 포함되었다고 했으므로 언급된 내용입니다.
+B (오답): 문화 교류와 길을 따라 이루어진 교류(interactions)를 말했으므로 언급된 내용입니다.
+C (오답): 불교가 실크로드의 교류를 통해 인도에서 중국으로 퍼졌다고 했으므로 언급된 내용입니다.
+D (정답): 기술(technology)이 오갔다고는 했지만 새로운 교통 기술이 도입되었다는 말은 없습니다.
+[근거]
+근거 문장: It also included knowledge, technology and religion.
+구조: 주어 It (= the exchange) / 동사 also included / 목적어 knowledge, technology and religion (세 가지 나열)
+해석: 그 교류에는 지식, 기술, 종교도 포함되었습니다.
+[메모]
+EXCEPT 문제는 언급된 것을 하나씩 지웁니다. 이 문장에서 knowledge(A)와 religion(C)이 확인되고, 앞의 cultural exchange와 뒤의 interactions가 B를 뒷받침합니다. D는 technology라는 단어가 들려서 언급된 것처럼 느껴지는 함정인데, transportation(교통) 기술이라는 구체적인 내용은 없습니다.
+
+@Q sfa4ls
+[보기별]
+A (오답): 거래된 물건의 종류는 앞에서 따로 설명했고, 두 도시는 그 예가 아닙니다.
+B (정답): 두 도시가 상업과 학문이 번성한 중심지가 되었다고 했으므로 실크로드가 길목의 도시에 준 좋은 영향을 보여 줍니다.
+C (오답): 물건을 어떻게 운반했는지는 설명하지 않았습니다.
+D (오답): 길의 길이는 앞에서 thousands of miles라고 따로 말했습니다.
+[근거]
+근거 문장: The cities along the route, such as Samarkand and Baghdad, became prosperous centers of commerce and learning.
+구조: 주어 The cities along the route (such as Samarkand and Baghdad가 예시로 삽입) / 동사 became / 보어 prosperous centers of commerce and learning
+해석: 사마르칸트와 바그다드처럼 이 길을 따라 있던 도시들은 상업과 학문이 번성한 중심지가 되었습니다.
+[메모]
+such as 뒤의 두 도시는 "길을 따라 있던 도시들"의 예입니다. prosperous(번성한)가 보기 B의 beneficial effect로, cities along the route가 cities along its route로 이어집니다. 다음 문장의 melting pots(여러 문화가 섞이는 곳)도 같은 긍정적인 영향을 보여 줍니다.
+
+@Q 1hv6ycj
+[보기별]
+A (오답): 바닷길 이야기는 없습니다.
+B (오답): 상인의 역할은 이미 강의에서 다룬 내용이고 다음 주제로 예고되지 않았습니다.
+C (정답): 마지막에 실크로드가 유럽의 경제 발전에 준 영향을 살펴보겠다고 했습니다.
+D (오답): 불교는 문화 교류의 예로 이미 나왔고 다음 주제가 아닙니다.
+[근거]
+근거 문장: Next, we'll explore the impact of the Silk Road on the economic development of Europe.
+구조: 연결어 Next / 주어 we / 동사 will explore / 목적어 the impact of the Silk Road on the economic development of Europe (impact of A on B: A가 B에 주는 영향)
+해석: 다음으로 실크로드가 유럽의 경제 발전에 준 영향을 살펴보겠습니다.
+[메모]
+"Next, we'll ~"가 다음 내용을 예고하는 신호입니다. economic development of Europe이 보기 C의 European economies로 바뀌었습니다. D처럼 강의 중간에 나온 예를 다음 주제로 착각하게 만드는 보기에 주의하세요.
+
+@Q 14gue24
+[보기별]
+A (오답): 재발견은 다음 시간에 다룰 내용이라고 마지막에 예고했습니다.
+B (정답): 페트라의 역사, 무역 중심지 역할, 건축, 물 관리, 문화 교류를 두루 설명하므로 고대 도시 페트라의 중요성이 주제입니다.
+C (오답): 대상 무역로는 페트라가 무역 중심지가 된 이유로 잠깐 나옵니다.
+D (오답): 물 관리 기술은 강의의 한 부분일 뿐이고, 새로운 기술이라는 말도 없습니다.
+[근거]
+근거 문장: In addition to its architectural and engineering feats, Petra is significant for its cultural exchanges.
+구조: 추가 In addition to its architectural and engineering feats (~뿐 아니라) / 주어 Petra / 동사 is / 보어 significant / 이유 for its cultural exchanges
+해석: 건축과 공학의 업적뿐 아니라 페트라는 문화 교류 면에서도 중요합니다.
+[메모]
+이 문장의 significant와 In addition to가 강의의 구조를 보여 줍니다. 건축, 공학, 문화 교류라는 여러 면에서 페트라가 중요하다고 설명하므로 보기 B의 significance of the ancient city of Petra가 주제입니다. A는 마지막 문장(다음 시간 예고)을 주제로 착각하게 만드는 함정입니다.
+
+@Q 1y4me76
+[보기별]
+A (오답): 다른 왕국의 건물과 비슷하다는 말은 없습니다.
+B (정답): Treasury(보물 창고)라고 불리지만 실제로는 무덤이라고 했으므로 이름이 용도와 맞지 않습니다.
+C (오답): 도시에서 가장 유명한 건물이라고 했으므로 반대입니다.
+D (오답): 물 관리 시설은 댐, 저수조, 수로이고 Treasury와는 관계없습니다.
+[근거]
+근거 문장: The most famous structure in the city is known as the Treasury, but it is actually a tomb.
+구조: 주어 The most famous structure in the city / 동사 is known as (~로 알려져 있다) / 보어 the Treasury + but + 주어 it / 동사 is / 부사 actually / 보어 a tomb
+해석: 이 도시에서 가장 유명한 건축물은 Treasury(보물 창고)로 알려져 있지만 실제로는 무덤입니다.
+[메모]
+is known as A, but it is actually B는 "A라고 불리지만 사실은 B"라는 대조 구조입니다. 이름(Treasury)과 실제 용도(tomb)가 다르다는 것이 보기 B의 Its name does not reflect its purpose입니다. C는 The most famous를 반대로 뒤집은 함정입니다.
+
+@Q 18erxwx
+[보기별]
+A (정답): 댐, 저수조, 수로를 갖춘 물 관리 체계 덕분에 건조한 지역에서도 번성할 수 있었다고 했습니다.
+B (오답): 절벽을 깎아 만든 것은 건축물이고, 물 관리 체계는 댐, 저수조, 수로로 이루어졌습니다.
+C (오답): 동쪽과 서쪽은 무역로가 이어 준 방향이지 물길의 방향이 아닙니다.
+D (오답): 그리스와 로마는 건축 양식에 영향을 준 문화로 나올 뿐, 물 시설을 지었다는 말은 없습니다.
+[근거]
+근거 문장: The city also featured a complex system to manage water, including dams, cisterns and water channels that allowed it to thrive in the arid region.
+구조: 주어 The city / 동사 also featured / 목적어 a complex system to manage water / 예시 including dams, cisterns and water channels / 관계절 that allowed it to thrive in the arid region (allow + 목적어 + to부정사)
+해석: 이 도시에는 댐, 저수조, 수로를 포함한 복잡한 물 관리 체계도 있어서 건조한 지역에서도 번성할 수 있었습니다.
+[메모]
+arid region(건조한 지역)이 보기 A의 dry location으로, thrive(번성하다)가 survive로 바뀌었습니다. 다음 문장의 "crucial for the survival of its inhabitants"도 같은 내용입니다. B와 D는 강의의 다른 부분(절벽 건축, 그리스와 로마 양식)을 물 시설에 잘못 붙인 함정입니다.
+
+@Q 1uttqxf
+[보기별]
+A (오답): 경제적 성공의 주된 이유는 무역로 위의 전략적 위치라고 했습니다.
+B (정답): 이런 문화의 혼합이 그리스, 로마, 나바테아 양식이 섞인 건축에서 드러난다고 했습니다.
+C (오답): 고고학자들에게 수수께끼라는 말은 없습니다. 고고학자는 다음 시간 예고에만 나옵니다.
+D (오답): 오늘날 주민에게 영향을 준다는 말은 없습니다.
+[근거]
+근거 문장: This blend of cultures is evident in the various architectural styles seen in the city, which include influences from Greek, Roman and indigenous Nabataean designs.
+구조: 주어 This blend of cultures / 동사 is / 보어 evident (분명히 드러나는) / 수식어 in the various architectural styles (seen in the city가 styles 수식) / 관계절 , which include influences from Greek, Roman and indigenous Nabataean designs
+해석: 이런 문화의 혼합은 도시에서 볼 수 있는 다양한 건축 양식에서 분명히 드러나는데, 여기에는 그리스, 로마, 그리고 토착 나바테아 양식의 영향이 담겨 있습니다.
+[메모]
+blend of cultures(문화의 혼합)가 보기 B의 a mixture of several cultures로 거의 그대로 바뀌었습니다. A는 trading center라는 말 때문에 끌리지만, 강의는 경제적 성공의 이유를 문화가 아니라 위치(strategic location)로 설명했습니다.
+
+@P 1y312f9
+Topic: Raking the leaves before the rain
+1. Woman: the backyard leaves still haven't been raked
+2. Man: busy preparing a lecture for his English class → maybe tomorrow
+3. Woman: rain tomorrow → today may be the last chance before everything gets soggy
+4. Man agrees: will go out after lunch
+   - problem: he lent the rake to Sarah, the neighbor, last month
+   → will call her
+
+@P 38o3i1
+Topic: Choosing a birthday gift for the man's sister
+1. Sister loves reading; man doesn't know which book to buy
+2. Woman: get the latest mystery novel (sister's favorite genre)
+3. Popular title: The Silent Witness (rave reviews)
+   → man will buy it
+
+@P 8fyiew
+Topic: The new Cardio Blast class
+1. New fitness class at the gym: an intense cardio class
+2. Woman is thinking of joining
+3. Man went yesterday
+   - intense but really fun
+   - great instructors keep everyone motivated
+4. Woman wants a challenging workout → will sign up for the next session
+
+@P aw2vkm
+Topic: The annual fundraising event
+1. Event: charity bake sale
+2. When/where: next Friday, student center
+3. All proceeds → local food banks
+4. Request: participate and make a difference
+
+@P iffc9g
+Topic: A guest speaker at next week's club meeting
+1. Speaker: Dr. Rivera
+2. Topic: impacts of climate change on ocean ecosystems
+3. When/where: Tuesday, 5 PM, room 105
+4. Request: mark your calendars
+
+@P tae2cr
+Topic: The annual technology expo
+1. When: next Thursday, 9 AM – 3 PM
+2. Where: convention center
+3. What: latest innovations by engineering and computer science students
+   → come and see
+
+@P 1mo6qfu
+Topic: The annual book fair
+1. When: next Friday, 10 AM – 4 PM
+2. Where: student center
+3. Events: author signings, book sales, workshops
+4. Hope to see everyone there
+
+@P 2aog1g
+Topic: The Magna Carta (the Great Charter)
+1. Signed in 1215 by King John of England
+2. Importance: limited the monarchy's power; basis for constitutional law
+3. Key principles
+   - the king must govern according to the law
+   - free men have the right to a fair trial
+   - no loss of life, liberty, or property without due process
+4. Origin: meant to address the rebellious barons' grievances
+5. Influence: inspired the US Constitution and the Universal Declaration of Human Rights
+   → still shapes ideas of individual rights and the rule of law
+6. Next: specifics of the document
+
+@P 1hdi5dy
+Topic: Going to the gym together
+1. Susan will go to the gym in the evening
+   - must finish the quarterly report first (usually goes earlier)
+2. Man wants to get back into a routine
+   - hasn't worked out in weeks; needs motivation
+3. Susan: work out together (strength training)
+   → man agrees
+
+@P iadaul
+Topic: A change to tomorrow's meeting agenda
+1. Guest speaker from product strategy canceled at the last minute
+   - planned topic: Q4 software release timeline
+2. Replacement: someone from the marketing team
+   - topic: social media campaign for the mobile app launch
+3. Man hopes TV ads are covered too
+   → concerns him more directly (likely works in advertising)
+
+@P 8gkrf0
+Topic: The Silk Road
+1. Not one path but a network of trade routes
+   - thousands of miles: China, India, into Europe
+2. Role: trade + cultural exchange + spread of ideas
+3. Goods: spices, precious metals, artwork; named after the silk trade
+4. Also exchanged: knowledge, technology, religion
+   - e.g., Buddhism spread from India to China
+5. Cities (Samarkand, Baghdad) → prosperous centers of commerce and learning
+   - melting pots of cultures, languages, traditions
+6. Next: impact on Europe's economic development
+
+@P 1iaas3x
+Topic: The ancient city of Petra
+1. In present-day Jordan; capital of the Nabataean kingdom (from 312 BC)
+2. Trading hub on caravan routes linking East and West
+3. Architecture: carved into rose-red cliffs
+   - the "Treasury" is actually a tomb
+4. Water system: dams, cisterns, channels → survival in a dry region
+5. Cultural exchange: goods, ideas, customs
+   → mixed architecture (Greek, Roman, Nabataean)
+6. Next: rediscovery in the 19th century

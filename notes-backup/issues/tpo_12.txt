@@ -1,0 +1,3 @@
+tpo:12 1zr76f (Listen and Response #1 "Where can I find the class notes?"): 표시 정답 A "After my class."는 장소 질문에 어색하고 B "Check on the class website."가 더 자연스러운 응답으로 보임. 해설은 표시 정답 A 기준으로 작성함.
+tpo:12 ie3ehy (Academic #30 문장 삽입 "The latter is concerned with ..."): 표시 정답 [B]에 넣으면 self-organization과 그 정의 문장(This is the process ...) 사이가 끊겨 어색함. [A]가 더 자연스러워 보임. 기존 해설도 이 점을 헷갈려 함. 해설은 표시 정답 B 기준으로 작성함.
+tpo:12 기존 해설의 정답 표기가 표시 정답과 다름(표시 정답이 내용상 맞음): 1veaznu #25 기존 "C" vs 표시 B / cq7ufv #26 기존 "D" vs 표시 B / 6u5tp2 #29 기존 "B" vs 표시 A / 1y8o2p #31 기존 "C" vs 표시 A / xh32qb #33 기존 "A" vs 표시 B.

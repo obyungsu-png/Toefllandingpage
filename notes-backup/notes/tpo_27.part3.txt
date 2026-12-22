@@ -1,0 +1,149 @@
+@S tfr9a2
+want to know 뒤에 간접의문문이 옵니다. when 뒤는 "주어 my art exhibition + 동사 will be held"의 평서문 어순이고(when will my art exhibition be held가 아님), 전시회는 "열리는" 것이라 수동태 be held를 씁니다.
+
+@S dk4l8x
+현재완료 의문문은 Have + 주어 you + 과거분사 met + 목적어 your new colleagues 순서입니다. yet은 의문문 끝에 와서 "벌써, 이제"라는 뜻을 더합니다.
+
+@S 119q41o
+주어 The novel을 관계절 that won the award last year가 뒤에서 꾸며 주어가 길어졌습니다. 동사는 award나 year가 아니라 The novel에 맞춰 단수 seems이고, seem 뒤에는 형용사 interesting이 옵니다.
+
+@S 15gsoj6
+be curious + to부정사(to find out)가 "~을 알고 싶어 하다"라는 뜻입니다. 간접의문문에서 which websites가 의문사이자 주어라서 바로 동사 provide가 오고, 주어가 복수라 provides가 아니라 provide입니다.
+
+@S onr0gv
+Do you know 뒤에 whether절(~인지)이 오고, whether 뒤는 "주어 it + 동사 will be"의 평서문 어순입니다(will it be가 아님). whether A or B로 둘 중 어느 쪽인지를 묻습니다.
+
+@S b6a6z0
+No 다음에 쉼표를 넣어 "No, she wasn't able to make it."으로 쓰는 것이 바른 표기입니다. be able to + 동사원형의 과거 부정은 wasn't able to이고, make it은 "(모임에) 가다, 참석하다"라는 표현입니다.
+
+@S 1lfnqxz
+제시된 문장은 주어가 빠져 있고, 바른 문장은 I have nothing prepared for class.입니다. have + 목적어 nothing + 과거분사 prepared는 "준비된 것이 하나도 없다"는 뜻으로, 과거분사가 목적어 뒤에서 상태를 나타냅니다.
+
+@S jtuxd6
+ask + 사람(me) + 간접의문문 순서이고, when and where 뒤는 "주어 it + 동사 would be held"의 평서문 어순입니다. 과거 asked에 맞춰 will이 would로 바뀌는 시제 일치에 주의하세요.
+
+@S 13ttrli
+전치사 in 뒤에는 동명사 knowing이 옵니다. which location이 의문사이자 주어라서 바로 동사 has been chosen(현재완료 수동태)이 이어집니다.
+
+@S 1h0ypbb
+Do you know 뒤 whether절은 "주어 it + 동사 features"의 평서문 어순입니다(does it feature가 아님). 주어 it이 3인칭 단수라서 동사에 -s가 붙습니다.
+
+@V 9igpno
+I am writing to: ~하려고 메일을 씁니다
+regarding: ~에 관하여
+I would appreciate it if: ~해 주시면 감사하겠습니다
+inconvenience: 불편
+at your earliest convenience: 가능한 한 빨리
+look forward to -ing: ~하기를 기대하다
+
+@P 1ut9ybu
+Topic: Shopping for sturdy walking shoes
+1. Man asks where to buy sturdy walking shoes
+2. Woman: an outdoor supply store in town with a good selection
+3. Reason: a day trip to walk mountain trails is coming up
+   - his old shoes "aren't going to cut it"
+4. Store has everything from trail runners to waterproof boots → man will go tomorrow
+5. Woman offers to come along (she needs a few things too)
+
+@P 132zqnj
+Topic: The new health food store near the train station
+1. Man stopped by yesterday after work → really impressed
+   - huge range of organic and specialty items, some he'd never seen
+2. Bought organic berries and a mix of raw nuts
+3. Bakery section looked good, but no time to explore → next time
+4. Woman: maybe she'll join him
+
+@P 1lbrjt9
+Topic: An ecology presentation and an internship application
+1. Man almost done with his ecology project → presents findings next week
+2. Woman: speaking in front of people makes her nervous
+3. Man feels he can handle it
+   - tour-guide internship at Dawson State Park last summer
+4. Woman applied to the History Museum downtown last month
+   → still hasn't heard anything
+
+@P h37dm5
+Topic: Moving course materials to a new online platform
+1. From next week: readings, assignments, lecture slides all online
+   → easier to stay organized, everything in one place
+2. To do: create an account by Friday, explore the layout and features
+3. Help: tutorial video on the homepage
+4. Trouble logging in or finding materials → tell the professor
+
+@P tu5gzy
+Topic: The annual University Student Achievement Awards
+1. When/where: Friday, 5 p.m., Baker Auditorium
+2. Awards: Research Excellence, Student Leadership, Community Engagement Fellowship
+3. Inspiring stories from students who made a difference
+4. Afterward: short reception with refreshments
+   - chance to meet faculty, staff, and fellow students
+
+@P 1xloabb
+Topic: The Student Volunteer Club gala tonight
+1. When/where: tonight at 7, Kelsey Hall
+2. Bring donations for the charities the gala supports
+3. New partner: a local youth sports program
+   → also collecting new and gently used sports equipment
+4. On arrival: check in at the reception desk, get a name badge
+
+@P 8ljtg8
+Topic: Dark stores in retail
+1. Definition: warehouse-like retail centers near city centers
+   - no walk-in customers; fulfillment hubs for fast online delivery
+2. Cause: growing online shopping in cities (little space, high rent)
+3. Advantages
+   - no storefront → lower overhead → lower prices
+   - close to customers → faster delivery (e.g., groceries in under an hour)
+4. Drawbacks
+   - decline of traditional retail, trouble for local businesses
+   - more logistics jobs, but fewer customer-facing jobs
+5. Future: more automation → less human labor
+   → challenge: balance efficiency with social and economic effects
+
+@P pa7utq
+Topic: The history of the closet
+1. Roman Empire: armariums = big, portable wooden boxes for soldiers' arms and armor
+2. Later: civilians used them at home for clothing, books, valuables
+3. 16th-century France: wealthy people's armoires (word still used today)
+4. Same time, England: closets = small studies
+   - store things, read, be alone (e.g., play guitar to relax)
+5. Armoire + English closet → precursors of the modern closet
+6. Mid-1800s U.S.: closets built into the floor plan
+   - main benefit: cheaper than armoires
+   - few clothes; coat hangers not invented until the late 1800s
+
+@P aph9cm
+Topic: Film festivals
+1. This weekend: festival at the Somerville Theatre downtown
+   - mostly independent films
+2. Woman can't go → huge research paper due Monday
+3. Another festival this summer → mostly documentaries
+4. Woman's friend is a documentary filmmaker → he'd be interested
+
+@P qzjpdg
+Topic: Joining the Campus Ambassador Program
+1. Newsletter: the program wants more students
+2. Woman went to the info session → sounded great, but she chose to focus on studies
+3. Man unsure: is it worth the time? (packed schedule)
+4. About 5 hours a week, but fewer hours are fine too
+   - attend some events, help new students, etc.
+
+@P 9xvpog
+Topic: Lightning on Venus
+1. Why it matters: clues about Venus's dynamic weather systems
+2. Evidence: Soviet Venera missions → lightning in thick sulfuric-acid clouds
+3. Image: cloud-covered sky with flickering lightning, like a sci-fi movie set
+4. Meaning: atmosphere more dynamic than once assumed
+   - lightning affects atmospheric chemistry and weather patterns
+5. Uses: models for other planets, predicting atmospheric change
+6. If lightning is common → Venus may be more geologically active → new research possibilities
+
+@P kgpa36
+Topic: How honey bee foragers share work
+1. Question: do foragers share the workload evenly?
+2. Method: microtransponders on thousands of foragers → tracked every trip
+3. Result: about 20% made over half of all trips (elite foragers)
+4. Second test: most elite foragers removed
+   - activity dropped at first → a day later, less active foragers worked more → colony recovered
+5. Conclusion: less active foragers = reserve workforce
+   → monitor colony needs and adjust their activity

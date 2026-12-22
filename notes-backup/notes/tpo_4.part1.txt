@@ -1,0 +1,194 @@
+@Q 73pe6u
+[보기별]
+A (오답): 외국어 책을 모으는 기증 행사(book drive)는 나오지 않습니다.
+B (오답): 주민 센터가 여는 행사이지만 단체 회의가 아닙니다. Community라는 단어를 이용한 함정입니다.
+C (정답): 첫 문장에서 무료 언어 교환 행사를 연다고 그대로 말합니다.
+D (오답): exchange라는 단어는 같지만 학생 교환 프로그램이 아니라 서로 언어를 주고받는 행사입니다.
+[근거]
+근거 문장: The Community Center will host a free language exchange event on Saturday at 3:00 pm.
+구조: 주어 The Community Center / 동사 will host / 목적어 a free language exchange event / 때 on Saturday at 3:00 pm
+해석: 주민 센터에서 토요일 오후 3시에 무료 언어 교환 행사를 엽니다.
+[메모]
+첫 문장에 주제가 그대로 나옵니다. 공지 문제는 host(개최하다) 뒤의 목적어를 확인하면 바로 풀립니다. D는 exchange라는 같은 단어로, B는 Community Center의 Community로 유도하는 함정입니다.
+
+@Q 1ofe7b0
+[보기별]
+A (오답): Learn a new language라고 했습니다.
+B (정답): relaxed는 행사 분위기(편안한 방식)를 말할 뿐, 긴장 완화 기법을 연습한다는 말은 없습니다.
+C (오답): meet people from different cultural backgrounds라고 했습니다.
+D (오답): 원하는 언어를 유창하게 하는 사람과 짝을 지어 준다고 했습니다.
+[근거]
+근거 문장: Learn a new language, meet people from different cultural backgrounds, and swap languages in a fun, flexible, and relaxed way.
+구조: 명령문 동사 Learn · meet · swap 병렬 / 목적어 a new language · people (from different cultural backgrounds가 수식) · languages / 방식 in a fun, flexible, and relaxed way
+해석: 새 언어를 배우고, 다양한 문화권의 사람들을 만나고, 재미있고 자유롭고 편안한 방식으로 서로의 언어를 주고받으세요.
+[메모]
+NOT 문제는 지문 내용과 보기를 하나씩 맞춰 지웁니다. A와 C는 둘째 문장, D는 마지막 문장 We will pair you with ~에 나옵니다. B는 relaxed way의 relaxed를 relaxation techniques로 바꾼 단어 함정입니다.
+
+@Q 1fsfx85
+[보기별]
+A (오답): 회의를 진행한다는 말은 없습니다. 그의 의견이 논의를 이끄는 데 도움이 된다고 했을 뿐입니다.
+B (오답): 안건을 정하는 데 참여했다는 말은 없고, 추가하고 싶은 주제가 있으면 연락하라고 했습니다.
+C (정답): key contributor(핵심 기여자)라는 표현에서 이전에도 이런 논의에서 중요한 역할을 해 왔다고 추론할 수 있습니다.
+D (오답): 최신 재무 보고서를 미리 검토하라고 했을 뿐 그가 작성했다는 말은 없습니다.
+[근거]
+근거 문장: As a key contributor to our strategic initiatives, your insights will be instrumental in guiding our discussions and aligning departmental goals with broader organizational objectives.
+구조: 자격 As a key contributor (to our strategic initiatives가 수식) / 주어 your insights / 동사 will be / 보어 instrumental (큰 역할을 하는) / 수식어 in guiding our discussions and aligning departmental goals with broader organizational objectives (동명사 두 개 병렬)
+해석: 저희 전략 사업의 핵심 기여자로서, 귀하의 통찰은 논의를 이끌고 부서 목표를 더 넓은 조직 목표에 맞추는 데 큰 역할을 할 것입니다.
+[메모]
+첫 문단 둘째 문장의 As a key contributor가 근거입니다. 이미 핵심 기여자로 불린다는 것은 과거에도 중요한 역할을 해 왔다는 뜻이라 보기 C가 됩니다. A는 guiding our discussions를 "회의 진행"으로 오해하게 만드는 함정입니다.
+
+@Q 1dmtzru
+[보기별]
+A (오답): last quarter's financial performance(지난 분기 재무 실적)가 income and spending으로 바뀌어 나옵니다.
+B (오답): strategic priorities for the next quarter가 where the department will focus its efforts로 바뀌어 나옵니다.
+C (정답): untapped markets(아직 개척되지 않은 시장)의 새 기회를 살펴본다고 했을 뿐, 과거에 새 시장을 개척한 성공은 다루지 않습니다.
+D (오답): 다음 문장의 operational efficiencies(운영 효율)가 more efficient in its day-to-day business로 바뀌어 나옵니다.
+[근거]
+근거 문장: The agenda will include a detailed analysis of the last quarter's financial performance, a collaborative session on strategic priorities for the next quarter, and an exploration of emerging opportunities in untapped markets.
+구조: 주어 The agenda / 동사 will include / 목적어 세 개 병렬 a detailed analysis of the last quarter's financial performance · a collaborative session on strategic priorities for the next quarter · an exploration of emerging opportunities in untapped markets
+해석: 안건에는 지난 분기 재무 실적에 대한 상세한 분석, 다음 분기 전략 우선순위에 관한 공동 토의, 아직 개척되지 않은 시장의 새로운 기회 탐색이 포함됩니다.
+[메모]
+둘째 문단의 안건 세 가지와 operational efficiencies를 보기 A, B, D에 하나씩 맞추면 C가 남습니다. C는 untapped(개척되지 않은)와 tapping(개척하는)을 엮어 지문에 있는 것처럼 보이게 만든 함정입니다. 앞으로의 기회와 과거의 성공은 다른 내용입니다.
+
+@Q 2ismme
+[보기별]
+A (오답): 회의 일정을 바꾸라는 말은 없습니다.
+B (오답): 오히려 부서 목표를 조직 전체의 목표에 맞추는(aligning) 것이 회의 목적 중 하나입니다.
+C (오답): 회사에서 맡은 역할을 설명해 달라는 말은 없습니다.
+D (정답): 안건에 넣고 싶은 주제가 있으면 연락하라고 했으므로 추가 논의 주제를 제안하라는 것입니다.
+[근거]
+근거 문장: If there are specific topics you'd like to add to the agenda, don't hesitate to reach out.
+구조: 조건 If there are specific topics (you'd like to add to the agenda가 topics 수식) / 명령문 don't hesitate to reach out (망설이지 말고 연락하세요)
+해석: 안건에 추가하고 싶은 특정 주제가 있으면 언제든 연락 주세요.
+[메모]
+셋째 문단 마지막 문장이 근거입니다. topics you'd like to add to the agenda가 보기 D의 additional subjects for discussion으로 바뀌었습니다. B는 aligning departmental goals with broader organizational objectives를 반대로 뒤집은 함정입니다.
+
+@Q 25oep3
+[보기별]
+A (오답): concealing은 "숨기기"로 빛을 내보낸다는 뜻과 반대입니다.
+B (정답): emission은 빛이나 열을 "내보냄"이라는 뜻이고, 보기 중에서는 빛을 만들어 낸다는 production이 가장 가깝습니다.
+C (오답): prevention은 "예방, 막기"로 뜻이 다릅니다.
+D (오답): disruption은 "방해, 중단"으로 뜻이 다릅니다.
+[근거]
+근거 문장: Bioluminescence is the production and emission of light by living organisms.
+구조: 주어 Bioluminescence / 동사 is / 보어 the production and emission of light (and로 연결된 두 명사) / 수식어 by living organisms
+해석: 생물 발광이란 살아 있는 생물이 빛을 만들어 내보내는 것입니다.
+[메모]
+emission은 동사 emit(내뿜다)의 명사형으로, 같은 문단의 emitting light to attract prey에서도 "빛을 낸다"는 뜻으로 쓰였습니다. 원래 뜻은 release(방출)에 더 가깝지만, 보기 가운데 빛을 "내는" 쪽의 뜻은 production뿐입니다. 나머지 셋은 모두 빛을 막거나 숨기는 방향의 말입니다.
+
+@Q zsaxfc
+[보기별]
+A (오답): 포식자를 쫓아낸다(deterring)고 했지 눈을 멀게 한다는 말은 없습니다. 포식자를 놀라게 하는 것은 해파리입니다.
+B (오답): 사냥에 빛을 쓰는 것은 일부 심해 생물입니다.
+C (정답): to communicate라고 그대로 말했습니다.
+D (오답): 치유에 쓴다는 말은 없습니다. 둘째 문단의 medical imaging에서 연상되는 함정입니다.
+[근거]
+근거 문장: Fireflies use bioluminescence to communicate, facilitating mating and deterring predators.
+구조: 주어 Fireflies / 동사 use / 목적어 bioluminescence / 목적 to communicate / 분사구 facilitating mating and deterring predators (결과: 짝짓기를 돕고 포식자를 쫓음)
+해석: 반딧불이는 의사소통을 위해 생물 발광을 이용하며, 이를 통해 짝짓기를 돕고 포식자를 쫓아냅니다.
+[메모]
+첫 문단 셋째 문장이 근거입니다. 이 문단은 반딧불이(의사소통), 해파리(포식자 놀래기), 심해 생물(사냥)을 하나씩 소개하므로 생물과 용도를 정확히 짝지어야 합니다. A와 B는 다른 생물의 용도를 반딧불이에 붙인 함정입니다.
+
+@Q eyq46b
+[보기별]
+A (오답): 반딧불이와 해파리 같은 동물, 유령버섯 같은 균류에서 나타난다고 했습니다.
+B (오답): luciferin과 luciferase가 관여하는 화학 반응으로 빛이 만들어진다고 했습니다.
+C (오답): 해파리는 빛으로 포식자를 놀라게 한다고 했습니다.
+D (정답): still not fully understood(아직 완전히 밝혀지지 않았다)라고 했으므로 지문과 반대입니다.
+[근거]
+근거 문장: The exact mechanisms of bioluminescence are still not fully understood, despite its intriguing applications.
+구조: 주어 The exact mechanisms of bioluminescence / 동사 are not understood (수동태, still과 fully가 사이에 들어감) / 양보 despite its intriguing applications
+해석: 흥미로운 활용법이 있는데도 생물 발광의 정확한 원리는 아직 완전히 밝혀지지 않았습니다.
+[메모]
+둘째 문단 마지막 문장이 근거이고, 셋째 문단의 Ongoing research aims to uncover more도 같은 내용을 뒷받침합니다. D는 지문의 not fully understood에서 not만 뺀 보기라 부정어를 놓치면 틀리기 쉽습니다.
+
+@Q 1x8ar51
+[보기별]
+A (정답): 첫 문장에서 동물에만 한정되지 않는다고 하고 유령버섯 같은 균류의 예를 듭니다.
+B (오답): 앞 문단의 생각을 반박하지 않고 범위를 넓혀 덧붙입니다.
+C (오답): 첫 문단의 화학 반응(luciferin, luciferase)을 더 자세히 설명하지 않습니다.
+D (오답): 다음 문단에서 설명할 이론을 소개하지 않습니다.
+[근거]
+근거 문장: Bioluminescence is not limited to animals.
+구조: 주어 Bioluminescence / 동사 is not limited (수동태) / 수식어 to animals (be limited to: ~에 한정되다)
+해석: 생물 발광은 동물에게만 있는 것이 아닙니다.
+[메모]
+문단의 첫 문장 Bioluminescence is not limited to animals가 문단의 역할을 보여 줍니다. ghost fungus가 보기 A의 non-animal organisms의 구체적인 예입니다. not limited to를 "반박"으로 오해하면 B를 고르게 되는데, 이 표현은 앞 내용을 부정하는 것이 아니라 범위를 넓히는 말입니다.
+
+@Q r4my3w
+[보기별]
+A (오답): 생물 발광이 과학적 용도로 진화했다는 말은 없습니다. 생물은 짝짓기, 방어, 사냥에 빛을 씁니다.
+B (정답): 새 기술 개발의 예로 의료 영상을 들었으므로 생물 발광의 활용 가능성 중 하나를 보여 줍니다.
+C (오답): 화학 반응의 복잡성과는 관계없습니다.
+D (오답): environmental monitoring도 같은 문장에 나오지만, 의료 영상은 그 연구를 보여 주려는 것이 아니라 함께 나열된 다른 활용 예입니다.
+[근거]
+근거 문장: Scientists study bioluminescence to develop new technologies, exploring bioluminescent proteins for medical imaging and environmental monitoring.
+구조: 주어 Scientists / 동사 study / 목적어 bioluminescence / 목적 to develop new technologies / 분사구 exploring bioluminescent proteins for medical imaging and environmental monitoring
+해석: 과학자들은 새로운 기술을 개발하려고 생물 발광을 연구하며, 의료 영상과 환경 감시에 쓸 발광 단백질을 탐구하고 있습니다.
+[메모]
+to develop new technologies(새 기술을 개발하려고)가 목적이고, medical imaging과 environmental monitoring은 그 기술의 예입니다. 다음 문장의 intriguing applications(흥미로운 활용)가 보기 B의 potential applications와 바로 이어집니다. D는 같은 문장의 다른 예를 끌어온 함정입니다.
+
+@Q 18flijl
+[보기별]
+A (정답): 비행기 사고처럼 기억에 남는 사건이 생각을 지배해서 비행을 더 두려워한다고 했습니다.
+B (오답): 언론 보도는 셋째 문단의 일반적인 내용이고, 비행을 운전보다 더 많이 다룬다는 말은 없습니다.
+C (오답): 규제가 덜하다는 말은 없습니다. 오히려 통계적으로 운전보다 안전하다고 했습니다.
+D (오답): disparity는 실제 위험과 사람들이 느끼는 두려움 사이의 차이이지, 두려워하는 사람과 아닌 사람 사이의 차이가 아닙니다.
+[근거]
+근거 문장: This disparity is largely due to what psychologists refer to as the availability heuristic, a type of mental shortcut wherein memorable events, such as incidents involving planes, dominate our thoughts.
+구조: 주어 This disparity / 동사 is / 보어 largely due to + what절(what psychologists refer to as the availability heuristic) / 동격 a type of mental shortcut / 관계절 wherein memorable events (such as incidents involving planes) dominate our thoughts
+해석: 이런 차이는 주로 심리학자들이 가용성 휴리스틱이라고 부르는 것 때문인데, 이는 비행기 사고처럼 기억에 남는 사건이 우리 생각을 지배하는 일종의 정신적 지름길입니다.
+[메모]
+첫 문단의 For instance 문장과 This disparity 문장이 함께 근거가 됩니다. memorable events ... dominate our thoughts가 보기 A의 notable events that remain in the memory로 바뀌었습니다. D는 지문의 disparity를 그대로 쓰고 무엇과 무엇의 차이인지를 바꾼 함정입니다.
+
+@Q xcb1b3
+[보기별]
+A (오답): praising은 "칭찬하기"로 뜻이 다릅니다.
+B (오답): ignoring은 "무시하기"로, 오히려 과소평가(underestimating) 쪽에 가까운 말입니다.
+C (오답): ridiculing은 "비웃기"로 뜻이 다릅니다.
+D (정답): exaggerating은 실제보다 크게 "부풀리다"라는 뜻이라 expanding(확대하다)과 가장 가깝습니다.
+[근거]
+근거 문장: Individuals often misjudge risks, either exaggerating or underestimating them.
+구조: 주어 Individuals / 동사 misjudge (often이 앞에서 꾸밈) / 목적어 risks / 분사구 either exaggerating or underestimating them (either A or B: A하거나 B하거나)
+해석: 사람들은 흔히 위험을 잘못 판단해서, 부풀리거나 과소평가합니다.
+[메모]
+either A or B 구조에서 exaggerating은 underestimating(과소평가하다)과 반대되는 말입니다. 위험을 실제보다 "크게" 본다는 뜻이므로 expanding이 가장 가깝습니다. B는 underestimating 쪽 의미라 반대 방향의 함정입니다.
+
+@Q emhg1z
+[보기별]
+A (오답): 믿을 만한 안전 대책이 얼마나 있는지는 나오지 않습니다.
+B (정답): 문화에 따라 위험 감수를 받아들이거나 안전을 우선하는 등 다양한 사회적 태도가 만들어진다고 했습니다.
+C (오답): 뉴스 보도는 셋째 문단에서 언론의 영향으로 따로 나옵니다.
+D (오답): 개인적인 인간관계나 의사 결정 습관은 나오지 않습니다.
+[근거]
+근거 문장: Some societies embrace risk-taking by valuing adventure and innovation, while others prioritize safety and caution.
+구조: 주어 Some societies / 동사 embrace / 목적어 risk-taking / 방법 by valuing adventure and innovation + 대조 while + 주어 others / 동사 prioritize / 목적어 safety and caution
+해석: 어떤 사회는 모험과 혁신을 중시하며 위험 감수를 받아들이는 반면, 다른 사회는 안전과 신중함을 우선합니다.
+[메모]
+둘째 문단 첫 문장 Cultural factors also play a role 뒤에 Some societies ~, while others ~로 서로 다른 태도가 대조됩니다. 이를 보기 B가 various societal attitudes toward risk-taking으로 정리했습니다. C는 셋째 문단의 media coverage를 문화 요인과 섞은 함정입니다.
+
+@Q o1a2d5
+[보기별]
+A (오답): 셋째 문단은 둘째 문단의 개념(문화 요인)을 더 분석하지 않고 언론이라는 새로운 요인을 다룹니다.
+B (오답): 둘째 문단에 역사적 데이터는 없고, 셋째 문단이 그 신뢰성을 문제 삼지도 않습니다.
+C (오답): 셋째 문단은 문화 요인의 예가 아니라 언론이라는 다른 요인을 다룹니다.
+D (정답): 둘째 문단은 문화와 사회 규범이 만든 태도를, 셋째 문단은 언론 같은 다른 요인이 위험 인식을 어떻게 바꾸는지를 다룹니다.
+[근거]
+근거 문장: Moreover, media coverage drastically alters perceived risks.
+구조: 연결어 Moreover / 주어 media coverage / 동사 alters (drastically가 꾸밈) / 목적어 perceived risks
+해석: 게다가 언론 보도는 사람들이 느끼는 위험을 크게 바꿔 놓습니다.
+[메모]
+셋째 문단 첫머리의 Moreover(게다가)는 새로운 요인을 덧붙인다는 신호이고, media coverage drastically alters가 보기 D의 can be affected by other factors에 해당합니다. A와 C는 셋째 문단이 둘째 문단을 이어서 설명한다고 착각하게 만드는 보기입니다.
+
+@Q 1895y19
+[보기별]
+A (오답): 위험 인식의 심리를 이해해서 도움을 받는 쪽은 정책 입안자(policymakers)라고 했습니다.
+B (오답): 선정적인 보도를 제한한다는 말은 없습니다. 보도에 맞서 균형 잡힌 정보를 줄 뿐입니다.
+C (정답): balanced information(균형 잡힌 정보)이 accurate information으로 바뀌었습니다.
+D (오답): 위험한 행동을 하지 말라고 막는다는 말은 없습니다.
+[근거]
+근거 문장: Public campaigns and education counteract this by providing balanced information, helping individuals make informed decisions.
+구조: 주어 Public campaigns and education / 동사 counteract / 목적어 this(= 언론이 만든 왜곡된 현실 인식) / 방법 by providing balanced information / 분사구 helping individuals make informed decisions (help + 사람 + 동사원형)
+해석: 공공 캠페인과 교육은 균형 잡힌 정보를 제공해 이런 왜곡을 바로잡고, 사람들이 충분한 정보를 바탕으로 결정하도록 돕습니다.
+[메모]
+셋째 문단 셋째 문장이 근거입니다. by providing balanced information이 방법을 나타내고, this는 앞 문장의 distorted image of reality를 가리킵니다. A는 마지막 문장의 psychology behind risk perception을 이용한 함정인데, 그것을 이해하는 주체는 정책 입안자입니다.

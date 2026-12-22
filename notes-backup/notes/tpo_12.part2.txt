@@ -1,0 +1,610 @@
+@Q 1zr76f
+[보기별]
+A (정답): 답안지 기준 정답입니다. "수업 끝나고요"라는 말로, 수업이 끝난 뒤 노트를 구할 수 있다(직접 주겠다)는 뜻으로 볼 수 있습니다.
+B (오답): 수업 웹사이트를 확인하라는 말도 노트를 찾는 곳처럼 들리지만, 답안지는 A를 정답으로 봅니다.
+C (오답): 노트의 분량(36쪽)을 말할 뿐 어디서 구하는지 알려 주지 않습니다.
+D (오답): 노트의 형식을 말하는 답이라 질문과 맞지 않습니다.
+[근거]
+근거 문장: Where can I find the class notes?
+구조: 의문사 Where(장소) / 조동사 can / 주어 I / 동사 find / 목적어 the class notes
+해석: 수업 노트는 어디서 구할 수 있어요?
+[메모]
+Where 질문이지만 정답은 장소 대신 "수업 후에"라는 때로 답해, 그때 노트를 받을 수 있다는 뜻을 전하는 간접 응답입니다. C와 D는 notes에 관한 정보(분량, 형식)를 말할 뿐 노트를 구하는 방법과 이어지지 않습니다.
+
+@Q 1pyhjx3
+[보기별]
+A (오답): 기금을 어디에 쓸지 모른다는 말이라 누가 맡는지와 관계없습니다. funds는 fundraiser와 소리가 비슷한 함정입니다.
+B (정답): 담당자를 묻자 "몇몇 후보를 검토하고 있어요"라고 아직 정해지지 않았다고 답합니다.
+C (오답): 작년 행사가 성공했다는 말은 올해 담당자를 알려 주지 않습니다.
+D (오답): 학교가 지원에 감사한다는 말은 질문과 이어지지 않습니다.
+[근거]
+근거 문장: Who's handling this year's school fundraiser?
+구조: 의문사 Who(주어 역할) / 동사 's handling (= is handling, 현재진행형) / 목적어 this year's school fundraiser
+해석: 올해 학교 모금 행사는 누가 맡고 있어요?
+[메모]
+Who 질문에 이름 대신 "아직 고르는 중"이라고 답하는 것도 자연스러운 응답입니다. C는 fundraiser를 반복하면서 시점을 Last year로 바꾼 함정이고, A는 funds처럼 비슷한 소리로 유도합니다.
+
+@Q 1gwsbg0
+[보기별]
+A (오답): 회비 이야기라 몇 명이 오는지와 관계없습니다.
+B (오답): 장소를 알려 주는 답이라 인원과 맞지 않습니다.
+C (오답): 어젯밤 날씨 이야기로, tonight와 비슷한 Last night로 유도하는 함정입니다.
+D (정답): 몇 명이 올지 모르겠다는 말에 "적어도 다섯 명은 온다고 했어요"라고 인원 정보를 알려 줍니다.
+[근거]
+근거 문장: I don't know how many people will join us tonight for study group.
+구조: 주어 I / 동사 don't know / 목적어 how many people will join us (간접의문문: how many people이 주어 + will join) / 수식어 tonight for study group
+해석: 오늘 밤 스터디 모임에 몇 명이 올지 모르겠어요.
+[메모]
+질문이 아니라 평서문이지만 how many people 때문에 사실상 인원을 묻는 말입니다. 숫자로 답하는 D가 정답이고, A와 B는 모임과 관련된 다른 정보(회비, 장소)를 말하는 함정입니다.
+
+@Q 1gb9akc
+[보기별]
+A (오답): 산 물건의 크기를 묻는 말인데, Peter는 아직 물품을 찾아보겠다고만 했습니다.
+B (오답): 디자인에 대한 감상이라 관계없습니다.
+C (정답): Peter가 물품을 찾아보겠다고 했다는 말에, 그에게 필요한 물품 목록을 주겠다고 자연스럽게 이어 갑니다.
+D (오답): 무언가가 평소보다 일찍 시작한다는 말로 질문과 이어지지 않습니다.
+[근거]
+근거 문장: Peter said he would look for supplies.
+구조: 주어 Peter / 동사 said / 목적어 (that) he would look for supplies (시제 일치로 will → would)
+해석: Peter가 물품을 찾아보겠다고 했어요.
+[메모]
+정답의 him이 Peter를, the list of what we need가 supplies를 받습니다. 대명사가 앞에 나온 사람을 제대로 가리키는지 확인하면 정답을 쉽게 고를 수 있습니다. A는 쇼핑 상황을 떠올리게 하지만 아직 산 물건이 없습니다.
+
+@Q ougoka
+[보기별]
+A (오답): Why 질문에 Yes로 답할 수 없습니다. work를 "일하다"라는 뜻으로 바꾼 말장난입니다.
+B (정답): 고장 이유를 묻자 "관리실에 연락해 봐야겠어요"라고 이유는 모르지만 해결하겠다고 답합니다.
+C (오답): before work는 시간 표현이고, not working과 비슷한 소리로 유도하는 함정입니다.
+D (오답): 다음 주에 자리를 비운다는 말은 관계없습니다.
+[근거]
+근거 문장: Why is the air conditioner in the dorm not working?
+구조: 의문사 Why(이유) / be동사 is / 주어 the air conditioner (in the dorm이 수식) / not working (현재진행형 부정: 작동하지 않다)
+해석: 기숙사 에어컨이 왜 안 돼요?
+[메모]
+Why 질문에 이유를 직접 말하지 않고 해결 방법(관리실 연락)으로 답한 간접 응답입니다. A와 C는 질문의 work를 다른 뜻으로 반복한 소리 함정이니, 같은 단어가 들리면 오히려 의심하세요.
+
+@Q k538n9
+[보기별]
+A (오답): 강연 주제를 말하는 답이라 What 질문에 어울립니다.
+B (오답): Because로 시작하는 이유라 Why 질문의 답입니다.
+C (오답): 강연 시리즈의 일부라는 말은 누가 강연하는지 알려 주지 않습니다. lecture를 반복한 함정입니다.
+D (정답): 초청 강사가 누구인지 묻자 "방문 연구원이요"라고 신분으로 답합니다.
+[근거]
+근거 문장: Who is the guest lecturer today?
+구조: 의문사 Who / be동사 is / 주어 the guest lecturer / 때 today
+해석: 오늘 초청 강사는 누구예요?
+[메모]
+Who 질문에는 이름뿐 아니라 직업이나 신분(a visiting researcher)으로도 답할 수 있습니다. B처럼 다른 의문사(Why)에 맞는 답, C처럼 질문의 단어(lecture)를 반복한 답이 대표적인 오답입니다.
+
+@Q 1jrnqcy
+[보기별]
+A (오답): 장소를 말하는 답이라 Where 질문에 어울립니다.
+B (오답): 내가 거기 가겠다는 말이라 누가 튜터인지 알려 주지 않습니다.
+C (정답): 오늘 튜터가 누구냐는 질문에 "아마 지난주와 같은 사람일 거예요"라고 추측해서 답합니다.
+D (오답): She가 가리키는 사람이 없고, 필기 이야기는 질문과 관계없습니다.
+[근거]
+근거 문장: Who is the tutor in the Student Success Center today?
+구조: 의문사 Who / be동사 is / 주어 the tutor (in the Student Success Center가 수식) / 때 today
+해석: 오늘 학생 성공 센터의 튜터는 누구예요?
+[메모]
+정답의 the same은 the same tutor를 줄인 말로, 사람 이름 대신 "지난주와 같다"고 돌려 답했습니다. Probably처럼 확실하지 않게 답하는 형태도 자주 정답이 됩니다. A는 질문 속 장소 이름을 듣고 Where 답을 떠올리게 하는 함정입니다.
+
+@Q tt4pi2
+[보기별]
+A (오답): 태양광으로 움직이는 기기 설명이라 관계없습니다. power를 반복한 함정입니다.
+B (오답): go out(외식하다)으로 went out을 이용한 말장난이고, they가 가리키는 대상도 없습니다.
+C (오답): powerful speech는 power와 소리가 비슷한 함정입니다.
+D (정답): 이 지역 전체가 정전된 것 같다는 추측에, 기숙사 밖 가로등은 켜져 있다며 지역 전체 정전은 아닌 것 같다고 답합니다.
+[근거]
+근거 문장: Maybe the power went out for this whole area.
+구조: 부사 Maybe / 주어 the power / 동사 went out (go out = 전기가 나가다) / 범위 for this whole area
+해석: 어쩌면 이 지역 전체가 정전된 걸지도 몰라요.
+[메모]
+정답은 "아니야"라고 직접 말하지 않고 가로등이 켜져 있다는 관찰로 상대의 추측을 반박합니다. A, B, C는 모두 power나 went out을 다른 뜻으로 반복한 소리 함정입니다.
+
+@Q 5e5xmv
+[보기별]
+A (정답): 소풍에 갔는지 묻자 "비 때문에 취소됐어요"라고 답해, 행사가 없어서 못 갔다는 뜻을 전합니다.
+B (오답): 사용 설명서를 요청하라는 말은 관계없습니다.
+C (오답): 소풍과 어울리는 basket으로 유도하는 연상 함정입니다.
+D (오답): 수량에 관한 말이라 질문과 맞지 않습니다.
+[근거]
+근거 문장: Did you go to the university-sponsored picnic on Sunday?
+구조: 조동사 Did / 주어 you / 동사 go / 수식어 to the university-sponsored picnic (university-sponsored: 대학이 후원한) / 때 on Sunday
+해석: 일요일에 대학이 후원한 소풍에 갔어요?
+[메모]
+Yes/No 질문이지만 정답은 Yes나 No 없이 행사가 취소됐다고 답합니다. 취소되었으니 갈 수 없었다는 뜻이 담겨 있습니다. C는 picnic에서 연상되는 basket을 넣은 함정입니다.
+
+@Q 1c2k3op
+[보기별]
+A (정답): 수업이 좋았는지 묻자 Yes로 답하고 "아주 유익했어요"라고 감상을 덧붙입니다.
+B (오답): 식물이 실내 공기를 좋게 한다는 일반 정보라 수업에 대한 감상이 아닙니다.
+C (오답): She가 가리키는 사람이 없고, garden을 반복한 함정입니다.
+D (오답): 선생님에 대한 일반적인 말이고 enjoy와 grow로 유도합니다.
+[근거]
+근거 문장: Did you enjoy the gardening class?
+구조: 조동사 Did / 주어 you / 동사 enjoy / 목적어 the gardening class
+해석: 원예 수업 재미있었어요?
+[메모]
+감상을 묻는 질문에는 수업이 어땠는지 평가하는 말(informative)이 답입니다. B, C, D는 모두 gardening에서 연상되는 plants, garden, grow를 넣은 함정입니다.
+
+@Q 61437u
+[보기별]
+A (오답): "그런 것 같아요"는 부탁에 대한 답이 아니라 의견을 묻는 질문에 어울립니다.
+B (오답): 시끄러운 콘서트는 volume에서 연상한 함정입니다.
+C (정답): 소리를 줄여 달라는 부탁에 "그럼요, 죄송해요"라고 승낙하고 사과합니다.
+D (오답): return it은 turn down의 turn과 소리가 비슷한 함정입니다.
+[근거]
+근거 문장: Can you turn down the volume?
+구조: 조동사 Can / 주어 you / 동사 turn down (소리를 줄이다) / 목적어 the volume
+해석: 소리 좀 줄여 줄 수 있어요?
+[메모]
+Can you ~?는 부탁이므로 Sure, No problem 같은 승낙이 기본 답입니다. 소음으로 불편을 줬으니 sorry를 덧붙이는 것도 자연스럽습니다. D의 return은 turn과 비슷하게 들려 고르기 쉬운 함정입니다.
+
+@Q mfsrj6
+[보기별]
+A (정답): 책임자를 묻자 "West 박사님이요"라고 사람 이름으로 바로 답합니다.
+B (오답): 장소를 말하는 답이라 Where 질문에 어울립니다.
+C (오답): Sarah가 도와줄 수 있다는 말은 책임자가 누구인지 알려 주지 않습니다.
+D (오답): 시점을 말하는 답이라 When 질문에 어울립니다.
+[근거]
+근거 문장: Who is in charge of the event?
+구조: 의문사 Who / be동사 is / 보어 in charge of the event (be in charge of = ~을 맡다)
+해석: 그 행사는 누가 맡고 있어요?
+[메모]
+in charge of(~을 책임지는)가 핵심 표현이며 사람으로 답해야 합니다. C도 사람 이름이 나오지만 "도와줄 수 있다"는 말이라 책임자를 묻는 질문과 어긋납니다.
+
+@Q 8u0vsf
+[보기별]
+A (오답): 스웨터가 망가졌다는 말은 없습니다.
+B (정답): 어제 샀는데 너무 작다고 했으므로 몸에 맞지 않아서 반품합니다.
+C (오답): 여자가 같은 색으로 가져다주겠다고 했으므로 색이 마음에 안 드는 것이 아닙니다.
+D (오답): 다른 곳이 더 싸다는 말은 없습니다.
+[근거]
+근거 문장: I bought it yesterday, but it's too small for me.
+구조: 주어 I / 동사 bought / 목적어 it / 때 yesterday + but + 주어 it / 동사 's (= is) / 보어 too small for me
+해석: 어제 샀는데 저한테 너무 작아요.
+[메모]
+남자의 첫 말에서 but 뒤에 이유가 나옵니다. too small이 보기 B의 does not fit him으로 바뀌었습니다. C는 대화 끝의 "in that color"를 들으면 바로 지울 수 있습니다.
+
+@Q sengi8
+[보기별]
+A (오답): 매니저와 이야기한다는 말은 없습니다.
+B (오답): 교환과 환불 중에 고르라고 했고 남자가 교환을 골랐으므로 적립금은 관계없습니다.
+C (정답): 재고에서 같은 색 스웨터를 가져오겠다고 했고, 남자가 원하는 것은 더 큰 사이즈입니다.
+D (오답): 남자가 영수증을 이미 가지고 있어서 따로 출력할 필요가 없습니다.
+[근거]
+근거 문장: I'll get another in that color for you from our stock.
+구조: 주어 I / 동사 will get / 목적어 another (= another sweater) / 수식어 in that color · for you · from our stock
+해석: 재고에서 같은 색으로 하나 가져다드릴게요.
+[메모]
+대화 마지막 여자의 말이 근거입니다. 남자가 더 큰 사이즈로 바꾸겠다고 했으므로 another는 큰 사이즈의 스웨터이고, from our stock이 보기 C의 Check the stock으로 이어집니다. D는 영수증 이야기가 나와서 끌리지만 이미 해결된 일입니다.
+
+@Q dx2iz4
+[보기별]
+A (오답): 식당에 간다는 말은 없습니다.
+B (정답): 오늘 밤 저녁 파티를 연다고 직접 말했습니다.
+C (오답): 가족을 위한 식사가 아니라 손님을 초대하는 파티입니다.
+D (오답): 남자가 파티를 여는 사람이고, 여자 집에서 식사한다는 말은 없습니다.
+[근거]
+근거 문장: I'm hosting this dinner party tonight, and I need to pick up some last-minute groceries.
+구조: 주어 I / 동사 am hosting (현재진행형으로 정해진 계획) / 목적어 this dinner party / 때 tonight + and + 주어 I / 동사 need / 목적어 to pick up some last-minute groceries
+해석: 오늘 밤 저녁 파티를 여는데, 막판에 장을 좀 봐야 해요.
+[메모]
+I'm hosting은 현재진행형으로 가까운 미래의 계획을 나타내고, tonight가 질문의 later today와 이어집니다. dinner만 듣고 A나 C를 고르기 쉬우니 누가 무엇을 하는지까지 확인하세요.
+
+@Q yddjhu
+[보기별]
+A (오답): 장 볼 목록은 남자가 이미 가지고 있고 여자에게 건넸습니다.
+B (오답): 여자가 장을 봐 주기는 하지만 우체국에 다녀온 다음의 일입니다.
+C (정답): 막 우체국에 가려던 참이고 그다음에 돕겠다고 했으므로 바로 다음 행동은 우체국에 가는 것입니다.
+D (오답): 디저트를 같이 만든다는 말은 없습니다. 디저트 재료를 사 오는 것입니다.
+[근거]
+근거 문장: I'm about to run to the post office, but I can help you after that.
+구조: 주어 I / 동사 am about to run (be about to = 막 ~하려던 참이다) / 수식어 to the post office + but + 주어 I / 동사 can help / 목적어 you / 때 after that
+해석: 막 우체국에 가려던 참인데, 그다음에 도와줄 수 있어요.
+[메모]
+일의 순서를 묻는 문제입니다. 여자는 먼저 우체국에 가고(about to), 소포를 부친 뒤(after I've mailed my package) 시장에 들르겠다고 했습니다. B는 여자가 할 일이 맞지만 바로 다음이 아니라 그 뒤의 일이라 가장 끌리는 함정입니다.
+
+@Q 1xkuv85
+[보기별]
+A (오답): 새 공원의 위치가 아니라 공원에서 열리는 콘서트 이야기입니다.
+B (오답): 여자가 클래식 음악을 좋아한다는 말은 한 문장뿐이고 대화의 주제가 아닙니다.
+C (정답): 대학 오케스트라의 공원 콘서트에 함께 가기로 하고 표와 자리 이야기를 나눕니다.
+D (오답): 어디에 앉을지 이야기하지만 음악 듣기 좋은 곳 일반에 대한 대화는 아닙니다.
+[근거]
+근거 문장: Have you heard about the concert that the university orchestra is putting on in the park?
+구조: 조동사 Have / 주어 you / 동사 heard about / 목적어 the concert (that the university orchestra is putting on in the park가 수식: put on = 공연을 열다)
+해석: 대학 오케스트라가 공원에서 여는 콘서트 얘기 들었어?
+[메모]
+대화 전체가 공원 콘서트에 같이 가는 이야기이고, 여자가 "You should come with us"라고 하자 남자가 "I'd love to"라고 답합니다. 보기 C는 concert를 an event로 넓게 바꿔 말했습니다. B는 대화 앞부분에 잠깐 나온 내용이라 일부만 맞습니다.
+
+@Q 6djccv
+[보기별]
+A (오답): 담요를 추위 때문에 가져간다는 말은 없습니다.
+B (오답): 표가 비싸다고 말한 적은 없습니다. 뒤쪽 잔디밭은 무료일 뿐입니다.
+C (오답): 무대 가까운 유료 좌석이 아니라 뒤쪽 잔디밭에 앉겠다는 뜻이라 반대입니다.
+D (정답): 여자 일행이 담요를 가져가 잔디밭에 앉는다고 하자 "나도 가져갈게"라고 했으므로 함께 잔디밭에 앉겠다는 뜻입니다.
+[근거]
+근거 문장: We're all going to bring blankets and just sit on the grass a little farther back.
+구조: 주어 We all / 동사 are going to bring (blankets) and (just) sit (on the grass) 병렬 / 수식어 a little farther back
+해석: 우리는 다 담요를 가져가서 조금 뒤쪽 잔디밭에 그냥 앉을 거야.
+[메모]
+too(~도)가 핵심입니다. 여자 일행의 계획을 듣고 "나도 담요를 가져가겠다"고 했으므로 같은 방식으로 잔디밭에 앉겠다는 뜻입니다. A는 blanket에서 추위를 떠올리게 하는 연상 함정입니다.
+
+@Q 14j1c7w
+[보기별]
+A (오답): 자원봉사자를 모집하는 말은 없습니다.
+B (오답): 박물관의 역사가 아니라 이번 소장품을 어떤 순서로 볼지 설명합니다.
+C (정답): 18세기 후반 작품에서 시작해 19세기 초 작품, 다음 층의 현대 미술로 끝나는 투어 순서를 안내합니다.
+D (오답): 기부를 요청하지 않습니다. 첫 문장의 donor(기증자)를 이용한 함정입니다.
+[근거]
+근거 문장: We're going to begin with late eighteenth century works in the hallway on your left.
+구조: 주어 We / 동사 are going to begin / 수식어 with late eighteenth century works · in the hallway on your left
+해석: 왼쪽 복도에 있는 18세기 후반 작품부터 시작하겠습니다.
+[메모]
+begin with → then proceed to → finish with로 관람 순서를 차례대로 알려 주므로 투어 계획을 설명하는 안내입니다. D는 donor라는 단어에서 donations를 떠올리게 하는 함정입니다.
+
+@Q bpr4re
+[보기별]
+A (오답): 다음 층의 현대 미술은 투어의 마지막 순서입니다.
+B (오답): 작가 정보는 지도 뒷면에 있다고 했을 뿐, 지금 작가를 설명한다는 말은 없습니다.
+C (오답): 관람객의 의견을 모은다는 말은 없습니다.
+D (정답): 투어 전에 먼저 소장품의 자세한 지도를 나눠 주겠다고 했습니다.
+[근거]
+근거 문장: But first, I'll pass out a detailed map of the collection, which includes some artist information on the back.
+구조: 연결어 But first / 주어 I / 동사 will pass out (나눠 주다) / 목적어 a detailed map of the collection / 관계절 , which includes some artist information on the back
+해석: 그런데 먼저 소장품의 자세한 지도를 나눠 드릴게요. 뒷면에는 작가 정보도 있습니다.
+[메모]
+But first(그런데 먼저)가 바로 다음 행동의 신호입니다. pass out a detailed map이 보기 D의 Hand out some printed information으로 바뀌었습니다. B는 지도 뒷면의 artist information을 이용한 함정입니다.
+
+@Q 1se6oqp
+[보기별]
+A (정답): 환경 정책 단원의 강연이고 국제 기후 협약과 지속 가능성 노력을 다루므로 기후 정책 분야라고 볼 수 있습니다.
+B (오답): 해양 생물학과 관련된 주제는 나오지 않습니다.
+C (오답): 도시 연구와 관련된 내용은 없습니다.
+D (오답): 공중 보건은 언급되지 않았습니다.
+[근거]
+근거 문장: Doctor Maya Chen will join us on Thursday, and she'll be speaking about international climate agreements, the role of youth activism, and current challenges in global sustainability efforts.
+구조: 주어 Doctor Maya Chen / 동사 will join / 목적어 us / 때 on Thursday + and + 주어 she / 동사 will be speaking about / 목적어 international climate agreements, the role of youth activism, and current challenges in global sustainability efforts (세 가지 나열)
+해석: Maya Chen 박사님이 목요일에 오셔서 국제 기후 협약, 청년 행동주의의 역할, 그리고 세계 지속 가능성 노력이 현재 겪는 어려움에 대해 말씀하실 겁니다.
+[메모]
+첫 문장의 our unit on environmental policy와 강연 주제 international climate agreements를 합치면 기후 정책(Climate policy)이 됩니다. 나머지 보기는 환경과 관련 있어 보이는 분야지만 강연 주제에 바다, 도시, 보건은 나오지 않습니다.
+
+@Q 17a3egq
+[보기별]
+A (정답): 이 강연이 곧 있을 프로젝트에 귀중한 통찰을 줄 것이라고 했습니다.
+B (오답): 과제를 대신한다는 말은 없습니다.
+C (오답): 녹화한다는 말은 없고, 오히려 꼭 참석하라고 했습니다.
+D (오답): 다른 수업에서 이미 한 강연이라는 말은 없습니다.
+[근거]
+근거 문장: This talk should give you valuable insights for your upcoming projects, so please make sure to be there.
+구조: 주어 This talk / 동사 should give / 간접목적어 you / 직접목적어 valuable insights / 수식어 for your upcoming projects + so + 명령문 please make sure to be there
+해석: 이 강연은 곧 있을 프로젝트에 귀중한 통찰을 줄 테니 꼭 참석해 주세요.
+[메모]
+마지막 문장이 근거이고, valuable insights가 보기 A의 useful로 바뀌었습니다. make sure to be there(꼭 오세요)라는 말은 녹화본을 올린다는 C와 어울리지 않습니다.
+
+@Q mem5fd
+[보기별]
+A (정답): 각자 관심 있는 분야를 고르라고 한 뒤 그 예시가 웹사이트에 있다고 했으므로 주제 아이디어입니다.
+B (오답): 에세이는 매주 내야 하는 과제로 나올 뿐, 웹사이트에 에세이 예시가 있다는 말은 없습니다.
+C (오답): 수업 일정을 새로 올렸다는 말은 없습니다.
+D (오답): 학위 필수 과목이라는 말은 있지만 새 요건을 올렸다는 말은 없습니다.
+[근거]
+근거 문장: You will each select an area of focus that interests you. Some examples are available on my website.
+구조: 주어 You each / 동사 will select / 목적어 an area of focus (that interests you가 수식) · 주어 Some examples / 동사 are / 보어 available / 장소 on my website
+해석: 여러분은 각자 관심 있는 집중 분야를 고르게 됩니다. 몇 가지 예시가 제 웹사이트에 있습니다.
+[메모]
+Some examples가 무엇의 예시인지 바로 앞 문장에서 찾아야 합니다. 고를 분야(an area of focus)의 예시이므로 보기 A의 topic ideas가 됩니다. 뒤이어 essays가 나와서 B를 고르기 쉽지만 에세이 예시는 언급되지 않았습니다.
+
+@Q 1o63whv
+[보기별]
+A (오답): 교수가 정해 준 책에 관한 말은 없습니다.
+B (정답): 다른 경영학 수업에서 배운 것을 참고해 이론과 전략을 인용하라고 했습니다.
+C (오답): 대학 도서관은 언급되지 않았습니다.
+D (오답): 웹사이트는 주제 예시를 볼 곳으로 나왔을 뿐, 이론을 찾을 곳이 아닙니다.
+[근거]
+근거 문장: You'll need to refer to what you've learned in your other business courses so you can cite theories or strategies in your responses.
+구조: 주어 You / 동사 will need / 목적어 to refer to what you've learned in your other business courses (what절 = 배운 것) / 목적 so (that) you can cite theories or strategies in your responses
+해석: 답안에 이론이나 전략을 인용할 수 있도록 다른 경영학 수업에서 배운 것을 참고해야 합니다.
+[메모]
+마지막 문장의 your other business courses가 보기 B의 previous classes로 바뀌었습니다. 이 과목이 학위의 마지막 필수 과목이라고 했으니 다른 수업은 이미 들은 수업입니다. D는 앞에 나온 my website를 이용한 함정입니다.
+
+@Q rvcpm7
+[보기별]
+A (오답): 실험을 하는 방법은 나오지 않습니다.
+B (오답): 관성의 법칙이 언급되지만 그 법칙이 어떻게 발견되었는지는 다루지 않습니다.
+C (정답): 달리는 자전거에 작용하는 관성과, 회전할 때 관성에 맞서는 중력을 설명합니다.
+D (오답): 물리학자들이 자전거를 좋아하는 이유는 나오지 않습니다.
+[근거]
+근거 문장: Weight needs to shift in the direction of the turn so that the force of gravity can work against the force of inertia.
+구조: 주어 Weight / 동사 needs / 목적어 to shift / 방향 in the direction of the turn / 목적 so that the force of gravity can work against the force of inertia
+해석: 중력이 관성에 맞서 작용할 수 있도록 몸무게를 도는 방향으로 옮겨야 합니다.
+[메모]
+강의는 관성(inertia)으로 시작해서, 회전할 때는 중력(gravity)이 관성에 맞서야 한다고 설명합니다. 이 두 힘이 보기 C의 two physical forces입니다. B는 law of inertia라는 말 때문에 끌리지만 발견의 역사는 나오지 않습니다.
+
+@Q yvol4n
+[보기별]
+A (정답): 앞바퀴만 돌리면 된다고 쉽게 생각하지만 실제로는 넘어지기 쉽다고 했으므로, 보기보다 복잡합니다.
+B (오답): 가장 어려운 기술이라고 비교한 말은 없습니다.
+C (오답): 오른쪽과 왼쪽 중 어느 쪽이 쉬운지는 나오지 않습니다.
+D (오답): 천천히 가야 한다는 말은 없고, 오히려 빠른 속도로 도는 프로 선수 이야기가 나옵니다.
+[근거]
+근거 문장: In fact, if you only turn the front wheel, you're likely to end up on the pavement.
+구조: 연결어 In fact / 조건 if you only turn the front wheel / 주어 you / 동사 're likely to end up (be likely to = ~하기 쉽다) / 수식어 on the pavement
+해석: 사실 앞바퀴만 돌리면 길바닥에 넘어지기 쉽습니다.
+[메모]
+교수는 "Easy, right?"라고 쉬워 보인다고 한 뒤 In fact로 뒤집어 앞바퀴만 돌리면 넘어진다고 말합니다. 이 반전이 보기 A의 more complicated than it seems입니다. B는 the hardest라는 지나친 표현이 들어간 보기입니다.
+
+@Q umrxzz
+[보기별]
+A (오답): 더 빨리 달리게 해 준다는 말은 없습니다.
+B (정답): 앞바퀴만 돌리면 넘어지는데, 이를 피하는 열쇠가 몸을 안쪽으로 기울이는 것이라고 했습니다.
+C (오답): 모퉁이 너머를 더 잘 본다는 말은 없습니다.
+D (오답): 바퀴가 고르지 않게 닳는 것과는 관계없습니다.
+[근거]
+근거 문장: So how does a cyclist avoid this? The key is to lean in.
+구조: 의문사 how / 조동사 does / 주어 a cyclist / 동사 avoid / 목적어 this (= 길바닥에 넘어지는 것) · 주어 The key / 동사 is / 보어 to lean in
+해석: 그럼 자전거 타는 사람은 이걸 어떻게 피할까요? 핵심은 몸을 안쪽으로 기울이는 것입니다.
+[메모]
+this가 바로 앞의 end up on the pavement(길바닥에 넘어지는 것)를 가리킨다는 것을 잡아야 합니다. avoid this가 보기 B의 Avoid falling down으로 바뀌었습니다. A는 뒤에 나오는 high speeds를 이용한 함정입니다.
+
+@Q 2nnigt
+[보기별]
+A (오답): 회전에서 미끄러져 나가지 않으려고 기울이는 것이라 반대입니다.
+B (오답): 빠른 속도에서는 더 많이 기울여야 한다고 했으므로 똑바로 세운다는 것은 반대입니다.
+C (정답): 더 기울이되 너무 많이는 아니게, 즉 관성에 맞설 만큼만 몸무게를 옮겨야 한다고 했습니다.
+D (오답): 앞바퀴 방향만 바꾸면 넘어진다고 앞에서 설명했습니다.
+[근거]
+근거 문장: They must lean more to keep their bicycles from sliding out of turns, but not too much.
+구조: 주어 They (= professional cyclists) / 동사 must lean / 수식어 more / 목적 to keep their bicycles from sliding out of turns (keep A from -ing = A가 ~하지 않게 하다) + but not too much
+해석: 그들은 회전할 때 자전거가 미끄러져 나가지 않도록 더 많이 기울여야 하지만, 너무 많이 기울여서는 안 됩니다.
+[메모]
+sweet spot(딱 알맞은 지점)과 "more ... but not too much"가 보기 C의 just enough로 바뀌었습니다. A는 sliding out을 그대로 가져왔지만 피해야 할 일이고, D는 넘어지는 원인으로 나온 내용입니다.
+
+@Q ysn2re
+[보기별]
+A (오답): 전통적인 시장 조사는 린 스타트업과 대비되는 방법으로 잠깐 나올 뿐입니다.
+B (정답): 린 스타트업 방법론을 소개하고 MVP와 검증된 학습이라는 핵심 원리를 하나씩 설명합니다.
+C (오답): 사업 결정을 내리는 방법이라는 말은 너무 넓어서 강의의 구체적인 내용을 담지 못합니다.
+D (오답): 제품 개발의 어려움은 도입과 단점 부분에 일부 나올 뿐입니다.
+[근거]
+근거 문장: This approach, called lean startup methodology, was popularized by Eric Ries and has gained traction in the tech world and beyond.
+구조: 주어 This approach (called lean startup methodology가 삽입되어 이름을 알려 줌) / 동사 was popularized (by Eric Ries) and has gained (traction in the tech world and beyond) 병렬
+해석: 린 스타트업 방법론이라고 불리는 이 접근법은 Eric Ries가 널리 알렸고, 기술 업계와 그 밖의 분야에서도 주목받고 있습니다.
+[메모]
+방법론의 이름을 소개한 뒤 One of its core practices(MVP), Another key principle(validated learning)로 원리를 하나씩 설명하므로 보기 B가 주제입니다. C도 틀린 말은 아니지만 범위가 너무 넓은 함정입니다.
+
+@Q 13xxh3p
+[보기별]
+A (오답): 투자자를 끌기 위한 개념이라는 말은 없습니다.
+B (오답): 초기 버전인 것은 맞지만 내부 시험용이 아니라 실제 초기 사용자에게 내놓는 제품입니다.
+C (정답): MVP는 빠르게 출시할 수 있는 신제품의 기본 버전이라고 정의했습니다.
+D (오답): 기능을 다 갖춘 최종 제품이 아니라 기본(basic) 버전입니다.
+[근거]
+근거 문장: This is a basic version of a new product that can be released quickly to gather feedback from early users.
+구조: 주어 This (= MVP) / 동사 is / 보어 a basic version of a new product / 관계절 that can be released quickly (수동태) / 목적 to gather feedback from early users
+해석: 이것은 초기 사용자의 의견을 모으기 위해 빠르게 출시할 수 있는 신제품의 기본 버전입니다.
+[메모]
+정의 문장이 보기 C에 거의 그대로 옮겨졌습니다. B는 early version까지는 맞지만 internal testing only가 초기 사용자에게 내놓는다는 내용과 부딪힙니다. 보기의 한 부분만 틀려도 오답입니다.
+
+@Q 1x1u1v0
+[보기별]
+A (정답): 제품을 실제로 내놓아 시험하면 고객의 요구를 충족하는지 알 수 있다고 했습니다.
+B (오답): 전통적인 방법보다 효과가 떨어진다는 말은 없습니다.
+C (오답): 설문 조사는 검증된 학습 대신 하지 않는 전통적인 방법입니다.
+D (오답): 대규모 시장 조사 대신 실제 시장에서 시험하는 것이므로 반대입니다.
+[근거]
+근거 문장: This helps them figure out whether their product actually meets the needs of their customers.
+구조: 주어 This (= 제품을 실제 시장에 내놓아 시험하는 것) / 동사 helps / 목적어 them / 목적격 보어 figure out (help + 사람 + 동사원형) / 목적어 whether their product actually meets the needs of their customers (whether절: ~인지)
+해석: 이렇게 하면 제품이 실제로 고객의 요구를 충족하는지 알아낼 수 있습니다.
+[메모]
+customers가 보기 A의 buyers로, figure out whether ... meets the needs가 helps ensure that ... meets needs로 바뀌었습니다. C와 D는 Instead of 뒤에 나온 전통적인 시장 조사(surveys, focus groups)를 가져온 함정입니다.
+
+@Q 1ucyt66
+[보기별]
+A (오답): 모든 사업에 맞지 않는다는 말은 없습니다.
+B (오답): 단점 부분에서는 전통적인 제품 개발 방법과 비교하지 않습니다.
+C (정답): 장점을 설명한 뒤 "공정하게 말하면" 완벽하지 않다고 단점을 덧붙여 균형을 잡습니다.
+D (오답): 출시 전에 단점을 해결해야 한다는 말은 없습니다.
+[근거]
+근거 문장: In all fairness, I should point out that this approach isn't perfect.
+구조: 삽입 In all fairness (공정하게 말하면) / 주어 I / 동사 should point out / 목적어 that this approach isn't perfect
+해석: 공정하게 말하자면, 이 접근법이 완벽하지 않다는 점도 짚어야겠습니다.
+[메모]
+In all fairness가 핵심 신호입니다. 장점 다음에 단점(혼란, 품질 저하)을 말하고 다시 Still로 장점을 정리하므로 균형 잡힌 시각을 주려는 것입니다. A는 단점을 들으면 그럴듯하게 느껴지지만 지문에 없는 결론입니다.
+
+@Q 6v465v
+[보기별]
+A (정답): 누구를 부를지 묻자 "먼저 안건을 보자"고 해서, 안건에 따라 정하자고 답합니다.
+B (오답): 초대장을 보내야 한다는 말은 누구를 부를지 답하지 않습니다. invite를 invitations로 반복한 함정입니다.
+C (오답): 동아리방이 더 넓다는 장소 이야기라 질문과 어긋납니다. club을 반복한 함정입니다.
+D (오답): 요일을 말하는 답이라 When 질문에 어울립니다.
+[근거]
+근거 문장: Should we invite the whole club or just the officers?
+구조: 조동사 Should / 주어 we / 동사 invite / 목적어 the whole club or just the officers (A or B 선택)
+해석: 동아리 전체를 초대할까요, 아니면 임원들만 초대할까요?
+[메모]
+A or B 선택 의문문에는 둘 중 하나를 고르는 답 말고도 "먼저 ~을 보자"처럼 판단을 미루는 답이 자주 정답이 됩니다. 모임의 안건(agenda)에 따라 부를 사람이 달라지므로 자연스럽습니다. B와 C는 질문 속 단어를 반복한 함정입니다.
+
+@Q adfdj4
+[보기별]
+A (정답): 노트를 보내 달라는 부탁에 "먼저 좀 정리해야 해요"라고 해서, 정리한 뒤 보내 주겠다는 뜻을 전합니다.
+B (오답): either는 앞에 부정하는 말이 있어야 자연스러운데 그런 말이 없고, Tim도 갑자기 나와 어색합니다.
+C (오답): 수업이 길어졌다는 말은 부탁에 대한 답이 아닙니다.
+D (오답): 사람이 많이 왔다는 말은 질문과 관계없습니다.
+[근거]
+근거 문장: Would you mind forwarding me the notes from yesterday's class?
+구조: Would you mind + 동명사 forwarding (~해 주시겠어요?) / 간접목적어 me / 직접목적어 the notes (from yesterday's class가 수식)
+해석: 어제 수업 노트를 저한테 보내 줄 수 있어요?
+[메모]
+Would you mind -ing?는 정중한 부탁입니다. 정답은 승낙이나 거절을 직접 말하지 않고, 보내기 전에 정리가 필요하다는 조건을 말하는 간접 응답입니다. 정답의 them이 the notes를 가리키는 것도 확인하세요.
+
+@Q 1bx05fp
+[보기별]
+A (오답): Yes라고 하고 "당장 필요해요"라고 하면 빌려준다는 말과 부딪힙니다.
+B (정답): 헤드폰을 빌려 달라는 말에 어디 뒀는지 모르겠다고 해서, 지금은 빌려줄 수 없다는 뜻을 전합니다.
+C (오답): 거리를 말하는 답이라 "여기서 멀어요?" 같은 질문에 어울립니다.
+D (오답): 여기 넣으라는 말은 빌려 달라는 부탁과 맞지 않습니다.
+[근거]
+근거 문장: Can I borrow your headphones to listen to the recorded lecture?
+구조: 조동사 Can / 주어 I / 동사 borrow / 목적어 your headphones / 목적 to listen to the recorded lecture
+해석: 녹음된 강의를 들으려는데 헤드폰 좀 빌려도 될까요?
+[메모]
+Can I ~?는 허락을 구하는 말입니다. 정답은 No라고 하지 않고 "어디 뒀는지 모르겠다"는 사정으로 거절을 대신했습니다. A는 Yes로 시작해 승낙처럼 들리지만 뒷말이 앞말과 맞지 않습니다.
+
+@Q phr79z
+[보기별]
+A (정답): 남자가 벽화 프로젝트에 참가하라고 권했고, 학생들이 그림을 내면 심사위원이 뽑는 방식이라 공모전입니다.
+B (오답): 미술 수업은 여자가 남자의 그림을 칭찬하며 꺼낸 말이지, 수업을 들으라고 권한 것이 아닙니다.
+C (오답): 심사위원과 이야기하라는 말은 없습니다.
+D (오답): 벽화는 아직 만들어지지 않았으므로 보러 갈 수 없습니다.
+[근거]
+근거 문장: I really think you should enter.
+구조: 주어 I / 부사 really / 동사 think / 목적어 (that) you should enter (should: 권유)
+해석: 너 꼭 참가해 봤으면 좋겠어.
+[메모]
+남자의 첫 말에서 바로 참가를 권합니다. 학생들이 그림을 내고 심사위원이 상위 다섯 명을 뽑는다는 설명에서 이 프로젝트가 보기 A의 a contest임을 알 수 있습니다. B는 art class라는 말 때문에 끌리는 함정입니다.
+
+@Q 1wrtouf
+[보기별]
+A (오답): 행사 소식을 어디서 들었는지 말하려는 것이 아닙니다.
+B (정답): 여자가 "너도 해?"라고 묻자 이미 신문 동아리와 학생회를 한다고 답해, 시간이 없어 참가하기 어렵다는 뜻을 전합니다.
+C (오답): 여자에게 그 활동에 들라고 권하는 것이 아니라 자기 상황을 말한 것입니다.
+D (오답): 자신이 좋은 후보라는 뜻이 아니라 참가하지 않는 이유입니다.
+[근거]
+근거 문장: I already have the newspaper club and student council.
+구조: 주어 I / 부사 already / 동사 have / 목적어 the newspaper club and student council
+해석: 난 이미 신문 동아리랑 학생회를 하고 있어.
+[메모]
+"Are you doing it?"이라는 질문에 대한 답이라는 점이 핵심입니다. already가 "더 맡을 여유가 없다"는 느낌을 주어 보기 B의 unavailable로 이어집니다. D는 활동 경력을 자랑하는 말처럼 들리게 만든 함정입니다.
+
+@Q 1ej86fs
+[보기별]
+A (오답): 요가 수업에 등록했다는 말은 없습니다.
+B (정답): 정오에 딱 맞춰 회의실에 들렀는데 아무도 없었다고 했습니다.
+C (오답): 남자는 오전 중반부터 자리를 비워 메일을 확인하지 못했습니다.
+D (오답): 남자가 여자에게 메일을 전달했다는 말은 없습니다.
+[근거]
+근거 문장: I stopped in right at noon, and no one was there.
+구조: 주어 I / 동사 stopped in (잠깐 들르다) / 때 right at noon + and + 주어 no one / 동사 was / 장소 there (= the conference room)
+해석: 정오에 딱 맞춰 들렀는데 아무도 없었어요.
+[메모]
+남자의 첫 말이 근거입니다. stopped in이 보기 B의 entered로, no one was there가 empty로 바뀌었습니다. C는 이메일 이야기가 이어져서 끌리지만, 남자는 메일을 보지 못했다고 말합니다.
+
+@Q 3uxn96
+[보기별]
+A (오답): 메일을 더 자주 확인하라는 말은 하지 않았습니다.
+B (오답): 강사에게 메일을 보내라는 말은 없습니다.
+C (정답): 수업이 내일로 다시 잡혔다고 알려 주므로 남자는 내일 요가 수업에 갈 수 있습니다.
+D (오답): 회의실은 수업 장소일 뿐, 내일 회의가 있다는 말은 없습니다.
+[근거]
+근거 문장: Then you probably don't know that the class is rescheduled for tomorrow.
+구조: 연결어 Then / 주어 you / 부사 probably / 동사 don't know / 목적어 that the class is rescheduled for tomorrow (수동태: 다시 잡혔다)
+해석: 그럼 수업이 내일로 다시 잡힌 것도 아마 모르시겠네요.
+[메모]
+여자의 마지막 말이 근거이고, rescheduled for tomorrow가 질문의 tomorrow와 바로 이어집니다. 남자가 수업을 기대했다고 했으니 내일 참석할 수 있다는 뜻입니다. A는 메일을 놓친 상황에서 떠올릴 만한 충고지만 여자가 한 말이 아닙니다.
+
+@Q 1mi6wvr
+[보기별]
+A (정답): 인간 중심의 고전 인류학과 그 관점을 뒤집은 다종 인류학을 차례로 설명하며 대조합니다.
+B (오답): 인류학 자체가 중요하다고 강조하는 강의가 아닙니다.
+C (오답): culture와 nature의 구분은 고전 인류학을 설명하는 한 부분일 뿐입니다.
+D (오답): 식물이 동물보다 덜 중요하다는 주장은 없습니다.
+[근거]
+근거 문장: Multispecies anthropology flips that perspective.
+구조: 주어 Multispecies anthropology / 동사 flips (뒤집다) / 목적어 that perspective (= 인간 중심의 기존 관점)
+해석: 다종 인류학은 그 관점을 뒤집습니다.
+[메모]
+강의 앞부분은 인간을 중심에 둔 고전 인류학, flips that perspective 이후는 다종 인류학입니다. 두 관점을 나란히 보여 주므로 보기 A가 목적입니다. C는 강의에 나오는 말이지만 앞부분 일부만 다룬 함정입니다.
+
+@Q gypg5p
+[보기별]
+A (오답): 이 연구가 다종 인류학을 낳았다는 말은 없습니다. 순서상 다음에 나올 뿐입니다.
+B (오답): 북극 사냥 의식을 처음 연구했다는 말은 없습니다.
+C (오답): 통념에 도전한 것이 아니라 고전 인류학의 관점을 보여 주는 예입니다.
+D (정답): 물개의 행동이나 생태적 역할은 묻지 않았고, 종 사이 관계의 복잡함을 놓쳤다고 했습니다.
+[근거]
+근거 문장: This approach gave us insight into human meaning making, but it overlooked the complexity of interspecies relationships.
+구조: 주어 This approach / 동사 gave / 간접목적어 us / 직접목적어 insight into human meaning making + but + 주어 it / 동사 overlooked / 목적어 the complexity of interspecies relationships
+해석: 이 접근법은 인간이 의미를 만드는 방식을 알게 해 주었지만, 종 사이 관계의 복잡함은 놓쳤습니다.
+[메모]
+물개 연구 예시 바로 뒤 문장이 근거입니다. overlooked the complexity(복잡함을 놓쳤다)를 보기 D에서 too simple(너무 단순했다)로 바꿔 말했습니다. A는 이 연구 다음에 다종 인류학이 나와서 원인과 결과로 착각하게 만드는 함정입니다.
+
+@Q mgz4ll
+[보기별]
+A (오답): 대부분의 인류학자가 처음에 거부했다는 말은 없습니다.
+B (정답): 균류, 나무, 사람이 서로 의존하는 관계망을 이룬다고 했습니다.
+C (오답): 의식(rituals)은 물개 연구 예시에서 나온 말입니다.
+D (오답): 버섯을 상징으로만 보는 것은 고전 인류학의 방식이라, 다종 인류학의 예인 이 연구와 반대입니다.
+[근거]
+근거 문장: Here, fungi, trees, and humans form interdependent networks.
+구조: 장소 Here (= 시베리아의 버섯 채집 연구) / 주어 fungi, trees, and humans / 동사 form / 목적어 interdependent networks
+해석: 여기서는 균류와 나무와 사람이 서로 의존하는 관계망을 이룹니다.
+[메모]
+interdependent networks가 보기 B의 interdependence among different living organisms로 바뀌었습니다. 이어지는 송이버섯 설명도 버섯, 숲, 사람이 서로 영향을 주고받는다는 내용입니다. D의 symbolic meaning은 앞부분 고전 인류학의 방식이라 반대 관점을 가져온 함정입니다.
+
+@Q 1pzetvg
+[보기별]
+A (오답): 연구자의 개인적인 배경은 언급되지 않습니다.
+B (오답): foraging은 앞에서 예로 나왔을 뿐 다음 내용이 아닙니다.
+C (오답): 사람이 자연을 훼손한 이야기는 예고되지 않았습니다.
+D (정답): 다음으로 다종적 관점이 연구 방법을 어떻게 바꾸는지 살펴보겠다고 했습니다.
+[근거]
+근거 문장: Next, I'll explore how this multispecies perspective reshapes research methods: what it means to study not just human cultures but the entangled lives of humans and other beings.
+구조: 연결어 Next / 주어 I / 동사 will explore / 목적어 how this multispecies perspective reshapes research methods (간접의문문) + 콜론 뒤 부연 what it means to study not just A but B
+해석: 다음으로 이 다종적 관점이 연구 방법을 어떻게 바꾸는지, 즉 인간의 문화만이 아니라 인간과 다른 존재들이 얽혀 사는 삶을 연구한다는 것이 무슨 뜻인지 살펴보겠습니다.
+[메모]
+마지막 문장의 Next가 신호이고, reshapes research methods가 보기 D의 How research methods have changed로 바뀌었습니다. B는 바로 앞 버섯 채집(foraging) 예시를 이용한 함정입니다.
+
+@Q bd4cyt
+[보기별]
+A (오답): 전통 양식과 현대적 요구를 섞은 건축 이야기는 없습니다.
+B (오답): 동식물을 보호하려는 건물이 아니라 냉방 문제를 푼 건물입니다.
+C (오답): 건물 벽은 콘크리트와 벽돌이고, 핵심은 재료가 아니라 공기 흐름을 조절하는 방식입니다.
+D (정답): 흰개미 둔덕의 자연 냉방 원리를 빌려 에어컨 없이 시원한 건물을 설계한 사례입니다.
+[근거]
+근거 문장: To solve this dilemma, Pearce looked to termite mounds.
+구조: 목적 To solve this dilemma / 주어 Pearce / 동사 looked to (~에서 답을 찾다) / 목적어 termite mounds
+해석: 이 난제를 풀기 위해 Pearce는 흰개미 둔덕에 눈을 돌렸습니다.
+[메모]
+강의는 문제(에어컨 없이 냉방하기) → 흰개미 둔덕의 구조 → Pearce가 그 원리를 빌림(borrowed these ideas) 순서로 진행됩니다. 흰개미 둔덕이 보기 D의 nature로 바뀌었습니다. C는 둔덕의 soil and clay 때문에 끌리지만 재료가 주제는 아닙니다.
+
+@Q 1yj6ad1
+[보기별]
+A (오답): 연구소에 관한 말은 없습니다.
+B (오답): 에너지 비용이 언급되지만 에너지를 생산하는 시설은 아닙니다.
+C (오답): 에어컨 공장이 아니라 에어컨 없이 냉방하는 건물입니다.
+D (정답): 상업 공간과 사무실을 함께 갖춘 복합 용도 건물이라고 했습니다.
+[근거]
+근거 문장: The Eastgate Centre in Harare, Zimbabwe, is a mixed use complex combining retail spaces and offices.
+구조: 주어 The Eastgate Centre (in Harare, Zimbabwe가 수식) / 동사 is / 보어 a mixed use complex / 분사구 combining retail spaces and offices
+해석: 짐바브웨 하라레에 있는 이스트게이트 센터는 상업 공간과 사무실을 함께 갖춘 복합 용도 건물입니다.
+[메모]
+강의 첫 문장이 근거이고, retail spaces(소매 공간)가 보기 D의 stores로 바뀌었습니다. B와 C는 강의에 나오는 energy, air conditioning을 건물 용도로 바꾼 함정입니다.
+
+@Q 89586m
+[보기별]
+A (오답): 콘크리트와 벽돌은 해결책에 쓰인 재료이지, 높은 건물을 짓는 것이 과제는 아니었습니다.
+B (정답): 기존 에어컨 없이 상점과 사무실을 시원하게 유지하는 것이 큰 과제였다고 했습니다.
+C (오답): 정부 관계자를 설득한 이야기는 없습니다.
+D (오답): 혹독한 환경을 견디는 건물이라는 말은 없습니다.
+[근거]
+근거 문장: How to keep all its shops and offices cool without traditional air conditioning and do it during an economic crisis.
+구조: 의문사 How + to부정사 to keep (all its shops and offices cool: keep + 목적어 + 형용사) and (to) do it / 조건 without traditional air conditioning / 때 during an economic crisis
+해석: 경제 위기 속에서 기존 에어컨 없이 모든 상점과 사무실을 시원하게 유지하는 방법이었습니다.
+[메모]
+he faced a big challenge 바로 다음 문장이 그 과제의 내용입니다. without traditional air conditioning이 보기 B의 Avoiding the need for conventional air conditioning으로 바뀌었습니다. A는 강의 끝의 concrete and brick을 가져온 함정입니다.
+
+@Q 1i6ar9w
+[보기별]
+A (오답): 지하에 있는 것은 방(chambers)이고, 통풍구가 주로 땅 아래에 있다는 말은 없습니다.
+B (오답): 포식자로부터 보호한다는 말은 없습니다.
+C (오답): 통풍구의 크기는 언급되지 않았습니다.
+D (정답): 흰개미가 통풍구를 열고 닫아 공기 흐름을 세밀하게 조절한다고 했습니다.
+[근거]
+근거 문장: Termites fine tune airflow by opening and closing vents, adding or removing soil to enlarge or seal passages.
+구조: 주어 Termites / 동사 fine tune (세밀하게 조절하다) / 목적어 airflow / 방법 by opening and closing vents / 분사구 adding or removing soil to enlarge or seal passages
+해석: 흰개미는 통풍구를 열고 닫고, 흙을 더하거나 덜어 통로를 넓히거나 막아서 공기 흐름을 세밀하게 조절합니다.
+[메모]
+fine tune airflow와 이어지는 설명(더운 날에는 통풍구를 더 열고 밤에는 닫는다)이 보기 D의 actively control the airflow로 이어집니다. A는 지하 방(underground chambers) 이야기에서 나온 함정입니다.

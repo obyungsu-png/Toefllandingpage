@@ -1,0 +1,271 @@
+@Q fek9vm
+[보기별]
+A (오답): $299.00은 스마트폰 한 가지의 가격일 뿐 전체 금액이 아닙니다.
+B (오답): $49.00은 헤드폰 가격입니다.
+C (정답): 영수증 맨 아래 Total Amount(총액)가 $379.48이므로 고객이 쓴 전체 금액입니다.
+D (오답): $21.48은 세금(Tax)만 따로 적은 금액입니다.
+[근거]
+근거 문장: Total Amount: $379.48
+구조: 항목명 Total Amount (총액) / 콜론 뒤 금액 $379.48 (영수증의 마지막 줄)
+해석: 총액: 379.48달러
+[메모]
+질문의 overall(전체적으로)이 영수증의 Total Amount와 연결됩니다. 영수증 문제는 개별 품목, 세금, 총액이 모두 보기로 나오므로 질문이 어느 줄을 묻는지 먼저 정해야 합니다. 품목 가격을 더한 $358.00에 세금 $21.48을 더하면 총액과 맞는다는 것도 확인할 수 있습니다.
+
+@Q vm8p8i
+[보기별]
+A (오답): 산 물건만 적혀 있고 휴대폰 수리 서비스에 관한 내용은 없습니다.
+B (정답): 스마트폰, 헤드폰, USB 메모리처럼 모두 전자 기기를 샀으므로 전자제품 매장이라고 결론 내릴 수 있습니다.
+C (오답): 헤드폰 하나 때문에 끌릴 수 있지만 스마트폰과 USB 메모리는 음악 장비가 아닙니다.
+D (오답): 오히려 구매 날짜가 토요일(Saturday)이므로 주말에도 문을 엽니다.
+[근거]
+근거 문장: Smartphone: $299.00
+구조: 품목 Smartphone / 콜론 뒤 가격 $299.00 (이어서 Headphones, USB thumb drive가 같은 형식으로 나열됨)
+해석: 스마트폰: 299.00달러
+[메모]
+구매 품목 목록 전체가 근거입니다. 세 품목이 모두 전자 기기라는 공통점을 하나의 넓은 말 electronics store로 묶은 것이 정답입니다. D는 Date 줄의 Saturday를 보면 바로 지울 수 있는 보기입니다.
+
+@Q h4744o
+[보기별]
+A (오답): 실크 스카프는 €25.00으로 가장 비싸지 않습니다.
+B (정답): 가죽 핸드백이 €85.00으로 네 품목 중 가장 비쌉니다.
+C (오답): 선글라스는 €50.00으로 두 번째로 비쌉니다.
+D (오답): 면 티셔츠는 €20.00으로 가장 쌉니다.
+[근거]
+근거 문장: Leather Handbag: €85.00
+구조: 품목 Leather Handbag (Leather가 재질을 나타내는 수식어) / 콜론 뒤 가격 €85.00
+해석: 가죽 핸드백: 85.00유로
+[메모]
+품목 네 개의 가격을 비교하는 단순 확인 문제입니다. 보기는 Silk, Leather, Cotton 같은 재질을 빼고 scarf, handbag처럼 물건 이름만 남겼습니다. 소계(Subtotal) €180.00이나 합계를 품목 가격으로 착각하지 않도록 품목 목록 안에서만 비교하세요.
+
+@Q czyftw
+[보기별]
+A (오답): €5.00은 세금이 아니라 기프트 카드로 빠진(-) 금액입니다.
+B (오답): €15는 영수증 어디에도 나오지 않는 금액입니다.
+C (오답): 23은 세율(23%)이지 세금 금액이 아닙니다.
+D (정답): Value Added Tax (23%) 줄에 €40.25라고 적혀 있습니다.
+[근거]
+근거 문장: Value Added Tax (23%): €40.25
+구조: 항목명 Value Added Tax (부가가치세) / 괄호 (23%) 세율 / 콜론 뒤 금액 €40.25
+해석: 부가가치세(23%): 40.25유로
+[메모]
+질문의 tax가 영수증의 Value Added Tax와 연결됩니다. C는 괄호 속 세율 23을 금액처럼 보이게 만든 숫자 함정이고, A는 Gift Card 줄의 숫자를 가져온 함정입니다. 소계 €180.00에서 €5.00을 뺀 €175.00의 23%가 €40.25라서 계산도 맞습니다.
+
+@Q okm04s
+[보기별]
+A (오답): 더블린은 매장 주소에만 나오고 여행 정보 이야기는 없습니다.
+B (오답): 반품과 교환은 영수증이 있어야 한다는 안내만 있고 소셜 미디어와 연결되지 않습니다.
+C (정답): 소셜 미디어를 팔로우하면 최신 유행과 exclusive offers(독점 혜택)를 볼 수 있다고 했으므로 특별 할인 정보입니다.
+D (오답): 후기와 의견은 소셜 미디어가 아니라 웹사이트(website)에 남기라고 했습니다.
+[근거]
+근거 문장: Follow us on social media for the latest trends and exclusive offers.
+구조: 명령문 동사 Follow / 목적어 us / 수식어 on social media / 목적 for the latest trends and exclusive offers (무엇을 얻을 수 있는지)
+해석: 최신 유행과 독점 혜택을 보시려면 소셜 미디어에서 저희를 팔로우하세요.
+[메모]
+영수증 마지막 문장이 근거이고, exclusive offers가 보기 C의 special discounts로 바뀌었습니다. 바로 앞 문장의 "Please visit our website to share your experience" 때문에 D를 고르기 쉬운데, 후기를 남기는 곳은 웹사이트입니다. 비슷한 안내가 연달아 나오면 매체(website, social media)를 구분해서 읽으세요.
+
+@Q cqu00e
+[보기별]
+A (오답): 경쟁이나 시상에 관한 말은 없습니다.
+B (정답): hands-on(직접 해 보는) 부트캠프에서 전문가와 교류한다고 했으므로 실습형 워크숍입니다.
+C (오답): 장소가 Campus Innovation Hub이고 다과도 준비되므로 온라인 웨비나가 아닙니다.
+D (오답): 2월 20일 하루 열리는 행사이고, 여러 번 이어지는 강연 시리즈라는 말은 없습니다.
+[근거]
+근거 문장: Join us on February 20 at the Campus Innovation Hub for an intense, hands-on dive into AI, secure digital systems, and online safety.
+구조: 명령문 동사 Join / 목적어 us / 때 on February 20 / 장소 at the Campus Innovation Hub / 목적 for an intense, hands-on dive (into AI, secure digital systems, and online safety가 dive 수식)
+해석: 2월 20일 Campus Innovation Hub에서 AI, 안전한 디지털 시스템, 온라인 보안을 집중적으로 직접 체험해 보는 자리에 함께하세요.
+[메모]
+Bootcamp와 hands-on이 핵심 단서로, 직접 해 보며 배우는 행사는 workshop으로 바꿔 말할 수 있습니다. online safety 같은 단어 때문에 C(webinar)가 끌리지만, 캠퍼스 장소와 다과(refreshments)가 있어 직접 모이는 행사임을 알 수 있습니다.
+
+@Q jeac4e
+[보기별]
+A (오답): 무료라는 말은 없습니다. 다과를 즐길 수 있다는 말만 있습니다.
+B (오답): 후속 모임(follow-up sessions)에 관한 내용은 없습니다.
+C (정답): 자리가 한정되어 있으니 지금 등록하라고 했으므로 등록이 필요합니다.
+D (오답): 전문가는 함께 교류할 대상으로 나올 뿐, 참가자를 전문가로 제한한다는 말은 없습니다.
+[근거]
+근거 문장: Limited seats—register now!
+구조: 명사구 Limited seats (자리가 한정됨) / 대시 뒤 명령문 동사 register + 부사 now
+해석: 자리가 한정되어 있습니다. 지금 등록하세요!
+[메모]
+게시글 넷째 줄의 register now가 보기 C의 requires registration으로 이어집니다. suggested 문제지만 실제로는 지문 표현을 거의 그대로 바꾼 보기가 정답입니다. D는 "Interact with experts"의 experts를 참가 자격으로 오해하게 만드는 함정입니다.
+
+@Q amc24y
+[보기별]
+A (오답): 폭풍(storm)이 아니라 수도관 정비 때문입니다.
+B (정답): 수도관 정비로 기숙사 전체의 물 공급이 일시 중단된다(temporary interruption in water service)고 알리는 공지입니다.
+C (오답): 새 가전제품 설치 안내가 아닙니다. appliances는 사용하지 말라는 주의 사항에 나온 말입니다.
+D (오답): 물놀이 공원 개장과는 관계없습니다. water라는 단어를 이용한 함정입니다.
+[근거]
+근거 문장: Due to necessary maintenance on the main water line, there will be a temporary interruption in water service for all residents in the Maplewood dormitory.
+구조: 이유 Due to necessary maintenance on the main water line / 유도부사 there + 동사 will be / 주어 a temporary interruption in water service / 대상 for all residents in the Maplewood dormitory
+해석: 주 수도관의 필요한 정비 작업 때문에 Maplewood 기숙사의 모든 거주자에게 물 공급이 일시적으로 중단됩니다.
+[메모]
+공지의 첫 문장이 주제입니다. interruption in water service가 보기 B의 disruption to a service로 바뀌었습니다. C는 "After Service Resumes" 부분의 지시 사항이 설치 후 안내처럼 보여 끌릴 수 있지만, 이는 물 공급이 다시 시작된 뒤 할 일입니다.
+
+@Q iv5zpo
+[보기별]
+A (오답): 정전(power outages)이 아니라 단수입니다.
+B (오답): 물을 쓰는 기기를 사용하지 말라고 했을 뿐, 전원을 뽑으라는 말은 없습니다.
+C (오답): 누수 점검은 미리 할 일이 아니라 물 공급이 재개된 뒤(After Service Resumes)에 할 일입니다.
+D (정답): 중단 전에 마실 물, 요리할 물, 씻을 물을 받아 두라고 했고 단수는 하루 동안이므로 하루치 물을 준비하라는 뜻입니다.
+[근거]
+근거 문장: Fill containers with water for drinking and cooking before the interruption.
+구조: 명령문 동사 Fill / 목적어 containers / 수식어 with water (for drinking and cooking이 water 수식) / 때 before the interruption
+해석: 물 공급이 끊기기 전에 마실 물과 요리할 물을 용기에 받아 두세요.
+[메모]
+질문의 beforehand가 공지의 "1. Preparation"과 before the interruption에 해당합니다. 단수가 3월 15일 하루 오전 9시부터 오후 4시까지이므로 for one day라는 말이 맞습니다. C는 3번 항목(After Service Resumes)의 내용을 시점만 바꿔 가져온 함정이니 언제 할 일인지 확인하세요.
+
+@Q 1veaznu
+[보기별]
+A (오답): 시설 관리 부서 연락처는 질문이나 문의가 있을 때 쓰라고 한 것이고, 날짜를 바꿀 수 있다는 말은 없습니다.
+B (정답): 공동체의 수도 기반 시설을 개선하려고 작업한다고 했으므로 시설 개선에 필요한 작업입니다.
+C (오답): 3월 15일 하루의 일시적(temporary) 중단이고 매주 반복된다는 말은 없습니다.
+D (오답): 자연재해가 아니라 계획된 정비(necessary maintenance) 때문입니다.
+[근거]
+근거 문장: We apologize for the inconvenience and appreciate your understanding as we work to improve our community's water infrastructure.
+구조: 주어 We / 동사 apologize (for the inconvenience) and appreciate (your understanding) 병렬 / 때 as we work to improve our community's water infrastructure (as = ~하는 동안)
+해석: 불편을 드려 죄송하며, 공동체의 수도 기반 시설을 개선하는 동안 이해해 주셔서 감사합니다.
+[메모]
+마지막 문장의 improve our community's water infrastructure가 보기 B의 infrastructure upgrades로 바뀌었습니다. 첫 문장의 necessary maintenance도 꼭 필요한 정비라는 점을 뒷받침합니다. A는 연락처 문장을 보고 일정 변경을 상상하게 만드는 함정입니다.
+
+@Q 1utzw6t
+[보기별]
+A (정답): 순차 알고리즘처럼 하나씩 확인하는 대신 병렬 알고리즘은 작업을 나눠 동시에 처리해 더 빨리 푼다고 했으므로 순차 방식이 덜 효율적입니다.
+B (오답): 하나씩 차례로 확인하는 방식과 나눠서 동시에 처리하는 방식은 서로 반대입니다.
+C (오답): 순차 알고리즘만 풀 수 있는 문제가 있다는 말은 없습니다.
+D (오답): 하드웨어(GPU)는 병렬 알고리즘의 장점을 설명할 때 나온 이야기입니다.
+[근거]
+근거 문장: Instead of checking every item in a huge database one by one as in a sequential algorithm, a parallel algorithm might split the job across multiple processor cores, each checking a portion of the data simultaneously.
+구조: 대조 Instead of checking every item in a huge database one by one (as in a sequential algorithm이 방식 설명) / 주어 a parallel algorithm / 동사 might split / 목적어 the job / 수식어 across multiple processor cores / 분사구 each checking a portion of the data simultaneously (each가 의미상 주어)
+해석: 순차 알고리즘처럼 거대한 데이터베이스의 항목을 하나하나 확인하는 대신, 병렬 알고리즘은 작업을 여러 프로세서 코어에 나누어 각 코어가 데이터의 일부를 동시에 확인하게 할 수 있습니다.
+[메모]
+첫 문단이 근거입니다. 첫 문장의 solve problems faster와 둘째 문장의 Instead of ... one by one을 이으면 순차 알고리즘이 더 느리다, 즉 덜 효율적이라는 결론이 나옵니다. 지문에 less efficient라는 말이 직접 나오지 않으므로 Instead of가 만드는 대조를 읽어 내는 것이 핵심입니다.
+
+@Q 14sm16
+[보기별]
+A (오답): 보건 당국이 겪는 어려움이 아니라 병렬 처리 덕분에 더 빨리 결정할 수 있다는 장점을 보여 줍니다.
+B (정답): 둘째 문단 첫 문장에서 의료 분야에서 병렬 알고리즘이 아주 중요한 역할을 한다고 말한 뒤 그 예로 바이러스 시뮬레이션을 듭니다.
+C (오답): 감염률과 인구 통계 같은 데이터는 처리할 양이 많다는 것을 보여 주는 세부 내용일 뿐 목적이 아닙니다.
+D (오답): 작은 데이터가 아니라 수백만 개의 큰 데이터를 다루는 이야기입니다.
+[근거]
+근거 문장: In healthcare, parallel algorithms play a crucial role in analyzing large datasets quickly.
+구조: 분야 In healthcare / 주어 parallel algorithms / 동사 play / 목적어 a crucial role / 수식어 in analyzing large datasets quickly (in + 동명사: ~하는 데)
+해석: 의료 분야에서 병렬 알고리즘은 큰 데이터를 빠르게 분석하는 데 아주 중요한 역할을 합니다.
+[메모]
+예시의 목적을 묻는 문제는 예시 바로 앞의 주장 문장을 찾으면 됩니다. 문단 첫 문장의 crucial role이 보기 B의 significance로 바뀌었습니다. C는 예시 속 세부 정보(infection rates and demographics)를 그대로 가져온 함정입니다.
+
+@Q 1ewqzg7
+[보기별]
+A (오답): direct는 "지휘하다, 향하게 하다"라는 뜻이라 맞지 않습니다.
+B (오답): explore는 "탐구하다"로 뜻이 다릅니다.
+C (정답): tailor them to work efficiently on different types of hardware는 여러 하드웨어에 맞게 조정한다는 뜻이므로 adapt(맞추다, 조정하다)와 같습니다.
+D (오답): prepare는 "준비하다"로, 무언가에 맞춰 바꾼다는 뜻이 없습니다.
+[근거]
+근거 문장: Developers can tailor them to work efficiently on different types of hardware, such as graphics processing units (GPUs), which are especially good at handling many tasks at once.
+구조: 주어 Developers / 동사 can tailor / 목적어 them (= parallel algorithms) / 목적 to work efficiently on different types of hardware / 예시 such as graphics processing units (GPUs) + 관계절 , which are especially good at handling many tasks at once
+해석: 개발자들은 병렬 알고리즘을 그래픽 처리 장치(GPU)처럼 여러 작업을 한꺼번에 처리하는 데 특히 뛰어난 다양한 종류의 하드웨어에서 효율적으로 작동하도록 맞출 수 있습니다.
+[메모]
+바로 앞 문장의 versatility(다양하게 쓰일 수 있음)가 단서입니다. 여러 하드웨어에 맞게 바꿀 수 있어야 쓰임이 다양하므로 tailor는 "맞추다"라는 뜻입니다. 옷을 몸에 맞게 고치는 재단사(tailor)를 떠올리면 기억하기 쉽고, D(prepare)는 문장에 넣으면 그럴듯하지만 "맞춘다"는 뜻이 빠집니다.
+
+@Q ak4un7
+[보기별]
+A (오답): 둘째 문장은 질문이 아니라 두 세대가 자란 환경을 말하는 평서문입니다.
+B (오답): 문제와 해결책이 아니라 환경의 차이와 그로부터 나온 주장입니다.
+C (정답): 둘째 문장은 Z세대가 스마트폰과 디지털 감시 속에서 자랐다는 사실을 말하고, 셋째 문장은 This has led to로 그 결과 나온 주장을 소개합니다.
+D (오답): 실험이나 조사로 새로 발견한 내용(empirical discovery)이 아니고, 셋째 문장도 맥락 설명이 아니라 결과입니다.
+[근거]
+근거 문장: This has led to claims that Gen Z exhibits higher digital literacy but lower trust in institutions and media than millennials do.
+구조: 주어 This (= 앞 문장의 성장 환경 차이) / 동사 has led to (~로 이어졌다) / 목적어 claims + 동격 that절(주어 Gen Z / 동사 exhibits / 목적어 higher digital literacy but lower trust ... / 비교 than millennials do)
+해석: 이 때문에 Z세대가 밀레니얼 세대보다 디지털 활용 능력은 높지만 기관과 언론에 대한 신뢰는 낮다는 주장이 나왔습니다.
+[메모]
+문장 관계 문제는 연결 표현에서 답이 나옵니다. 셋째 문장의 This has led to(이것이 ~로 이어졌다)가 원인과 결과를 보여 주므로 보기 C의 points to a possible consequence와 맞습니다. claims(주장)라는 말 때문에 확정된 사실이 아니라 "가능한" 결과라는 점도 보기와 들어맞습니다.
+
+@Q 13tmkxf
+[보기별]
+A (정답): economic precarity는 경제적으로 불안정한 상태를 말하므로 insecurity(불안정)와 뜻이 같습니다.
+B (오답): status는 "지위, 상태"로 불안정하다는 뜻이 없습니다.
+C (오답): difference는 "차이"로 뜻이 다릅니다.
+D (오답): dependence는 "의존"입니다. 경제적으로 기댄다는 연상 때문에 끌릴 수 있지만 뜻이 다릅니다.
+[근거]
+근거 문장: For instance, the assumption that technological immersion leads to skepticism may overlook other factors, such as economic precarity or political polarization, which also influence trust.
+구조: 연결어 For instance / 주어 the assumption + 동격 that절(technological immersion leads to skepticism) / 동사 may overlook / 목적어 other factors / 예시 such as economic precarity or political polarization / 관계절 , which also influence trust
+해석: 예를 들어 기술에 깊이 빠져 지내면 회의적이 된다는 가정은 신뢰에 함께 영향을 주는 경제적 불안정이나 정치적 양극화 같은 다른 요인을 놓칠 수 있습니다.
+[메모]
+precarity는 형용사 precarious(불안정한, 위태로운)의 명사형입니다. 함께 나열된 political polarization(정치적 양극화)이 사회의 부정적인 상황이므로 economic precarity도 부정적인 경제 상황임을 짐작할 수 있습니다. 보기를 넣어 읽으면 economic insecurity만 자연스럽습니다.
+
+@Q ejlqay
+[보기별]
+A (오답): 소셜 미디어는 밀레니얼 세대가 자랄 때 등장한 것으로 나올 뿐, Z세대가 더 편하게 쓴다는 비교는 없습니다.
+B (오답): 오히려 Z세대가 돈에 더 신중하다(financially cautious)는 연구가 있다고 했으므로 반대입니다.
+C (정답): Z세대는 어디에나 있는 디지털 감시가 없는 세상을 겪어 본 적이 없다고 했으므로 늘 관찰당하는 데 더 익숙합니다.
+D (오답): 세대 안의 다양성은 셋째 문단에서 세대 간 차이보다 중요할 수 있다고 한 개념일 뿐, Z세대의 다양성이 낮다는 말은 없습니다.
+[근거]
+근거 문장: While millennials came of age during the rise of the Internet and social media, Gen Z has never known a world without smartphones, automated content filtering, and pervasive digital surveillance.
+구조: 대조 While millennials came of age during the rise of the Internet and social media / 주어 Gen Z / 동사 has never known (현재완료 부정) / 목적어 a world + without smartphones, automated content filtering, and pervasive digital surveillance
+해석: 밀레니얼 세대가 인터넷과 소셜 미디어가 떠오르던 시기에 성인이 된 반면, Z세대는 스마트폰과 자동 콘텐츠 필터링, 어디에나 있는 디지털 감시가 없는 세상을 겪어 본 적이 없습니다.
+[메모]
+첫 문단 둘째 문장이 근거입니다. pervasive digital surveillance(어디에나 있는 디지털 감시)가 보기 C의 being constantly observed로 바뀌었고, never known a world without(~없는 세상을 모른다)가 more used to(더 익숙하다)로 이어집니다. A는 while절의 social media를 가져온 함정입니다.
+
+@Q kr6acd
+[보기별]
+A (정답): 기술 몰입이 회의적 태도로 이어진다는 가정이 경제적 불안정 같은 다른 요인을 놓칠 수 있다고 했으므로, 기술의 영향은 인정하되 다른 요인도 중요하다는 뜻입니다.
+B (오답): Z세대가 나이 들면서 영향이 줄어든다는 말은 없습니다. 나이에 관한 내용은 life-stage effects(생애 단계의 영향) 이야기입니다.
+C (오답): Z세대가 밀레니얼보다 기술에 더 깊이 둘러싸여 자랐다는 것이 첫 문단의 내용이므로 반대입니다.
+D (오답): 신뢰가 낮은 대상은 기관과 언론이지 이전 세대가 아닙니다.
+[근거]
+근거 문장: For instance, the assumption that technological immersion leads to skepticism may overlook other factors, such as economic precarity or political polarization, which also influence trust.
+구조: 주어 the assumption (that technological immersion leads to skepticism이 내용 설명) / 동사 may overlook / 목적어 other factors (such as ... 예시) / 관계절 which also influence trust (also가 "기술 몰입과 함께"라는 뜻을 더함)
+해석: 예를 들어 기술에 깊이 빠져 지내면 회의적이 된다는 가정은 신뢰에 함께 영향을 주는 경제적 불안정이나 정치적 양극화 같은 다른 요인을 놓칠 수 있습니다.
+[메모]
+둘째 문단의 이 문장에서 overlook other factors와 also influence trust가 핵심입니다. also는 기술 몰입의 영향을 부정하지 않고 다른 요인을 더하는 말이므로 보기 A의 "but other factors are important as well"과 정확히 맞습니다. D는 첫 문단의 lower trust를 대상만 바꿔 가져온 함정입니다.
+
+@Q 1tow907
+[보기별]
+A (오답): 기술의 영향을 정확히 측정하기 어렵다는 말은 없습니다.
+B (정답): 셋째 문단에서 다른 학자들은 세대 간 차이가 과장되었다(overstated)고 본다고 했습니다.
+C (오답): Z세대와 밀레니얼 당사자들이 이 구분을 받아들이지 않는다는 말은 없습니다. 의견을 낸 사람은 학자들입니다.
+D (오답): 세대 차이에 대한 믿음이 왜 계속되는지 연구가 필요하다는 말은 없습니다.
+[근거]
+근거 문장: Other scholars believe that generational differences are overstated and that intragenerational diversity (e.g., socioeconomic class, race, or geography) is more significant than intergenerational contrasts.
+구조: 주어 Other scholars / 동사 believe / 목적어 that절 두 개가 and로 병렬 (① generational differences are overstated ② intragenerational diversity ... is more significant than intergenerational contrasts)
+해석: 다른 학자들은 세대 간 차이가 과장되어 있으며, 세대 안의 다양성(예를 들어 사회경제적 계층, 인종, 지역)이 세대 사이의 차이보다 더 중요하다고 봅니다.
+[메모]
+셋째 문단 첫 문장의 overstated가 보기 B의 exaggerated로 바뀌었습니다. 마지막 문장의 "its explanatory power may be limited"도 같은 방향의 결론입니다. C는 Gen Z vs. millennials dichotomy라는 지문 표현을 가져와 주체를 바꾼 함정이니 누가 그렇게 생각하는지 확인하세요.
+
+@S 6wb5mm
+현재시제 부정문은 do not + 동사원형 have 순서이고, to attend는 time을 뒤에서 꾸미는 to부정사(참석할 시간)입니다. 부정어는 not 하나로 충분하므로 함정 단어 none은 쓰지 않습니다.
+
+@S 1yctg26
+be able to + 동사원형은 "~할 수 있다"이고, 과거 부정은 wasn't able to입니다. to 뒤에는 동사원형 participate가 와서 I wasn't able to participate 순서가 됩니다.
+
+@S 1db5rkx
+Do you know 뒤에 if절(~인지)이 오고, if 뒤는 there are any materials처럼 평서문 어순입니다(are there가 아님). I need to bring은 materials를 뒤에서 꾸미는 관계절로, 목적격 관계대명사 that이 생략되었습니다.
+
+@S hco264
+주어 I + 동사 read + 목적어 it + 장소 in the research paper 순서입니다. that was published last week는 paper를 꾸미는 주격 관계절이고, 논문은 출판되는 대상이므로 수동태 was published를 씁니다.
+
+@S 1htgg0u
+wanted to know 뒤의 when절은 간접의문문이라 "주어 I + 동사 plan"의 평서문 어순입니다(do I plan이 아님). plan 뒤에는 to부정사 to complete가 오고, as는 쓰이지 않는 함정 단어입니다.
+
+@S 2n353n
+Do you know if ~에서 if 뒤는 평서문 어순이라 주어 I + 조동사 will + 동사 speak with 순서입니다(will I speak가 아님). speak with + 사람은 "~와 이야기하다"이고, stopped는 쓰이지 않는 함정입니다.
+
+@S 15k0y3k
+have no intention of + 동명사는 "~할 생각이 전혀 없다"라는 표현입니다. 전치사 of 뒤에는 동사원형이 아니라 동명사 going이 옵니다.
+
+@S qzbluq
+be동사 부정문은 am not + 형용사 available 순서이고, during those dates(그 날짜 동안)가 끝에 옵니다. 이미 be동사 am이 있으므로 will은 쓰지 않습니다(will am은 불가능).
+
+@S 3f3kqs
+과거 부정문은 didn't + 동사원형 find입니다. find the time to + 동사원형은 "~할 시간을 내다"라는 뜻으로, to attend the event가 time을 뒤에서 꾸밉니다.
+
+@S 1xxu764
+주어 The website 뒤에 목적격 관계절 that our professor mentioned가 붙어 주어가 길어졌고, 그 뒤에 단수 동사 has가 옵니다. 관계절 안의 mentioned를 문장의 동사로 착각하지 않는 것이 핵심이며, all은 the details 앞에 와서 all the details가 됩니다.
+
+@V s40bp3
+group project: 조별 과제
+be due in two weeks: 2주 뒤가 마감이다
+contribute equally: 똑같이 기여하다, 고르게 일을 나눠 맡다
+contribution: 기여, 맡은 몫
+frustrated: 답답한, 속상한
+address an issue: 문제를 해결하다, 문제에 대처하다

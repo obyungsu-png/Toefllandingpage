@@ -1,0 +1,295 @@
+@Q 198fktl
+[보기별]
+A (정답): 첫 문단은 화성에 물이 흘렀다는 증거를, 셋째 문단은 그 증거가 일으키는 기후 문제(희미한 젊은 태양의 역설)를 다루므로 글 전체의 초점입니다.
+B (오답): 오늘날 화성이 춥다는 말은 도입에만 나오고 그 이유는 설명하지 않습니다.
+C (오답): 크레이터 계수법은 둘째 문단의 한 부분일 뿐이고 여러 연대 측정법을 비교하지도 않습니다.
+D (오답): 태양의 밝기는 셋째 문단의 세부 내용이라 글 전체의 초점으로는 너무 좁습니다.
+[근거]
+근거 문장: Despite Mars's bleak, cold climate today, there is abundant geologic evidence that liquid water once flowed on the Martian surface.
+구조: 양보 Despite Mars's bleak, cold climate today / 유도부사 there / 동사 is / 주어 abundant geologic evidence (that liquid water once flowed on the Martian surface가 evidence의 내용을 설명하는 동격절)
+해석: 오늘날 화성의 황량하고 추운 기후에도 불구하고, 한때 화성 표면에 액체 상태의 물이 흘렀다는 지질학적 증거는 풍부합니다.
+[메모]
+첫 문단의 증거 소개와 셋째 문단의 This causes a problem for Mars climate science가 글의 두 축입니다. 보기 A가 이 두 부분을 evidence와 climate difficulties로 함께 담았습니다. D는 셋째 문단의 지구와 화성 비교에 끌리게 만든 보기지만 글의 일부만 다룹니다.
+
+@V 198fktl
+bleak: 황량한
+abundant: 풍부한
+geologic: 지질학적인
+primary focus: 주된 초점
+carve: 깎아 만들다, 새기다
+
+@Q 1tamwv7
+[보기별]
+A (오답): 지하 대수층에서 물이 나온 빈도는 지문에 나오지 않습니다.
+B (오답): 크레이터 계수는 상대적인 나이를 알려 줄 뿐 정확한 날짜는 알려 주지 않습니다.
+C (정답): 크레이터 계수가 상대적 나이를 알려 주어 어느 표면이 더 오래되었는지 판단하게 해 준다고 직접 나옵니다.
+D (오답): 광물은 첫 문단의 물의 증거로 나오며 크레이터 계수와는 관계없습니다.
+[근거]
+근거 문장: This gives the relative age, and allows one to determine which surfaces are older and which are younger.
+구조: 주어 This (= 크레이터를 세는 일) / 동사 gives ... and allows / 목적어 the relative age, one / 목적격 보어 to determine which surfaces are older and which are younger (which절 = determine의 목적어)
+해석: 이를 통해 상대적인 나이를 알 수 있고, 어느 표면이 더 오래되었고 어느 표면이 더 젊은지 판단할 수 있습니다.
+[메모]
+둘째 문단 셋째 문장이 그대로 답입니다. 운석에 오래 노출될수록 크레이터가 많다는 앞 문장의 원리가 상대 연대 측정의 근거입니다. B는 relative(상대적)를 precise(정확한)로 바꿔 만든 함정입니다.
+
+@V 1tamwv7
+crater: 크레이터, 충돌구
+meteorite bombardment: 운석 충돌
+relative age: 상대적 나이
+be exposed to: ~에 노출되다
+aquifer: 대수층
+
+@Q 1xwgbfu
+[보기별]
+A (오답): distance(거리)는 태양과 행성 사이의 거리를 떠올리게 하는 함정입니다.
+B (오답): temperature(온도)는 같은 문단에 나오는 단어이지만 luminosity의 뜻은 아닙니다.
+C (오답): stability(안정성)는 관계없습니다.
+D (정답): luminosity는 "광도, 밝기"이며 바로 뒤의 the Sun fainter(태양이 더 희미했다)가 이를 풀어 줍니다.
+[근거]
+근거 문장: This causes a problem for Mars climate science, because the Sun's luminosity was supposed to be lower—the Sun fainter, perhaps by 20 or 30 percent, during the Mars wet period.
+구조: 주어 This / 동사 causes / 목적어 a problem (for Mars climate science가 수식) / 이유 because the Sun's luminosity was supposed to be lower / 대시 뒤 the Sun fainter (luminosity를 풀어 쓴 설명)
+해석: 이는 화성 기후 과학에 문제를 일으키는데, 화성에 물이 있던 시기에 태양의 광도가 더 낮아, 즉 태양이 20~30퍼센트쯤 더 희미했을 것으로 여겨지기 때문입니다.
+[메모]
+대시 뒤의 the Sun fainter가 luminosity was lower를 다시 말한 부분이라 뜻을 바로 알 수 있습니다. faint(희미한)의 반대가 bright이므로 luminosity는 brightness입니다. 다음 문장에 warm temperatures가 나와 B를 고르기 쉽지만, 온도는 밝기의 결과이지 같은 뜻이 아닙니다.
+
+@V 1xwgbfu
+luminosity: 광도, 밝기
+faint: 희미한
+be supposed to: ~인 것으로 여겨지다
+wet period: 습윤기
+arguably: 거의 틀림없이, 논란의 여지는 있지만
+
+@Q 1bqmfn
+[보기별]
+A (오답): 해결책은 항성 진화 이론이 아니라 기후 과학에 있을 것이라고 했고, 해결되었다고 하지도 않았습니다.
+B (정답): 마지막 문장에서 이 문제가 완전히 해결되지 않았다고 했으므로 확정된 설명이 아직 없습니다.
+C (오답): 같은 문제가 지구에도 있다고 했으므로 반대입니다.
+D (오답): 역설은 크레이터 계수법의 신뢰성과 관계없습니다.
+[근거]
+근거 문장: The solution to the paradox probably lies in climate science and not in the theory of stellar evolution, but the issue has not been entirely settled.
+구조: 주어 The solution (to the paradox가 수식) / 동사 probably lies / 수식어 in climate science and not in the theory of stellar evolution · but 주어 the issue / 동사 has not been entirely settled (현재완료 수동태 부정)
+해석: 이 역설의 해답은 아마 항성 진화 이론이 아니라 기후 과학에 있겠지만, 이 문제는 아직 완전히 해결되지 않았습니다.
+[메모]
+마지막 문장의 has not been entirely settled가 보기 B의 have not yet reached a definitive explanation으로 바뀌었습니다. A는 같은 문장의 stellar evolution을 가져왔지만 지문은 그 이론에서 해답을 찾지 않는다고 했습니다. 바로 앞 문장의 The same problem exists for Earth로 C도 지울 수 있습니다.
+
+@V 1bqmfn
+paradox: 역설
+stellar evolution: 항성 진화
+settle: 해결하다
+definitive: 확정적인, 최종적인
+have no bearing on: ~와 관계가 없다
+
+@Q 1qdtl4o
+[보기별]
+A (오답): 크레이터 계수는 둘째 문단의 연대 측정 이야기이고 이 지형들과는 관계없습니다.
+B (오답): 지금의 황량한 모습과 대조하려는 것이 아니라 물이 있었다는 증거를 나열하는 것입니다.
+C (정답): evidence of past flows includes 뒤에 강 수로, 계곡망, 염류 등을 나열해 과거에 물이 있었음을 보여 주는 여러 지질 특징의 예로 듭니다.
+D (오답): 화성이 지금의 지구보다 따뜻했다는 주장은 없습니다.
+[근거]
+근거 문장: The evidence of past flows includes river channels, now dry, that were once carved by powerful floods, valley networks of branching streams and tributaries indicating precipitation falling over wide areas, and salt and other minerals that dissolved in liquid water and were left behind when water evaporated.
+구조: 주어 The evidence of past flows / 동사 includes / 목적어 세 가지 나열 ① river channels (now dry, that were once carved by powerful floods가 수식) ② valley networks of branching streams and tributaries (indicating precipitation falling over wide areas가 수식) ③ salt and other minerals (that dissolved ... and were left behind when water evaporated가 수식)
+해석: 과거에 물이 흘렀다는 증거로는 한때 강력한 홍수가 깎아 냈지만 지금은 마른 강 수로, 넓은 지역에 비가 내렸음을 보여 주는 갈라진 개울과 지류로 이루어진 계곡망, 그리고 액체 상태의 물에 녹아 있다가 물이 증발하면서 남겨진 소금과 다른 광물들이 있습니다.
+[메모]
+문장 앞의 The evidence of past flows includes가 목적을 알려 주는 신호입니다. 여러 지형을 나열한 것이 보기 C의 the variety of geologic features로 정리되었습니다. 질문은 river deltas를 언급했지만 지문에는 river channels가 나오므로, 같은 나열의 일부로 보고 풀면 됩니다.
+
+@V 1qdtl4o
+channel: 수로
+tributary: 지류
+precipitation: 강수
+evaporate: 증발하다
+barren: 척박한, 황량한
+
+@Q 11w49ky
+[보기별]
+A (정답): Location 1 바로 앞 문장이 시민의 권리와 책임(rights and responsibilities)을 소개하므로, 그것을 이해하면 어떤 도움이 되는지 풀어 주는 삽입 문장이 자연스럽게 이어집니다.
+B (오답): Location 2 앞은 젊은이의 시민 지식이 줄었다는 문제 제기라서 권리와 책임의 장점을 말하면 흐름이 끊깁니다.
+C (오답): Location 3 앞은 기본 개념도 모른다는 내용이고, 뒤에 그 구체적인 예가 이어져야 합니다.
+D (오답): Location 4 앞은 법이 만들어지는 과정을 모른다는 예시라서 권리와 책임 이야기와 연결되지 않습니다.
+[근거]
+근거 문장: It equips citizens with knowledge about their rights and responsibilities, fostering informed participation in the political process.
+구조: 주어 It (= civic education) / 동사 equips / 목적어 citizens / 수식어 with knowledge about their rights and responsibilities / 분사구 fostering informed participation in the political process
+해석: 시민 교육은 시민에게 자신의 권리와 책임에 관한 지식을 갖추게 해 정치 과정에 정보를 갖추고 참여하도록 돕습니다.
+[메모]
+삽입 문장의 Understanding their rights and responsibilities가 앞 문장의 knowledge about their rights and responsibilities를 그대로 이어받습니다. 시민 교육의 장점을 설명하는 흐름은 Location 1까지이고, 그 뒤부터는 시민 지식이 줄어든 문제로 넘어갑니다. 문제 제기 사이에 장점을 끼워 넣는 B, C, D는 흐름을 끊습니다.
+
+@V 11w49ky
+civic education: 시민 교육
+equip A with B: A에게 B를 갖추게 하다
+informed participation: 정보를 갖춘 참여
+advocate for: ~을 옹호하다, 주장하다
+electoral process: 선거 절차
+mock trial: 모의재판
+
+@Q aq1xu4
+[보기별]
+A (오답): 수온 변화는 해양 산성화와 별개로 나오는 기후 변화의 다른 영향입니다.
+B (오답): 대기 중 CO2 증가가 산성화의 원인이지, 산성화가 CO2를 늘리는 것이 아닙니다. 인과 관계를 뒤집은 함정입니다.
+C (정답): 해양 산성화가 산호 골격의 핵심 성분인 탄산칼슘을 얻기 어렵게 만든다고 직접 나옵니다.
+D (오답): 산성화로 산호초의 성장과 안정성이 줄어든다고 했으므로 반대입니다.
+[근거]
+근거 문장: Ocean acidification reduces the availability of calcium carbonate, a crucial component of coral skeletons.
+구조: 주어 Ocean acidification / 동사 reduces / 목적어 the availability of calcium carbonate / 동격 a crucial component of coral skeletons (= calcium carbonate)
+해석: 해양 산성화는 산호 골격의 핵심 성분인 탄산칼슘을 이용할 수 있는 양을 줄입니다.
+[메모]
+둘째 문단 둘째 문장이 거의 그대로 답입니다. 동격으로 붙은 a crucial component of coral skeletons가 보기 C의 needed for coral structures로 바뀌었습니다. B는 앞 문장의 CO2와 첫 문단의 bleaching을 섞고 원인과 결과를 뒤바꾼 보기입니다.
+
+@V aq1xu4
+ocean acidification: 해양 산성화
+calcium carbonate: 탄산칼슘
+availability: 이용 가능성, 이용할 수 있는 양
+skeleton: 골격
+diminished: 줄어든
+
+@Q 1uclaqv
+[보기별]
+A (오답): research(연구하다)는 피해를 줄이는 행동이 아닙니다.
+B (정답): mitigate는 "완화하다, 줄이다"라는 뜻이라 alleviate와 같습니다.
+C (오답): measure(측정하다)는 영향을 재는 것이지 줄이는 것이 아닙니다.
+D (오답): predict(예측하다)는 뜻이 다릅니다.
+[근거]
+근거 문장: Efforts to mitigate these impacts include developing coral species that are more resilient to temperature fluctuations and acidification.
+구조: 주어 Efforts (to mitigate these impacts가 수식) / 동사 include / 목적어 developing coral species (that are more resilient to temperature fluctuations and acidification이 수식)
+해석: 이러한 영향을 완화하려는 노력에는 수온 변화와 산성화에 더 잘 견디는 산호 종을 개발하는 일이 포함됩니다.
+[메모]
+these impacts는 앞에서 말한 백화와 산성화의 피해이고, 그 대책으로 더 강한 산호 종을 개발한다고 했으므로 "피해를 줄이다"라는 뜻입니다. 같은 문단 뒤쪽의 aim to alleviate the stress도 비슷한 뜻으로 쓰여 힌트가 됩니다. 과학자들이 연구한다는 다음 문장 때문에 A research를 고르지 않도록 주의합니다.
+
+@V 1uclaqv
+mitigate: 완화하다
+alleviate: 덜어 주다, 완화하다
+resilient to: ~에 잘 견디는
+fluctuation: 변동
+
+@Q 3ivimf
+[보기별]
+A (오답): Location 1 앞은 탄산칼슘이 줄어든다는 사실만 나오고, 산호 구조가 약해진다는 직접적인 결과가 아직 나오지 않았습니다.
+B (정답): Location 2 앞에서 탄산칼슘 부족으로 산호 구조와 성장이 약해진다고 했으므로, also로 그 밖의 결과(해양 생물 지원, 해안 보호 약화)를 덧붙이기에 알맞습니다.
+C (오답): Location 3 앞은 이미 대책(더 강한 산호 종 개발)으로 넘어간 뒤라서 피해 이야기를 다시 꺼내면 흐름이 어색합니다.
+D (오답): Location 4 앞은 CO2 감축 노력이라 탄산칼슘 부족의 결과와 연결되지 않습니다.
+[근거]
+근거 문장: As the acidity of seawater increases, corals struggle to maintain their structures, leading to diminished reef growth and stability.
+구조: 때·비례 As the acidity of seawater increases (as = ~함에 따라) / 주어 corals / 동사 struggle / 목적어 to maintain their structures / 분사구 leading to diminished reef growth and stability (결과)
+해석: 바닷물의 산성도가 높아질수록 산호는 구조를 유지하기 어려워지고, 그 결과 산호초의 성장과 안정성이 줄어듭니다.
+[메모]
+삽입 문장의 also는 앞에 탄산칼슘 부족의 첫 번째 결과가 나와야 쓸 수 있습니다. 그 첫 결과(구조 유지 어려움, 성장 감소)가 Location 2 앞에 나오고, 뒤 문장은 Efforts to mitigate로 대책을 시작합니다. A는 calcium carbonate라는 단어가 바로 앞에 있어 끌리지만, 결과가 나오기 전에 also로 다른 결과를 덧붙이면 순서가 맞지 않습니다.
+
+@V 3ivimf
+absence: 부족, 없음
+acidity: 산성도
+struggle to: ~하는 데 어려움을 겪다
+coastal ecosystem: 해안 생태계
+stability: 안정성
+
+@Q 2o8dhb
+[보기별]
+A (오답): 쓸모가 적었던 것은 옥수수가 아니라 야생 풀(조상 식물)이므로 오늘날 옥수수의 단점이 아닙니다.
+B (오답): 길들이기가 왜 더 일찍 일어나지 않았는지는 지문에 나오지 않습니다.
+C (오답): 9,000년 전 멕시코에서의 영양 공급원 역할은 다루지 않습니다.
+D (정답): 쓸모가 적던 야생 풀이 세계적인 주식으로 바뀌었다고 대비해, 옥수수 작물화가 얼마나 놀라운 변화였는지 강조합니다.
+[근거]
+근거 문장: Scholars studying its domestication have debated about how a wild grass with limited utility transformed into a globally significant staple.
+구조: 주어 Scholars (studying its domestication이 수식) / 동사 have debated / 수식어 about how절(주어 a wild grass with limited utility / 동사 transformed / 수식어 into a globally significant staple)
+해석: 옥수수의 작물화를 연구하는 학자들은 쓸모가 적던 야생 풀이 어떻게 세계적으로 중요한 주식으로 바뀌었는지를 두고 논쟁해 왔습니다.
+[메모]
+limited utility(쓸모가 적음)와 globally significant staple(세계적으로 중요한 주식)이 한 문장 안에서 극명하게 대비됩니다. 이 차이가 클수록 변화가 놀랍다는 뜻이므로 보기 D가 답입니다. A는 쓸모가 적은 대상을 옥수수 자체로 착각하게 만드는 함정입니다.
+
+@V 2o8dhb
+domestication: 작물화, 길들이기
+utility: 유용성, 쓸모
+staple: 주식, 주요 식품
+transform into: ~으로 바뀌다
+remarkable: 놀라운, 주목할 만한
+
+@Q 1o0tt08
+[보기별]
+A (오답): 자라는 속도는 지문에 나오지 않습니다.
+B (정답): 초기 재배자들이 더 큰 낟알(larger kernels)을 가진 식물을 골라 번식시켰으므로, 원래의 테오신테는 낟알이 더 작았다고 추론할 수 있습니다.
+C (오답): 씨앗 껍질을 줄이는(reduced) 쪽으로 번식시켰으므로 테오신테의 껍질은 오히려 더 두꺼웠을 것입니다.
+D (오답): 유전적·고고학적 증거가 이 이론을 뒷받침한다고 했으므로 흔적이 없다는 말과 맞지 않습니다.
+[근거]
+근거 문장: Proponents argue that early cultivators selectively bred plants exhibiting desirable traits - larger kernels, reduced seed casings, and more robust cobs - thereby accelerating the cultivated plants' divergence from teosinte.
+구조: 주어 Proponents / 동사 argue / 목적어 that절(주어 early cultivators / 동사 selectively bred / 목적어 plants exhibiting desirable traits, 대시 안 larger kernels, reduced seed casings, and more robust cobs가 traits의 예) / 분사구 thereby accelerating the cultivated plants' divergence from teosinte
+해석: 지지자들은 초기 재배자들이 더 큰 낟알, 줄어든 씨앗 껍질, 더 튼튼한 옥수수 속대 같은 바람직한 특성을 보이는 식물을 골라 번식시켰고, 그 결과 재배 식물이 테오신테에서 더 빨리 갈라져 나왔다고 주장합니다.
+[메모]
+"더 큰 낟알을 골랐다"는 말을 뒤집으면 "원래는 낟알이 작았다"가 됩니다. 비교급으로 된 특성을 반대로 읽는 추론 문제입니다. C는 reduced seed casings를 거꾸로 읽어 만든 함정이라, 비교 방향을 꼭 확인해야 합니다.
+
+@V 1o0tt08
+kernel: 낟알
+seed casing: 씨앗 껍질
+robust: 튼튼한
+divergence: 갈라짐, 분기
+proponent: 지지자
+
+@Q 182t1uw
+[보기별]
+A (오답): 바람직한 특성을 골라 번식시켰다는 것은 지배적인 이론(멕시코 단일 작물화)의 내용입니다.
+B (오답): 다지역 모델은 작물화 시기를 앞당기지 않습니다.
+C (정답): 다지역 모델은 중앙아메리카의 다른 Zea 종과의 교잡이 옥수수의 다양성에 기여했다고 봅니다.
+D (오답): 첫 작물화는 멕시코에서 일어났다고 인정하므로 중앙아메리카에서 처음 작물화되었다는 말은 틀립니다.
+[근거]
+근거 문장: Some researchers propose a multiregional model, suggesting that while initial domestication occurred in Mexico, subsequent hybridization with other species of the Zea genus across Central America contributed to maize's eventual diversity.
+구조: 주어 Some researchers / 동사 propose / 목적어 a multiregional model / 분사구 suggesting that절(양보 while initial domestication occurred in Mexico / 주어 subsequent hybridization with other species of the Zea genus across Central America / 동사 contributed to / 목적어 maize's eventual diversity)
+해석: 일부 연구자들은 다지역 모델을 제안하는데, 처음 작물화는 멕시코에서 일어났지만 그 뒤 중앙아메리카 전역에서 다른 Zea 속 종과 교잡이 일어나 결국 옥수수가 다양해졌다는 것입니다.
+[메모]
+while절(처음은 멕시코)과 주절(이후 중앙아메리카에서의 교잡)을 구분해 읽는 것이 핵심입니다. 주절 내용이 보기 C로 거의 그대로 옮겨졌습니다. D는 Central America라는 단어를 첫 작물화 장소로 잘못 연결한 함정입니다.
+
+@V 182t1uw
+multiregional: 다지역의
+hybridization: 교잡, 잡종 형성
+genus: (생물 분류의) 속
+contribute to: ~에 기여하다
+eventual: 최종적인, 결국의
+
+@Q 1nxvdd7
+[보기별]
+A (오답): rapid(빠른)는 속도를 말하므로 순서를 뜻하는 subsequent와 다릅니다.
+B (정답): subsequent는 "그 뒤의, 이후의"라는 뜻이라 later와 같습니다.
+C (오답): steady(꾸준한)는 일정함을 뜻합니다.
+D (오답): frequent(잦은)는 횟수를 뜻합니다.
+[근거]
+근거 문장: Some researchers propose a multiregional model, suggesting that while initial domestication occurred in Mexico, subsequent hybridization with other species of the Zea genus across Central America contributed to maize's eventual diversity.
+구조: 대비 while initial domestication occurred in Mexico / 주어 subsequent hybridization (with other species of the Zea genus across Central America가 수식) / 동사 contributed to / 목적어 maize's eventual diversity
+해석: 처음 작물화는 멕시코에서 일어났지만, 그 뒤 중앙아메리카 전역에서 다른 Zea 속 종과 일어난 교잡이 결국 옥수수의 다양성에 기여했습니다.
+[메모]
+같은 문장 안의 initial(처음의)과 짝을 이루는 말이라 "이후의"라는 뜻이 분명합니다. initial → subsequent → eventual로 시간 순서가 이어지는 구조를 보면 쉽게 풀립니다. 교잡이 여러 번 일어났다고 생각해 D frequent를 고르지 않도록 합니다.
+
+@V 1nxvdd7
+subsequent: 그 뒤의, 이후의
+initial: 처음의
+occur: 일어나다
+diversity: 다양성
+
+@Q qsg4rn
+[보기별]
+A (정답): 초기 채집민이 완전히 작물화된 옥수수가 나오기 훨씬 전부터 야생 테오신테를 관리했다는 가설의 내용 그대로입니다.
+B (오답): 이 가설이 틀렸다고 증명되었다는 말은 없습니다.
+C (오답): 중앙아메리카에서의 다양성은 다지역 모델의 내용입니다.
+D (오답): 재배와 야생 채취의 경계가 흐려진다고 했을 뿐, 연구자들이 domestication의 정의를 바꿨다는 말은 없습니다.
+[근거]
+근거 문장: Another hypothesis highlights the possibility of protracted domestication, in which early foragers managed wild-growing teosinte long before fully domesticated maize emerged, blurring the boundary between cultivation and wild harvesting.
+구조: 주어 Another hypothesis / 동사 highlights / 목적어 the possibility of protracted domestication / 관계절 in which early foragers managed wild-growing teosinte long before fully domesticated maize emerged / 분사구 blurring the boundary between cultivation and wild harvesting
+해석: 또 다른 가설은 장기적인 작물화의 가능성을 강조하는데, 이에 따르면 초기 채집민들은 완전히 작물화된 옥수수가 등장하기 훨씬 전부터 야생 테오신테를 관리했고, 이로 인해 재배와 야생 채취의 경계가 흐려졌습니다.
+[메모]
+in which 관계절이 protracted domestication의 내용을 설명하며, 그 내용이 보기 A로 거의 그대로 옮겨졌습니다. D는 blurring the boundary를 정의의 변화로 과장한 함정이고, C는 바로 앞 다지역 모델의 내용을 가져온 함정입니다.
+
+@V qsg4rn
+protracted: 오래 끄는, 장기적인
+forager: 채집민
+blur: 흐리게 하다
+boundary: 경계
+consensus: 합의, 일치된 의견
+
+@T 1igxat9
+고대 화성의 물과 기후
+
+오늘날 화성의 기후는 황량하고 춥지만, 한때 화성 표면에 액체 상태의 물이 흘렀다는 지질학적 증거는 풍부합니다. 과거에 물이 흘렀다는 증거로는 한때 강력한 홍수가 깎아 냈지만 지금은 말라 버린 강 수로, 넓은 지역에 비가 내렸음을 보여 주는 갈라진 개울과 지류로 이루어진 계곡망, 그리고 액체 상태의 물에 녹아 있다가 물이 증발하면서 남겨진 소금과 다른 광물들이 있습니다. 그 고대의 습윤기가 언제 있었고 언제 끝났는지는 말하기 어렵습니다.
+
+행성 표면의 연대를 측정하는 또 다른 방법은 암석 시료를 구할 수 없을 때 쓰는 것으로, 크레이터를 세는 것입니다. 표면이 운석 충돌에 오래 노출될수록 크레이터가 더 많아집니다. 이를 통해 상대적인 나이를 알 수 있고, 어느 표면이 더 오래되었고 어느 표면이 더 젊은지 판단할 수 있습니다. 일반적인 결론은 화성의 45억 년 역사 초기에 습윤기가 있었다는 것입니다.
+
+이는 화성 기후 과학에 문제를 일으킵니다. 화성의 습윤기 동안 태양의 광도가 더 낮았을 것으로, 즉 태양이 아마 20~30퍼센트쯤 더 희미했을 것으로 여겨지기 때문입니다. 그런데 물이 있는 화성이 되려면 비교적 따뜻한 기온이 필요했을 것입니다. 같은 문제가 지구에도 있는데, 지구도 수십억 년 전에는 지금보다 더 따뜻했던 것으로 보입니다. 지질학자들은 이것을 "희미한 젊은 태양의 역설"이라고 불러 왔습니다. 이 역설의 해답은 아마 항성 진화 이론이 아니라 기후 과학에 있겠지만, 이 문제는 아직 완전히 해결되지 않았습니다.
+
+@T 1mwuolm
+포괄적인 시민 교육에는 한 나라의 정부 구조, 선거 절차, 법 체계를 이해하는 것이 포함됩니다. 시민 교육은 시민에게 자신의 권리와 책임에 관한 지식을 갖추게 해, 정보를 바탕으로 정치 과정에 참여하도록 돕습니다. [A] 최근 연구에 따르면 미국 젊은이들의 시민 지식이 줄어들고 있습니다. [B] 많은 젊은이가 가장 기본적인 개념조차 잘 모릅니다. [C] 그들은 법이 어떻게 만들어지는지 설명하거나 정부 각 부의 역할을 말하는 데 어려움을 겪습니다. [D] 정부가 어떻게 돌아가는지 아는 젊은이와 모르는 젊은이 중 누가 민주적 과정에 더 적극적으로 참여할까요? 성공적인 민주주의는 시민의 적극적인 참여에 달려 있습니다.
+
+이 문제를 해결하려는 노력으로는 학생들이 재미있고 신나게 느끼는 활동과 함께 시민 교육을 학교 교육 과정에 통합하는 것이 있습니다. 교사는 모의 의회를 열어 학생들이 입법 기관의 의원 역할을 맡아 법안을 작성하고 토론하고 표결하게 할 수 있습니다. 학생들은 모의재판을 하면서 사법 제도에 대해 배울 수도 있습니다. 하지만 사회경제적 배경이나 자원에 대한 접근성 같은 요인이 질 높은 시민 교육을 받을 기회를 제한할 수 있다는 점에 유의해야 합니다.
+
+@T zqhbs4
+옥수수(corn이라고도 함)는 세계에서 가장 중요한 작물 가운데 하나입니다. 옥수수의 작물화를 연구하는 학자들은 쓸모가 적던 야생 풀이 어떻게 세계적으로 중요한 주식으로 바뀌었는지를 두고 논쟁해 왔습니다. 유전적·고고학적 증거가 뒷받침하는 지배적인 이론은 옥수수가 약 9,000년 전 멕시코 남서부에서 야생 테오신테(오늘날의 옥수수처럼 Zea 속에 속하는 종)로부터 작물화되었다고 봅니다. 이 이론의 지지자들은 초기 재배자들이 더 큰 낟알, 줄어든 씨앗 껍질, 더 튼튼한 옥수수 속대 같은 바람직한 특성을 보이는 식물을 골라 번식시켰고, 그 결과 재배 식물이 테오신테에서 더 빨리 갈라져 나왔다고 주장합니다. 이 모델은 오늘날의 옥수수가 멕시코 남서부의 특정 테오신테 개체군과 유전적으로 가깝다는 분석으로 더욱 힘을 얻습니다. 다른 설명들도 제시되었습니다. 일부 연구자들은 다지역 모델을 제안하는데, 처음 작물화는 멕시코에서 일어났지만 그 뒤 중앙아메리카 전역에서 다른 Zea 속 종과 교잡이 일어나 결국 옥수수가 다양해졌다는 것입니다. 또 다른 가설은 장기적인 작물화의 가능성을 강조합니다. 이에 따르면 초기 채집민들은 완전히 작물화된 옥수수가 등장하기 훨씬 전부터 야생에서 자라는 테오신테를 관리했고, 이로 인해 재배와 야생 채취의 경계가 흐려졌습니다. 학계의 합의는 점점 한 번의 주된 작물화 사건 쪽으로 기울고 있지만, 계속되는 새로운 발견이 세계에서 가장 큰 변화를 가져온 작물 가운데 하나에 대한 우리의 이해를 다듬어 가고 있습니다.

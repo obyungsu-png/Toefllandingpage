@@ -1,0 +1,301 @@
+@Q 1b0dsbj
+[보기별]
+A (정답): 회의에 갔는지 묻자 "아쉽게도 못 갔어"라고 답합니다.
+B (오답): 과거를 묻는데 can make it(갈 수 있다)으로 답해 시제가 맞지 않습니다.
+C (오답): 생각해 보겠다는 말은 제안이나 초대에 어울리는 답입니다.
+D (오답): 이미 지난 회의에 갔는지 묻는 말에 회의가 취소됐냐고 되묻는 것은 어색합니다.
+[근거]
+근거 문장: Did you make it to the meeting?
+구조: 조동사 Did / 주어 you / 동사 make it (제시간에 가다, 참석하다) / 수식어 to the meeting
+해석: 회의에 갔어?
+[메모]
+make it은 "(제시간에) 가다, 참석하다"라는 뜻입니다. 과거 Did 질문이므로 B처럼 I can make it으로 답하면 시제가 맞지 않습니다. 같은 표현 make it을 반복해 정답처럼 보이게 하는 함정입니다.
+
+@Q rs5qkg
+[보기별]
+A (오답): 장소를 말하는 답이라 Where 질문에 어울립니다.
+B (정답): 화요일로 미뤄졌다고 해서 시점을 알려 줍니다.
+C (오답): 회의 길이를 말하는 답이라 How long 질문에 어울립니다.
+D (오답): 늦으면 안 좋아 보인다는 말이라 시점을 알려 주지 않습니다.
+[근거]
+근거 문장: When is the company meeting?
+구조: 의문사 When(시점) / be동사 is / 주어 the company meeting
+해석: 회사 회의는 언제예요?
+[메모]
+When 질문에는 시점을 답해야 합니다. 정답은 Tuesday라는 시점에 postponed(연기됐다)라는 정보까지 덧붙였습니다. A와 C는 회의와 관련된 장소, 길이 정보라 의문사를 정확히 들어야 지울 수 있습니다.
+
+@Q 1xrpm04
+[보기별]
+A (오답): 리셉션이 밤늦게까지 이어졌다는 과거 이야기라 내일 일과 맞지 않습니다.
+B (정답): 도움을 제안하자 "정말 고맙겠어"라며 받아들입니다.
+C (오답): 도와주겠다는 말은 제안하는 쪽이 할 말이라 제안을 받은 사람의 답으로 맞지 않습니다.
+D (오답): 출장 요리 업체가 오는 시간이라 도움이 필요한지에 대한 답이 아닙니다.
+[근거]
+근거 문장: Do you need help cleaning up after the reception tomorrow?
+구조: 조동사 Do / 주어 you / 동사 need / 목적어 help / 동명사 cleaning up (need help -ing: ~하는 데 도움이 필요하다) / 때 after the reception tomorrow
+해석: 내일 리셉션 끝나고 치우는 데 도움이 필요해?
+[메모]
+Do you need help ~?는 사실상 도와주겠다는 제안입니다. 제안을 받은 사람은 받아들이거나(정답) 거절해야 하는데, C는 반대로 도와주겠다고 해서 역할이 뒤바뀐 함정입니다. A는 reception을 반복했지만 시제가 맞지 않습니다.
+
+@Q 1krtoj1
+[보기별]
+A (정답): 아파트가 너무 시끄러워 조용히 집중할 곳이 필요하다고 했으므로 집의 방해 요소를 피하려는 것입니다.
+B (오답): 보수 공사는 도서관 운영 시간과 관련해 나올 뿐 진행 상황을 확인하러 가는 것이 아닙니다.
+C (오답): 스터디 그룹을 만난다는 말은 없고 혼자 조용히 집중하려고 합니다.
+D (오답): 빌린 자료를 반납한다는 말은 없습니다.
+[근거]
+근거 문장: My apartment's been too noisy lately.
+구조: 주어 My apartment / 동사 has been (현재완료: 요즘 계속) / 보어 too noisy / 때 lately
+해석: 요즘 우리 아파트가 너무 시끄러웠거든.
+[메모]
+남자가 That's a relief 뒤에 시험과 집의 소음을 이유로 듭니다. a quiet place to focus와 too noisy가 보기 A의 avoid distractions at home으로 묶였습니다. B는 maintenance, renovations라는 말이 여러 번 나와 끌리는 함정입니다.
+
+@Q 1qvgqkg
+[보기별]
+A (오답): 그룹 스터디를 권하지 않습니다.
+B (오답): 몇 주 전부터 시작하라는 말은 없습니다. 시험은 바로 내일입니다.
+C (정답): 속도를 조절하고 쉬어 가며 공부하라고 했으므로 한꺼번에 너무 많이 하지 말라는 뜻입니다.
+D (오답): 아침 일찍 공부하라는 말은 없습니다.
+[근거]
+근거 문장: Just make sure you pace yourself.
+구조: 명령문 동사 make sure / 목적어 (that) you pace yourself (pace oneself: 무리하지 않게 속도를 조절하다)
+해석: 무리하지 않게 속도 조절만 잘해.
+[메모]
+pace yourself, Take breaks, Studying nonstop can backfire 세 문장이 모두 같은 조언입니다. 이것을 보기 C가 Don't try to do too much at once로 정리했습니다. backfire는 "역효과가 나다"라는 뜻입니다.
+
+@Q qvd9p8
+[보기별]
+A (오답): 느리다는 말은 없습니다.
+B (정답): keeps dropping(계속 끊긴다)이 keeps disconnecting으로 바뀌었습니다.
+C (오답): 보안 문제는 나오지 않습니다.
+D (오답): 신호가 약하다는 말은 없습니다.
+[근거]
+근거 문장: It keeps dropping every few minutes.
+구조: 주어 It(= my internet connection) / 동사 keeps dropping (keep -ing: 계속 ~하다) / 빈도 every few minutes
+해석: 몇 분마다 계속 끊겨.
+[메모]
+여자의 둘째 문장이 근거입니다. 인터넷 연결이 drop한다는 것은 연결이 "끊긴다"는 뜻입니다. drop을 "속도가 떨어진다"로 오해하면 A를 고르기 쉽습니다.
+
+@Q 7oioka
+[보기별]
+A (오답): 회의 일정을 바꾸라는 말은 없습니다.
+B (오답): 새 공유기를 사라는 말은 없습니다.
+C (오답): 인터넷 회사를 바꾸라는 말은 없습니다. service provider라는 단어를 이용한 함정입니다.
+D (정답): 내일 오후 화상 회의가 있다는 것을 기사 쪽(them)에 알리라고 했습니다.
+[근거]
+근거 문장: Make sure to let them know about that.
+구조: 명령문 동사 Make sure / to let them know (let + 사람 + 동사원형: ~에게 알리다) / 수식어 about that(= the video conference)
+해석: 그거 꼭 그 사람들한테 알려.
+[메모]
+them은 내일 기사를 보내 주는 업체 쪽을 가리키고, that은 바로 앞에서 말한 화상 회의를 가리킵니다. 그렇게 하면 요청을 먼저 처리해 줄 수도 있다(prioritize)는 말이 이어집니다. 대명사가 가리키는 대상을 정확히 잡는 것이 핵심입니다.
+
+@Q 13o35ic
+[보기별]
+A (오답): Picasso는 대표 화가로 나올 뿐 그의 일생을 다루지 않습니다.
+B (오답): 현대 미술 운동 전체가 아니라 입체파 하나를 다룹니다. 현대 미술은 마지막에 영향으로만 나옵니다.
+C (정답): 입체파의 특징(기하학적 분해, 여러 시점, 두 단계)과 다른 분야에 준 영향을 다루므로 특징과 영향이 주제입니다.
+D (오답): 20세기 초 미술의 역사 전체가 아니라 그중 입체파에 집중합니다.
+[근거]
+근거 문장: Today we'll dive into the world of cubism, an innovative art movement that revolutionized the way we perceive and represent reality.
+구조: 때 Today / 주어 we / 동사 will dive into / 목적어 the world of cubism / 동격 an innovative art movement / 관계절 that revolutionized the way (we perceive and represent reality가 way 수식)
+해석: 오늘은 우리가 현실을 인식하고 표현하는 방식을 혁명적으로 바꾼 혁신적인 미술 운동, 입체파의 세계를 깊이 들여다보겠습니다.
+[메모]
+첫 문장에서 주제(cubism)가 나오고, 특징 설명 → 대표작 → 두 단계 → 영향 순서로 이어집니다. B와 D는 범위가 너무 넓고 A는 너무 좁은 보기입니다. 주제 문제는 강의 전체를 덮으면서도 지나치게 넓지 않은 보기를 고르세요.
+
+@Q 1978uww
+[보기별]
+A (오답): 하나의 시점으로 그리는 것은 전통 미술의 방식입니다.
+B (오답): 입체파는 사실주의에서 벗어났다(breaking away from realism)고 했으므로 반대입니다.
+C (정답): fragmented objects into geometric shapes가 Fragmentation into geometric shapes로 그대로 나옵니다.
+D (오답): 밝은 색과 콜라주는 뒤 단계인 종합적 입체파의 특징입니다. 질문은 early Cubism을 묻습니다.
+[근거]
+근거 문장: Unlike traditional art, which aimed to depict subjects from a single viewpoint, cubism fragmented objects into geometric shapes and presented multiple angles simultaneously.
+구조: 대조 Unlike traditional art (, which aimed to depict subjects from a single viewpoint가 보충) / 주어 cubism / 동사 fragmented · presented 병렬 / 목적어 objects (into geometric shapes) · multiple angles / 부사 simultaneously
+해석: 대상을 하나의 시점에서 그리려 한 전통 미술과 달리, 입체파는 대상을 기하학적 형태로 쪼개고 여러 각도를 동시에 보여 주었습니다.
+[메모]
+Unlike traditional art 문장이 입체파의 기법을 전통 미술과 대조해 보여 줍니다. 동사 fragmented가 명사 Fragmentation으로 바뀌었습니다. D는 synthetic cubism의 특징이라 early(초기)와 맞지 않는 시기 함정입니다.
+
+@Q 1b3gses
+[보기별]
+A (정답): breaking away from realism, rejected traditional perspective가 보기 A의 a departure from traditional artistic styles입니다.
+B (오답): 콜라주는 이 그림이 아니라 종합적 입체파의 특징입니다.
+C (오답): 오히려 사실주의에서 벗어났다고 했으므로 반대입니다.
+D (오답): 종합적 입체파로의 전환은 그다음에 나오는 두 단계 설명의 내용입니다.
+[근거]
+근거 문장: It was revolutionary, breaking away from realism with distorted figures and jagged geometric shapes; it rejected traditional perspective, presenting multiple viewpoints at once, and the painting shocked audiences with its raw, fragmented forms.
+구조: 주어 It(= Les Demoiselles d'Avignon) / 동사 was / 보어 revolutionary / 분사구 breaking away from realism (with distorted figures and jagged geometric shapes) ; 주어 it / 동사 rejected / 목적어 traditional perspective / 분사구 presenting multiple viewpoints at once ; and 주어 the painting / 동사 shocked / 목적어 audiences
+해석: 이 그림은 혁명적이었습니다. 일그러진 인물과 들쭉날쭉한 기하학적 형태로 사실주의에서 벗어났고, 전통적인 원근법을 거부하고 여러 시점을 한꺼번에 보여 주었으며, 날것 그대로의 조각난 형태로 관객에게 충격을 주었습니다.
+[메모]
+대표작 설명의 breaking away from(~에서 벗어나다)과 rejected(거부했다)가 보기 A의 departure(벗어남)로 바뀌었습니다. C는 realism을 그대로 넣고 뜻을 뒤집은 보기라, 지문 단어가 보인다고 바로 고르지 마세요.
+
+@Q 1smtkib
+[보기별]
+A (오답): 문학, 건축, 음악에까지 영향을 주었다고 했으므로 시각 예술에만 머물지 않았습니다.
+B (오답): 사실적인 시점이 아니라 추상과 여러 시점을 강조했습니다.
+C (정답): new ways of expressing ideas가 new forms of expression으로 바뀌었습니다.
+D (오답): 오히려 많은 현대 미술 운동의 길을 열고 오래 남는 유산을 남겼다고 했습니다.
+[근거]
+근거 문장: Its emphasis on abstraction and multiplicity of perspectives inspired artists and thinkers to explore new ways of expressing ideas and interpreting the world.
+구조: 주어 Its emphasis on abstraction and multiplicity of perspectives / 동사 inspired / 목적어 artists and thinkers / 목적격 보어 to explore new ways (of expressing ideas and interpreting the world가 ways 수식) (inspire + 사람 + to부정사)
+해석: 추상과 다양한 시점을 강조한 입체파는 예술가와 사상가들이 생각을 표현하고 세상을 해석하는 새로운 방법을 찾도록 영감을 주었습니다.
+[메모]
+The impact of cubism extended beyond visual arts 다음 문장이 근거입니다. inspired ... to explore new ways of expressing ideas가 보기 C로 짧게 바뀌었습니다. A는 extended beyond visual arts를 뒤집은 보기입니다.
+
+@Q 1jq6w6t
+[보기별]
+A (오답): 신경학적 설명이 나오지만 음악적 재능의 원리를 다루는 강의는 아닙니다.
+B (오답): Duke Ellington은 예로 한 번 나올 뿐입니다.
+C (정답): 일부 사람에게 나타나는 공감각이라는 특이한 감각 경험을 전체적으로 다룹니다.
+D (오답): 감정과의 연결은 공감각의 한 효과로 잠깐 나올 뿐 주제가 아닙니다.
+[근거]
+근거 문장: Today let's explore the fascinating world of synesthesia, a condition where one sensory experience involuntarily triggers another.
+구조: 때 Today / let's + 동사 explore / 목적어 the fascinating world of synesthesia / 동격 a condition / 관계절 where one sensory experience involuntarily triggers another (another = 다른 감각 경험)
+해석: 오늘은 하나의 감각 경험이 저절로 다른 감각을 일으키는 현상인 공감각의 흥미로운 세계를 살펴봅시다.
+[메모]
+첫 문장에서 synesthesia가 정의되고, 음악 속 공감각 예 → 음악가 → 신경학적 설명 → 음악 이외의 공감각으로 이어집니다. condition, certain individuals, uncommon이라는 말이 보기 C의 unusual sensory perceptions of some individuals와 맞습니다. A, B, D는 강의의 한 부분만 다룬 보기입니다.
+
+@Q 16sx5h8
+[보기별]
+A (오답): 숫자는 맛과 연결되는 다른 종류의 공감각 예로 나옵니다.
+B (오답): 질감은 감정과 연결되는 예로 나오고, 질감을 맛본다는 말은 없습니다.
+C (정답): 특정 음을 들을 때 색을 본다고 했습니다(C음은 빨강, G음은 파랑).
+D (오답): 화음(chords)은 듣는 대상이지 떠올리는 그림이 아닙니다.
+[근거]
+근거 문장: For example, some might perceive specific colors when hearing particular musical notes or chords.
+구조: 연결어 For example / 주어 some / 동사 might perceive / 목적어 specific colors / 때 when hearing particular musical notes or chords (분사구문: 들을 때)
+해석: 예를 들어 어떤 사람들은 특정 음이나 화음을 들을 때 특정한 색을 느낄 수 있습니다.
+[메모]
+For example 문장과 바로 뒤의 red, blue 예가 근거입니다. perceive specific colors가 seeing colors로 바뀌었습니다. A와 B는 강의 끝의 다른 감각 조합(tastes with numbers, textures with emotions)을 섞어 만든 함정이고, D는 대본의 chords를 그대로 쓴 함정입니다.
+
+@Q 1aqj5ap
+[보기별]
+A (오답): 드물다는 것을 보여 주려는 예가 아니라 공감각이 도움이 된다는 예입니다.
+B (정답): 공감각이 작곡과 연주에 도움이 된다고 말한 음악가의 예입니다.
+C (오답): 음악 스타일은 다루지 않습니다.
+D (오답): 신경학적 한계가 아니라 오히려 장점을 보여 줍니다.
+[근거]
+근거 문장: A number of famous musicians, such as Duke Ellington, have reported experiencing synesthesia, which they claim helps them in composing and performing music.
+구조: 주어 A number of famous musicians (such as Duke Ellington은 예시) / 동사 have reported / 목적어 experiencing synesthesia / 관계절 , which they claim helps them in composing and performing music (they claim이 끼어든 관계절)
+해석: Duke Ellington 같은 여러 유명 음악가들이 공감각을 경험한다고 밝혔는데, 그들은 이것이 작곡과 연주에 도움이 된다고 말합니다.
+[메모]
+Ellington 바로 뒤의 관계절 which they claim helps them in composing and performing music이 이유입니다. composing and performing이 보기 B의 musical creativity로 묶였습니다. A는 뒤에 나오는 uncommon(흔하지 않은)을 이용한 함정입니다.
+
+@Q gsvv3z
+[보기별]
+A (오답): 음악 작곡에만 영향을 준다는 말은 없고, 공감각은 음악에 한정되지 않는다고 했습니다.
+B (오답): 감각을 제한하는 것이 아니라 감각이 섞여 경험이 풍부해집니다.
+C (정답): enhance their emotional connection과 influence their creative processes가 보기 C에 거의 그대로 나옵니다.
+D (오답): Duke Ellington 같은 음악가도 경험했다고 했으므로 예술가에게 나타나지 않는다는 말은 틀립니다.
+[근거]
+근거 문장: This blending of senses can enhance their emotional connection to the music and even influence their creative processes.
+구조: 주어 This blending of senses / 동사 can enhance · (can) influence 병렬 / 목적어 their emotional connection to the music · their creative processes (even이 강조)
+해석: 이렇게 감각이 섞이면 음악과의 감정적 유대가 깊어지고, 창작 과정에까지 영향을 줄 수 있습니다.
+[메모]
+색깔 예 바로 다음 문장이 근거입니다. 이어지는 Duke Ellington 사례도 공감각이 창작에 도움이 된다는 내용이라 C를 뒷받침합니다. A는 only라는 극단적인 표현이 들어간 보기로, synesthesia is not limited to music으로 지울 수 있습니다.
+
+@P 1ualzao
+Topic: Advice on renovating a kitchen
+1. Man is thinking of renovating his kitchen → asks for advice
+2. Woman: start by setting a budget
+   - renovations can get expensive quickly
+3. Next: decide on the design and materials
+4. Consider hiring a professional if the project is too big
+   → man will start planning right away
+
+@P jb7orz
+Topic: Tickets for tonight's soccer match
+1. Woman bought the tickets online this morning
+   - lucky: only a few seats were left
+2. Kickoff: 7 PM
+3. Plan: leave by 6
+   - time to find parking + get to seats before kickoff
+   → need to leave early
+
+@P kgue8j
+Topic: Planning next month's conference
+1. Venue: the grand hotel downtown (excellent facilities)
+2. Catering: available
+   - many options, from snacks to full meals
+   - condition: must pay for at least 50 people
+
+@P 1dlm5l8
+Topic: Classroom change
+1. Reason: upcoming construction near the building
+2. Change: class moves to room 210 from next Monday
+3. Request: note the change and arrive on time
+
+@P 10xsk86
+Topic: The mentorship program returns
+1. New features this year
+   - regular one-on-one sessions, extra resources
+2. Senior students paired with freshmen (help with the first year)
+3. Benefits for mentors: real leadership experience, reward of helping others
+4. How to apply: student center room 104
+   - quick application + short statement of interest (just a few lines)
+
+@P k0zyaq
+Topic: The annual job fair
+1. When/where: next Wednesday, 10 AM – 4 PM, main hall
+2. Chance to meet potential employers and explore career options
+3. Request: come to the fair
+
+@P 1snn8fr
+Topic: An upcoming fundraiser
+1. Event: charity bake sale
+   - next Friday, student center
+2. All proceeds → local food banks
+3. Request: participate and make a difference
+
+@P 1o1rmem
+Topic: Social capital
+1. Definition by comparison
+   - capital = a financial resource or asset
+   - social capital = networks, relationships, norms → act like an asset
+2. Example 1: Boston's community policing
+   - officers engage with residents → trust and cooperation → less crime
+3. Example 2: disaster response (recent hurricanes)
+   - mutual aid groups: shelters, food, medical aid, often before official relief
+4. Extends beyond local communities → professional networks
+   - vital for career advancement and organizational success
+5. Downside: excessive bonding → exclusion of outsiders ("us and them")
+   → balance strong internal networks with outside connections
+
+@P 1d33dzb
+Topic: Studying at the library before an exam
+1. Man asks Anna if the library is open late (maintenance work)
+2. Anna: still open until 10 PM on weekdays
+   - study areas temporarily moved to the east wing
+3. Man: big exam tomorrow, apartment too noisy → needs a quiet place
+4. Anna's advice: pace yourself, take breaks
+   → studying nonstop can backfire
+
+@P ux13hw
+Topic: Internet connection problems
+1. Woman's internet keeps dropping every few minutes
+2. She called the provider → a technician will come tomorrow
+3. She has an important video conference tomorrow afternoon
+4. Man's advice: tell them about the conference → they may prioritize her request
+
+@P 186hygq
+Topic: Cubism
+1. Early 20th century; led by Picasso and Braque
+2. Technique (vs. traditional single viewpoint)
+   - objects broken into geometric shapes, multiple angles at once
+3. Example: Picasso's Les Demoiselles d'Avignon
+   - broke from realism, rejected traditional perspective → shocked audiences
+4. Two phases
+   - analytical: basic geometric forms, muted colors
+   - synthetic: brighter colors, collage (newspaper, fabric)
+5. Impact: literature, architecture, music
+   → new ways of expressing ideas; paved the way for modern art movements
+
+@P 1h4nqpu
+Topic: Synesthesia
+1. Definition: one sense involuntarily triggers another
+2. In music: seeing sounds, tasting music
+   - e.g., C note → red, G note → blue
+   → stronger emotional connection, influence on creative processes
+3. Musicians such as Duke Ellington: helps in composing and performing
+4. Cause (neurologists): heightened connections between sensory regions
+5. Value: insight into perception, cognition, memory, creativity
+6. Not only music: tastes with numbers, textures with emotions

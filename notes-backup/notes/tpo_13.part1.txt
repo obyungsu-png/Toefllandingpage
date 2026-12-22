@@ -1,0 +1,289 @@
+@Q 1cxnd67
+[보기별]
+A (오답): 1은 상자 수(1 Case)이고 한 상자에 든 물건의 개수가 아닙니다.
+B (정답): Contains 칸에 12 bottles라고 했으므로 한 상자에 12병이 들어 있습니다.
+C (오답): 150은 한 병의 용량(150 centilitres)입니다.
+D (오답): 1,000은 가격(N1,000)입니다.
+[근거]
+근거 문장: 12 bottles, 150 centilitres each
+구조: 명사구 12 bottles (개수) / 덧붙임 150 centilitres each (each: 한 병마다, 즉 한 병의 용량)
+해석: 12병, 병당 150센티리터
+[메모]
+표 문제는 질문의 핵심어와 맞는 칸을 찾으면 됩니다. items(들어 있는 물건의 개수)는 Contains 칸의 12 bottles에 해당합니다. 표에 나오는 숫자 1, 150, 1,000이 모두 보기로 나왔으니 숫자마다 무엇을 뜻하는지 확인해야 합니다.
+
+@Q 1xuidca
+[보기별]
+A (정답): 제품명이 Ella Bottled Water이므로 Ella가 상표명이고, Bottled Water는 제품의 종류입니다.
+B (오답): Natural은 성분(Natural mineral water)을 설명하는 말입니다.
+C (오답): Lagos는 생산 회사가 있는 지역 이름입니다.
+D (오답): Mainland도 생산지 주소(Lagos Mainland)의 일부입니다.
+[근거]
+근거 문장: Ella Bottled Water (1 Case)
+구조: 상표명 Ella / 제품 종류 Bottled Water / 단위 (1 Case)
+해석: Ella 생수 (1상자)
+[메모]
+표의 제목(Label: Ella Bottled Water)과 Product 칸에 모두 Ella가 나옵니다. 상표명은 제품의 종류(Bottled Water) 앞에 붙는 고유한 이름입니다. C와 D는 생산자 주소 Lagos Mainland를 둘로 나눠 만든 함정입니다.
+
+@Q pj0uuc
+[보기별]
+A (오답): 생물학 분야의 내용은 나오지 않습니다.
+B (오답): 미적분(calculus)은 선수 과목(Prerequisites)으로 나왔을 뿐 이 강의의 과목이 아닙니다.
+C (정답): 고전 역학, 열역학, 전자기학은 모두 물리학의 분야이고, physical systems라는 말도 나옵니다.
+D (오답): 사회학과 관계된 내용은 없습니다.
+[근거]
+근거 문장: This course explores classical mechanics, thermodynamics, and electromagnetism through lectures, labs, and problem-solving sessions.
+구조: 주어 This course / 동사 explores / 목적어 classical mechanics, thermodynamics, and electromagnetism (세 분야 병렬) / 방법 through lectures, labs, and problem-solving sessions
+해석: 이 강의는 강의, 실험, 문제 풀이 시간을 통해 고전 역학, 열역학, 전자기학을 탐구합니다.
+[메모]
+첫 문장에 나오는 세 분야의 이름이 결정적인 단서입니다. 둘째 문장의 apply mathematical models to physical systems도 물리학임을 뒷받침합니다. B는 Prerequisites include calculus의 calculus를 과목명으로 착각하게 만드는 함정입니다.
+
+@Q p0fz8f
+[보기별]
+A (오답): Weekly assignments(주간 과제)를 Weekly exercises로 바꿔 말한 것이라 평가 방법에 들어갑니다.
+B (오답): lab reports가 평가 방법으로 그대로 나옵니다.
+C (오답): exams를 Tests로 바꿔 말한 것입니다.
+D (정답): 평가 방법으로 에세이(essays)는 언급되지 않았습니다.
+[근거]
+근거 문장: Weekly assignments, lab reports, and exams assess understanding.
+구조: 주어 Weekly assignments, lab reports, and exams (세 개 병렬) / 동사 assess / 목적어 understanding
+해석: 주간 과제, 실험 보고서, 시험으로 이해도를 평가합니다.
+[메모]
+셋째 문장의 주어 세 개가 평가 방법이고, 보기 A와 C는 이를 다른 말(exercises, tests)로 바꿔 표현했습니다. NOT 문제는 바꿔 말한 표현까지 맞춰 보고 남는 보기를 고르면 됩니다. 수업 방식으로 나온 lectures나 problem-solving sessions도 평가 방법은 아닙니다.
+
+@Q 1e8ki82
+[보기별]
+A (오답): A반은 월요일과 수요일 수업이라 수요일에 갈 수 없는 Peter에게 맞지 않습니다.
+B (정답): 초보자를 위한 Spreadsheet Introduction 가운데 화요일과 목요일에 하는 반이라 Peter의 두 조건에 모두 맞습니다.
+C (오답): C반은 온라인이지만 수요일과 금요일 수업입니다.
+D (오답): D반은 Formulas 수업이라 기본 스프레드시트 실력이 먼저 필요합니다.
+[근거]
+근거 문장: This course is good for beginners and those who need to relearn basics.
+구조: 주어 This course / 동사 is / 보어 good / 수식어 for beginners and those (who need to relearn basics가 those 수식)
+해석: 이 강의는 초보자와 기초를 다시 배워야 하는 사람에게 좋습니다.
+[메모]
+조건 두 개를 차례로 걸러야 합니다. 경험이 없으니 Spreadsheet Introduction(A, B, C반)이고, 수요일이 안 되니 Mondays and Wednesdays인 A와 Wednesdays and Fridays인 C를 지우면 B만 남습니다. D는 화요일 수업이라 요일만 보고 고르기 쉬운 함정입니다.
+
+@Q cjqari
+[보기별]
+A (오답): 고급 수식을 만들어 본 경험이 아니라 기본 스프레드시트 실력이면 됩니다.
+B (오답): 연구직이 필요하다는 말은 없습니다. researchers는 F반과 G반의 대상입니다.
+C (오답): 복잡한 자료를 보여 주는 훈련은 G반(Data Representation)의 내용입니다.
+D (정답): D반은 Formulas 수업이고, 등록 전에 기본 스프레드시트 실력이 있어야 한다고 했습니다.
+[근거]
+근거 문장: Students should have basic spreadsheet skills before enrolling.
+구조: 주어 Students / 동사 should have / 목적어 basic spreadsheet skills / 시간 before enrolling (전치사 before + 동명사)
+해석: 학생들은 등록하기 전에 기본 스프레드시트 실력을 갖추고 있어야 합니다.
+[메모]
+먼저 Section D가 Formulas 강의라는 것을 표에서 확인해야 합니다. basic spreadsheet skills가 보기 D의 Previous experience using spreadsheets로 바뀌었습니다. A는 advanced(고급)라는 말로 요구 수준을 지나치게 높인 함정입니다.
+
+@Q 1m0pk8o
+[보기별]
+A (오답): A, B, C반은 초보자를 위한 입문 강의입니다.
+B (오답): D, E반은 기본 수식을 배우는 강의라 몇 년 동안 수식을 써 온 Beth에게는 맞지 않습니다.
+C (정답): F반 Data Seminar는 복잡한 자료를 다루는 법을 배우려는 사람을 위한 강의라 고급 데이터 기술을 배우려는 Beth에게 맞습니다.
+D (오답): G반은 그래프와 차트로 자료를 보여 주는 방법을 배우는 강의입니다.
+[근거]
+근거 문장: Taught by industry professionals, this course is for researchers who want to learn how to work with complex data.
+구조: 분사구 Taught by industry professionals (수동: 업계 전문가가 가르치는) / 주어 this course / 동사 is / 보어 for researchers (who want to learn how to work with complex data가 researchers 수식)
+해석: 업계 전문가가 가르치는 이 강의는 복잡한 자료를 다루는 법을 배우고 싶은 연구자를 위한 강의입니다.
+[메모]
+질문의 advanced data skills(고급 데이터 기술)가 F반 설명의 work with complex data와 이어집니다. 수식은 이미 잘 알므로 Formulas 강의(B)는 맞지 않습니다. D도 수준 높은 강의처럼 보이지만 내용이 자료를 보기 좋게 보여 주는 것이라 질문과 다릅니다.
+
+@Q 12vwkfh
+[보기별]
+A (오답): 여러 분야의 새로운 위험을 평가하는 순서는 없습니다.
+B (정답): 국제 유학 기회의 변화, 친환경 유학, 디지털 도구 등 유학 기회를 깊이 이해하도록 돕는 순서들로 짜여 있습니다.
+C (오답): 교환 학생 프로그램의 역사는 다루지 않습니다.
+D (오답): 여행 용품 판매는 나오지 않습니다.
+[근거]
+근거 문장: An in-depth exploration of the evolving landscape of international study opportunities.
+구조: 명사구 An in-depth exploration (깊이 있는 탐구) / 수식어 of the evolving landscape (변화하는 모습) / of international study opportunities (국제 유학 기회)
+해석: 국제 유학 기회의 변화하는 모습을 깊이 있게 탐구합니다.
+[메모]
+첫 순서인 기조연설의 설명이 행사 전체의 방향을 보여 줍니다. in-depth exploration이 보기 B의 deep understanding으로, international study opportunities가 opportunities for international learning으로 바뀌었습니다. A는 evolving landscape를 "새로운 위험"으로 비틀어 만든 함정입니다.
+
+@Q 19jq09e
+[보기별]
+A (오답): 유학 비용은 언급되지 않았습니다.
+B (정답): 환경을 생각하는 해외 학생 프로그램의 모범 사례를 논의한다고 했으므로 친환경 실천을 유학 프로그램에 넣어야 한다는 점을 보여 줄 것입니다.
+C (오답): 유학이 학생의 환경 의식에 주는 영향을 조사하는 것이 아니라, 프로그램을 친환경적으로 운영하는 방법을 다룹니다.
+D (오답): 법적인 측면은 나오지 않습니다.
+[근거]
+근거 문장: A panel discussion between university leaders and environmental advocates on best practices for eco-conscious student programs abroad.
+구조: 명사구 A panel discussion / 참여자 between university leaders and environmental advocates / 주제 on best practices for eco-conscious student programs abroad (on: ~에 관한)
+해석: 대학 지도자들과 환경 운동가들이 환경을 생각하는 해외 학생 프로그램의 모범 사례를 두고 나누는 패널 토론입니다.
+[메모]
+주제를 나타내는 전치사 on 뒤가 핵심입니다. best practices for eco-conscious programs가 보기 B의 integrate eco-friendly practices into ... programs로 바뀌었습니다. C는 eco-conscious와 비슷한 environmental consciousness를 쓰지만 다루는 대상을 학생의 의식으로 바꾼 함정입니다.
+
+@Q wqezve
+[보기별]
+A (정답): 제목의 Futures, 설명의 evolving landscape, 교육 미래학자(futurist)라는 발표자 소개로 보아 앞으로의 변화를 다루므로, 새로 떠오르는 기술의 영향이 가장 가깝습니다.
+B (오답): existing(기존의) 참여 형태는 현재의 모습이라 미래를 다루는 연설과 맞지 않습니다.
+C (오답): traditional(전통적인) 유학지의 매력은 과거부터 이어진 모습입니다.
+D (오답): current(현재의) 정책의 장점은 지금 상태에 대한 이야기입니다.
+[근거]
+근거 문장: Futures in Global Education.
+구조: 명사 Futures (복수: 여러 가능한 미래) / 수식어 in Global Education (세계 교육에서의)
+해석: 세계 교육의 미래
+[메모]
+기조연설의 제목과 발표자 소개(Education futurist)가 모두 "미래"를 가리킵니다. 보기 중 앞으로 일어날 변화를 말하는 것은 emerging technologies뿐이고, B, C, D에는 existing, traditional, current처럼 현재나 과거를 나타내는 말이 들어 있어 지울 수 있습니다. 다만 일정표에 기술이 직접 나오지는 않으므로 시간의 방향으로 판단해야 하는 문제입니다.
+
+@Q 1gy3yxm
+[보기별]
+A (오답): 생물학과 가정 환경이 습관의 유일한 원인이라는 말은 없습니다. only 같은 극단적인 표현에 주의하세요.
+B (오답): 유전과 성장 환경은 무의식적 습관의 원인으로 나온 것이 아니라, 습관과 나란히 놓인 영향 요인입니다.
+C (정답): 자유롭게 고른다고 느껴도 유전, 성장 환경, 무의식적 습관 같은 영향이 자유를 제한할 수 있다며, 의식하지 못한 채 결정에 작용하는 요인을 나열합니다.
+D (오답): 사람마다 자유의 정도가 다르다는 주장은 없습니다.
+[근거]
+근거 문장: Although we may feel like we choose freely, influences such as genetics, upbringing, and unconscious habits suggest our freedom may be limited.
+구조: 양보 Although we may feel like we choose freely / 주어 influences (such as genetics, upbringing, and unconscious habits: 예시) / 동사 suggest / 목적어 (that) our freedom may be limited
+해석: 우리는 자유롭게 선택한다고 느낄지 모르지만, 유전, 성장 환경, 무의식적 습관 같은 영향은 우리의 자유가 제한되어 있을 수 있음을 시사합니다.
+[메모]
+Although 절(자유롭게 고른다고 느낀다)과 주절(실제로는 제한될 수 있다)의 대비에서, 이 요인들이 우리가 모르는 사이 선택에 작용한다는 점을 읽어야 합니다. 세 요인은 such as로 나열된 대등한 예이므로, B처럼 유전과 성장 환경을 습관의 원인으로 묶으면 관계를 잘못 읽은 것입니다.
+
+@Q xetnai
+[보기별]
+A (오답): 독립적으로 생각하도록 훈련하면 통제감이 행동을 이끈다는 말은 없습니다.
+B (오답): story라는 말을 이용한 함정으로, 이야기가 선택을 만드는 것이 아니라 선택한 뒤에 지어내는 이야기라고 했습니다.
+C (오답): 통제감이 무의식적 습관에서 나온다는 말은 없습니다.
+D (정답): 통제감은 행동을 이끄는 힘이라기보다 나중에 스스로에게 들려주는 이야기일 수 있다고 했으므로 착각에 불과할 수 있다는 뜻입니다.
+[근거]
+근거 문장: If they determine them, then our sense of control may be more of a story we tell ourselves after the fact than something that drives our actions.
+구조: 조건 If they determine them (they = influences, them = choices) / 주어 our sense of control / 동사 may be / 보어 more of A than B (B라기보다는 A에 가깝다) / A a story (we tell ourselves after the fact가 story 수식) / B something (that drives our actions가 수식)
+해석: 그 영향들이 선택을 결정한다면, 우리의 통제감은 우리 행동을 이끄는 무언가라기보다 일이 끝난 뒤에 스스로에게 들려주는 이야기에 더 가까울 수 있습니다.
+[메모]
+첫 문단 마지막 문장이 근거입니다. more of A than B 구조에서 통제감이 실제 힘이 아니라 after the fact(사후에) 지어낸 이야기일 수 있다는 뜻이 나오고, 보기 D가 이를 illusion(착각)으로 바꿨습니다. B는 story를 선택을 만들어 내는 이야기로 거꾸로 읽은 함정입니다.
+
+@Q 1w3x544
+[보기별]
+A (오답): 둘째 문장은 첫 문장을 쉽게 다시 말한 것이 아니라 Yet으로 의문을 제기합니다.
+B (오답): 증거로 뒷받침하는 것이 아니라 반대 방향의 질문을 던집니다.
+C (정답): 첫 문장은 자기 이성과 욕구에 따르면 자유롭다는 견해이고, 둘째 문장은 그 욕구가 정말 우리 것인지라는 전제를 문제 삼습니다.
+D (오답): 역사적 배경은 나오지 않습니다.
+[근거]
+근거 문장: Yet this view raises questions about whether those desires are truly ours or merely the result of prior conditions.
+구조: 연결어 Yet (그러나) / 주어 this view / 동사 raises / 목적어 questions / 수식어 about whether those desires are truly ours or merely the result of prior conditions (whether A or B: A인지 B인지)
+해석: 그러나 이 견해는 그 욕구가 정말 우리 것인지, 아니면 단지 앞선 조건의 결과일 뿐인지에 대한 의문을 낳습니다.
+[메모]
+둘째 문장의 첫 단어 Yet이 앞 문장과 반대 방향으로 간다는 신호라서 A와 B는 바로 지울 수 있습니다. 첫 문장의 견해는 선택이 our own desires를 반영하면 자유롭다는 것인데, 둘째 문장은 그 desires가 정말 우리 것인지를 묻습니다. 이것이 보기 C의 challenges an assumption behind the idea입니다.
+
+@Q 2i8qf6
+[보기별]
+A (정답): unravel은 "풀리다, 무너지다"라는 뜻이라, 가정이 무너지면 칭찬, 비난, 처벌에 대한 생각도 바뀌어야 한다는 문맥에 맞습니다.
+B (오답): gather strength는 "힘을 얻다"라서 반대 뜻입니다.
+C (오답): form은 "형성되다"로 뜻이 다릅니다.
+D (오답): evolve는 같은 문장 뒷부분(may also need to evolve)에 나오는 단어를 가져온 함정입니다.
+[근거]
+근거 문장: If the assumption that someone might have acted differently begins to unravel, then our notions of praise, blame, and punishment may also need to evolve.
+구조: 조건 If the assumption (that someone might have acted differently: assumption의 내용을 밝히는 동격절) begins to unravel / 주어 our notions of praise, blame, and punishment / 동사 may need (also가 수식) / 목적어 to evolve
+해석: 누군가가 다르게 행동할 수도 있었다는 가정이 무너지기 시작한다면, 칭찬, 비난, 처벌에 대한 우리의 생각도 바뀌어야 할 수 있습니다.
+[메모]
+unravel은 원래 짠 옷이나 엉킨 실이 "풀리다"라는 뜻이라, 생각이나 계획에 쓰면 "무너지다"가 됩니다. 가정이 흔들리면 그 위에 세운 생각도 바뀌어야 한다는 흐름이므로 fall apart가 자연스럽습니다. D는 같은 문장의 evolve를 그대로 가져온 함정입니다.
+
+@Q gty1c2
+[보기별]
+A (정답): 자유 의지에 대한 생각이 법, 교육, 인간관계에서 책임을 바라보는 방식을 만든다고 했으므로 서로에게 책임을 묻는 방식에 영향을 줍니다.
+B (오답): 현대인으로 산다는 것의 의미는 언급되지 않았습니다.
+C (오답): 우리 시대의 근본적인 질문이라는 평가는 지문에 없습니다.
+D (오답): 자율성이 없으면 법과 교육이 가치가 없다는 말은 없고, 책임에 대한 생각이 바뀔 수 있다고만 했습니다.
+[근거]
+근거 문장: These debates matter because ideas about free will shape how we think about responsibility in law, education, and relationships.
+구조: 주어 These debates / 동사 matter (중요하다) / 이유 because ideas about free will shape how we think about responsibility in law, education, and relationships (주어 ideas about free will / 동사 shape / 목적어 how절)
+해석: 이런 논쟁이 중요한 이유는 자유 의지에 대한 생각이 법, 교육, 인간관계에서 우리가 책임을 어떻게 생각하는지를 만들어 내기 때문입니다.
+[메모]
+셋째 문단 첫 문장의 matter because가 질문의 why is it important에 바로 답합니다. how we think about responsibility가 보기 A의 how we hold each other responsible로 바뀌었습니다. D는 law, education이라는 같은 단어를 쓰지만 "가치가 없다"는 지나친 주장으로 바꾼 함정입니다.
+
+@Q scgv9s
+[보기별]
+A (오답): 암흑 은하가 여러 우주 현상을 일으킨다는 말은 없습니다. 자외선 천문학이 여러 현상을 밝혀냈다는 첫 문장을 비튼 보기입니다.
+B (오답): 다른 은하에 미치는 중력 효과는 언급되지 않았습니다.
+C (오답): 눈에 보이는 빛을 거의 내지 않아 일반 광학 망원경으로는 찾기가 거의 불가능하다고 했으므로 반대입니다.
+D (정답): 암흑 은하는 자외선을 내보내고, 그것이 천문학자들에게 연구할 수 있는 창을 준다고 했습니다.
+[근거]
+근거 문장: However, these galaxies emit UV radiation, providing astronomers with a unique window to study them.
+구조: 연결어 However / 주어 these galaxies / 동사 emit / 목적어 UV radiation / 분사구 providing astronomers with a unique window to study them (provide A with B: A에게 B를 주다)
+해석: 하지만 이 은하들은 자외선을 내보내서 천문학자들에게 이 은하를 연구할 수 있는 특별한 창을 열어 줍니다.
+[메모]
+앞 문장에서 광학 망원경으로는 찾기 어렵다고 한 뒤 However로 자외선이라는 해결책을 내놓습니다. 글이 UV astronomy가 밝혀낸 발견으로 시작한다는 점도 같은 단서입니다. C는 However 앞의 내용을 거꾸로 뒤집은 함정입니다.
+
+@Q 1h0z8hm
+[보기별]
+A (오답): 가스가 많다는 것은 별이 적은 이유가 아니라, 가스가 많은데도 별이 적어서 이상하다는 대비의 일부입니다.
+B (정답): 가스 구름 속 난류가 가스가 뭉쳐 별이 되는 것을 막을 수 있다는 일부 연구자의 의견을 소개했습니다.
+C (오답): 가까운 은하의 존재는 언급되지 않았습니다.
+D (오답): 가스 구름이 뭉쳐야(collapse) 별이 생기므로, 이것은 별 형성을 막는 원인이 아니라 별이 생기는 과정입니다.
+[근거]
+근거 문장: Some researchers propose that turbulence within the gas clouds might prevent the gas from collapsing to form stars.
+구조: 주어 Some researchers / 동사 propose / 목적어 that절(주어 turbulence within the gas clouds / 동사 might prevent / 목적어 the gas / from collapsing to form stars: prevent A from -ing)
+해석: 일부 연구자들은 가스 구름 속의 난류가 가스가 뭉쳐 별이 되는 것을 막을 수 있다고 주장합니다.
+[메모]
+첫 문단 마지막 문장이 근거이고, 질문의 What might prevent가 지문의 might prevent와 그대로 겹칩니다. prevent A from -ing 구조에서 from 뒤의 collapsing은 막히는 일이므로, D는 막히는 대상을 원인으로 바꾼 함정입니다.
+
+@Q 8elusv
+[보기별]
+A (오답): 암흑 은하는 초기 우주에 더 흔했다고 했으므로 시간이 지나며 늘었다는 것은 반대입니다.
+B (오답): 가스 양이 예상보다 많다는 내용은 관측 결과로 나오지 않습니다.
+C (오답): 자외선이 예상보다 많다는 말은 없습니다.
+D (정답): 관측 결과 암흑 은하가 은하 진화의 초기 단계(primordial phase)일 수 있다고 했습니다.
+[근거]
+근거 문장: These findings suggest that dark galaxies may represent a primordial phase in galaxy evolution.
+구조: 주어 These findings / 동사 suggest / 목적어 that절(주어 dark galaxies / 동사 may represent / 목적어 a primordial phase in galaxy evolution)
+해석: 이 발견은 암흑 은하가 은하 진화의 초기 단계를 나타낼 수 있다는 것을 시사합니다.
+[메모]
+둘째 문단 첫 두 문장이 근거입니다. primordial phase(초기 단계)가 보기 D의 an early stage로, galaxy evolution이 galaxy development로 바뀌었습니다. A는 were more common in the early universe를 거꾸로 읽은 함정입니다.
+
+@Q oij599
+[보기별]
+A (오답): 암흑 은하가 아주 천천히 진화했다는 말은 없습니다.
+B (오답): 초기 우주의 별이 차갑고 밀도가 높았다는 말은 없습니다. 가스에 대한 cooling, condensing을 별의 성질로 바꾼 함정입니다.
+C (정답): 강한 자외선이 가스가 식어 별로 응축되지 못하게 막았다는 가설을 관측이 뒷받침하므로, 자외선이 가스 온도를 높게 유지했다는 뜻입니다.
+D (오답): 관측은 가설을 뒷받침(support)했을 뿐, 암흑 은하 형성에 대한 기존 이론이 틀렸다고 한 것이 아닙니다.
+[근거]
+근거 문장: One hypothesis is that high levels of UV radiation in the early universe prevented the gas in dark galaxies from cooling and condensing into stars.
+구조: 주어 One hypothesis / 동사 is / 보어 that절(주어 high levels of UV radiation in the early universe / 동사 prevented / 목적어 the gas in dark galaxies / from cooling and condensing into stars)
+해석: 한 가지 가설은 초기 우주의 높은 자외선이 암흑 은하의 가스가 식어서 별로 응축되지 못하게 막았다는 것입니다.
+[메모]
+마지막 문장 Observations of regions with high UV radiation support this theory의 this theory가 바로 앞 가설을 가리킵니다. prevented ... from cooling(식지 못하게 했다)을 보기 C가 kept gas temperatures high(온도를 높게 유지했다)로 바꿔 말했습니다. 부정 표현을 긍정 표현으로 바꾼 패러프레이즈라 알아보기 어려운 문제입니다.
+
+@Q k8si9p
+[보기별]
+A (오답): [A] 뒤에는 암흑 은하가 기존 이해에 도전한다는 문장이 오므로, 기존 모델을 설명하기 전에 Therefore가 오면 근거가 없습니다.
+B (오답): [B]에 넣으면 전통적인 모델을 소개하기도 전에 그 결론이 먼저 나와 순서가 맞지 않습니다.
+C (정답): 은하가 가스 축적과 별 형성으로 만들어진다는 모델 뒤에 "그러니 모든 은하에 별이 많을 것"이라는 결론이 오고, 이어서 But으로 암흑 은하에는 별이 거의 없다는 반대 사실이 나옵니다.
+D (오답): [D] 앞은 별이 거의 없다는 사실이라, 그 뒤에 모든 은하에 별이 많을 것이라는 예상이 오면 흐름이 거꾸로입니다.
+[근거]
+근거 문장: Traditional models suggest that galaxies form through gas accumulation and star formation.
+구조: 주어 Traditional models / 동사 suggest / 목적어 that절(주어 galaxies / 동사 form / 수식어 through gas accumulation and star formation)
+해석: 전통적인 모델은 은하가 가스의 축적과 별의 형성을 통해 만들어진다고 봅니다.
+[메모]
+넣을 문장의 Therefore는 앞 문장의 결과라는 신호이고, one might expect는 "보통은 이렇게 예상하겠지만"이라는 뜻이라 뒤에 반대 내용이 올 것을 알려 줍니다. 앞에는 star formation을 말하는 전통 모델이, 뒤에는 But ... they have few, if any, stars가 있는 [C]가 두 조건을 모두 만족합니다.
+
+@S 10lnmto
+have no intention of + 동명사(going)는 "~할 생각이 전혀 없다"는 뜻입니다. 전치사 of 뒤라서 to go가 아니라 going을 쓰고, not 대신 no가 명사 intention을 부정합니다.
+
+@S 184ptg7
+주어 The invitation과 동사 had 사이에 관계대명사 that이 생략된 I received가 끼어 "내가 받은 초대장"이 됩니다. received와 had 중 문장의 진짜 동사는 had이고, 목적어 the wrong address(잘못된 주소)가 이어집니다.
+
+@S 1r8pupz
+의문사 Where + be동사 is + 주어 the class + being held 순서의 현재진행 수동태 의문문입니다. 수업은 "열리는" 대상이라 hold의 수동형 be held를 쓰고, 진행형이라 being이 들어갑니다.
+
+@S 18atpoa
+주어 The campus gym을 관계절 that has the new equipment가 꾸미고, 그 뒤에 진짜 동사 is가 옵니다. 선행사 gym이 단수라서 관계절 동사도 has, 본동사도 is입니다.
+
+@S 126yhuj
+Do you know 뒤의 if절은 "~인지"라는 간접의문문이므로 주어 they + 동사 have의 평서문 어순을 씁니다(do they have가 아님). enough는 명사 앞에 와서 enough volunteers가 됩니다.
+
+@S obig5b
+Can you tell me 뒤에 whether + 주어 your scholarship application + 동사 was의 평서문 어순이 옵니다. "~도 역시"라는 뜻의 as well은 문장 맨 끝에 둡니다.
+
+@S 17y0dtz
+과거 의문문 Did + 주어 you + 동사원형 happen 순서이고, happen to + 동사원형은 "혹시 ~했나요?"라는 뜻입니다. Did가 과거를 나타내므로 happened가 아니라 원형 happen을 씁니다.
+
+@S 1hzsl4u
+주어 I + 동사 had + 목적어 a doctor's appointment 순서이고, 시간 표현 at the same time은 맨 끝에 붙입니다. doctor's appointment는 소유격 's를 쓴 "병원 진료 예약"이라는 한 덩어리 명사입니다.
+
+@S 194s3x6
+현재완료 부정은 have + not + 과거분사 had 순서입니다. to look at it은 time을 꾸미는 to부정사로 "그것을 볼 시간"이 되며, 대명사 it은 전치사 at 뒤에 둡니다.
+
+@S 1dph5ht
+Can you tell me 뒤의 간접의문문이라 whether + 주어 you + 동사 have의 평서문 어순입니다(do you have가 아님). any other 뒤에는 복수 명사 recommendations가 옵니다.

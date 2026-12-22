@@ -1,0 +1,281 @@
+@Q 1hbk057
+[보기별]
+A (오답): [A] 앞은 큐비트가 외부 교란에 민감하다는 문제 제기라서 Seeing progress가 받을 말이 없습니다.
+B (오답): [B] 앞은 결맞음을 유지하기 어렵다는 설명이라 아직 발전(progress) 이야기가 나오지 않았습니다.
+C (정답): 바로 앞 문장 "progress is accelerating"의 progress를 Seeing progress가 받아 투자 이야기로 자연스럽게 이어집니다.
+D (오답): 과학자들의 해결 노력 뒤에 넣으면 progress가 가리킬 문장이 바로 앞에 없어 연결이 약해집니다.
+[근거]
+근거 문장: Despite the challenges, progress is accelerating.
+구조: 양보 Despite the challenges / 주어 progress / 동사 is accelerating (현재진행)
+해석: 이런 어려움에도 불구하고 발전은 빨라지고 있습니다.
+[메모]
+넣을 문장의 첫머리 Seeing progress가 단서입니다. 앞 문장의 progress is accelerating을 받아 '발전을 보고 기업과 정부가 투자한다'는 원인과 결과로 이어집니다. [D]는 과학자들의 노력 뒤라 그럴듯하지만 progress와 바로 맞닿는 곳은 [C]입니다.
+
+@V 1hbk057
+invest heavily: 많은 돈을 투자하다
+unlock one's potential: 잠재력을 끌어내다
+accelerate: 빨라지다, 가속하다
+error-correcting code: 오류 정정 부호
+stable: 안정적인
+
+@Q 14ylc2t
+[보기별]
+A (정답): 선원근법으로 평면 위에 3차원 공간을 그려 깊이감의 착각(the illusion of depth)을 만들었다고 했습니다.
+B (오답): 다양한 사물을 그릴 수 있었다는 말은 없습니다. 사물이 소실점에 가까울수록 작게 그려졌다는 내용뿐입니다.
+C (오답): 더 균일한(uniform) 표현을 만들었다는 내용은 없습니다.
+D (오답): 사물을 점점 작게 그렸다는 것이지 작품 자체가 작아졌다는 뜻이 아닙니다.
+[근거]
+근거 문장: Artists created the illusion of depth by using vanishing points on horizon lines, which are points in the background where parallel lines converge.
+구조: 주어 Artists / 동사 created / 목적어 the illusion of depth / 방법 by using vanishing points on horizon lines / 관계절 which are points in the background (where parallel lines converge가 points 수식)
+해석: 화가들은 지평선 위의 소실점, 즉 평행선들이 모이는 배경 속 지점을 이용해 깊이감의 착각을 만들어 냈습니다.
+[메모]
+선원근법을 소개한 문장 바로 뒤의 the illusion of depth가 근거입니다. 지문의 three-dimensional space, depth가 보기 A의 appeared to have depth로 바뀌었습니다. D는 increasingly smaller를 작품 크기로 잘못 읽게 만드는 함정입니다.
+
+@V 14ylc2t
+linear perspective: 선원근법
+depiction: 묘사
+illusion: 착각, 환영
+vanishing point: 소실점
+converge: 한 점에 모이다
+
+@Q 18jxom3
+[보기별]
+A (오답): practice(관행)는 from과 함께 '~에서 벗어남'이라는 뜻을 나타낼 수 없습니다.
+B (정답): departure from ~은 '~에서 벗어남, ~과 달라짐'이라는 뜻이라 change와 같습니다.
+C (오답): work(작품, 일)는 이전 미술과 달라졌다는 문맥과 맞지 않습니다.
+D (오답): choice(선택)는 평면 표현에서 멀어졌다는 변화의 의미를 담지 못합니다.
+[근거]
+근거 문장: This marked a significant departure from the flat, two-dimensional representations common in earlier European art.
+구조: 주어 This (앞 문장의 원근 표현 방식) / 동사 marked / 목적어 a significant departure / 수식어 from the flat, two-dimensional representations (common in earlier European art가 수식)
+해석: 이것은 이전 유럽 미술에서 흔했던 평평한 2차원적 표현에서 크게 벗어난 것이었습니다.
+[메모]
+departure는 보통 '출발'이지만 departure from 형태에서는 '~에서 벗어남'입니다. 3차원 묘사(새 방식)와 flat, two-dimensional(옛 방식)이 대비되므로 '변화'가 맞습니다. 단어의 가장 흔한 뜻만 떠올리면 헷갈리기 쉬운 문제입니다.
+
+@V 18jxom3
+departure from: ~에서 벗어남
+mark: (변화 등을) 나타내다, 보여 주다
+significant: 상당한, 중요한
+two-dimensional: 2차원의, 평면적인
+representation: 표현, 묘사
+
+@Q 1l4o3de
+[보기별]
+A (오답): 어두운 그림자는 빛과의 대비를 위한 것이지, 레오나르도의 그림이 대체로 어두웠던 이유를 설명하지 않습니다.
+B (오답): 바위와 나무는 배경의 그림자를 설명하려고 나온 세부일 뿐입니다.
+C (정답): 밝은 인물과 어두운 배경의 대비를 보여 주는 chiaroscuro의 예로 소개되었습니다.
+D (오답): 모나리자 이후 화풍이 바뀌었다는 내용은 없습니다. 두 작품 모두 같은 기법의 예입니다.
+[근거]
+근거 문장: In the latter, the illuminated main figures contrast with the deep brown shadows of the rocks and trees in the background.
+구조: 수식어 In the latter (후자, 즉 The Virgin of the Rocks에서는) / 주어 the illuminated main figures / 동사 contrast / 수식어 with the deep brown shadows of the rocks and trees in the background
+해석: 후자에서는 빛을 받은 주요 인물들이 배경에 있는 바위와 나무의 짙은 갈색 그림자와 대비를 이룹니다.
+[메모]
+앞 문장에서 레오나르도가 "used this technique"라고 한 뒤, the latter로 이 작품을 구체적인 예로 듭니다. 빛과 어둠의 대비가 chiaroscuro의 정의(strong contrasts between light and dark)와 같습니다. B는 rocks and trees라는 단어를 그대로 쓴 함정입니다.
+
+@V 1l4o3de
+chiaroscuro: 명암법
+contrast: 대비; 대조를 이루다
+illuminated: 빛을 받은, 밝게 비친
+the latter: 후자
+volume: 부피감, 입체감
+
+@Q 1k8hhoq
+[보기별]
+A (정답): 극적인 효과와 감정의 강렬함을 더해 보는 사람을 사로잡고 장면 속으로 끌어들였다고 했습니다.
+B (오답): 밤 풍경을 그렸다는 말은 없습니다. 어둠은 대비를 위한 그림자입니다.
+C (오답): 선원근법의 필요가 줄었다는 언급은 없습니다. 두 기법은 따로 소개되었습니다.
+D (오답): 더 풍부한 색은 명암법이 아니라 유화의 효과입니다.
+[근거]
+근거 문장: The technique added drama and emotional intensity, captivating viewers and drawing them into the scene.
+구조: 주어 The technique / 동사 added / 목적어 drama and emotional intensity / 분사구 captivating viewers and drawing them into the scene (결과)
+해석: 이 기법은 극적인 효과와 감정의 강렬함을 더해 보는 사람을 사로잡고 장면 속으로 끌어들였습니다.
+[메모]
+captivating viewers and drawing them into the scene이 보기 A의 more engaging to viewers로 바뀌었습니다. D의 richer colors는 마지막 유화 부분에 나오는 말이라, 기법을 서로 섞으면 틀리기 쉽습니다.
+
+@V 1k8hhoq
+intensity: 강렬함
+captivate: 마음을 사로잡다
+draw A into B: A를 B로 끌어들이다
+engaging: 흥미를 끄는, 몰입하게 하는
+impression: 인상, 느낌
+
+@Q 1bbnl8p
+[보기별]
+A (오답): 만들기 쉬웠다는 말은 없습니다.
+B (정답): 유화 물감은 더 천천히 말라서 섞기와 겹쳐 칠하기(layering)를 할 수 있었다고 했습니다.
+C (오답): 더 풍부한 색(richer colors)은 겹쳐 칠한 결과이지, 물감 자체가 더 사실적인 색으로 나왔다는 뜻이 아닙니다.
+D (오답): 쉽게 지울 수 있었다는 내용은 없습니다.
+[근거]
+근거 문장: Because oil paints dry more slowly than tempera paints, artists could use blending and layering to create more texture and richer colors.
+구조: 이유 Because oil paints dry more slowly than tempera paints (비교급) / 주어 artists / 동사 could use / 목적어 blending and layering / 목적 to create more texture and richer colors
+해석: 유화 물감은 템페라 물감보다 더 천천히 마르기 때문에, 화가들은 색을 섞고 겹쳐 칠해 질감을 더하고 색을 더 풍부하게 만들 수 있었습니다.
+[메모]
+마지막 문장이 근거입니다. layering이 보기 B의 applied in layers로 바뀌었습니다. C는 richer colors를 이용한 함정으로, 풍부한 색은 물감의 성질이 아니라 겹쳐 칠한 결과입니다.
+
+@V 1bbnl8p
+tempera: 템페라(달걀 등을 섞은 물감)
+blend: 섞다
+layer: 층; 겹쳐 칠하다
+texture: 질감
+apply: (물감을) 칠하다
+
+@Q 1qyqmj8
+[보기별]
+A (오답): diversity(다양성)는 같은 문장의 diverse groups에서 떠올린 함정이고, 오히려 결속이 묶어 주는 대상입니다.
+B (오답): awareness(인식)는 사람들이 하나로 뭉친다는 뜻과 관계가 없습니다.
+C (정답): social cohesion은 사람들이 하나로 뭉치는 결속을 뜻하므로 unity와 같습니다.
+D (오답): celebration(축하)은 둘째 문단의 celebrated에서 끌어온 함정입니다.
+[근거]
+근거 문장: Participation in sports can lead to increased social cohesion and improved relationships among diverse groups.
+구조: 주어 Participation in sports / 동사 can lead to / 목적어 increased social cohesion and improved relationships / 수식어 among diverse groups
+해석: 스포츠에 참여하면 사회적 결속이 강해지고 다양한 집단 사이의 관계가 좋아질 수 있습니다.
+[메모]
+앞 문장의 bridging gaps(간극을 메우다)와 같은 문장의 improved relationships가 cohesion의 뜻을 알려 줍니다. 사람들 사이를 이어 하나로 만드는 것이므로 unity입니다. A는 diverse를 보고 고르기 쉬운 오답입니다.
+
+@V 1qyqmj8
+cohesion: 결속, 화합
+social integration: 사회 통합
+bridge gaps: 간극을 메우다
+diverse: 다양한
+unity: 단결, 통합
+
+@Q 11tibyx
+[보기별]
+A (오답): 여러 민족이 함께하는 것은 오히려 긍정적인 예(지역 축구 리그)로 나왔습니다.
+B (오답): 규칙을 지나치게 엄격하게 지킨다는 말은 없습니다.
+C (오답): 경쟁적인 환경이 문제라고 했지, 환경이 경쟁에 불리할 때를 말하지 않았습니다.
+D (정답): 편애(favoritism)나 배제하는 관행(exclusionary practices)이 있을 때 사회적 긴장이 악화된다고 했습니다.
+[근거]
+근거 문장: Competitive environments can sometimes exacerbate social tensions, particularly when favoritism or exclusionary practices are present.
+구조: 주어 Competitive environments / 동사 can exacerbate (sometimes가 수식) / 목적어 social tensions / 조건 particularly when favoritism or exclusionary practices are present
+해석: 경쟁적인 환경은 때때로 사회적 긴장을 악화시킬 수 있는데, 특히 편애나 배제하는 관행이 있을 때 그렇습니다.
+[메모]
+둘째 문단의 However 뒤 문장이 근거입니다. exacerbate가 heightened로, favoritism or exclusionary practices가 favoring or excluding certain participants로 바뀌었습니다. C는 favorable이라는 비슷한 단어에 competition을 섞어 만든 함정입니다.
+
+@V 11tibyx
+exacerbate: 악화시키다
+tension: 긴장, 갈등
+favoritism: 편애
+exclusionary: 배제하는
+heighten: 높이다, 고조시키다
+
+@Q 19bmg92
+[보기별]
+A (정답): 2문단이 경쟁 환경에서 생기는 문제를 말하고, 3문단은 Sport for Peace 같은 해결 노력을 소개합니다.
+B (오답): 2문단은 이론을 제시하지 않고, 3문단도 무언가를 반박하지 않습니다.
+C (오답): 3문단은 2문단의 생각을 뒷받침하는 증거가 아니라 문제에 대한 대응입니다.
+D (오답): 3문단은 새로운 문제가 아니라 사회 변화를 위한 노력과 관람의 긍정적 역할을 다룹니다.
+[근거]
+근거 문장: Despite these issues, many initiatives aim to use sports as a platform for social change.
+구조: 양보 Despite these issues (2문단의 문제들을 가리킴) / 주어 many initiatives / 동사 aim / 목적어 to use sports as a platform for social change
+해석: 이런 문제들에도 불구하고 많은 계획이 스포츠를 사회 변화의 발판으로 삼으려 합니다.
+[메모]
+3문단 첫 문장의 Despite these issues가 2문단의 문제를 받으며 두 문단을 잇습니다. 이어서 conflict resolution을 목표로 하는 프로그램이 나오므로 '문제를 다루는 방법'입니다. D는 challenges라는 말 때문에 끌리지만 3문단에 새로운 문제는 나오지 않습니다.
+
+@V 19bmg92
+initiative: (새로운) 계획, 운동
+platform: 발판, 수단
+contradict: 반박하다, 모순되다
+address a problem: 문제를 다루다
+
+@Q 1xvnqhh
+[보기별]
+A (오답): 편애를 없애는 것이 목표라는 말은 없습니다. 목표는 갈등 해결입니다.
+B (오답): 프로 선수를 대상으로 한다는 내용은 없습니다.
+C (정답): 팀워크를 기르는 활동과 협력적인 스포츠 행사로 갈등 해결에 집중한다고 했습니다.
+D (오답): 지역 사회에서만 효과가 있다는 말은 없습니다. only 같은 강한 표현을 조심해야 합니다.
+[근거]
+근거 문장: One such initiative is the Sport for Peace program, which focuses on conflict resolution through teambuilding activities and collaborative sports events.
+구조: 주어 One such initiative / 동사 is / 보어 the Sport for Peace program / 관계절 which focuses on conflict resolution (through teambuilding activities and collaborative sports events: 수단)
+해석: 그런 계획 중 하나가 Sport for Peace 프로그램인데, 이 프로그램은 팀워크를 기르는 활동과 협력적인 스포츠 행사를 통해 갈등 해결에 초점을 맞춥니다.
+[메모]
+focuses on conflict resolution through teambuilding activities가 보기 C의 uses team-building exercises to address conflicts로 거의 그대로 바뀌었습니다. A는 2문단의 favoritism을 끌어와 만든 함정입니다.
+
+@V 1xvnqhh
+conflict resolution: 갈등 해결
+team-building: 팀워크를 기르는
+collaborative: 협력적인
+eliminate: 없애다
+
+@Q 3s3x05
+[보기별]
+A (오답): 이 행사들이 사람들을 하나로 묶는다고 했으므로 영향이 적다는 것은 반대입니다.
+B (정답): 올림픽과 월드컵은 관람과 팬 활동이 여러 나라 사람들을 하나로 묶는다는 예로 나옵니다.
+C (오답): 선수들의 이야기가 관중에게 영감을 준다고 했으므로 선수만 이익을 본다는 것은 틀립니다.
+D (오답): 경쟁의 성격이 아니라 화합(global harmony)을 강조합니다.
+[근거]
+근거 문장: Major international sports events like the Olympics or the World Cup serve as opportunities for nations to come together and share common goals.
+구조: 주어 Major international sports events (like the Olympics or the World Cup이 예시) / 동사 serve as / 보어 opportunities / to부정사 for nations to come together and share common goals (의미상 주어 for nations)
+해석: 올림픽이나 월드컵 같은 주요 국제 스포츠 행사는 여러 나라가 함께 모여 공동의 목표를 나누는 기회가 됩니다.
+[메모]
+바로 앞 문장 "Spectatorship and fandom also play significant roles in uniting people."의 예시입니다. nations to come together와 global harmony가 보기 B의 unite people globally로 바뀌었습니다. D는 sports events라는 말에서 경쟁을 떠올리게 하는 함정입니다.
+
+@V 3s3x05
+spectatorship: 관람
+fandom: 팬 활동, 팬층
+adversity: 역경
+foster: 기르다, 키우다
+collective: 집단의, 공동의
+
+@V 1yrxjdd
+dynamic stretching: 동적 스트레칭
+range of motion: 운동 범위
+prime: 준비시키다
+coordination: 협응력
+neuromuscular: 신경근의
+
+@V 1yke0zh
+impair: 손상시키다, 약화하다
+activation: 활성화
+stiffness: 뻣뻣함, 경직도
+generate force: 힘을 내다
+temporarily: 일시적으로
+
+@V gbireg
+post-exercise: 운동 후에
+recovery: 회복
+flexibility: 유연성
+diminished: 줄어든
+vertical jump: 수직 점프
+
+@V v736s0
+one-size-fits-all: 모든 경우에 똑같이 적용하는
+variable: 변수
+optimize: 최적화하다
+readiness: 준비 상태
+underscore: 강조하다
+
+@Q r75vko
+[보기별]
+A (오답): [A] 앞은 시합 전 정적 스트레칭의 단점이라, 운동 후에 유용하다는 내용이 나오기도 전에 회복의 예가 먼저 나오게 됩니다.
+B (정답): 운동 후 정적 스트레칭이 회복을 돕는다는 문장 바로 뒤에서, 훈련 후 스트레칭하는 수영 선수의 예가 그 내용을 뒷받침합니다.
+C (오답): [C] 앞은 동적 스트레칭의 협응력 효과라서 정적 스트레칭의 예와 이어지지 않습니다.
+D (오답): [D] 앞은 글 전체를 정리하는 결론이라 구체적인 예가 들어갈 자리가 아닙니다.
+[근거]
+근거 문장: There is, however, a key qualification to this contrast: While static stretching may be detrimental before exertion, it remains valuable post-exercise, aiding in recovery and flexibility maintenance.
+구조: There is + 주어 a key qualification / 콜론 뒤 설명: 양보 While static stretching may be detrimental before exertion / 주어 it / 동사 remains / 보어 valuable / 때 post-exercise / 분사구 aiding in recovery and flexibility maintenance
+해석: 하지만 이 대조에는 중요한 단서가 있습니다. 정적 스트레칭은 운동 전에는 해로울 수 있지만, 운동 후에는 회복과 유연성 유지를 도와 여전히 유용합니다.
+[메모]
+넣을 문장의 after intense training sessions와 relieve muscle tightness가 앞 문장의 post-exercise, aiding in recovery와 짝을 이룹니다. 일반적인 주장 뒤에 구체적인 예가 오는 구조입니다. [A]는 static stretches라는 말이 바로 앞에 있어 끌리지만, 그 문장은 시합 전 스트레칭의 단점에 관한 것입니다.
+
+@V r75vko
+relieve: 덜어 주다, 완화하다
+tightness: 뻣뻣함, 결림
+overuse injury: 과사용 부상
+qualification: 단서, 조건
+detrimental: 해로운
+exertion: (힘든) 운동, 노력
+
+@T d7w31i
+유럽 르네상스 시대(14세기에서 17세기 사이)에 화가들은 그림을 더 사실적으로 보이게 하는 기법을 개발했습니다. 그중 한 기법인 선원근법 덕분에 평평한 표면 위에 3차원 공간을 정확하게 묘사할 수 있었습니다. 화가들은 지평선 위의 소실점, 즉 평행선들이 모이는 배경 속 지점을 이용해 깊이감의 착각을 만들어 냈습니다. 사물은 이 지점에 가까워질수록 점점 더 작게 그려져 보는 사람에게서 더 멀리 있는 것처럼 보였습니다. 이것은 이전 유럽 미술에서 흔했던 평평한 2차원적 표현에서 크게 벗어난 것이었습니다. 또 다른 혁신은 명암법(키아로스쿠로)으로, 빛과 어둠의 강한 대비를 이용해 입체감을 주는 기법입니다. 이탈리아 화가 레오나르도 다빈치는 모나리자와 암굴의 성모 같은 작품에서 이 기법을 사용했습니다. 후자에서는 빛을 받은 주요 인물들이 배경에 있는 바위와 나무의 짙은 갈색 그림자와 대비를 이룹니다. 이 기법은 극적인 효과와 감정의 강렬함을 더해 보는 사람을 사로잡고 장면 속으로 끌어들였습니다. 또한 르네상스 시대에는 유화가 인기를 얻었습니다. 유화 물감은 템페라 물감보다 더 천천히 마르기 때문에, 화가들은 색을 섞고 겹쳐 칠해 질감을 더하고 색을 더 풍부하게 만들 수 있었습니다.
+
+@T 87d7k2
+스포츠는 서로 다른 배경을 가진 사람들 사이의 간극을 메워 사회 통합을 촉진할 수 있습니다. 스포츠에 참여하면 사회적 결속이 강해지고 다양한 집단 사이의 관계가 좋아질 수 있습니다.
+
+예를 들어 지역 축구 리그는 여러 민족 출신의 사람들을 한데 모으는 경우가 많아, 문화적 차이를 반기고 서로 존중하는 마음을 키우는 환경을 만들어 냅니다. 그러나 스포츠가 사회 통합에 미치는 영향에 어려움이 없는 것은 아닙니다. 경쟁적인 환경은 때때로 사회적 긴장을 악화시킬 수 있는데, 특히 편애나 배제하는 관행이 있을 때 그렇습니다.
+
+이런 문제들에도 불구하고 많은 계획이 스포츠를 사회 변화의 발판으로 삼으려 합니다. 그런 계획 중 하나가 Sport for Peace 프로그램인데, 이 프로그램은 팀워크를 기르는 활동과 협력적인 스포츠 행사를 통해 갈등 해결에 초점을 맞춥니다. 사회 통합에서 스포츠가 하는 역할은 직접 참여하는 데서 그치지 않습니다. 경기 관람과 팬 활동도 사람들을 하나로 묶는 데 큰 역할을 합니다. 올림픽이나 월드컵 같은 주요 국제 스포츠 행사는 여러 나라가 함께 모여 공동의 목표를 나누는 기회가 됩니다. 이런 행사에서 다양한 배경을 가진 선수들이 눈에 띄면서 세계적인 화합의 분위기가 생겨납니다. 이런 행사에서는 역경을 이겨 낸 선수들의 이야기가 자주 조명되어, 관중에게 영감을 주고 함께 해냈다는 공동의 성취감을 키워 줍니다.
+
+@T qhg6sv
+스트레칭은 오랫동안 체력 관리에 꼭 필요한 것으로 여겨져 왔으며, 유연성을 높이고 부상 위험을 줄인다고 널리 믿어져 왔습니다. 그러나 연구 결과는 더 미묘한 그림을 보여 주며, 특히 동적 스트레칭과 정적 스트레칭의 구분이 중요합니다. 운동 범위 전체에 걸쳐 조절된 부드러운 동작을 하는 동적 스트레칭은 근육을 활동에 대비시켜 운동 수행 능력을 높이는 것으로 보입니다. 반면 한 자세를 오래 유지하는 정적 스트레칭은 뒤이어 하는 운동의 수행을 방해하는 것으로 보입니다. 관련 연구에 따르면 정적 스트레칭은 일시적으로 근력을 떨어뜨릴 수 있는데, 이는 신경계를 통한 근육 활성화가 줄고 근육의 경직도가 낮아지기 때문인 것으로 보이며, 둘 다 힘을 내는 능력을 약화할 수 있습니다. 예를 들어 시합 전에 정적 스트레칭을 하는 선수들은 달리기 속도와 수직 점프 높이가 떨어지는 경우가 많습니다.
+
+하지만 이 대조에는 중요한 단서가 있습니다. 정적 스트레칭은 운동 전에는 해로울 수 있지만, 운동 후에는 회복과 유연성 유지를 도와 여전히 유용합니다. 한편 동적 스트레칭은 몸을 신체적으로 준비시킬 뿐 아니라 협응력과 신경근 효율도 높일 수 있습니다. 이런 기법에 대한 이해가 발전하면서 모든 경우에 똑같이 적용하는 스트레칭 방식에 의문이 제기되고 있으며, 시기와 상황과 종류가 신체 준비 상태와 장기적인 체력 결과를 최적화하는 핵심 변수라는 점이 드러나고 있습니다.

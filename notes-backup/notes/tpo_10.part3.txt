@@ -1,0 +1,292 @@
+@Q hqshoi
+[보기별]
+A (오답): assembly와 소리가 비슷한 assemble(모으다)을 이용한 함정입니다.
+B (정답): 전교 집회가 아주 흥미로웠다는 말에 "학생들 모두 좋아했어요"라고 맞장구칩니다.
+C (오답): engaging과 비슷한 engaged를 썼지만 책 이야기라 관계없습니다.
+D (오답): school을 되풀이했지만 학기 시작 이야기라 관계없습니다.
+[근거]
+근거 문장: The school assembly was very engaging.
+구조: 주어 The school assembly / 동사 was / 보어 very engaging (흥미를 끄는)
+해석: 학교 집회가 정말 흥미로웠어요.
+[메모]
+평서문으로 감상을 말하면 동의하거나 덧붙이는 반응이 정답입니다. engaging(흥미로운)이 enjoyed(즐겼다)로 이어져 자연스럽습니다. A와 C는 assembly와 assemble, engaging과 engaged처럼 소리를 겹친 함정입니다.
+
+@Q swtzre
+[보기별]
+A (정답): 새 과학 도서관이 어디인지 묻자 "사실 바로 우리 앞에 있어요!"라고 위치를 알려 줍니다.
+B (오답): 더 편한 장소를 찾고 있다는 말이라 도서관 위치를 알려 주지 않습니다.
+C (오답): 교과서 2장은 내용의 위치라 건물 위치와 관계없습니다. science에서 교과서를 떠올리게 하는 함정입니다.
+D (오답): No로 시작해 책을 반납했다는 말이라 관계없습니다. library에서 나온 함정입니다.
+[근거]
+근거 문장: Any idea where the new science library is?
+구조: (Do you have) Any idea가 줄어든 형태 / 간접의문문 where the new science library is (where + 주어 + 동사의 평서문 어순)
+해석: 새 과학 도서관이 어디 있는지 아세요?
+[메모]
+Any idea where ~?는 Do you have any idea where ~?를 줄인 말로, 실제로는 Where 질문과 같습니다. 정답의 right in front of us가 장소를 알려 줍니다. 간접의문문이라 Yes나 No로 답할 수도 있지만 D는 뒷말이 엉뚱합니다.
+
+@Q 7gcisc
+[보기별]
+A (오답): 책을 여러 번 읽었다는 말이라 선택 과제 이야기와 관계없습니다.
+B (정답): 교수님이 선택 과제를 말씀했다고 확신하는 상대에게 "그래서 이메일로 여쭤봤어요"라며 확인 중이라고 알려 줍니다.
+C (오답): optional과 비슷한 options를 이용한 함정입니다.
+D (오답): mentioned와 비슷한 mentioning을 이용한 함정이고 they가 가리키는 대상도 없습니다.
+[근거]
+근거 문장: I was sure the professor mentioned an optional assignment.
+구조: 주어 I / 동사 was / 보어 sure / (that)절 the professor mentioned an optional assignment (be sure that = ~라고 확신하다)
+해석: 교수님이 선택 과제를 말씀하셨다고 확신했는데요.
+[메모]
+I was sure ~는 과거형이라 "확신했는데 지금은 헷갈린다"는 느낌을 줍니다. 그래서 교수님께 물어봤다는 B가 자연스럽게 이어지고, him은 the professor를 가리킵니다. C와 D는 질문 속 단어를 변형한 소리 함정입니다.
+
+@Q pl0aqt
+[보기별]
+A (오답): 설탕 이야기는 없습니다.
+B (오답): 커피 이야기는 없습니다.
+C (정답): 의사가 운동을 더 해야 한다고 했다고 여자가 직접 말했습니다.
+D (오답): 잠 이야기는 없습니다.
+[근거]
+근거 문장: The doctor said I need to exercise more.
+구조: 주어 The doctor / 동사 said / 목적어 (that) I need to exercise more
+해석: 의사가 나보고 운동을 더 해야 한대.
+[메모]
+여자의 첫 대답에 답이 그대로 나옵니다. need to exercise more가 Get more exercise로 바뀌었습니다. 이어지는 마라톤 이야기는 그 조언이 이상하다는 것을 보여 주는 내용이지 다른 조언이 아닙니다.
+
+@Q f7btll
+[보기별]
+A (오답): 약을 달라고 한 적은 없습니다.
+B (정답): 의사가 착각한 것 같아 그 점을 지적했다(called her out on it)고 했으므로 의사의 말에 반대했습니다.
+C (오답): 고마워하기는커녕 의사가 다른 환자와 헷갈렸다고 생각합니다.
+D (오답): 새 의사를 찾자는 것은 남자의 제안이고, 여자는 동의했을 뿐 아직 바꾸지 않았습니다.
+[근거]
+근거 문장: But when I called her out on it, she insisted that she was right.
+구조: 연결어 But / 때 when I called her out on it (call someone out on something = ~의 잘못을 지적하다) / 주어 she / 동사 insisted / 목적어 that she was right
+해석: 그런데 내가 그걸 지적하니까 의사는 자기가 맞다고 우기더라.
+[메모]
+call out은 "잘못을 대놓고 지적하다"라는 뜻으로, 의사의 조언에 이의를 제기했다는 말입니다. I have never been in better shape도 그 조언에 동의하지 않는 마음을 보여 줍니다. D는 대화 끝의 Time to find a new doctor와 Agreed만 듣고 고르면 걸리는 함정입니다.
+
+@Q uny743
+[보기별]
+A (오답): 신호등을 고치고 있다는 말은 없습니다. traffic lights라는 단어에서 나온 함정입니다.
+B (오답): 둘러보기 좋은 동네라서가 아니라 조심해야 할 곳의 예로 들었습니다.
+C (정답): 붐비는 교차로에서 조심해야 한다는 남자의 말에 그 예로 Main Street와 George Street가 만나는 곳을 들었으므로 자전거 타기에 위험할 수 있습니다.
+D (오답): 대여점은 대학 근처에 있다고 했습니다.
+[근거]
+근거 문장: Yeah, like where Main Street meets George Street.
+구조: 맞장구 Yeah / like (예를 들면) + 장소 where Main Street meets George Street (where절이 장소를 나타냄)
+해석: 맞아, Main Street랑 George Street가 만나는 곳처럼 말이야.
+[메모]
+like는 "예를 들어"라는 뜻으로, 바로 앞 남자의 말 some intersections get pretty busy ... need to be careful의 예를 드는 것입니다. 앞 문장과 이어서 들어야 풀리는 추론 문제이고, A는 traffic lights만 듣고 고르면 걸리는 함정입니다.
+
+@Q glqqfw
+[보기별]
+A (오답): 부모님께 전화하라는 말은 없습니다.
+B (오답): 자전거를 고친다는 말은 없습니다. 자전거는 빌릴 계획입니다.
+C (정답): 대학 근처 대여점이 늘 아주 바쁘다고 했으므로 서둘러 예약해야 한다는 뜻입니다.
+D (오답): 캠퍼스 투어 이야기는 없습니다.
+[근거]
+근거 문장: They are always very busy.
+구조: 주어 They (= 대학 근처 자전거 대여점) / 동사 are / 빈도 always / 보어 very busy
+해석: 거기는 늘 아주 바빠.
+[메모]
+남자는 "예약하라"고 직접 말하지 않고 always very busy로 서둘러야 한다는 뜻을 전합니다. 이어지는 get on it(바로 처리하다)도 빨리 예약해야 한다는 흐름을 확인해 줍니다. 대화에 나온 부모님이나 대학이라는 말만 듣고 A나 D를 고르지 않도록 합니다.
+
+@Q 1anpee9
+[보기별]
+A (오답): 툰드라에서 잘 자라는 식물 이야기는 없습니다.
+B (오답): 미생물이 온실가스를 내놓는다는 설명은 연구가 필요한 배경이고, 기후 변화를 악화시킨다는 결론은 직접 말하지 않습니다(possible rise라고만 했습니다).
+C (정답): so 뒤의 결론 문장에서 연구자들이 정교한 모델과 미생물 종 데이터로 되먹임 고리를 이해하려 한다고 했으므로, 이 정답 키는 영구 동토층을 연구하는 방법을 중심 내용으로 봅니다.
+D (오답): 이산화탄소와 메탄은 예로 나열되었을 뿐 둘의 배출량을 비교하지 않습니다.
+[근거]
+근거 문장: Permafrost stores roughly twice as much carbon as the atmosphere, so researchers use sophisticated models and data about microbial species to understand the feedback loops and the possible rise in atmospheric greenhouse gases.
+구조: 주어 Permafrost / 동사 stores / 목적어 roughly twice as much carbon as the atmosphere (배수 + as much ~ as) + so + 주어 researchers / 동사 use / 목적어 sophisticated models and data about microbial species / 목적 to understand the feedback loops and the possible rise in atmospheric greenhouse gases
+해석: 영구 동토층에는 대기보다 약 두 배 많은 탄소가 저장되어 있어서, 연구자들은 정교한 모델과 미생물 종에 관한 데이터를 이용해 되먹임 고리와 대기 중 온실가스가 늘어날 가능성을 이해하려 합니다.
+[메모]
+정답 C는 마지막 문장의 sophisticated models and data를 advanced methodologies로 바꾼 것입니다. 다만 강의의 대부분이 동토층이 녹으며 미생물이 온실가스를 내놓는 과정이라 B가 가장 강한 오답입니다. 이 문제는 앞의 설명을 배경으로 보고 so 뒤의 연구 이야기를 결론으로 본 것이니, 같은 유형에서는 마지막 결론 문장을 꼭 확인하세요.
+
+@Q 1dgmsqn
+[보기별]
+A (정답): 동토층에 대기의 두 배쯤 되는 탄소가 있다는 말은 동토층이 녹을 경우 영향이 얼마나 클 수 있는지 보여 줍니다.
+B (오답): 연구비를 늘리자는 주장은 없습니다.
+C (오답): 동토층 지역의 넓이가 아니라 저장된 탄소의 양을 말합니다.
+D (오답): 대기에 탄소가 부족하다는 뜻이 아니라 동토층에 그만큼 많다는 비교입니다.
+[근거]
+근거 문장: Permafrost stores roughly twice as much carbon as the atmosphere, so researchers use sophisticated models and data about microbial species to understand the feedback loops and the possible rise in atmospheric greenhouse gases.
+구조: 주어 Permafrost / 동사 stores / 목적어 roughly twice as much carbon as the atmosphere (twice as much A as B = B의 두 배만큼의 A) / 결과 so researchers use ... to understand the feedback loops and the possible rise in atmospheric greenhouse gases
+해석: 영구 동토층에는 대기보다 약 두 배 많은 탄소가 저장되어 있어서, 연구자들은 정교한 모델과 미생물 종에 관한 데이터를 이용해 되먹임 고리와 대기 중 온실가스가 늘어날 가능성을 이해하려 합니다.
+[메모]
+숫자 비교(twice as much ~ as)는 규모를 강조할 때 쓰입니다. 같은 문장 끝의 the possible rise in atmospheric greenhouse gases가 그 탄소가 풀려나면 생길 영향을 말해 주므로 A가 맞습니다. C는 "양"을 "넓이"로 바꾼 함정이고, D는 비교 대상(atmosphere)을 거꾸로 해석한 함정입니다.
+
+@Q 1cnrslk
+[보기별]
+A (오답): 온실가스가 늘면 기온은 내려가지 않고 오히려 올라갑니다.
+B (오답): 녹는 과정이 계속 이어진다는 이야기라 동토층을 안정시킨다는 말과 반대입니다.
+C (정답): 기온이 오르면 동토층이 녹고 미생물이 온실가스를 내놓아 대기 중 온실가스가 늘 수 있으므로 지구 온난화 추세에 영향을 줄 수 있습니다.
+D (오답): 미생물 다양성이 줄어든다는 말은 없습니다. 오히려 잠자던 미생물이 활동을 시작합니다.
+[근거]
+근거 문장: These microbes decompose organic material and release greenhouse gases such as carbon dioxide and methane.
+구조: 주어 These microbes / 동사 decompose (목적어 organic material) and release (목적어 greenhouse gases) 병렬 / 예시 such as carbon dioxide and methane
+해석: 이 미생물들은 유기물을 분해하며 이산화탄소와 메탄 같은 온실가스를 내놓습니다.
+[메모]
+되먹임 고리(feedback loop)는 결과가 다시 원인을 키우는 순환입니다. 기온 상승, 동토층 해동, 미생물의 온실가스 배출, 다시 기온 상승으로 이어지므로 온난화 추세에 영향을 줍니다. A와 B는 이 순환의 방향을 반대로 본 함정입니다.
+
+@Q 1e6wx57
+[보기별]
+A (오답): 기후 변화를 완전히 이해하고 있다면 정교한 모델까지 쓸 필요가 없습니다. 연구가 계속 필요하다는 강의 내용과 반대입니다.
+B (정답): 동토층의 영향이 클 수 있어서 연구자들이 정교한 모델과 데이터로 살핀다고 했으므로, 이런 감시가 환경 문제에 대처하는 데 꼭 필요하다는 뜻이 담겨 있습니다.
+C (오답): 지역이 넓어서 감시가 비현실적이라는 말은 없습니다.
+D (오답): 전 세계에서 시행되어 효과를 보고 있다는 말은 없습니다.
+[근거]
+근거 문장: Permafrost stores roughly twice as much carbon as the atmosphere, so researchers use sophisticated models and data about microbial species to understand the feedback loops and the possible rise in atmospheric greenhouse gases.
+구조: 이유 Permafrost stores roughly twice as much carbon as the atmosphere / 연결어 so / 주어 researchers / 동사 use / 목적어 sophisticated models and data about microbial species (연구 수단) / 목적 to understand the feedback loops and the possible rise in atmospheric greenhouse gases
+해석: 영구 동토층에는 대기보다 약 두 배 많은 탄소가 저장되어 있어서, 연구자들은 정교한 모델과 미생물 종에 관한 데이터를 이용해 되먹임 고리와 대기 중 온실가스가 늘어날 가능성을 이해하려 합니다.
+[메모]
+so 앞뒤가 "영향이 클 수 있다, 그래서 연구한다"는 인과로 이어집니다. 연구자들이 정교한 도구까지 쓰는 이유가 대기 중 온실가스 증가 가능성 때문이므로 감시가 대응책 마련에 꼭 필요하다는 B를 추론할 수 있습니다. imperative는 "반드시 필요한"이라는 뜻의 어려운 단어이니 기억해 두세요.
+
+@Q o27o9v
+[보기별]
+A (정답): 외적 보상이 내재적 동기를 떨어뜨리는 과잉 정당화 효과를 정의하고, 실험과 시사점으로 설명합니다.
+B (오답): 보상의 긍정적 효과가 아니라 부정적 효과를 다룹니다.
+C (오답): 동기 심리학 이론의 역사적 변화는 다루지 않습니다. 1970년대 실험은 예시일 뿐입니다.
+D (오답): 내재적 동기를 높이는 방법을 제시하지 않습니다. 교육은 시사점으로만 나옵니다.
+[근거]
+근거 문장: The over-justification effect occurs when external rewards reduce intrinsic motivation.
+구조: 주어 The over-justification effect / 동사 occurs / 때 when external rewards reduce intrinsic motivation (주어 external rewards / 동사 reduce / 목적어 intrinsic motivation)
+해석: 과잉 정당화 효과는 외적 보상이 내재적 동기를 떨어뜨릴 때 일어납니다.
+[메모]
+첫 문장이 개념의 정의이자 주제입니다. external rewards reduce intrinsic motivation이 보기 A의 lowers intrinsic motivation through external incentives로 거의 그대로 바뀌었습니다. B는 rewards라는 말에서 좋은 효과를 떠올리게 하는 반대 함정입니다.
+
+@Q 1gvxgng
+[보기별]
+A (정답): 보상을 기대한 아이들이 나중에 자유 시간에 그림을 덜 그렸다는 실험은 과잉 정당화 효과의 실제 예입니다.
+B (오답): 보상이 수행을 높인다는 것이 아니라 오히려 흥미를 떨어뜨린다는 결과입니다.
+C (오답): 동기 심리학 분야의 역사를 소개하려는 것이 아닙니다.
+D (오답): 아이들이 창의적 활동을 좋아한다는 것을 보여 주려는 실험이 아닙니다.
+[근거]
+근거 문장: In a 1970s experiment, children who expected rewards for drawing later spent less time drawing during free time.
+구조: 시간 In a 1970s experiment / 주어 children (who expected rewards for drawing이 수식) / 동사 spent / 목적어 less time / 동명사 drawing (spend + 시간 + -ing) / 시간 during free time
+해석: 1970년대의 한 실험에서, 그림을 그리면 보상을 받으리라 기대한 아이들은 나중에 자유 시간에 그림 그리는 시간이 줄었습니다.
+[메모]
+개념을 정의한 직후 나오는 실험은 거의 언제나 그 개념의 예시입니다. less time drawing이 내재적 동기가 줄었다는 증거입니다. C는 1970s라는 연도 때문에 역사적 배경으로 착각하게 만드는 함정입니다.
+
+@Q c38wdf
+[보기별]
+A (오답): 더 즐거워지는 것이 아니라 오히려 흥미가 줄어듭니다.
+B (정답): 자율성에서 멀어진다고 느끼므로 활동이 스스로 고른 일이 아니라 해야 하는 일처럼 느껴집니다.
+C (오답): 더 어렵게 느껴진다는 말은 없습니다.
+D (오답): 개인적 성장 가능성 이야기는 없습니다.
+[근거]
+근거 문장: The decrease is connected to a perceived shift away from autonomy.
+구조: 주어 The decrease (= 동기의 감소) / 동사 is connected to (수동태) / 목적어 a perceived shift away from autonomy (perceived가 shift 수식, away from autonomy = 자율성에서 멀어지는)
+해석: 이런 감소는 자율성에서 멀어졌다고 느끼는 것과 관련이 있습니다.
+[메모]
+autonomy(자율성)가 핵심 단어입니다. 자율성에서 멀어진다는 것은 "내가 골라서 한다"는 느낌이 줄어든다는 뜻이고, 보기 B가 이를 less like a choice and more like an obligation으로 쉽게 풀었습니다. A는 보상이 있으면 더 즐거울 것이라는 상식에 기댄 함정입니다.
+
+@Q rtm83p
+[보기별]
+A (오답): 보상을 공정하게 나누는 문제는 나오지 않습니다.
+B (정답): 이미 즐기는 일에 보상을 주면 타고난 열정이 줄 수 있다고 했으므로, 교육과 경영에서는 내재적 동기를 살리는 것이 중요합니다.
+C (오답): 스스로 움직이는 사람을 리더로 뽑자는 말은 없습니다.
+D (오답): 그림은 실험 내용에서 나왔을 뿐 여가 시간을 주자는 말은 없습니다.
+[근거]
+근거 문장: The idea has implications for education and business because rewarding people for activities they already enjoy can reduce their natural enthusiasm over time.
+구조: 주어 The idea / 동사 has / 목적어 implications / 수식어 for education and business / 이유 because + 주어 rewarding people for activities (they already enjoy가 activities 수식) / 동사 can reduce / 목적어 their natural enthusiasm / 시간 over time
+해석: 이 개념은 교육과 경영에 시사하는 바가 있습니다. 사람들이 이미 즐기는 활동에 보상을 주면 시간이 지나면서 타고난 열정이 줄어들 수 있기 때문입니다.
+[메모]
+마지막 문장의 because 뒤가 근거입니다. natural enthusiasm(타고난 열정)이 intrinsic motivation을 바꿔 말한 것이고, 그것을 줄이지 말라는 경고는 곧 내재적 동기를 북돋워야 한다는 뜻입니다. D는 실험의 drawing을 painting으로 바꿔 끌어온 함정입니다.
+
+@P 9jt1zm
+Topic: The woman's morning runs
+1. Runs are going well, but the local park trails are hard to run on
+   - always stuck behind people or bumping into them (→ crowded)
+2. Main goal: just to be healthier
+3. Maybe the campus 5K race at the end of the semester
+   - it would be her first → still undecided
+4. Man: "I have faith in you."
+
+@P wlgp5v
+Topic: Choosing a club after the Student Activities Fair
+1. Man missed the fair → was working on a sociology paper
+2. Woman saw a debate club table → thought of him
+   - he was on the debate team in high school
+3. Man not interested: wants something that needs less brain power
+   - very difficult classes this semester
+   → the hiking club is "more up my alley"
+
+@P h6tet6
+Topic: Going to a rock festival
+1. Starts at 3 p.m. → man: "That's perfect."
+2. Extras: food trucks and a dance floor
+3. Both excited → plan to get there early for a good spot
+
+@P 1wqat83
+Topic: Campus shuttle schedule updates
+1. From next Monday: extended morning schedule, starting at 7 a.m.
+   → it used to start later than 7
+2. Two new stops: the Campus Art Museum, the Zimmerman Theater
+3. Reason: student feedback
+4. Check the updated schedule on the Transportation Office website
+
+@P 17g17w2
+Topic: A new online course platform
+1. From next week: readings, assignments, lecture slides all online
+2. Benefit: easier to stay organized, everything in one place
+3. To do: create an account by Friday, explore the layout and features
+4. Help: tutorial video on the homepage
+
+@P 1aqdetb
+Topic: Invitation to the Regional University Debate Championship
+1. When/where: Thursday, 7 p.m., Student Center Auditorium
+2. Hosting it for the second year in a row (→ also hosted it last year)
+3. Nordgren University vs. South Melville University
+4. Registration is free → sign up soon on the Debate Team website
+
+@P 4t2qfz
+Topic: Technological development of pottery
+1. Last time: pottery as art and its role in trade
+2. Potter's wheel (around 3500 BCE, Mesopotamia)
+   - spin and shape clay more quickly and evenly
+3. Updraft kilns: control oxygen during firing → affects the final color
+4. Very high-temperature kilns → stoneware, then porcelain
+   - porcelain: smooth white ceramic fired above 1,200 degrees Celsius
+
+@P a2vp69
+Topic: Why ice skating feels smooth (pressure melting)
+1. Blade pressure → thin layer of water between skate and ice
+   - this slippery film lets skaters move gracefully
+2. Elite skaters: develop techniques to control friction
+3. Same principle in glaciers
+   - pressure and melting → massive ice sheets move across landscapes
+
+@P 1qu6apu
+Topic: A strange recommendation from the woman's doctor
+1. Doctor: she needs to exercise more
+2. But she ran three marathons last year → never in better shape
+3. She thinks the doctor confused her with another patient
+   - she pointed it out, but the doctor insisted she was right
+4. Man: time to find a new doctor → woman agrees
+
+@P 6nexzd
+Topic: Renting bikes for the woman's visiting parents
+1. Parents visit before graduation weekend; fit but a little older
+2. Man: the area is flat → easy riding
+   - but some intersections are busy → be careful at traffic lights
+   - e.g., where Main Street meets George Street
+3. Hourly rental shop near the university, always very busy
+   → book soon ("get on it")
+
+@P y72dj0
+Topic: Thawing permafrost and greenhouse gases
+1. Permafrost: Arctic soil frozen for thousands of years
+2. Rising temperatures → permafrost thaws → dormant microbes become active
+3. Microbes decompose organic matter → release CO2 and methane
+4. Permafrost holds about twice as much carbon as the atmosphere
+   → researchers use sophisticated models + data on microbial species
+   → to understand feedback loops and a possible rise in greenhouse gases
+
+@P 1c187ue
+Topic: The over-justification effect
+1. Definition: external rewards reduce intrinsic motivation
+2. 1970s experiment: children who expected rewards for drawing
+   → later spent less free time drawing
+3. Cause: a perceived shift away from autonomy
+4. Implications for education and business
+   - rewarding activities people already enjoy → less natural enthusiasm over time

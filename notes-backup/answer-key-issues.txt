@@ -1,0 +1,107 @@
+## bank_b01
+bq6ces qbank:Reading:2026-01-21:complete-words:glacier-formation  "they carve out valleys and fjords, leave behind" (filled blank should be "leaving"; the ttm-69 copy ado54n has "leaving")
+1f5mf63 qbank:Reading:2026-01-21:complete-words:ttm-70-south-pacific-history  "Indigenous populations developed complete societies" (blank answer likely should be "complex"; the other copy 10sfmbu has "complex")
+w7k49i qbank:Reading:2026-01-23:complete-words:ttm-10-education-and-learning  "Informal learning environments" should be "In formal learning environments"; "students' understand of key concepts" (blank answer should be "understanding")
+1wdf4a qbank:Reading:2026-01-23:complete-words:ttm-15-energy-and-motion  "When an object move faster" (should be "moves")
+o4f5eh qbank:Reading:2026-01-23:complete-words:ttm-16-data-analysis-patterns  "while also estimate uncertainty" (should be "estimating")
+1x5b500 qbank:Reading:2026-01-28:complete-words:art-and-religion  "deeply in tertwined" (should be "intertwined")
+eoc2to qbank:Reading:2026-01-28:complete-words:ttm-21-home-consumption-habits  "using the stove to prepare meals and decorate spaces" (parallel form broken; "decorating")
+1b0prvm qbank:Reading:2026-01-28:complete-words:ttm-24-adaptive-home-habits  "replacing furniture and decorate spaces", "plan schedule" (should be "decorating", "plan schedules")
+dv3g83 qbank:Reading:2026-01-28:complete-words:ttm-30-entrepreneurial-business-growth  "securing capital, and identify market demand" (should be "identifying")
+w8joye qbank:Reading:2026-01-28:complete-words:ttm-33-human-evolution  "share a common ancestor ... and gradually develop" (should be "developed")
+1r5qlvz qbank:Reading:2026-01-28:complete-words:human-cognition-processes-2  "the many ways—including the particular way—that people interpret" (odd inserted phrase; first version 18jbw9g reads naturally)
+45vut9 qbank:Reading:2026-02-01:complete-words:urban-sanitation-history  "in fectious diseases" (should be "infectious")
+sjuvg4 qbank:Reading:2026-02-07:complete-words:ttm-74-tiger-territorial-behavior  "ofterhunting", "excellen night vision" (should be "Often hunting", "excellent")
+72772r qbank:Reading:2026-02-08:complete-words:understanding-mental-states  "These in quiries" (should be "inquiries")
+1nypulz qbank:Reading:2026-02-18:complete-words:classical-world-study  "the classical world in volves" (should be "involves")
+vrger3 qbank:Reading:2026-02-22:complete-words:human-cognition  extra clause "while people store and retrieve information in daily life" reads oddly (second version 1f3a9sf lacks it)
+1oy0js8 qbank:Reading:2026-02-24:complete-words:art-colonies  "The communal setting in the community" (redundant; part-2 version yyhoeu has "The communal environment")
+mzyqtq qbank:Reading:2026-03-03:complete-words:ttm-51-ecological-niches  "niche.Every unique depends on" (missing space and a noun, probably "Every unique species depends on")
+lkfotw qbank:Reading:2026-03-03:complete-words:ttm-52-plant-adaptations  "reproduce and manage for limited space" (probably "compete for limited space")
+sfe9yr qbank:Reading:2026-03-03:complete-words:ttm-57-molecular-bonds-and-reactivity  raw blank markup left in passage: "atoms [[b3] to achieve ... often aiming to]fill" (verb such as "tend" missing)
+rnix6h qbank:Reading:2026-03-03:complete-words:ttm-62-mercantilism  "minimizing the impose of raw materials" (should be "import")
+
+## bank_b03
+m8mux (qbank:Reading:(날짜 없음):read-an-academic-passage:tpo3-prehistoric-cave-art): question asks about "paragraphs 2 and 3" but the passage has only 2 paragraphs (purposes are in paragraph 1, techniques in paragraph 2); paragraph numbers in the question/options do not match the passage.
+1x8ar51 (qbank:Reading:(날짜 없음):read-an-academic-passage:tpo4-bioluminescent-organisms): question says "paragraph 2", but in this 2-paragraph version the non-animal (ghost fungus) part is inside paragraph 1; paragraph 2 is about ongoing research. Original 3-paragraph version had it as paragraph 2.
+r4my3w (qbank:Reading:(날짜 없음):read-an-academic-passage:tpo4-bioluminescent-organisms): question says medical imaging is "in the second paragraph", but in this version it is in paragraph 1.
+byyq8v (qbank:Reading:(날짜 없음):read-an-academic-passage:tpo5-stealth-technology-advancements): question asks about "the third paragraph" but the passage has no paragraph breaks (one block); answer refers to the part from "Despite its advantages..." to the end.
+9b8k35 (qbank:Reading:2026-02-03:read-an-academic-passage:dinosaur-feather-evolution): question asks about "paragraphs 2 and 3" but the passage is printed as a single paragraph with no breaks; answer explained using the Sinosauropteryx/Caudipteryx part as paragraph 2 and the "Researchers are now studying..." part as paragraph 3.
+
+## bank_b04
+cdrpr0 qbank:Reading:2026-02-23:read-an-academic-passage:synthetic-diamond-production: option D quotes "driven by their sustainability and affordability" but the passage says "driven by their affordability, sustainability, and ethical appeal" (quote does not match passage text; key C itself is fine).
+g6724u qbank:Reading:2026-02-25:read-an-academic-passage:parallel-computing-algorithms: question says "the sentence in paragraph 2", but all four option sentences are in paragraph 1 of this passage (passage has only 2 paragraphs; healthcare part is the end of paragraph 1). Key D is correct by content.
+w4bht0 qbank:Reading:2026-03-02:read-an-academic-passage:urban-green-spaces: question asks about "paragraphs 1 and 2" (key A: paragraph 2 adds a new benefit), but in the stored passage the health and environmental-sustainability parts are merged into paragraph 1 and paragraph 2 is the drawbacks part, so the key only fits the original paragraph breaks.
+kpddk3/1m3kb1p/13si39h/1oy0z0a/gowyqn qbank:Reading:2026-03-08:read-an-academic-passage:antimicrobial-resistance-challenges: existing explanations (기존 해설) are written in Chinese; keys look correct.
+
+## bank_b05
+qrwktu | qbank:Reading:2026-03-29:read-an-academic-passage:smart-textiles | Q asks about 'paragraph 3' (option B mentions 'paragraph 2') but the passage text shows only 2 paragraphs; the original paragraphs 1-2 seem merged.
+gfh3ck | qbank:Reading:2026-04-05:read-an-academic-passage:coral-reef-restoration | Q says Biorock is in 'the second paragraph', but in the displayed passage it is at the end of paragraph 1 (only 2 paragraphs shown; original paragraphs seem merged).
+
+## bank_b06
+hq3x6p | qbank:Reading:2026-05-06:read-an-academic-passage:health-informatics-impact | Q asks about "second paragraph" sentences 1-2, but in the stored passage the matching sentences ("This efficiency, however, introduces new complexities." + "Some critics argue...") sit inside paragraph 1; the paragraph break seems misplaced (should start at "This efficiency, however").
+1c3yhgz,1c0km12 | qbank:Reading:2026-05-09:read-an-academic-passage:civic-education | Questions refer to "paragraph 2" and "paragraph 3", but the stored passage is a single paragraph (paragraph breaks lost).
+
+## test_1
+test:1 Listening items with no prompt/script in the sheet (L&R #1 1nrd2n6, #2 1izg08x, #4 m0cwg5, #5 1j28mt9, #6 16stxxk, #9 23bq67, #10 mtpc2, #11 19he6p2, #33 1w2lu7z, #34 ea3psk, #35 p5hkci; Short Conversation #13 e6bb3n, #14 16bm3ps, #15 kf6y00, #16 j8v867, #17 1nzmgp0, #18 apaacx, #36 k6hmds, #37 15jsb14; Announcements #21-24 elo7bd, 1occn4e, 1dok6v, yjkbzs): 근거 uses the correct option sentence (or the line quoted in the question for #17), and the memo/정답 이유 say the script is missing. Replace these notes once scripts exist.
+test:1 Passages krrze8 (#21-22) and 1gyaisw (#23-24) are placeholders with no script: @T says no translation is available yet; @P outline lists only facts taken from the answer keys, marked "script not yet available".
+
+## test_2
+test:2 Listening #33-37 (1w2lu7z, ea3psk, p5hkci, k6hmds, 15jsb14): no script and no audioUrl in the stored test data (listening-2-q1..q5), so notes could not quote the prompt/conversation; 근거 uses the correct option sentence and the memo says the script is missing. Replace these notes once scripts exist.
+
+## tpo_10
+tpo:10 Listening #8 (1anpee9) "What is the podcast mainly about?": 정답 키 C(advanced methodologies)는 마지막 문장 하나만 반영함. 강의 대부분은 해동된 동토층의 미생물이 온실가스를 내놓는 과정이라 B(The role of microbes in worsening climate change)가 더 알맞아 보임. 키 확인 필요.
+tpo:10 Listening #7 (glqqfw) script 6nexzd: 마지막 줄 "Then you had better get on it."이 여자(Woman)의 말로 표기되어 있어, 질문(남자가 여자에게 제안)과 화자가 어긋남. 화자 표기 확인 필요(정답 C는 유지 가능).
+
+## tpo_11
+tpo:11 Q 1km8qdu (Listening Announcements #17): key B "It is housed within the library" looks wrong; script says "We'll also have space in the library next term, so we'll be much easier to find" → implies the center is currently hard to find (C). Notes explain B per key but flag C.
+tpo:11 Q mofwk5 / 16a0gw7 (Listening Short Conversation #6, #7, passage z8es33): questions ask about "the man", but in the script the yoga-class complaint and the biology seminar lines are labeled "Woman:". Speaker labels or question wording are swapped; translation keeps the script labels.
+tpo:11 Q d13stq (Academic Talk #24, passage 434in6): question uses "She", but the script line is labeled "M:" (minor gender label mismatch).
+
+## tpo_12
+tpo:12 1zr76f (Listen and Response #1 "Where can I find the class notes?"): 표시 정답 A "After my class."는 장소 질문에 어색하고 B "Check on the class website."가 더 자연스러운 응답으로 보임. 해설은 표시 정답 A 기준으로 작성함.
+tpo:12 ie3ehy (Academic #30 문장 삽입 "The latter is concerned with ..."): 표시 정답 [B]에 넣으면 self-organization과 그 정의 문장(This is the process ...) 사이가 끊겨 어색함. [A]가 더 자연스러워 보임. 기존 해설도 이 점을 헷갈려 함. 해설은 표시 정답 B 기준으로 작성함.
+tpo:12 기존 해설의 정답 표기가 표시 정답과 다름(표시 정답이 내용상 맞음): 1veaznu #25 기존 "C" vs 표시 B / cq7ufv #26 기존 "D" vs 표시 B / 6u5tp2 #29 기존 "B" vs 표시 A / 1y8o2p #31 기존 "C" vs 표시 A / xh32qb #33 기존 "A" vs 표시 B.
+
+## tpo_13
+tpo:13 Reading #30 (wqezve): keyed answer A "The possible influence of emerging technologies" is not stated in the agenda; the keynote ("Futures in Global Education", "evolving landscape", "Education futurist") never mentions technology. A is only the best of four by time direction (future vs. existing/traditional/current). Consider rewording option A or the question.
+tpo:13 Writing #7 (17y0dtz): answer sentence "Did you happen to see it?" does not fit the prompt "I heard you visited the new Art Department exhibit last weekend." (the listener already visited it). Not an answer-key error, but the pair reads oddly.
+
+## tpo_14
+tpo:14 1mb4vme (Listen and Response #5): 보기 B 'Eight a.m. to eight p.m.'도 도서관이 여는 시각(오전 8시)을 직접 알려 주므로 정답 A와 함께 답이 될 수 있어 모호함. 표시된 정답 A 기준으로 해설함.
+
+## tpo_15
+tpo:15 idugs (Listening Academic Talk #1, marine snow "mainly discuss"): key C "The processes that produce it" is doubtful; most of the talk covers what marine snow does (feeds deep-sea life, moves carbon to the seafloor, removes ~10 billion tons of carbon a year), so A "Its effects on the atmosphere and ocean life" looks like the better answer.
+tpo:15 xvh7ai (permafrost talk script): "these thorny soils" is probably a transcription error for "these thawing soils"; the translation follows "thawing".
+
+## tpo_2
+tpo:2 P 8gkrf0 (Silk Road lecture script): "from silken spices to precious metals and artwork" looks like a transcription error for "from silk and spices ..."; answer keys are unaffected (translated as 비단과 향신료).
+
+## tpo_25
+tpo:25 dd9kd2 (Listening Announcement #19, P=1o61qhz): key D "To explain a change in dormitory policy", but the script only offers "a refresher on policies for trash and recycling" and mentions no change; B "To remind students of proper practices" fits the script better.
+
+## tpo_27
+tpo:27 1xko0xn (Listening L&R #8, "What did you think of the recent seminar?"): key B is fine, but C "The speaker was informative." is also a natural reply, so the item is ambiguous.
+tpo:27 1lfnqxz (Build a Sentence #7): answer sentence "Have nothing prepared for class." has no subject; it should be "I have nothing prepared for class."
+tpo:27 b6a6z0 (Build a Sentence #6): answer sentence "No she wasn’t able to make it." is missing the comma after No ("No, she wasn’t able to make it.").
+
+## tpo_3
+tpo:3 3kipna (Listen and Response #3): 'Just tell me if you don't understand.'에 대한 정답 C 'What is it you don't understand?'는 이해하지 못하는 사람이 뒤바뀐 응답이라 어색하고, 다른 보기(B 'OK, I don't understand.' 등)도 자연스럽지 않아 문항 점검 필요. 표시된 정답 C 기준으로 해설함.
+
+## tpo_4
+tpo:4 Q 10i2zzt (Listening Announcements #26, passage 1snn8fr): key B "Join the club" looks wrong; script only says "We hope you all can participate and make a difference!" about the bake sale → A "Participate in the bake sale". Notes explain B per key but flag A.
+tpo:4 Q 1fdau6 (Listen and Response #4, passage 14ayeba): prompt text "Wasn't your majoring in engineering?" is garbled; "your" should be a person's name (answer refers to "him"). Translated as "그 친구 공학 전공 아니었어?".
+tpo:4 passage 1snn8fr: script starts a sentence with "Event will be hosting ..." (likely "We will be hosting"); translated by sense.
+
+## tpo_5
+tpo:5 Listening #43 (1grolbq) "Why does the speaker mention the fragility of soap bubbles?": 강의 원문(ls5uxz)에 비눗방울의 연약함이나 구조를 흉내 내는 이야기가 전혀 없어 원문이 중간에서 잘린 것으로 보임. 정답 키 A는 그대로 설명했지만 근거 문장은 가장 가까운 문장(very thin surfaces)으로 대신함. 원문 보충 필요.
+tpo:5 Listening #44-47 (oj26vl, ttlqrh, 1mmyyt1, yq6i83) 인도천산갑 강의(1j97f1p): 원문과 음원이 없어 근거 문장 자리에 각 문항의 질문을 넣고, 해설은 문항·보기·기존 해설과 일반 지식으로 작성함. 개요(@P)도 문항을 바탕으로 쓴 것임. 원문이 들어오면 근거 문장·해설 다시 작성 필요.
+
+## tpo_6
+tpo:6 Listening #26 (b2vfzz): question text says "Juan Miró" but the lecture script says "Joan Miró" (typo in the question; answer key B is fine).
+
+## tpo_9
+tpo:9 Listening 2nd module #4 (37qfjl), #5 (5edx2j): questions say "the woman's computer" / "What does the woman regret?", but in script 1qkf3q3 the Man has the virus problem and says "I should have backed them up". Speaker labels or question wording should be swapped. Notes explain the keyed answers (B, B).
+tpo:9 Reading #25 (s905us): option D "The cafe probably has vegetarian options." is also inferable from "If their menu hasn't changed, you'll be fine"; keyed answer A is the closer paraphrase, but the item may look like it has two answers.
+tpo:9 Listening #17-18 (1407nqz): the speaker addressed as "Megan" who buys a dress is labeled "Man" in the script; possibly a label error (not an answer-key problem).
+

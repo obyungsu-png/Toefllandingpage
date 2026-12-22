@@ -1,0 +1,224 @@
+@Q ba131v
+[보기별]
+A (정답): 첫 문장에서 월간 잡지 구독을 확인해 드리게 되어 기쁘다고 했으므로 구독 확인이 목적입니다.
+B (오답): 구독을 취소하는 것이 아니라 새로 시작된 구독을 확인해 줍니다.
+C (오답): 결제를 요청하는 말은 없습니다. 오히려 디지털 콘텐츠는 추가 비용이 없다고 했습니다.
+D (오답): 배송 오류나 사과에 관한 내용은 없습니다. 첫 호가 6월 1일에 도착한다는 안내만 있습니다.
+[근거]
+근거 문장: We are pleased to confirm your subscription to our monthly magazine.
+구조: 주어 We / 동사 are pleased (기쁘다) / to confirm + 목적어 your subscription (to our monthly magazine이 수식)
+해석: 저희 월간 잡지 구독을 확인해 드리게 되어 기쁩니다.
+[메모]
+이메일의 목적은 첫 문장에 바로 나옵니다. confirm your subscription이 보기 A에 그대로 옮겨졌습니다. 같은 subscription이 들어간 B는 동사(cancel)만 바꾼 함정이니 동사까지 확인하세요.
+
+@Q 1gtm64h
+[보기별]
+A (오답): 접속 코드가 필요하다는 말은 없습니다.
+B (정답): 디지털 콘텐츠를 추가 비용 없이(at no additional cost) 이용할 수 있다고 했으므로 무료입니다.
+C (오답): 기간이 정해져 있다는 말은 없습니다. 구독자라면 받는 혜택입니다.
+D (오답): 광고가 없다는 말은 없습니다. exclusive(독점적인)를 exclude(빼다)와 헷갈리게 만든 함정입니다.
+[근거]
+근거 문장: As a subscriber, you'll also receive exclusive access to digital content at no additional cost.
+구조: 자격 As a subscriber (구독자로서) / 주어 you / 동사 will also receive / 목적어 exclusive access to digital content / 수식어 at no additional cost (추가 비용 없이)
+해석: 구독자로서 디지털 콘텐츠도 추가 비용 없이 독점적으로 이용하실 수 있습니다.
+[메모]
+at no additional cost가 보기 B의 free of charge로 바뀌었습니다. 무료라는 뜻은 at no cost, free of charge, complimentary 등으로 자주 바뀌어 나오니 묶어서 외워 두세요. D의 excludes는 exclusive와 철자가 비슷한 단어 함정입니다.
+
+@Q jmrc7s
+[보기별]
+A (오답): IT 팀은 문제가 생겼을 때 연락할 곳으로 나오므로 받는 사람이 아니라 보내는 쪽에 가깝습니다.
+B (정답): 대학 이메일, 네트워크 드라이브, 클라우드 저장소를 쓰는 사람들에게 미리 알리며 university community라는 말도 쓰므로 학생, 교수, 직원 모두에게 보낸 메일입니다.
+C (오답): 외부 업체는 함께 점검하는 상대로 언급될 뿐 받는 사람이 아닙니다.
+D (오답): 이미 문제를 겪은 사람만이 아니라 앞으로 점검의 영향을 받을 모든 사용자에게 미리 알리는 메일입니다.
+[근거]
+근거 문장: In the event that maintenance needs arise outside of the scheduled maintenance windows, we will do our best to give the university community advanced notice.
+구조: 조건 In the event that maintenance needs arise outside of the scheduled maintenance windows (~하는 경우에) / 주어 we / 동사 will do / 목적어 our best / 목적 to give the university community advanced notice (give + 대상 + 무엇)
+해석: 정해진 점검 시간 외에 점검이 필요해지는 경우에도 대학 구성원 여러분께 미리 알려 드리도록 최선을 다하겠습니다.
+[메모]
+받는 사람을 묻는 문제는 메일이 누구에게 무엇을 하라고 하는지 보면 풀립니다. 문서를 저장하고 일정을 조정하라는 안내, university email accounts, 그리고 the university community라는 표현이 대학 전체 구성원을 가리킵니다. D는 "If you experience issues"라는 문장 때문에 끌리지만, 그 문장은 앞으로 문제가 생기면 연락하라는 뜻입니다.
+
+@Q qav1f7
+[보기별]
+A (오답): 점검은 5월 22일로 예정되어 있을 뿐, 지금 서버가 꺼져 있다는 말은 없습니다.
+B (오답): 외부 업체(external provider)와 함께 점검한다고 했으므로 대학 IT 팀만 관리하는 것이 아닙니다.
+C (정답): 정해진 점검 시간 외에 점검이 필요해지는 경우를 대비해 미리 알리겠다고 했으므로, 때로는 예정에 없던 긴급 점검이 필요하다고 추론할 수 있습니다.
+D (오답): 사용자들의 불만이 많다는 말은 없습니다.
+[근거]
+근거 문장: In the event that maintenance needs arise outside of the scheduled maintenance windows, we will do our best to give the university community advanced notice.
+구조: 조건 In the event that + 절(주어 maintenance needs / 동사 arise / 수식어 outside of the scheduled maintenance windows) / 주절 we will do our best to give ... advanced notice
+해석: 정해진 점검 시간 외에 점검이 필요해지는 경우에도 대학 구성원 여러분께 미리 알려 드리도록 최선을 다하겠습니다.
+[메모]
+셋째 문단이 근거입니다. outside of the scheduled maintenance windows(정해진 점검 시간 밖)가 보기 C의 emergency maintenance로 바뀌었습니다. B는 둘째 문장의 "with our external provider"를 놓치면 고르기 쉬운 함정입니다.
+
+@Q 44up6r
+[보기별]
+A (오답): 문제가 생기면 사용자가 IT 팀에 연락하라고 했을 뿐, 문제를 알려 준다는 말은 없습니다.
+B (정답): 점검이 끝나면 다시 알림을 보내겠다고 했으므로 5월 22일 점검의 완료를 통보받습니다.
+C (오답): 보안과 안정성은 점검하는 이유로 언급될 뿐 따로 알려 준다는 말은 없습니다.
+D (오답): IT 팀에 연락하라는 말은 이 메일에 이미 있고, 연락 방법을 따로 알려 준다는 말은 없습니다.
+[근거]
+근거 문장: We will send out another notification when maintenance is complete.
+구조: 주어 We / 동사 will send out / 목적어 another notification / 때 when maintenance is complete (when절은 미래라도 현재시제)
+해석: 점검이 끝나면 다시 알림을 보내 드리겠습니다.
+[메모]
+질문의 be notified of가 메일의 send out another notification과 연결됩니다. when maintenance is complete가 보기 B의 the completion of the May 22 maintenance로 명사화되었습니다. A와 D는 바로 앞 문장 "If you experience issues, contact the IT team"을 섞어 만든 함정입니다.
+
+@Q 1ucimgw
+[보기별]
+A (오답): hide는 "숨기다"로 반대에 가까운 뜻입니다.
+B (정답): depict animals는 동물을 그려 보여 준다는 뜻이므로 show와 같습니다.
+C (오답): combine은 "합치다"로 뜻이 다릅니다.
+D (오답): move는 "움직이다"로 뜻이 다릅니다.
+[근거]
+근거 문장: Found in caves across Europe, Asia, and Africa, these artworks depict animals, human figures, and abstract symbols.
+구조: 분사구 Found in caves across Europe, Asia, and Africa (수동의 의미: 발견되는) / 주어 these artworks / 동사 depict / 목적어 animals, human figures, and abstract symbols (세 가지 나열)
+해석: 유럽, 아시아, 아프리카 곳곳의 동굴에서 발견되는 이 작품들은 동물, 사람의 모습, 추상적인 기호를 묘사합니다.
+[메모]
+주어가 artworks(미술 작품)이고 목적어가 그림의 대상(동물, 사람)이므로 depict는 "그려서 보여 주다"라는 뜻임을 알 수 있습니다. 보기를 넣어 읽으면 "these artworks show animals"만 자연스럽습니다. depict는 describe, portray, represent와 함께 묶어 외워 두세요.
+
+@Q 19tbvsd
+[보기별]
+A (오답): 동굴 벽화는 유럽, 아시아, 아프리카 곳곳에서 발견된다고 했으므로 이 두 곳에만 있는 것이 아닙니다.
+B (정답): 두 동굴이 가장 유명한 장소에 속한다(among the most famous sites)고 했습니다.
+C (오답): 교육 목적은 둘째 문단의 여러 이론 중 하나일 뿐 두 동굴과 연결되지 않습니다.
+D (오답): 신이나 조상의 영혼에 대한 말은 지문에 없습니다.
+[근거]
+근거 문장: The Lascaux Cave in France and the Altamira Cave in Spain are among the most famous sites.
+구조: 주어 The Lascaux Cave in France and the Altamira Cave in Spain / 동사 are / 보어 among the most famous sites (among + 최상급: 가장 ~한 것들 중 하나)
+해석: 프랑스의 Lascaux 동굴과 스페인의 Altamira 동굴은 가장 유명한 곳에 속합니다.
+[메모]
+among the most famous는 "가장 유명한 것들 중 하나"라는 뜻으로, 보기 B의 some of the most famous와 같은 표현입니다. A의 only는 among(~중 하나)과 정반대인 말이라 바로 지울 수 있습니다.
+
+@Q 1q73sht
+[보기별]
+A (오답): 첫 문단에서 동물, 사람의 모습, 추상적인 기호를 묘사한다고 했으므로 맞는 내용입니다.
+B (오답): 둘째 문단에서 사냥 의식을 포함해 여러 목적이 있었다고 했으므로 맞는 내용입니다.
+C (오답): 셋째 문단에서 황토와 숯 같은 천연 색소를 썼다고 했으므로 맞는 내용입니다.
+D (정답): 유럽, 아시아, 아프리카 곳곳에서 발견된다고만 했고 주로 유럽에 있다는 말은 없습니다.
+[근거]
+근거 문장: Found in caves across Europe, Asia, and Africa, these artworks depict animals, human figures, and abstract symbols.
+구조: 분사구 Found in caves across Europe, Asia, and Africa (세 대륙을 나란히 나열) / 주어 these artworks / 동사 depict / 목적어 animals, human figures, and abstract symbols
+해석: 유럽, 아시아, 아프리카 곳곳의 동굴에서 발견되는 이 작품들은 동물, 사람의 모습, 추상적인 기호를 묘사합니다.
+[메모]
+EXCEPT 문제는 보기를 하나씩 지문과 맞춰 지웁니다. A와 D가 모두 이 문장에서 나오는데, D의 mostly(주로)는 지문에 없는 정보입니다. 유명한 두 동굴이 모두 유럽(프랑스, 스페인)에 있어서 D가 맞는 말처럼 느껴지는 것이 함정입니다.
+
+@Q m8mux
+[보기별]
+A (오답): 셋째 문단은 동물의 예가 아니라 도구와 색소, 즉 만드는 방법을 다룹니다.
+B (오답): 셋째 문단은 둘째 문단의 이론을 반박하지 않습니다. 목적이 여전히 수수께끼라고 했을 뿐입니다.
+C (정답): 둘째 문단은 벽화를 그린 목적에 대한 이론을, 셋째 문단은 뼈, 돌, 나무 도구와 천연 색소 같은 제작 방법을 설명합니다.
+D (오답): 셋째 문단도 같은 동굴 벽화를 다루고, 다른 종류의 미술은 나오지 않습니다.
+[근거]
+근거 문장: The techniques used to create cave art were advanced for the time.
+구조: 주어 The techniques (used to create cave art가 techniques를 뒤에서 수식) / 동사 were / 보어 advanced / 수식어 for the time (그 시대치고는)
+해석: 동굴 벽화를 만드는 데 쓰인 기법은 그 시대치고는 발전된 것이었습니다.
+[메모]
+문단 관계 문제는 각 문단의 첫 문장을 비교하면 됩니다. 둘째 문단은 "cave art served various purposes"(목적), 셋째 문단은 "The techniques used to create cave art"(만드는 방법)로 시작합니다. B는 셋째 문단 끝의 mystery를 반박으로 오해하게 만드는 함정입니다.
+
+@Q zky04a
+[보기별]
+A (오답): 높은 기술은 기법이 발전했다는 앞부분의 내용이고, 닿기 어려운 장소와 연결된 말이 아닙니다.
+B (정답): 닿기 어려운 곳에 그렸다는 것은 그림을 그리는 일이 의도적인 행위(deliberate act)였음을 보여 준다고 했습니다.
+C (오답): 신을 표현했다는 말은 없습니다. 종교적 의미는 둘째 문단의 이론 중 하나입니다.
+D (오답): 오늘날 작품을 찾기 어렵다는 것이 아니라 당시에 일부러 그런 곳에 그렸다는 뜻입니다.
+[근거]
+근거 문장: The placement of the art in hard-to-reach areas suggests creating these images was a deliberate act.
+구조: 주어 The placement of the art in hard-to-reach areas / 동사 suggests / 목적어 (that) creating these images was a deliberate act (동명사 주어 creating these images + was + 보어)
+해석: 닿기 어려운 곳에 그림을 둔 것은 이런 그림을 그리는 일이 의도적인 행위였음을 보여 줍니다.
+[메모]
+deliberate(의도적인)가 보기 B의 intentional로 바뀌었습니다. 일부러 힘든 곳까지 가서 그렸다면 그만큼 의미가 있었다는 뜻이라 meaningful도 함께 들어갔습니다. D는 hard-to-reach를 "찾기 어렵다"로 바꿔 해석하게 만드는 함정입니다.
+
+@Q ts6nl6
+[보기별]
+A (오답): 계속 옮겨 다녀야 하는 것은 화전 농업의 단점이고, 농림업은 한곳에 더 오래 머물게 해 줍니다.
+B (정답): 농림업이 토양의 비옥함을 유지하고 생물 다양성을 돕는다고 그대로 나옵니다.
+C (오답): 현대 도구가 수확량을 늘리고 일손을 줄여 준다고 했으므로 도구가 덜 필요해진다는 말과 맞지 않습니다.
+D (오답): 지문은 농림업의 장점을 강조하므로 화전보다 덜 이롭다는 것은 반대입니다.
+[근거]
+근거 문장: Agroforestry helps maintain soil fertility and supports biodiversity, providing habitats for various species.
+구조: 주어 Agroforestry / 동사 helps (maintain soil fertility) and supports (biodiversity) 병렬 / 분사구 providing habitats for various species (생물 다양성을 돕는 방법)
+해석: 농림업은 토양의 비옥함을 유지하도록 돕고, 여러 생물에게 서식지를 제공해 생물 다양성을 뒷받침합니다.
+[메모]
+둘째 문단 둘째 문장이 보기 B와 거의 같습니다. A는 첫 문단의 화전 농업 설명(required constant movement)을 농림업에 잘못 붙인 함정이라, 두 농법의 특징을 나눠서 정리해 두어야 합니다.
+
+@Q r4umn0
+[보기별]
+A (오답): 오히려 한곳에 더 오래 머물 수 있게 되므로 옮겨 갈 필요가 줄어듭니다.
+B (정답): 한곳에 오래 머물면서 특정 장소와 연결된 전통 지식을 지킬 수 있다고 했습니다.
+C (오답): 합성 비료 이야기는 지문에 없습니다.
+D (오답): 지속 가능한 제품의 새 시장이 생긴다고 했으므로 경제적 기회는 늘어납니다.
+[근거]
+근거 문장: This approach allows communities to stay in one place longer, preserving traditional knowledge tied to specific locations.
+구조: 주어 This approach / 동사 allows / 목적어 communities / 목적격 보어 to stay in one place longer (allow + 목적어 + to부정사) / 분사구 preserving traditional knowledge (tied to specific locations가 knowledge 수식)
+해석: 이 방식 덕분에 공동체는 한곳에 더 오래 머물 수 있고, 특정 장소와 연결된 전통 지식을 지킬 수 있습니다.
+[메모]
+preserving traditional knowledge가 보기 B의 Preservation of traditional knowledge로 명사화되었습니다. A와 D는 지문 내용을 반대로 뒤집은 보기로, relocation(이주)과 economic opportunities(경제적 기회)가 지문에서 어느 방향으로 나왔는지 확인하면 지울 수 있습니다.
+
+@Q sjbfq3
+[보기별]
+A (오답): growth는 "성장"입니다. 더 많은 공동체가 받아들인다는 내용 때문에 끌리지만 뜻이 다릅니다.
+B (오답): confidence는 "자신감"으로 뜻이 다릅니다.
+C (정답): resilience는 어려움을 견디고 다시 일어서는 힘이라 toughness(강인함)와 가장 가깝습니다.
+D (오답): diversity는 "다양성"입니다. biodiversity라는 말이 지문에 나와서 끌릴 수 있습니다.
+[근거]
+근거 문장: Despite these challenges, the benefits of sustainable agriculture and economic opportunities are leading more communities to embrace agroforestry, showcasing the resilience of indigenous cultures.
+구조: 양보 Despite these challenges / 주어 the benefits of sustainable agriculture and economic opportunities / 동사 are leading / 목적어 more communities / 목적격 보어 to embrace agroforestry (lead + 목적어 + to부정사) / 분사구 showcasing the resilience of indigenous cultures
+해석: 이런 어려움에도 불구하고 지속 가능한 농업의 이점과 경제적 기회 덕분에 더 많은 공동체가 농림업을 받아들이고 있으며, 이는 원주민 문화의 회복력을 보여 줍니다.
+[메모]
+문장 앞의 Despite these challenges(이런 어려움에도 불구하고)가 단서입니다. 어려움 속에서도 적응해 나간다는 흐름이므로 resilience는 "견디는 힘"이라는 뜻이 됩니다. 형용사 resilient(잘 이겨 내는)와 함께 기억하세요.
+
+@Q 11lhl7t
+[보기별]
+A (오답): 현대 도구가 전통 방식을 복잡하게 만든다는 말은 없습니다. 전통과 새 방식의 균형 문제는 넷째 문단의 다른 이야기입니다.
+B (오답): 도구가 농림업을 실현 가능한 대안으로 만든다고 했으므로 필요 없다는 말과 반대입니다.
+C (오답): 현대 도구는 화전 농업이 아니라 농림업과 연결됩니다.
+D (정답): 현대 도구가 수확량을 늘리고 일손을 줄인다고 했으므로 그런 개선의 이유를 밝히려고 언급했습니다.
+[근거]
+근거 문장: Modern tools improve yields and reduce labor, making agroforestry a viable alternative.
+구조: 주어 Modern tools / 동사 improve (yields) and reduce (labor) 병렬 / 분사구 making agroforestry a viable alternative (make + 목적어 + 명사 보어: ~을 ...으로 만들다)
+해석: 현대 도구는 수확량을 늘리고 일손을 줄여 농림업을 실현 가능한 대안으로 만들어 줍니다.
+[메모]
+셋째 문단 마지막 문장이 근거이고, improve yields and reduce labor가 보기 D에 거의 그대로 나옵니다. 언급 이유 문제지만 실제로는 지문 문장을 거의 그대로 옮긴 보기가 정답입니다. A는 넷째 문단의 "Balancing traditional practices with new methods"를 도구 이야기로 잘못 연결한 함정입니다.
+
+@Q sekpfq
+[보기별]
+A (정답): 셋째 문단은 농림업으로의 변화를 돕는 경제적 요인을, 넷째 문단은 However로 시작해 그 변화의 어려움을 다룹니다.
+B (오답): 넷째 문단은 셋째 문단의 개념을 풀어 설명하는 것이 아니라 문제점을 제시합니다.
+C (오답): 이론을 뒷받침하는 증거가 아니라 반대 방향의 어려움입니다.
+D (오답): 셋째 문단에는 문제가 나오지 않으므로 넷째 문단이 그 문제의 예일 수 없습니다.
+[근거]
+근거 문장: However, these changes are not without challenges.
+구조: 연결어 However / 주어 these changes / 동사 are / 보어 not without challenges (이중 부정: 어려움이 없지 않다 = 어려움이 있다)
+해석: 하지만 이런 변화에 어려움이 없는 것은 아닙니다.
+[메모]
+넷째 문단 첫 문장의 However가 방향 전환 신호입니다. not without challenges는 "어려움이 없지 않다", 즉 어려움이 있다는 이중 부정 표현이라 보기 A의 introduces challenges와 맞습니다. D는 problem이라는 말로 헷갈리게 하지만 셋째 문단은 장점만 다룹니다.
+
+@S lbjj7q
+wanted to know 뒤의 what절은 간접의문문이라 "주어 I + 동사 liked"의 평서문 어순입니다(did I like가 아님). best는 liked 바로 뒤에서 "가장 좋아했다"를 만들고, about it(= the trip)은 맨 끝에 옵니다.
+
+@S 16nj4u4
+why 뒤는 간접의문문이라 "주어 we + 동사 have not tried"의 평서문 어순입니다(haven't we tried가 아님). 현재완료 부정은 have + not + 과거분사 tried 순서입니다.
+
+@S b7w7b2
+ask + 사람(me) + 간접의문문 순서이고, what 뒤는 "주어 our specific requirements + 동사 are"의 평서문 어순이라 동사 are가 맨 끝에 옵니다(what are our requirements가 아님).
+
+@S 1whyowy
+how 뒤는 "주어 we + 동사 were able to"의 평서문 어순입니다(how were we가 아님). be able to 뒤에는 동사원형 make가 오고, make a sale은 "판매를 성사시키다"라는 짝 표현입니다.
+
+@S esii00
+find out(알아내다) 뒤의 where절은 간접의문문이라 "주어 the materials + 동사 are stored"의 평서문 어순입니다. 자료는 보관되는 대상이므로 수동태 are stored를 쓰고, just는 동사 found 앞에 옵니다.
+
+@S 1i7aqiu
+whom은 전치사 to의 목적어인데, 의문사는 앞으로 나가고 전치사 to는 문장 끝에 남습니다. whom 뒤는 "주어 I + 조동사 will + 동사 give"의 평서문 어순입니다(will I give가 아님).
+
+@S xxq31q
+decide 뒤에 which topic이 이끄는 간접의문문이 옵니다. which topic이 주어 역할이라 바로 동사 is가 오고, 최상급 the most important가 보어가 됩니다.
+
+@S pgf216
+ask + 사람(me) + what절 순서이고, what 뒤는 "주어 I + 동사 thought"의 평서문 어순입니다(what did I think가 아님). 주절 asked에 맞춰 think도 과거형 thought를 씁니다.
+
+@S qx1jg8
+when 뒤는 "주어 you + 동사 were going"의 평서문 어순입니다(were you going이 아님). 주절이 과거(wanted)라서 간접의문문도 과거진행형 were going으로 시제를 맞춥니다.
+
+@S 6x1pcm
+be curious about(~을 궁금해하다)의 전치사 about 뒤에 where절이 명사처럼 옵니다. where 뒤는 "주어 I + 동사 learned"의 평서문 어순이고, learn 뒤에는 to부정사 to speak가 옵니다.

@@ -1,0 +1,293 @@
+@Q 16y919z
+[보기별]
+A (오답): delaying은 "늦추다"로, 회복 기간을 줄인다는 지문 내용과 반대입니다.
+B (정답): promote는 어떤 과정을 "촉진하다, 돕다"라는 뜻이라 supporting과 같습니다.
+C (오답): preventing은 "막다"로 반대 뜻입니다.
+D (오답): observing은 "관찰하다"로 뜻이 다릅니다.
+[근거]
+근거 문장: Advances in traumatology have highlighted the potential of electromagnetic fields (EMFs) in promoting bone healing.
+구조: 주어 Advances in traumatology / 동사 have highlighted / 목적어 the potential of electromagnetic fields (EMFs) / 수식어 in promoting bone healing (전치사 in + 동명사)
+해석: 외상학의 발전으로 전자기장(EMF)이 뼈의 치유를 촉진하는 잠재력이 주목받게 되었습니다.
+[메모]
+첫 문장이 근거이고, 뒤에 나오는 stimulate cellular activity, enhancing bone repair, accelerating healing이 모두 "치유를 돕는다"는 같은 방향입니다. 단어를 빼고 보기를 넣어 보면 supporting bone healing만 문맥에 맞습니다.
+
+@Q rdcxar
+[보기별]
+A (정답): EMF 치료가 기존 치료와 달리 비침습적이고 부작용이 적다고 했으므로, 기존 치료는 부작용이 상당하다는 뜻이 됩니다.
+B (오답): 비침습적인 것은 EMF 치료이고, 금속 삽입물과 뼈 이식은 오히려 침습적인 치료입니다.
+C (오답): 금속 삽입물과 뼈 이식 중 어느 쪽이 더 자주 쓰이는지는 나오지 않습니다.
+D (오답): 세포 활동을 자극하는 것은 EMF의 특징으로 나옵니다.
+[근거]
+근거 문장: Unlike traditional treatments such as metal implants and bone grafts, EMF therapy is non-invasive and produces few side effects.
+구조: 대조 Unlike traditional treatments (such as metal implants and bone grafts가 예시) / 주어 EMF therapy / 동사 is ... and produces (병렬) / 보어 non-invasive / 목적어 few side effects
+해석: 금속 삽입물이나 뼈 이식 같은 기존 치료와 달리 EMF 치료는 몸을 절개하지 않고 부작용도 거의 없습니다.
+[메모]
+첫 문단 넷째 문장의 Unlike 대조가 근거입니다. EMF 치료가 few side effects라면, 대조되는 기존 치료는 부작용이 있다는 것을 추론할 수 있습니다. B는 EMF 치료의 특징을 기존 치료에 붙인 함정이므로, Unlike 앞뒤의 주어를 꼭 구분하세요.
+
+@Q 4b0nwl
+[보기별]
+A (오답): 50퍼센트는 치유 속도가 빨라진 정도이지, EMF 치료가 쓰인 사례의 비율이 아닙니다.
+B (정답): 회복 기간을 최대 50퍼센트까지 줄였다는 연구 결과로 EMF 치료가 효과적임을 보여 줍니다.
+C (오답): 시간에 따라 효과가 어떻게 바뀌는지는 나오지 않습니다.
+D (오답): 오히려 자연 치유가 어려운 환자에게 큰 차이를 만든다고 했으므로 기존 치료를 선호한다는 것은 맞지 않습니다.
+[근거]
+근거 문장: One study showed that EMFs reduced recovery time by accelerating healing by up to 50 percent, a significant difference for patients with conditions that impede natural healing.
+구조: 주어 One study / 동사 showed / 목적어 that절(주어 EMFs / 동사 reduced / 목적어 recovery time / 방법 by accelerating healing by up to 50 percent) / 동격 a significant difference for patients (with conditions that impede natural healing)
+해석: 한 연구에서는 EMF가 치유를 최대 50퍼센트까지 앞당겨 회복 기간을 줄였는데, 이는 자연 치유를 방해하는 질환이 있는 환자에게 큰 차이입니다.
+[메모]
+첫 문단 마지막 문장이 근거이고, 바로 앞의 showed significant improvement와 함께 EMF 치료의 효과를 수치로 뒷받침합니다. A는 50 percent라는 숫자를 엉뚱한 대상(사례 비율)에 붙인 함정입니다.
+
+@Q 2pc3m2
+[보기별]
+A (오답): 성장 인자에 세포 성장과 회복에 필요한 단백질이 포함된다는 것은 이미 설명되어 있습니다.
+B (오답): 혈액 순환이 영양분 전달과 노폐물 제거를 돕는다는 것도 설명되어 있습니다.
+C (정답): 연구자들이 메커니즘들이 어떻게 상호 작용하는지 확실히 모른다고 했습니다.
+D (오답): 메커니즘을 방해하는 것이 무엇인지는 모르는 점으로 나오지 않습니다. impede는 첫 문단의 자연 치유와 관련해 나옵니다.
+[근거]
+근거 문장: Researchers are uncertain of how the mechanisms interact, the optimal parameters (frequency, intensity, duration) for therapies, and the relation between the amount of a treatment and the magnitude of the effect it produces.
+구조: 주어 Researchers / 동사 are / 보어 uncertain / 수식어 of + 목적어 세 개(how the mechanisms interact, the optimal parameters ..., the relation between A and B)
+해석: 연구자들은 메커니즘들이 어떻게 상호 작용하는지, 치료에 가장 알맞은 조건(주파수, 강도, 지속 시간)이 무엇인지, 치료의 양과 그 효과의 크기가 어떤 관계인지 확실히 알지 못합니다.
+[메모]
+둘째 문단 마지막 문장의 uncertain of 뒤에 모르는 것 세 가지가 나열되고, 그 첫 번째가 보기 C입니다. A와 B는 이미 설명된 내용을 모르는 것처럼 바꾼 함정이고, D는 첫 문단의 impede를 가져왔습니다.
+
+@Q fwnt66
+[보기별]
+A (오답): [A]에는 They가 가리킬 연구자들도, also가 덧붙일 내용도 아직 없습니다.
+B (오답): [B]는 메커니즘을 소개하기 시작하는 자리라서 의견 차이를 덧붙이기에는 이릅니다.
+C (오답): [C]에 넣으면 성장 인자와 혈액 순환이라는 두 의견 사이에 끼어들어 Some scientists ~ / Others ~의 짝이 깨집니다.
+D (정답): 연구자들이 확실히 모르는 점을 나열한 문장 뒤에 They also disagree로 의견이 갈리는 점을 더하는 것이 자연스럽습니다.
+[근거]
+근거 문장: Researchers are uncertain of how the mechanisms interact, the optimal parameters (frequency, intensity, duration) for therapies, and the relation between the amount of a treatment and the magnitude of the effect it produces.
+구조: 주어 Researchers / 동사 are / 보어 uncertain / 수식어 of + 모르는 점 세 가지 나열
+해석: 연구자들은 메커니즘들이 어떻게 상호 작용하는지, 치료에 가장 알맞은 조건(주파수, 강도, 지속 시간)이 무엇인지, 치료의 양과 그 효과의 크기가 어떤 관계인지 확실히 알지 못합니다.
+[메모]
+삽입 문장의 They는 바로 앞 문장의 Researchers를 가리키고, also disagree는 앞에 나온 불확실한 점에 다른 쟁점을 더한다는 신호입니다. 그래서 마지막 문장 뒤인 [D]가 답입니다. C는 Some scientists와 Others가 짝을 이루는 대조 구조를 끊어 버리는 함정입니다.
+
+@Q 1l6clrb
+[보기별]
+A (정답): 앞 문장의 주어 Green chemistry를 가리킵니다.
+B (오답): organic chemistry는 녹색 화학이 속한 더 큰 분야로 동격 설명에만 나옵니다.
+C (오답): resource management는 지문에 나오지 않습니다.
+D (오답): conservation biology도 지문에 나오지 않습니다.
+[근거]
+근거 문장: Green chemistry, an area of study within organic chemistry, aims to design products and processes that reduce or eliminate hazardous substances.
+구조: 주어 Green chemistry / 동격 an area of study within organic chemistry / 동사 aims / 목적어 to design products and processes / 관계절 that reduce or eliminate hazardous substances
+해석: 유기 화학 안의 한 연구 분야인 녹색 화학은 위험 물질을 줄이거나 없애는 제품과 공정을 설계하는 것을 목표로 합니다.
+[메모]
+첫 문장의 주어가 Green chemistry이고, 다음 문장의 This field는 그 주어를 이어받습니다. 지속 가능한 방식과 재생 자원을 장려한다는 내용도 녹색 화학의 목표와 맞습니다. B는 바로 앞에 붙어 있는 organic chemistry를 고르게 만드는 함정입니다.
+
+@Q 1om8kfw
+[보기별]
+A (오답): source는 "근원, 출처"로 뜻이 다릅니다.
+B (오답): damage는 "피해"로 반대 방향입니다.
+C (정답): breakthrough는 "획기적인 발전, 돌파구"라는 뜻이라 advancement와 같습니다.
+D (오답): revision은 "수정"으로 뜻이 다릅니다.
+[근거]
+근거 문장: One breakthrough is biodegradable plastics.
+구조: 주어 One breakthrough / 동사 is / 보어 biodegradable plastics
+해석: 획기적인 성과 하나는 생분해성 플라스틱입니다.
+[메모]
+첫 문단 셋째 문장이 근거입니다. 뒤에서 Another advancement is the use of catalysis라고 같은 구조로 다음 예를 소개하므로, breakthrough와 advancement가 같은 뜻으로 쓰였다는 것을 알 수 있습니다. 같은 역할을 하는 표현을 찾으면 어휘 문제를 쉽게 확인할 수 있습니다.
+
+@Q m0lp5r
+[보기별]
+A (오답): 어떤 제품에 쓸 수 있는지는 비교하지 않았습니다.
+B (오답): 생산 조건은 나오지 않습니다. composting conditions는 분해 조건입니다.
+C (정답): 기존 플라스틱은 분해되는 데 몇 세기가 걸리지만, 옥수수 전분 플라스틱은 퇴비 조건에서 몇 달 만에 분해된다고 했습니다.
+D (오답): 촉매는 생분해성 플라스틱과 별개의 발전으로 나옵니다.
+[근거]
+근거 문장: Biodegradable plastics, made from renewable materials like corn starch, can break down in months under composting conditions, reducing pollution and landfill burden.
+구조: 주어 Biodegradable plastics / 삽입 분사구 made from renewable materials like corn starch / 동사 can break down / 수식어 in months under composting conditions / 분사구 reducing pollution and landfill burden
+해석: 옥수수 전분 같은 재생 가능한 재료로 만든 생분해성 플라스틱은 퇴비 조건에서 몇 달 만에 분해되어 오염과 매립지 부담을 줄여 줍니다.
+[메모]
+앞 문장의 take centuries to decompose와 이 문장의 break down in months가 대조됩니다. 이 기간 차이가 보기 C의 length of time it can take for them to break down입니다. B는 composting conditions를 생산 조건으로 착각하게 만드는 함정입니다.
+
+@Q 1sdansq
+[보기별]
+A (오답): 위험 물질을 찾아낸다는 말은 없습니다.
+B (오답): 다른 촉매와 결합한다는 말은 없고, MOF 자체가 촉매로 쓰입니다.
+C (오답): 해로운 반응을 멈추는 것이 아니라 오염 물질을 무해한 화합물로 분해하는 반응을 돕습니다.
+D (정답): 오염 물질을 분해해 물과 공기 정화에 도움을 줄 수 있다고 했습니다.
+[근거]
+근거 문장: For example, they can be applied in the process of degrading pollutants into harmless compounds, which can aid in water and air purification.
+구조: 연결어 For example / 주어 they (= MOFs) / 동사 can be applied (수동태) / 수식어 in the process of degrading pollutants into harmless compounds / 관계절 , which can aid in water and air purification
+해석: 예를 들어 MOF는 오염 물질을 무해한 화합물로 분해하는 과정에 쓰일 수 있는데, 이는 물과 공기 정화에 도움이 됩니다.
+[메모]
+MOF를 소개한 문장 바로 뒤의 For example 문장이 근거입니다. water and air purification이 보기 D의 Making water and air cleaner로 바뀌었습니다. C는 degrading(분해하다)을 stopping(멈추다)으로 잘못 바꾼 함정입니다.
+
+@Q 6oe0g
+[보기별]
+A (정답): 물을 용매로 쓰면 촉매를 더 안전하게 만든다는 말은 없습니다. 촉매와 용매는 따로 소개됩니다.
+B (오답): 흔히 독성이 있는 유기 용매 대신 물을 쓴다고 했습니다.
+C (오답): 더 안전하고 지속 가능한 공정을 만든다고 했습니다.
+D (오답): 물속 반응이 유기 용매보다 빠르게 진행될 때가 있다고 했습니다.
+[근거]
+근거 문장: For example, using water as a solvent instead of organic solvents, which are often toxic, creates safer and more sustainable processes.
+구조: 연결어 For example / 주어 using water as a solvent instead of organic solvents (동명사구, which are often toxic가 organic solvents 보충 설명) / 동사 creates / 목적어 safer and more sustainable processes
+해석: 예를 들어 흔히 독성이 있는 유기 용매 대신 물을 용매로 쓰면 더 안전하고 지속 가능한 공정이 만들어집니다.
+[메모]
+지문 끝의 두 문장이 B, C, D의 근거입니다. safer라는 단어가 있어서 A가 맞아 보이지만, 더 안전해지는 것은 공정(processes)이지 촉매 생산이 아닙니다. In addition to catalysts로 화제가 용매로 바뀌었으니 두 개념을 섞지 않도록 주의하세요.
+
+@Q io7pai
+[보기별]
+A (오답): 움직임으로 전기를 만드는 것은 압전 소재입니다.
+B (정답): 온도 변화에 맞춰 추울 때는 따뜻하게, 더울 때는 시원하게 해 준다고 했습니다.
+C (오답): 심박수와 체온을 측정하는 것은 센서가 들어간 섬유입니다.
+D (오답): 전기 자극에 따라 색이 바뀌는 것은 또 다른 스마트 섬유입니다.
+[근거]
+근거 문장: One example is phase-change materials that adapt to temperature fluctuations, providing warmth when it is cold and cooling when it is hot.
+구조: 주어 One example / 동사 is / 보어 phase-change materials / 관계절 that adapt to temperature fluctuations / 분사구 providing warmth when it is cold and cooling when it is hot
+해석: 한 예는 상변화 소재로, 온도 변화에 맞춰 추울 때는 따뜻하게 해 주고 더울 때는 시원하게 해 줍니다.
+[메모]
+첫 문단 셋째 문장이 근거이고, adapt to temperature fluctuations가 보기 B의 Adapt to changes in temperature로 거의 그대로 옮겨졌습니다. 이 문단은 소재마다 기능이 다르므로 A, C, D처럼 다른 소재의 기능을 붙인 보기를 걸러 내야 합니다.
+
+@Q n33azo
+[보기별]
+A (오답): 세탁 가능성(washability)이 걱정거리로 나옵니다.
+B (오답): 비용(cost)이 걱정거리로 나옵니다.
+C (오답): 내구성(durability)이 걱정거리로 나옵니다.
+D (정답): 구하기 쉬운지(availability)는 문제점으로 나오지 않습니다.
+[근거]
+근거 문장: Durability, washability, and cost are significant concerns.
+구조: 주어 Durability, washability, and cost (세 명사 나열) / 동사 are / 보어 significant concerns
+해석: 내구성, 세탁 가능성, 비용이 큰 걱정거리입니다.
+[메모]
+둘째 문단 둘째 문장에 문제점 세 가지가 그대로 나열되어 있고, 개인정보 보호도 또 다른 걱정으로 나옵니다. 보기 D의 availability는 widespread adoption(널리 보급됨)에서 연상될 수 있지만 문제점 목록에는 없습니다.
+
+@Q jovbm5
+[보기별]
+A (오답): grow는 "기르다"로, harvest의 원래 뜻(수확하다)에서 연상되는 함정입니다.
+B (정답): harvest energy는 에너지를 "모으다, 얻다"라는 뜻이라 collect와 같습니다.
+C (오답): spin은 "돌리다, 실을 잣다"로 섬유와 관련된 함정입니다.
+D (오답): discover는 "발견하다"로 뜻이 다릅니다.
+[근거]
+근거 문장: Researchers are also exploring textiles that harvest energy from movement.
+구조: 주어 Researchers / 동사 are exploring / 목적어 textiles / 관계절 that harvest energy from movement
+해석: 연구자들은 움직임에서 에너지를 모으는 섬유도 연구하고 있습니다.
+[메모]
+첫 문단 중간 문장이 근거이고, 다음 문장에서 압전 소재가 기계적 압력을 받으면 전기를 만든다고 설명합니다. 곡식을 거둬들이듯 움직임에서 에너지를 거둬들인다는 비유이므로 collect가 맞습니다. C의 spin은 textiles라는 단어에 끌리게 만드는 함정입니다.
+
+@Q qrwktu
+[보기별]
+A (정답): Yet으로 시작해 앞에서 소개한 스마트 섬유에 대한 문제점(내구성, 세탁, 비용, 개인정보)을 제시합니다.
+B (오답): 장점을 더 자세히 설명하지 않고 반대로 문제점을 다룹니다.
+C (오답): 미래의 활용 분야는 앞부분에서 다룹니다.
+D (오답): 앞 내용을 요약하지 않습니다.
+[근거]
+근거 문장: Yet, integrating technology into textiles presents challenges.
+구조: 연결어 Yet (그러나) / 주어 integrating technology into textiles (동명사구) / 동사 presents / 목적어 challenges
+해석: 그러나 섬유에 기술을 접목하는 데에는 어려움이 따릅니다.
+[메모]
+이 지문은 두 문단으로 되어 있어, 문제의 paragraph 3은 Yet으로 시작하는 마지막 문단을 가리킵니다. challenges가 보기 A의 obstacles로 바뀌었고, 앞 문단의 여러 아이디어 전체에 대한 문제점입니다. B는 Yet이라는 전환 신호를 놓치면 고르기 쉬운 함정입니다.
+
+@Q i6kn45
+[보기별]
+A (오답): [A] 자리는 압전 소재로 전기를 만드는 이야기 뒤라 가구의 겉모습과 연결되지 않습니다.
+B (오답): [B]에 넣으면 스마트폰 충전 이야기 다음에 아직 색 변화가 나오지 않았는데 가구 이야기가 먼저 나옵니다.
+C (정답): 색이나 무늬를 바꿔 패션과 실내 디자인에 새 가능성을 연다는 문장 뒤에, 기분이나 계절에 따라 가구의 겉모습을 바꾸는 예가 오는 것이 자연스럽습니다.
+D (오답): [D]는 문제점을 다루는 문단이라 장점의 예가 들어갈 자리가 아닙니다.
+[근거]
+근거 문장: Moreover, smart textiles can be designed to change color or pattern based on electrical stimuli, opening up new possibilities for both fashion and interior design.
+구조: 연결어 Moreover / 주어 smart textiles / 동사 can be designed (수동태) / 목적 to change color or pattern based on electrical stimuli / 분사구 opening up new possibilities for both fashion and interior design
+해석: 게다가 스마트 섬유는 전기 자극에 따라 색이나 무늬가 바뀌도록 설계될 수 있어 패션과 실내 디자인 모두에 새로운 가능성을 열어 줍니다.
+[메모]
+삽입 문장의 furnishings(가구, 실내 장식)는 interior design과, change the appearance는 change color or pattern과 이어집니다. 앞의 Envision clothing that can charge your smartphone도 Imagine으로 시작하는 문장과 같은 방식으로 예를 들고 있어, 각 기능 뒤에 상상 예시가 붙는 구조임을 알 수 있습니다.
+
+@V 16y919z
+traumatology: 외상학
+electromagnetic field: 전자기장
+promote: 촉진하다
+therapeutic: 치료의
+
+@V rdcxar
+non-invasive: 비침습적인 (몸을 절개하지 않는)
+side effect: 부작용
+implant: 삽입물
+bone graft: 뼈 이식
+stimulate: 자극하다
+
+@V 4b0nwl
+fracture: 골절
+recovery time: 회복 기간
+accelerate: 앞당기다, 가속하다
+impede: 방해하다
+clinical study: 임상 연구
+
+@V 2pc3m2
+mechanism: 메커니즘, 작용 원리
+growth factor: 성장 인자
+blood circulation: 혈액 순환
+waste removal: 노폐물 제거
+optimal parameter: 최적의 조건
+
+@V fwnt66
+disagree about: ~에 대해 의견이 다르다
+vary: 다르다, 달라지다
+long-term effect: 장기적인 효과
+magnitude: 크기, 규모
+intensity: 강도
+
+@V 1l6clrb
+organic chemistry: 유기 화학
+hazardous substance: 위험 물질
+eliminate: 없애다
+sustainable practice: 지속 가능한 방식
+
+@V 1om8kfw
+breakthrough: 획기적인 성과, 돌파구
+advancement: 발전
+biodegradable: 생분해성의
+revision: 수정
+
+@V m0lp5r
+be derived from: ~에서 얻어지다
+petroleum: 석유
+corn starch: 옥수수 전분
+composting: 퇴비화
+landfill burden: 매립지 부담
+
+@V 1sdansq
+catalysis: 촉매 작용
+catalyst: 촉매
+metal-organic framework: 금속 유기 골격체
+degrade: 분해하다
+purification: 정화
+
+@V 6oe0g
+solvent: 용매
+dissolve: 녹이다
+medium: 매개체
+toxic: 독성이 있는
+proceed: 진행되다
+
+@V io7pai
+smart textile: 스마트 섬유
+integrate A into B: A를 B에 접목하다
+phase-change material: 상변화 소재
+temperature fluctuation: 온도 변화
+health metric: 건강 지표
+
+@V n33azo
+durability: 내구성
+washability: 세탁 가능성
+withstand: 견디다
+widespread adoption: 널리 보급됨
+availability: 구하기 쉬움, 이용 가능성
+
+@V jovbm5
+harvest: 모으다, 거둬들이다
+piezoelectric: 압전의 (압력을 받으면 전기가 생기는)
+mechanical stress: 기계적 압력
+envision: 상상하다
+
+@V qrwktu
+present challenges: 어려움을 낳다
+obstacle: 장애물
+degrade: 품질이 떨어지다
+properly secured: 제대로 보호된
+
+@V i6kn45
+electrical stimuli: 전기 자극 (stimulus의 복수)
+furnishings: 가구, 실내 장식품
+appearance: 겉모습
+interior design: 실내 디자인

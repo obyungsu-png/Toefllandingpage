@@ -1,0 +1,269 @@
+@Q 1yrxjdd
+[보기별]
+A (정답): 동적 스트레칭은 운동 범위(range of motion) 전체를 움직이는 동작이고, 운동 범위가 줄어든다는 말은 지문에 없습니다.
+B (오답): 둘째 문단에 "apparently improves athletic performance"로 나옵니다.
+C (오답): 셋째 문단에 "may also enhance coordination"으로 나옵니다.
+D (오답): 셋째 문단의 neuromuscular efficiency(신경과 근육 사이의 효율)를 풀어서 바꿔 말한 것입니다.
+[근거]
+근거 문장: Meanwhile, dynamic stretching not only prepares the body physically but may also enhance coordination and neuromuscular efficiency.
+구조: 연결어 Meanwhile / 주어 dynamic stretching / 동사 not only prepares (the body physically) but may also enhance (coordination and neuromuscular efficiency) (not only A but also B 병렬)
+해석: 한편 동적 스트레칭은 몸을 신체적으로 준비시킬 뿐 아니라 협응력과 신경근 효율도 높일 수 있습니다.
+[메모]
+EXCEPT 문제는 지문에 나온 보기를 하나씩 지워 나갑니다. 둘째 문단 첫 문장에서 B를, 셋째 문단의 이 문장에서 C(coordination)와 D(neuromuscular efficiency)를 확인할 수 있습니다. A의 range of motion은 동적 스트레칭을 정의할 때 쓰인 말인데, 줄어든다(decreased)는 내용으로 비틀어 놓은 함정입니다.
+
+@Q 1yke0zh
+[보기별]
+A (오답): aid는 "돕다"로 반대 뜻입니다.
+B (오답): reinforce는 "강화하다"로 반대 뜻입니다.
+C (오답): end는 "끝내다"로, 힘을 내는 능력을 완전히 없앤다는 뜻이 되어 너무 강합니다.
+D (정답): impair는 "손상시키다, 약화시키다"라는 뜻이므로 weaken이 가장 가깝습니다.
+[근거]
+근거 문장: Related studies show that static stretching can temporarily reduce muscle strength, likely due to reduced muscle activation through the nervous system and a decrease in muscle stiffness, both of which can impair the ability to generate force.
+구조: 주어 Related studies / 동사 show / 목적어 that절(주어 static stretching / 동사 can temporarily reduce / 목적어 muscle strength) / 이유 likely due to reduced muscle activation ... and a decrease in muscle stiffness / 관계절 both of which can impair the ability to generate force (both of which = 앞의 두 원인)
+해석: 관련 연구에 따르면 정적 스트레칭은 근력을 일시적으로 떨어뜨릴 수 있는데, 아마 신경계를 통한 근육 활성화가 줄고 근육의 뻣뻣함이 줄어들기 때문이며, 이 둘 모두 힘을 내는 능력을 약하게 할 수 있습니다.
+[메모]
+같은 문장의 reduce muscle strength와 다음 문장의 diminished sprint speed처럼 "줄어든다, 약해진다"는 흐름이 문맥 단서입니다. C end도 부정적인 뜻이라 끌리지만, temporarily(일시적으로) 줄어든다는 내용과 맞지 않게 완전히 끝낸다는 뜻이 됩니다.
+
+@Q gbireg
+[보기별]
+A (오답): 반대입니다. 정적 스트레칭은 근력을 일시적으로 떨어뜨릴 수 있다고 했습니다.
+B (오답): 정적 스트레칭은 오히려 신경계를 통한 근육 활성화를 줄인다고 했습니다.
+C (정답): 정적 스트레칭은 운동 후(post-exercise)에 회복과 유연성 유지에 도움이 된다고 했으므로 훈련을 마쳤을 때 가장 이롭습니다.
+D (오답): 반대입니다. 경기 전에 정적 스트레칭을 하면 달리기 속도가 떨어진다고 했습니다.
+[근거]
+근거 문장: There is, however, a key qualification to this contrast: While static stretching may be detrimental before exertion, it remains valuable post-exercise, aiding in recovery and flexibility maintenance.
+구조: 유도부사 There / 동사 is / 주어 a key qualification (to this contrast가 수식) + 콜론 뒤 양보 While static stretching may be detrimental before exertion / 주어 it / 동사 remains / 보어 valuable / 때 post-exercise / 분사구 aiding in recovery and flexibility maintenance
+해석: 하지만 이 대조에는 중요한 단서가 하나 있습니다. 정적 스트레칭은 힘을 쓰기 전에는 해로울 수 있지만, 운동 후에는 회복과 유연성 유지에 도움을 주어 여전히 가치가 있습니다.
+[메모]
+셋째 문단 첫 문장의 post-exercise(운동 후)가 보기 C의 have completed a training session으로 바뀌었습니다. D는 둘째 문단의 sprint speed 예를 이용한 함정인데, 그 예는 경기 전 정적 스트레칭의 단점을 보여 줍니다. 여기서 qualification은 "자격"이 아니라 "단서, 제한 조건"이라는 뜻입니다.
+
+@Q v736s0
+[보기별]
+A (정답): 세 가지를 신체 준비를 최적화하는 데 꼭 필요한 변수라고 했으므로 스트레칭할 때 고려해야 할 요소를 밝힌 것입니다.
+B (오답): 세 변수는 스트레칭 방식에 관한 것이지 운동선수의 경기력에 영향을 주는 요인을 전부 나열한 것이 아닙니다.
+C (오답): 연구자들이 새로 개발한 스트레칭 종류가 아닙니다. type은 동적·정적 같은 스트레칭의 종류를 말합니다.
+D (오답): 협응력에 영향을 주는 요인을 강조하려는 것이 아닙니다.
+[근거]
+근거 문장: The evolving understanding of these techniques challenges the one-size-fits-all approach to stretching, suggesting that timing, context, and type are essential variables in optimizing physical readiness and long-term fitness outcomes.
+구조: 주어 The evolving understanding (of these techniques가 수식) / 동사 challenges / 목적어 the one-size-fits-all approach to stretching / 분사구 suggesting + that절(주어 timing, context, and type / 동사 are / 보어 essential variables / 수식어 in optimizing physical readiness and long-term fitness outcomes)
+해석: 이 기법들에 대한 이해가 발전하면서 누구에게나 똑같이 스트레칭하는 방식에 의문이 제기되고 있으며, 이는 언제, 어떤 상황에서, 어떤 종류로 하느냐가 신체 준비 상태와 장기적인 체력 결과를 최적화하는 데 꼭 필요한 변수라는 것을 보여 줍니다.
+[메모]
+마지막 문장에서 one-size-fits-all approach(모두에게 같은 방식)를 반박하며 세 가지를 essential variables라고 했으므로, 스트레칭할 때 따져야 할 요소를 제시한 것입니다. B는 variables라는 단어를 그대로 써서 끌리지만, 대상이 스트레칭이 아니라 경기력 전반으로 넓어져 있습니다.
+
+@Q 1c9a29q
+[보기별]
+A (오답): 이 자리 앞은 경기 전 정적 스트레칭의 단점을 말하는 문단 끝이라 운동 후 장점의 예가 오기에는 이릅니다.
+B (정답): 정적 스트레칭이 운동 후 회복에 좋다는 문장 바로 뒤에 수영 선수의 예가 오면 일반 설명 뒤 구체적인 예가 이어지는 자연스러운 흐름이 됩니다.
+C (오답): 동적 스트레칭의 장점을 말한 문장 뒤라 정적 스트레칭의 예가 끼어들면 흐름이 끊깁니다.
+D (오답): 글 전체를 마무리하는 결론 뒤라 구체적인 예를 덧붙이기 어색합니다.
+[근거]
+근거 문장: While static stretching may be detrimental before exertion, it remains valuable post-exercise, aiding in recovery and flexibility maintenance.
+구조: 양보 While static stretching may be detrimental before exertion / 주어 it (= static stretching) / 동사 remains / 보어 valuable / 때 post-exercise / 분사구 aiding in recovery and flexibility maintenance
+해석: 정적 스트레칭은 힘을 쓰기 전에는 해로울 수 있지만, 운동 후에는 회복과 유연성 유지에 도움을 주어 여전히 가치가 있습니다.
+[메모]
+넣을 문장의 after intense training sessions가 post-exercise와, relieve muscle tightness and prevent overuse injuries가 aiding in recovery와 짝을 이룹니다. 그래서 이 문장 바로 뒤가 가장 알맞습니다. 문장 삽입 문제는 넣을 문장의 핵심어와 같은 뜻의 말이 있는 문장을 먼저 찾으면 빠르게 풀립니다.
+
+@Q 1w2lu7z
+[보기별]
+A (오답): 때를 막연히 추측하는 말이라 질문에 대한 확실한 응답이 되지 못합니다.
+B (오답): Yes로 시작하지만 뒤의 연구 프로젝트 이야기는 일정과 관계가 없습니다.
+C (오답): 장소를 말하는 답이라 일정에 관한 응답이 되지 못합니다.
+D (정답): 교수님이 일정을 이메일로 보내 주었다고 해서, 그 이메일에서 확인할 수 있다는 뜻을 간접적으로 전합니다.
+[근거]
+근거 문장: The professor emailed us the schedule.
+구조: 주어 The professor / 동사 emailed (email이 동사로 쓰임: 이메일로 보내다) / 간접목적어 us / 직접목적어 the schedule
+해석: 교수님이 우리에게 일정을 이메일로 보내 주셨어요.
+[메모]
+이 문항은 질문 음성의 대본이 제공되지 않아 정답 응답 문장을 중심으로 정리했습니다. 정답은 질문에 직접 답하는 대신 "일정은 이메일에 있다"며 정보를 확인할 곳을 알려 주는 간접 응답입니다. "~에게 물어보세요", "~에 나와 있어요" 같은 답은 듣기 응답 문제에서 자주 정답이 됩니다.
+[정답 이유]
+D "The professor emailed us the schedule."은 교수님이 보낸 이메일에 일정이 있다고 알려 주어, 필요한 정보를 어디서 확인할 수 있는지 답합니다.
+
+@Q ea3psk
+[보기별]
+A (오답): Yes와 시간(5분 뒤)을 함께 말하는 답이지만 질문에 맞는 응답이 되지 못합니다.
+B (정답): "잘 모르겠어요"는 어떤 질문에도 자연스럽게 이어질 수 있는 응답으로 이 문항의 정답입니다.
+C (오답): 회의가 곧 시작한다는 정보만 줄 뿐 질문에 대한 답이 되지 못합니다.
+D (오답): 방이 크다는 묘사라 질문과 이어지지 않습니다.
+[근거]
+근거 문장: I'm not sure.
+구조: 주어 I / be동사 am / 보어 not sure (sure = 확신하는, not으로 부정)
+해석: 잘 모르겠어요.
+[메모]
+이 문항은 질문 음성의 대본이 제공되지 않아 정답 응답 문장을 중심으로 정리했습니다. "I'm not sure.", "I have no idea.", "Let me check." 같은 모른다는 답은 질문 종류와 상관없이 자연스러워서 정답이 되는 경우가 많습니다. meeting, room, five minutes처럼 상황과 관련된 단어가 들어간 보기는 소리나 연상으로 유도하는 함정일 수 있으니 단어가 겹친다는 이유만으로 고르지 마세요.
+[정답 이유]
+B "I'm not sure."는 묻는 내용을 모른다고 솔직하게 답하는 말이라 어떤 질문에도 자연스럽게 이어집니다.
+
+@Q p5hkci
+[보기별]
+A (오답): Yes로 시작하지만 가게가 금요일에 일찍 닫는다는 정보는 응답으로 이어지지 않습니다.
+B (정답): "달력에 표시해 둘게요"는 날짜나 일정을 알려 주는 말에 잊지 않겠다고 반응하는 표현입니다.
+C (오답): 지난 주말에 일해야 했다는 과거 이야기라 앞으로의 일정에 대한 반응이 되지 못합니다.
+D (오답): Sure로 시작하지만 날씨 이야기는 관계가 없습니다.
+[근거]
+근거 문장: I'll mark my calendar.
+구조: 주어 I / 조동사 will (I'll) / 동사 mark / 목적어 my calendar (mark one's calendar: 달력에 표시해 두다)
+해석: 달력에 표시해 둘게요.
+[메모]
+이 문항은 질문 음성의 대본이 제공되지 않아 정답 응답 문장을 중심으로 정리했습니다. mark my calendar는 날짜를 기억해 두겠다는 뜻이라 행사 날짜나 마감일을 알려 주는 말에 자연스럽게 이어집니다. A와 D처럼 Yes나 Sure로 시작해도 뒤의 내용이 엉뚱하면 오답이니 끝까지 들으세요.
+[정답 이유]
+B "I'll mark my calendar."는 알려 준 날짜를 잊지 않도록 달력에 적어 두겠다는 반응입니다.
+
+@Q k6hmds
+[보기별]
+A (오답): 비용을 줄이고 싶다는 보기로, 남자가 내비친 이동 수단에 대한 선호와 관계가 없습니다.
+B (오답): 시카고에서 일주일을 보낸다는 구체적인 일정은 이 문제가 묻는 남자의 속뜻이 아닙니다.
+C (오답): 표를 이미 샀다는 사실이 아니라 남자가 원하는 이동 방식이 이 문제의 핵심입니다.
+D (정답): 남자는 여행 계획을 이야기하며 기차로 가는 쪽을 더 좋아한다는 뜻을 내비쳤습니다.
+[근거]
+근거 문장: He prefers to travel by train.
+구조: 주어 He / 동사 prefers / 목적어 to travel by train (prefer + to부정사: ~하는 것을 더 좋아하다, by train: 기차로)
+해석: 그는 기차로 여행하는 것을 더 좋아합니다.
+[메모]
+이 문항은 대화 대본이 제공되지 않아 정답 보기 문장을 중심으로 정리했습니다. imply 문제는 "기차가 좋다"고 직접 말하지 않아도 기차를 고르는 이유나 다른 교통수단을 꺼리는 말에서 선호를 짐작하게 하는 경우가 많습니다. B처럼 지명이나 기간이 들어간 구체적인 보기는 대화에 실제로 그렇게 나왔는지 꼭 확인하세요.
+[정답 이유]
+정답 D는 남자가 여행할 때 기차를 더 좋아한다는 뜻입니다. 대화 대본이 제공되지 않아 원문은 인용할 수 없습니다.
+
+@Q 15jsb14
+[보기별]
+A (정답): 대화 끝에서 남자는 새 학기를 시작할 준비가 될 것이라고 자신감을 보입니다.
+B (오답): 원하는 수업을 모두 들을 수 있기를 바란다는 희망은 남자가 마지막에 드러낸 감정(자신감)과 다릅니다.
+C (오답): 캠퍼스에 늦게 돌아가는 것을 걱정한다는 보기는 자신감과 반대되는 감정입니다.
+D (오답): 기차를 놓칠까 걱정한다는 보기도 걱정을 나타내므로 남자의 자신감과 맞지 않습니다.
+[근거]
+근거 문장: He is confident that he will be ready to start the new semester.
+구조: 주어 He / 동사 is / 보어 confident / that절(주어 he / 동사 will be / 보어 ready / to start the new semester) (be confident that: ~라고 확신하다)
+해석: 그는 새 학기를 시작할 준비가 될 것이라고 자신합니다.
+[메모]
+이 문항은 대화 대본이 제공되지 않아 정답 보기 문장을 중심으로 정리했습니다. 감정·태도 문제는 보기의 감정 단어부터 나누어 보면 쉽습니다. 이 문항에서는 confident(자신 있는)가 확신을, worried와 concerned는 걱정을, hopeful은 바람을 나타내므로 마지막 말의 어조가 어느 쪽인지 들어야 합니다.
+[정답 이유]
+정답 A는 남자가 새 학기 시작에 맞춰 준비를 마칠 수 있다고 자신한다는 뜻입니다. 대화 대본이 제공되지 않아 원문은 인용할 수 없습니다.
+
+@Q hktcpf
+[보기별]
+A (오답): 록은 남자가 요즘 빠져 있는 펑크 록 밴드 이야기에서 나옵니다.
+B (오답): 재즈는 남자가 어젯밤 카페에서 듣고 여자에게 추천한 음악입니다.
+C (정답): 여자는 늘 듣던 팝 가수들이 지겹다고 했으므로 지금 듣는 음악은 팝입니다.
+D (오답): 오페라는 재즈 가수의 예전 경력으로 나왔을 뿐입니다.
+[근거]
+근거 문장: Hey, I'm getting bored listening to the same old pop singers.
+구조: 감탄사 Hey / 주어 I / 동사 am getting bored (get + 형용사: ~해지다) / 분사구 listening to the same old pop singers (be bored -ing: ~하는 게 지루하다)
+해석: 있잖아, 맨날 듣던 팝 가수들 노래만 들으려니 지겨워지고 있어.
+[메모]
+여자의 첫 말이 근거입니다. 지겹다고는 했지만 the same old pop singers를 계속 듣고 있다는 뜻이므로 현재 듣는 음악은 팝입니다. Rock, Jazz, Opera도 모두 대화에 나오는 단어라 헷갈리기 쉬운데, 각각 남자의 취향, 추천하는 공연, 가수의 과거 경력입니다.
+
+@Q w0uak7
+[보기별]
+A (오답): 펑크 록 밴드는 앞에서 따로 한 이야기이고, 어젯밤 이야기는 재즈 사중주에 관한 것입니다.
+B (정답): 어젯밤 카페에서 들은 재즈 가수를 소개하며 "you'll love her"라고 했으므로 그 가수를 추천하려는 것입니다.
+C (오답): 카페는 가수를 본 장소일 뿐 음악을 자주 하는 카페를 알려 주려는 것이 아닙니다.
+D (오답): 편안한 음악을 원하는 사람은 여자이고, 남자는 자기 취향을 강조하지 않습니다.
+[근거]
+근거 문장: If you're looking for something relaxed, you'll love her.
+구조: 조건 If you're looking for something relaxed (-thing 뒤에서 형용사가 꾸밈) / 주어 you / 동사 will love / 목적어 her (= 재즈 사중주의 가수)
+해석: 편안한 걸 찾는다면 그 가수를 정말 좋아할 거야.
+[메모]
+여자가 "something more mellow"를 원한다고 하자 남자가 어젯밤 이야기를 꺼내고, 마지막에 you'll love her로 추천합니다. relaxed가 여자의 mellow와 짝을 이룹니다. C는 café라는 장소에, D는 relaxed라는 단어에 끌리게 만드는 함정입니다.
+
+@Q n32ie4
+[보기별]
+A (오답): 기억력을 측정한 실험이 아닙니다.
+B (정답): 우리 행동이 집단 압력에 따라 달라질 수 있다는 생각을 검증하려는 실험이었습니다.
+C (오답): 문화 간 차이는 1980년에 재현된 연구에서 드러난 결과일 뿐 Asch 실험의 목적이 아닙니다.
+D (오답): 대학생들의 학습 습관과는 관계없습니다. study(연구)라는 말을 이용한 함정입니다.
+[근거]
+근거 문장: To test this idea, a psychologist named Solomon Asch conducted a famous study in the nineteen fifties, which has become hugely influential in the field.
+구조: 목적 To test this idea (= 집단 압력이 행동을 바꿀 수 있다는 생각) / 주어 a psychologist (named Solomon Asch가 수식) / 동사 conducted / 목적어 a famous study / 때 in the nineteen fifties / 관계절 which has become hugely influential in the field
+해석: 이 생각을 검증하려고 Solomon Asch라는 심리학자가 1950년대에 유명한 연구를 했고, 이 연구는 그 분야에 엄청난 영향을 미쳤습니다.
+[메모]
+To test this idea의 this idea가 바로 앞 문장의 "our behavior can be shaped by group pressure"를 가리킵니다. group pressure가 보기 B의 social pressure로 바뀌었습니다. C는 강의 끝의 미국·영국 학생 비교 때문에 끌리지만, 그것은 30년 뒤 다시 한 연구의 결과입니다.
+
+@Q 1rdd8a2
+[보기별]
+A (정답): 기준 선과 길이가 같은 선을 비교 선 세 개 중에서 고르는 과제였습니다.
+B (오답): 참가자가 선을 그린 것이 아니라 카드에 그려진 선을 보았습니다.
+C (오답): 모둠이 함께 문제를 푼 것이 아니라 한 사람씩 소리 내어 답했습니다. group이라는 단어를 이용한 함정입니다.
+D (오답): 단어 목록은 나오지 않습니다. match라는 단어를 이용한 함정입니다.
+[근거]
+근거 문장: The group members were shown a standard line on one card and three comparison lines on another card.
+구조: 주어 The group members / 동사 were shown (수동태: ~을 보게 되었다) / 목적어 a standard line on one card and three comparison lines on another card
+해석: 모둠원들은 한 카드에 있는 기준 선과 다른 카드에 있는 비교 선 세 개를 보았습니다.
+[메모]
+이어지는 "Each person announced aloud which line matched the standard"까지 들으면 과제가 선의 길이를 비교해 같은 것을 고르는 것임을 알 수 있습니다. 이 내용이 보기 A의 Compare the lengths of different lines로 요약되었습니다. D는 match를, C는 group을 그대로 가져온 함정입니다.
+
+@Q 1o69xiu
+[보기별]
+A (오답): 복잡한 문제가 아니라 정답이 아주 뻔한(totally obvious) 쉬운 과제였습니다.
+B (오답): 오래 생각한 뒤 답했다는 말은 없습니다.
+C (오답): 여러 가지 전략을 썼다는 말은 없습니다.
+D (정답): 참가자의 75퍼센트가 적어도 한 번은 앞사람들의 틀린 답을 따랐다고 했습니다.
+[근거]
+근거 문장: Across 12 trials, seventy five percent of participants conformed with the incorrect answers that people in the group had given before them at least once, so they chose the line that was clearly wrong.
+구조: 범위 Across 12 trials / 주어 seventy five percent of participants / 동사 conformed with / 목적어 the incorrect answers (that people in the group had given before them이 수식, 과거완료) / 빈도 at least once + so + 주어 they / 동사 chose / 목적어 the line (that was clearly wrong이 수식)
+해석: 12번의 시행에서 참가자의 75퍼센트가 적어도 한 번은 자기보다 먼저 답한 모둠 사람들의 틀린 답을 따랐고, 그래서 분명히 틀린 선을 골랐습니다.
+[메모]
+seventy five percent가 질문의 the majority of participants에, conformed with the incorrect answers가 보기 D의 gave incorrect answers to match the answers of others에 해당하고 at least once도 그대로 들어 있습니다. A는 과제가 "totally obvious"였다는 말과 정반대입니다.
+
+@Q 1l15mlw
+[보기별]
+A (오답): 모둠 인원(7~9명)은 Asch 연구를 설명할 때 나왔을 뿐 두 연구를 비교한 내용이 아닙니다.
+B (오답): 12번의 시행도 Asch 연구의 설명이고 두 연구의 차이로 말하지 않았습니다.
+C (정답): Asch의 참가자는 미국 대학생, 1980년 연구의 참가자는 영국 대학생이었으므로 문화적 배경이 다릅니다.
+D (오답): 문제 난이도가 달랐다는 말은 없습니다.
+[근거]
+근거 문장: The subjects in this experiment were British university students.
+구조: 주어 The subjects (in this experiment가 수식) / 동사 were / 보어 British university students
+해석: 이 실험의 피험자들은 영국 대학생이었습니다.
+[메모]
+앞에서 Asch는 American university students를 모았다고 했으므로 두 연구의 차이는 참가자의 국적, 즉 문화적 배경입니다. 마지막 문장의 "influenced by culture and the country people grow up in"도 같은 내용을 확인해 줍니다. A와 B는 Asch 연구를 설명할 때 나온 숫자를 이용한 함정입니다.
+
+@Q 1w7elre
+[보기별]
+A (오답): 공원이 주민에게 주는 이점은 도입부에서 짧게 말했을 뿐입니다.
+B (정답): 도시 녹지를 만드는 어려움(공간 부족 등)과 그 해결책(옥상 녹화, 빈 땅 활용, 수직 정원, 녹지 할당제)이 강의의 중심입니다.
+C (오답): 도시 오염이 일으키는 문제를 다루지 않습니다.
+D (오답): 도시 계획에서 녹지를 써 온 역사는 나오지 않습니다.
+[근거]
+근거 문장: Creating and maintaining urban green spaces can be challenging, however, especially in densely populated cities.
+구조: 주어 Creating and maintaining urban green spaces (동명사 주어 두 개) / 동사 can be / 보어 challenging / 연결어 however / 수식어 especially in densely populated cities
+해석: 하지만 도시 녹지를 만들고 유지하는 일은 특히 인구가 밀집한 도시에서는 어려울 수 있습니다.
+[메모]
+도입부에서 녹지의 장점을 짧게 말한 뒤 however로 어려움을 꺼내고, 이후 해결책을 하나씩 설명합니다. 이 흐름이 보기 B의 Ways to overcome the difficulties입니다. A는 도입부의 장점 설명만 다룬 보기라 주제로는 좁습니다.
+
+@Q 1nwev0t
+[보기별]
+A (오답): 도시 땅값이 비싼 이유를 설명하려는 것이 아닙니다.
+B (오답): 주차 공간을 아끼는 방법을 권하는 것이 아닙니다.
+C (정답): 오래된 주차장을 작은 공원이나 정원으로 바꾼다고 했으므로 용도를 바꿀 수 있는 땅의 예입니다.
+D (오답): 자동차 수를 줄이자는 말은 없습니다.
+[근거]
+근거 문장: Cities also often repurpose unused lots, such as old parking areas or vacant lots, turning them into small parks or gardens.
+구조: 주어 Cities / 부사 also often / 동사 repurpose (용도를 바꾸다) / 목적어 unused lots / 예시 such as old parking areas or vacant lots / 분사구 turning them into small parks or gardens (turn A into B: A를 B로 바꾸다)
+해석: 도시들은 또 오래된 주차장이나 빈터 같은 쓰지 않는 땅의 용도를 바꿔 작은 공원이나 정원으로 만드는 경우가 많습니다.
+[메모]
+such as 뒤의 old parking areas는 unused lots의 예시입니다. 지문의 repurpose가 보기 C에 그대로 나옵니다. B와 D는 parking이라는 단어에서 주차 문제나 자동차를 떠올리게 하는 함정입니다.
+
+@Q 1bz0s7a
+[보기별]
+A (오답): 주민을 위한 여가 공간을 제공한다는 말은 없습니다.
+B (정답): 옥상 녹화는 땅을 차지하지 않고, 수직 정원은 평평한 공간이 부족한 곳에 쓸모 있으므로 둘 다 땅이 더 필요하지 않습니다.
+C (오답): 빗물을 흡수한다는 말은 옥상 녹화에만 나오고, 나중에 쓰려고 빗물을 돌려 모은다는 말은 없습니다.
+D (오답): 반대입니다. 비용과 관리는 녹지의 정당한 걱정거리(legitimate concerns)라고 했습니다.
+[근거]
+근거 문장: Green roofs help cool buildings, absorb rainwater, and add greenery without taking up ground space.
+구조: 주어 Green roofs / 동사 help / 목적어 cool buildings, absorb rainwater, and add greenery (help + 동사원형 세 개 병렬) / 수식어 without taking up ground space (take up: 차지하다)
+해석: 옥상 녹화는 건물을 식히고, 빗물을 흡수하고, 땅을 차지하지 않으면서 녹지를 늘리는 데 도움이 됩니다.
+[메모]
+옥상 녹화의 without taking up ground space와 수직 정원의 useful in places where horizontal space is limited를 합치면 보기 B가 됩니다. C는 absorb rainwater를 비튼 함정인데, 흡수하는 것과 나중에 쓰려고 모아 두는 것은 다르고 수직 정원에는 해당하지도 않습니다.
+
+@Q hppl
+[보기별]
+A (오답): 할당제를 집행하기 어렵다는 말은 없습니다.
+B (정답): 도시가 성장할 때 녹지가 소홀히 다뤄지지 않도록 보장해 준다며 지지하는 의견을 말했습니다.
+C (오답): 새 주민을 끌어들인다는 이유는 나오지 않습니다.
+D (오답): 건축비가 오를 수 있다고 인정했지만, 그래도 필요하다는 쪽이므로 비실용적이라는 의견이 아닙니다.
+[근거]
+근거 문장: Though they may raise construction costs, urban planners support them because they ensure that green space is not overlooked in city growth.
+구조: 양보 Though they may raise construction costs / 주어 urban planners / 동사 support / 목적어 them (= green space quotas) / 이유 because they ensure that green space is not overlooked in city growth
+해석: 녹지 할당제가 건축비를 올릴 수는 있지만, 도시가 성장할 때 녹지가 소홀히 다뤄지지 않도록 보장해 주기 때문에 도시 계획가들은 이를 지지합니다.
+[메모]
+Though로 단점(비용)을 인정한 뒤 because 이하에서 지지하는 이유를 말하고, "a step toward more sustainable urban living"이라고 긍정적으로 마무리합니다. is not overlooked가 보기 B의 is not neglected로 바뀌었습니다. D는 Though 절의 raise construction costs만 듣고 고르기 쉬운 함정입니다.

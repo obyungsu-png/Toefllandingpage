@@ -1,0 +1,311 @@
+@Q h76ag9
+[보기별]
+A (오답): open을 되풀이했지만 "언제든 찾아와도 된다"는 관용 표현이라 가게 여는 시간과 관계없습니다.
+B (오답): store와 소리가 비슷한 storage(보관 공간)를 이용한 함정입니다.
+C (정답): 가게 여는 시간을 묻자 "온라인에서 영업시간을 찾아봐야겠어요"라고 지금은 모른다는 뜻과 확인 방법을 함께 전합니다.
+D (오답): 캠퍼스 서점의 평이 좋다는 말이라 her store가 여는 시간과 관계없습니다.
+[근거]
+근거 문장: What time does her store open?
+구조: 의문사 What time(시각) / 조동사 does / 주어 her store / 동사 open
+해석: 그녀의 가게는 몇 시에 문을 열어요?
+[메모]
+"확인해 볼게요" 유형의 답은 시각을 묻는 질문에도 정답이 될 수 있습니다. look up the hours online의 hours는 "영업시간"이라는 뜻입니다. A는 open, B는 store와 소리가 겹치는 함정입니다.
+
+@Q 148ttud
+[보기별]
+A (오답): 장소를 말하는 답이라 When 질문에 맞지 않습니다. train에서 station을 떠올리게 하는 함정입니다.
+B (정답): 다음 기차가 언제냐는 질문에 "한 시간 뒤에요"라고 시점을 알려 줍니다.
+C (오답): 급행열차라는 말은 기차의 종류라 언제 출발하는지 알려 주지 않습니다.
+D (오답): 목적지는 이미 Chicago라고 했으므로 다른 도시를 되묻는 것은 어색합니다.
+[근거]
+근거 문장: When is the next train to Chicago for the intramural track races?
+구조: 의문사 When(시점) / be동사 is / 주어 the next train / 수식어 to Chicago (목적지) / for the intramural track races (목적)
+해석: 교내 육상 경기에 가려는데, 시카고행 다음 기차는 언제 있어요?
+[메모]
+질문이 길어도 핵심은 첫 단어 When과 the next train입니다. In + 시간(In an hour)은 "~ 후에"라는 뜻으로 When에 대한 대표적인 답입니다. C는 train과 관련된 express로 유도하는 함정입니다.
+
+@Q s7br7l
+[보기별]
+A (오답): 과거형으로 지난 회의의 감상을 말하므로 다음 회의 시간과 관계없습니다.
+B (정답): 몇 시냐는 질문에 "정오에 정확히 시작해요"라고 시각을 알려 줍니다.
+C (오답): she가 가리키는 사람이 없고 수업에 늦었다는 말이라 관계없습니다.
+D (오답): What time 질문에 Yes로 답할 수 없습니다. sales에서 business를 떠올리게 하는 함정입니다.
+[근거]
+근거 문장: What time is the next online sales meeting?
+구조: 의문사 What time / be동사 is / 주어 the next online sales meeting (next, online, sales가 meeting 수식)
+해석: 다음 온라인 영업 회의는 몇 시예요?
+[메모]
+promptly at noon은 "정오 정각에"라는 뜻입니다. A는 meeting과 비슷한 session을 쓰지만 시제가 과거라서 next(다음)와 맞지 않습니다. 시제를 확인하면 쉽게 지울 수 있습니다.
+
+@Q 4sb257
+[보기별]
+A (오답): When 질문에 Yes로 답할 수 없고, graduation과 비슷한 graduate를 이용한 함정입니다.
+B (오답): No로 시작하고 requirements와 비슷한 required를 쓴 함정입니다.
+C (정답): 언제 발표하느냐는 질문에 "곧 있을 거예요"라고 시점을 알려 줍니다.
+D (오답): Annie가 기숙사 방에 있다는 말이라 관계없습니다.
+[근거]
+근거 문장: When are they announcing the new graduation requirements?
+구조: 의문사 When / be동사 are / 주어 they / 동사 announcing (현재진행으로 가까운 미래의 예정) / 목적어 the new graduation requirements
+해석: 새 졸업 요건은 언제 발표한대요?
+[메모]
+현재진행형 are announcing은 정해진 가까운 미래를 나타냅니다. 정답 It's happening soon도 같은 진행형으로 "곧 있을 거예요"라고 답합니다. A와 B는 Yes/No로 시작하면서 질문 단어까지 변형한 이중 함정입니다.
+
+@Q 4cqkei
+[보기별]
+A (오답): visit을 되풀이했지만 지난주 가족을 방문한 이야기라 관계없습니다.
+B (정답): 둘 중 어디에 가고 싶은지 묻자 박물관의 새 전시에 관심이 있다며 박물관을 고릅니다.
+C (오답): park를 "주차하다"라는 동사로 바꾼 말장난 함정입니다.
+D (오답): museum을 되풀이했지만 사진 이야기라 선택에 대한 답이 아닙니다.
+[근거]
+근거 문장: Would you like to visit the campus museum or the park?
+구조: 조동사 Would / 주어 you / 동사 like / 목적어 to visit the campus museum or the park (A or B 선택 의문문)
+해석: 캠퍼스 박물관에 가고 싶어요, 아니면 공원에 가고 싶어요?
+[메모]
+A or B 선택 의문문은 Yes/No가 아니라 둘 중 하나를 고르는 답을 찾습니다. 정답은 museum이라고 바로 말하지 않고 "새 전시에 관심 있다"고 돌려 말했습니다. C의 park(주차하다)처럼 같은 단어의 다른 뜻을 쓰는 함정을 조심하세요.
+
+@Q 37gpv7
+[보기별]
+A (정답): 마감이 언제냐는 질문에 "마감일을 확인해 봐야겠어요"라고 지금은 모른다고 답합니다.
+B (오답): him이 가리키는 사람이 없고 요리 이야기라 관계없습니다.
+C (오답): research와 비슷한 researcher를 쓴 함정이고, 도착 시각은 마감과 관계없습니다.
+D (오답): 지난주에 갔다는 과거 이야기라 다음 마감과 맞지 않습니다.
+[근거]
+근거 문장: When is the next research grant application due?
+구조: 의문사 When / be동사 is / 주어 the next research grant application / 보어 due (마감인)
+해석: 다음 연구 보조금 신청 마감이 언제예요?
+[메모]
+due는 "~까지 내야 하는, 마감인"이라는 뜻으로 정답의 deadline과 짝을 이룹니다. "확인해 볼게요"라는 답은 거의 모든 의문사 질문에 어울립니다. C와 D는 시간 표현이 있어 When에 맞는 것처럼 보이지만 내용이 다릅니다.
+
+@Q 448uex
+[보기별]
+A (오답): spend를 되풀이했지만 과제에 네 시간을 썼다는 말이라 쉬는 날 보내는 방법이 아닙니다.
+B (오답): off를 되풀이한 함정이고, What 질문에 Yes로 답할 수 없습니다.
+C (정답): 쉬는 날을 어떻게 보내는 걸 좋아하는지 묻자 캠퍼스 밖을 산책한다고 활동을 답합니다.
+D (오답): spend를 "돈을 쓰다"라는 뜻으로 바꾼 함정입니다.
+[근거]
+근거 문장: What's your favorite way to spend a day off?
+구조: 의문사 What / be동사 is / 주어 your favorite way / to spend a day off (way를 꾸미는 to부정사, day off = 쉬는 날)
+해석: 쉬는 날을 보내는 방법 중에 가장 좋아하는 건 뭐예요?
+[메모]
+favorite way to ~는 "~하는 가장 좋아하는 방법"이라 I like to ~로 답하는 C가 자연스럽습니다. 오답 세 개가 모두 spend나 off를 다른 뜻으로 쓰고 있어, 단어가 아니라 질문 전체의 뜻으로 골라야 합니다.
+
+@Q 1firkgs
+[보기별]
+A (오답): them이 가리키는 대상이 없고 보관 장소 이야기라 관계없습니다.
+B (정답): 식료품점이 있는지 묻자 "아쉽게도 저는 이 근처 사람이 아니에요"라고 모른다는 뜻을 전합니다.
+C (오답): 상자 뒷면의 설명서 이야기라 관계없습니다.
+D (오답): 바로 돌려준다면 괜찮다는 말은 무언가를 빌려 달라는 부탁에 어울리는 답입니다.
+[근거]
+근거 문장: Does this campus have a grocery store?
+구조: 조동사 Does / 주어 this campus / 동사 have / 목적어 a grocery store
+해석: 이 캠퍼스에 식료품점이 있나요?
+[메모]
+Yes/No 질문이지만 정답은 Yes나 No 없이 "이 근처 사람이 아니라 모른다"고 돌려 답합니다. 모른다는 답은 대부분의 질문에 어울려서 자주 정답이 됩니다. D는 빌려 달라는 부탁에 대한 답이라 질문의 종류가 다릅니다.
+
+@Q 1hpp41n
+[보기별]
+A (오답): his가 가리키는 사람이 없고 미술 수업 이야기라 관계없습니다.
+B (정답): 몇 시에 여는지 묻자 "전화해서 알아봤어요?"라고 확인할 방법을 되물어 제안합니다.
+C (오답): 자매가 거기서 발레를 배웠다는 말이라 여는 시간을 알려 주지 않습니다. dance에서 ballet를 떠올리게 하는 함정입니다.
+D (오답): 개인 강습이 있는지 되묻는 말이라 시간 질문과 이어지지 않습니다.
+[근거]
+근거 문장: What time does the dance studio open?
+구조: 의문사 What time / 조동사 does / 주어 the dance studio / 동사 open
+해석: 무용 연습실은 몇 시에 문을 열어요?
+[메모]
+질문에 질문으로 답하는 것도 자연스러운 응답이 될 수 있습니다. 정답은 "직접 전화해 보라"는 제안을 의문문 형태로 한 것입니다. D도 질문 형태지만 묻는 내용(개인 강습)이 원래 질문과 이어지지 않습니다.
+
+@Q 1yzusf1
+[보기별]
+A (오답): Yes로 시작하지만 she가 가리키는 사람이 없습니다.
+B (정답): 좋은 책을 추천해 달라는 말에 문학 수업에서 읽고 있는 훌륭한 소설을 꺼내며 추천합니다.
+C (오답): 서점 위치를 되묻는 말이라 추천과 맞지 않습니다. book에서 bookshop을 떠올리게 하는 함정입니다.
+D (오답): that author가 가리키는 작가가 없습니다.
+[근거]
+근거 문장: Could you recommend a good book?
+구조: 조동사 Could (정중한 부탁) / 주어 you / 동사 recommend / 목적어 a good book
+해석: 좋은 책 한 권 추천해 줄 수 있어요?
+[메모]
+추천 요청에는 구체적인 대상을 말해 주는 답이 정답입니다. A와 D는 she, that author처럼 가리키는 대상이 없는 대명사를 쓴 보기라 바로 지울 수 있습니다. Listen and Response에서 앞에 나온 적 없는 대명사는 오답 신호입니다.
+
+@Q 1xchhcm
+[보기별]
+A (정답): 도서관에 무료 무선 인터넷이 있다는 정보에 "공부하기 좋겠네요"라고 반응합니다.
+B (오답): that one이 가리키는 책이 없습니다. library에서 책을 떠올리게 하는 함정입니다.
+C (오답): 학교 비밀번호를 바꿨다는 말은 인터넷과 관련 있어 보이지만 정보에 대한 반응이 아닙니다.
+D (오답): 연체된 책 이야기라 관계없습니다.
+[근거]
+근거 문장: The library offers free wireless internet access.
+구조: 주어 The library / 동사 offers / 목적어 free wireless internet access (free, wireless, internet이 access 수식)
+해석: 도서관에서 무료 무선 인터넷을 제공해요.
+[메모]
+평서문 정보에는 그 정보에 대한 평가나 반응이 정답입니다. That's great for ~는 좋은 소식에 맞장구치는 대표 표현입니다. C는 internet과 관련된 password로 유도하는 함정입니다.
+
+@Q k7kpvn
+[보기별]
+A (오답): chemistry를 "사람 사이의 궁합"이라는 다른 뜻으로 쓴 함정입니다.
+B (정답): 몇 시냐는 질문에 "아침이에요"라고 때를 알려 줍니다.
+C (오답): What time 질문에 Yes로 답할 수 없고, next를 되풀이한 함정입니다.
+D (오답): 장소를 말하는 답이라 Where 질문에 어울립니다.
+[근거]
+근거 문장: What time is the next chemistry lab?
+구조: 의문사 What time / be동사 is / 주어 the next chemistry lab
+해석: 다음 화학 실험 수업은 몇 시예요?
+[메모]
+What time 질문에 정확한 시각 대신 in the morning처럼 대략적인 때로 답해도 정답입니다. D는 lab에서 실험실 위치를 떠올리게 하는 함정이니 의문사를 끝까지 확인하세요.
+
+@Q 15lsd7c
+[보기별]
+A (정답): 개강 때문에 서점이 정신없이 바빴다는 말에 "나는 온라인으로 주문해서 그걸 다 피했어"라고 했으므로 붐비는 서점을 피하려던 것입니다.
+B (오답): 가격 이야기는 없습니다.
+C (오답): 필요한 책을 다 못 찾았다는 말은 없고, 오히려 현명한 선택(a smart move)이었다고 했습니다.
+D (오답): 배송을 일주일 기다렸다는 말은 없습니다. last week는 서점이 바빴던 때입니다.
+[근거]
+근거 문장: I actually avoided all that by ordering my books online.
+구조: 주어 I / 동사 avoided / 목적어 all that (= 서점이 정신없이 붐비던 상황) / 방법 by ordering my books online
+해석: 나는 사실 온라인으로 책을 주문해서 그런 걸 다 피했어.
+[메모]
+all that이 앞에서 남자가 말한 hectic(정신없이 바쁜) 상황을 가리킨다는 것이 핵심입니다. 서점이 바빴다는 것은 손님이 몰렸다는 뜻이므로 보기 A의 crowds로 이어집니다. D는 last week라는 시간 표현을 배송 기간으로 바꾼 함정입니다.
+
+@Q 13mhpvi
+[보기별]
+A (오답): 남자가 과외를 받는 것이 아니라 생물 튜터 자리에 지원할 생각입니다.
+B (오답): 서점에서의 마지막 학기라고 했지 졸업한다는 말은 없습니다.
+C (오답): 서점에서 승진한다는 말은 없습니다. 오히려 서점을 그만둘 생각입니다.
+D (정답): 이번이 서점에서의 마지막 학기일 수 있고 생물이 전공이라 튜터링 센터 일을 하려는 뜻을 비쳤으므로, 곧 일자리를 바꿀 수 있습니다.
+[근거]
+근거 문장: I think this actually might be my last semester at the bookstore, though.
+구조: 주어 I / 동사 think / 목적어 (that) this actually might be my last semester at the bookstore / 덧붙임 though (그렇지만)
+해석: 그래도 이번이 서점에서 일하는 마지막 학기가 될 것 같아.
+[메모]
+my last semester at the bookstore와 이어지는 the tutoring center is looking for biology tutors. That's my major, so...를 연결해야 합니다. 말끝을 흐린 so...는 "그래서 지원해 보려고"라는 뜻입니다. B는 last semester를 졸업으로 착각하게 만드는 함정입니다.
+
+@Q 8u0vsf
+[보기별]
+A (오답): 손상되었다는 말은 없습니다.
+B (정답): 어제 샀는데 너무 작다고 했으므로 몸에 맞지 않아 반품합니다.
+C (오답): 같은 색으로 다른 치수를 가져다주겠다고 했으므로 색이 문제가 아닙니다.
+D (오답): 다른 곳이 더 싸다는 말은 없습니다.
+[근거]
+근거 문장: I bought it yesterday, but it's too small for me.
+구조: 주어 I / 동사 bought / 목적어 it / 시간 yesterday + but + 주어 it / 동사 is / 보어 too small / 수식어 for me
+해석: 어제 샀는데 저한테 너무 작아요.
+[메모]
+남자의 첫 대사에서 but 뒤가 반품 이유입니다. too small이 보기 B의 does not fit him으로 바뀌었습니다. C는 대화 끝의 in that color를 듣고 색이 문제인 것처럼 착각하게 만드는 함정입니다.
+
+@Q sengi8
+[보기별]
+A (오답): 매니저와 이야기한다는 말은 없습니다.
+B (오답): 남자는 환불이나 적립금이 아니라 교환을 원했습니다.
+C (정답): 재고에서 같은 색으로 하나 더 가져다주겠다고 했고, 남자는 더 큰 치수로 교환하기를 원했습니다.
+D (오답): 영수증은 남자가 이미 가지고 있고, 출력한다는 말은 없습니다.
+[근거]
+근거 문장: I'll get another in that color for you from our stock.
+구조: 주어 I / 동사 will get / 목적어 another (= 더 큰 치수의 스웨터) / 수식어 in that color / 대상 for you / 출처 from our stock
+해석: 재고에서 그 색으로 하나 더 가져다드릴게요.
+[메모]
+앞에서 exchange it for a larger size를 골랐으므로 another는 더 큰 치수의 스웨터를 가리킵니다. 다음 행동 문제는 마지막 부분의 I'll ~에 답이 있습니다. B는 대화 중의 get a refund를 store credit으로 바꿔 생각하게 만드는 함정입니다.
+
+@Q uua5or
+[보기별]
+A (오답): 학생 정원을 가꾼다는 말은 없습니다.
+B (오답): 포스터를 붙인다는 말은 없습니다. 학생회관은 장소로만 나옵니다.
+C (정답): 내일 천문 동아리 모임의 별 관측 활동을 위해 학생회관 뒤 야외 공간을 준비하고 있었습니다.
+D (오답): 아직 음식을 사러 가지도 않았습니다(Not yet).
+[근거]
+근거 문장: I've been working on setting up the outdoor space behind the student center for our stargazing activities.
+구조: 주어 I / 동사 have been working on (현재완료진행: 지금까지 계속 ~해 왔다) / 목적어 setting up the outdoor space (behind the student center가 수식) / 목적 for our stargazing activities
+해석: 별 관측 활동을 하려고 학생회관 뒤 야외 공간을 준비하고 있었어.
+[메모]
+질문의 has been doing이 남자의 I've been working on과 짝을 이룹니다. setting up ... for our stargazing activities를 첫 문장의 Astronomy Club meeting과 연결하면 보기 C가 됩니다. B와 D는 student center와 food라는 단어로 만든 함정입니다.
+
+@Q 8rtaof
+[보기별]
+A (오답): 간식을 함께 만든다는 말은 없습니다.
+B (오답): 학생회관에 전화한다는 말은 없습니다.
+C (오답): 회원들에게 연락한다는 말은 없습니다.
+D (정답): 여자가 장보기 목록에 몇 가지를 더 적겠다고 하자 남자가 지금 바로 처리하겠다고 했으므로 음식을 사러 갈 것입니다.
+[근거]
+근거 문장: All right, jot them down, and I'll take care of that now.
+구조: 명령문 jot them down (them = 목록에 더할 것들, jot down = 적어 두다) + and + 주어 I / 동사 will take care of / 목적어 that (= 음식과 음료 사 오기) / 시간 now
+해석: 좋아, 적어 줘. 지금 바로 그거 해결할게.
+[메모]
+that이 첫 질문의 get the food and drinks를 가리킨다는 것이 핵심입니다. 여자의 a few more things to add to the list도 장보기 목록을 말합니다. 대명사가 가리키는 대상은 대화 처음까지 거슬러 올라가 확인하세요.
+
+@Q 1980wlt
+[보기별]
+A (오답): 미뤄졌다는 말은 없습니다. 이번 토요일에 열립니다.
+B (오답): 지난 토요일이 아니라 앞으로 열릴 행사입니다.
+C (오답): 티셔츠는 참가자에게 무료로 나눠 주는 것이지 꼭 입어야 하는 것이 아닙니다.
+D (정답): 활동이 모두에게 열려 있다(open to all)고 했으므로 누구나 참여할 수 있습니다.
+[근거]
+근거 문장: It's not too late to sign up, and the activity is open to all.
+구조: 가주어 It / 동사 is / 보어 not too late / 진주어 to sign up + and + 주어 the activity / 동사 is / 보어 open to all (모두에게 열려 있는)
+해석: 아직 신청할 수 있고, 이 활동은 누구나 참여할 수 있습니다.
+[메모]
+open to all이 보기 D의 Everyone is welcome으로 바뀌었습니다. C는 free t-shirts를 "정해진 티셔츠를 입어야 한다"로 바꾼 함정이고, B는 Saturday라는 요일만 맞춘 함정입니다.
+
+@Q 1rbg9nc
+[보기별]
+A (오답): 티셔츠는 청소 행사 참가자에게 주는 것으로 심포지엄 주제가 아닙니다.
+B (정답): 심포지엄에서 학생들이 힘을 합쳐 재활용 활동을 개선할 방법을 논의한다고 했으므로 재활용 통을 더 설치하는 일이 가장 어울립니다.
+C (오답): 웹페이지는 전체 일정을 볼 수 있는 곳으로 나왔을 뿐입니다.
+D (오답): 다과는 청소 행사 이야기에서 나왔습니다.
+[근거]
+근거 문장: Student leaders from four different schools will discuss ways our students can work together to improve recycling efforts.
+구조: 주어 Student leaders (from four different schools가 수식) / 동사 will discuss / 목적어 ways (our students can work together to improve recycling efforts가 ways 수식)
+해석: 네 학교의 학생 대표들이 우리 학생들이 힘을 합쳐 재활용 활동을 개선할 수 있는 방법을 논의할 것입니다.
+[메모]
+둘째 문단의 improve recycling efforts가 근거이고, 보기 중 재활용과 관련된 것은 B뿐입니다. A와 D는 첫 문단 청소 행사의 t-shirts와 refreshments를, C는 마지막 문장의 club webpage를 가져온 함정입니다. 두 행사를 함께 안내할 때는 각 정보가 어느 행사 것인지 나눠 들어야 합니다.
+
+@Q 8nj45c
+[보기별]
+A (오답): 유통기한 지난 음식은 거주자가 직접 치워 달라는 부탁이지, 이번 주부터 새로 생기는 변화가 아닙니다.
+B (오답): 수세미와 세제는 이미 매일 채워 주고 있는 것입니다.
+C (정답): 이번 주부터 일요일에 싱크대에 남아 있는 더러운 그릇은 버린다고 했습니다.
+D (오답): 냉장고 정리는 관리 직원이 아니라 거주자들이 해야 할 일입니다.
+[근거]
+근거 문장: Beginning this week, any dirty dishes left in the sink on Sunday will be thrown out.
+구조: 시점 Beginning this week / 주어 any dirty dishes (left in the sink on Sunday가 수식) / 동사 will be thrown out (미래 수동태)
+해석: 이번 주부터 일요일에 싱크대에 남아 있는 더러운 그릇은 모두 버려집니다.
+[메모]
+질문의 starting this week가 안내의 Beginning this week와 짝을 이룹니다. thrown out이 보기 C의 thrown away로 거의 그대로 바뀌었습니다. A와 D는 냉장고 이야기를 섞어 놓은 함정인데, 유통기한 지난 음식은 거주자가 치워야 합니다.
+
+@Q o4apg4
+[보기별]
+A (오답): 화자의 것이 아니라 공동 재산으로 여긴다고 했습니다.
+B (오답): 매일 채워지는 것은 수세미와 세제입니다.
+C (오답): 공동 책임은 부엌 관리 전반에 대해 한 말이고, 이름 없는 물건에 대해 한 말이 아닙니다.
+D (정답): 이름이 없으면 공동 재산으로 여긴다고 했으므로 누구나 써도 된다는 뜻입니다.
+[근거]
+근거 문장: If there's no name, it's considered communal property.
+구조: 조건 If there's no name / 주어 it / 동사 is considered (수동태: ~로 여겨지다) / 보어 communal property (공동 재산)
+해석: 이름이 없으면 공동 재산으로 간주됩니다.
+[메모]
+communal property(공동 재산)를 보기 D에서 Everyone is welcome to use them으로 풀어 말했습니다. C는 첫 문장의 shared responsibility를 가져온 함정이라 그럴듯하지만, 그 말은 부엌 관리 전반에 대한 것입니다.
+
+@Q 1kid6g3
+[보기별]
+A (정답): 강의 계획서의 날짜가 틀렸고 덕분에 시간이 더 생겼다고 했으므로 실제 마감일이 계획서보다 늦습니다.
+B (오답): 연구 보고서는 31일 수요일, 조별 발표는 그다음 금요일로 이미 정해졌습니다.
+C (오답): 앞으로 또 바뀔 것이라는 말은 없습니다.
+D (오답): 계획서에 날짜가 없었던 것이 아니라 잘못 적혀 있었습니다(incorrect).
+[근거]
+근거 문장: On the other hand, this means you have some extra time to complete your assignments.
+구조: 연결어 On the other hand / 주어 this (= 마감일이 바로잡힌 것) / 동사 means / 목적어 (that) you have some extra time (to complete your assignments가 time 수식)
+해석: 한편으로는 과제를 끝낼 시간이 좀 더 생겼다는 뜻이기도 합니다.
+[메모]
+마감일이 "늦어졌다"고 직접 말하지 않고 extra time(추가 시간)으로 알려 주는 추론 문제입니다. 시간이 더 생겼다면 실제 마감이 계획서보다 뒤라는 뜻입니다. D는 incorrect를 "빠져 있었다"로 바꾼 함정입니다.
+
+@Q vacyb7
+[보기별]
+A (오답): 무관심하다면 두 번이나 사과하지 않았을 것입니다.
+B (정답): 혼란을 드려 미안하다(I'm sorry)고 하고, 불편을 끼쳐 유감이라고(I regret) 다시 말하므로 미안해하는 태도입니다.
+C (오답): 짜증을 내는 말은 없습니다.
+D (오답): 재미있어하는 말은 없습니다. 시간이 더 생겼다는 말도 학생들을 안심시키려는 것입니다.
+[근거]
+근거 문장: I'm sorry for the confusion regarding the deadlines for your upcoming assignments.
+구조: 주어 I / 동사 am / 보어 sorry / 이유 for the confusion (regarding the deadlines for your upcoming assignments가 수식)
+해석: 다가오는 과제 마감일에 관해 혼란을 드려 죄송합니다.
+[메모]
+태도 문제는 감정을 드러내는 표현을 모으면 풀립니다. I'm sorry와 I regret any inconvenience가 두 번이나 나와 Apologetic이 분명합니다. On the other hand 뒤의 긍정적인 말 때문에 D를 고르지 않도록 하세요.

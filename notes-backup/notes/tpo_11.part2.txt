@@ -1,0 +1,376 @@
+@Q z0mhqb
+[보기별]
+A (오답): 잔디 깎는 기계를 빌려 주겠다는 말이라 관계없습니다.
+B (오답): 과목 이름만 말하는 답이라 무엇을 전공하는지 묻는 질문에 어울립니다. advisor에서 연상되는 학과 과목으로 유도합니다.
+C (정답): 새로 알게 된 소식에 "어떻게 알았어?"라고 되묻는 자연스러운 반응입니다.
+D (오답): advisor와 소리가 비슷한 advice를 이용한 함정입니다.
+[근거]
+근거 문장: I just learned that Abby and I have the same advisor!
+구조: 주어 I / 부사 just / 동사 learned / 목적어 that절(주어 Abby and I / 동사 have / 목적어 the same advisor)
+해석: Abby랑 내 지도 교수가 같다는 걸 방금 알았어!
+[메모]
+소식을 전하는 평서문이라 질문이 없으므로 알맞은 반응을 찾아야 합니다. learned(알게 되었다)에 맞춰 How did you find out?(어떻게 알게 됐어?)이 자연스럽게 이어집니다. D는 advisor와 advice의 비슷한 소리를 이용한 대표적인 소리 함정입니다.
+
+@Q 1damqwx
+[보기별]
+A (오답): 화가가 늦게 왔다는 말이라 관계없습니다. art에서 연상되는 artist로 유도합니다.
+B (오답): Yesterday는 과거 시점이라 미술관이 평소 몇 시에 여는지와 맞지 않습니다.
+C (정답): 몇 시에 여는지 묻자 "정오 이후쯤"이라고 대략적인 시간을 알려 줍니다.
+D (오답): 저녁 식사 제안이라 관계없습니다.
+[근거]
+근거 문장: What time does the art gallery open?
+구조: 의문사 What time(시각) / 조동사 does / 주어 the art gallery / 동사 open
+해석: 미술관은 몇 시에 문을 열어요?
+[메모]
+What time은 시각을 묻지만, 정답처럼 Sometime after noon이라고 대략적인 시간으로 답해도 자연스럽습니다. B도 시간 표현이지만 does open(현재, 평소 일정)과 Yesterday(과거)가 맞지 않습니다.
+
+@Q eh1kue
+[보기별]
+A (정답): 잘 됐는지 묻자 아직 피드백을 기다리는 중이라며 아직 모른다고 돌려 답합니다.
+B (오답): 오리엔테이션에 가겠다는 말이라 관계없습니다. Sure로 시작해서 Yes처럼 들리는 함정입니다.
+C (오답): presentation과 소리가 비슷한 present(선물)를 이용한 함정입니다.
+D (오답): they가 가리키는 사람이 없고 질문과 관계없습니다.
+[근거]
+근거 문장: Did your class presentation go well?
+구조: 조동사 Did / 주어 your class presentation / 동사 go / 부사 well (go well: 잘 되다)
+해석: 수업 발표는 잘 됐어?
+[메모]
+Yes/No 질문이지만 정답은 Yes도 No도 아닌 "아직 모른다"입니다. 이런 간접 응답이 Listen and Response에서 자주 정답이 됩니다. C는 presentation과 present의 비슷한 소리로 유도하는 함정입니다.
+
+@Q 1aak2up
+[보기별]
+A (정답): 준비 방법을 묻자 "먼저 일기 예보를 꼭 확인해"라고 첫 준비 단계를 알려 줍니다.
+B (오답): 하류 쪽으로 노 젓는 것을 좋아한다는 취향이라 준비 방법이 아닙니다. canoe에서 연상되는 paddling으로 유도합니다.
+C (오답): 실내 암벽장 위치라 관계없습니다.
+D (오답): 야외 활동을 좋아한다는 일반적인 감상이라 준비 방법이 아닙니다.
+[근거]
+근거 문장: How do you usually prepare for a canoe trip?
+구조: 의문사 How(방법) / 조동사 do / 주어 you / 부사 usually / 동사 prepare for / 목적어 a canoe trip
+해석: 카누 여행은 보통 어떻게 준비해?
+[메모]
+How ... prepare는 준비 방법을 묻습니다. make sure to(꼭 ~하다)와 first(먼저)가 준비 과정을 말한다는 신호입니다. B와 D는 카누 여행과 관련된 말이라 그럴듯하지만 질문의 핵심인 "준비"에 답하지 않습니다.
+
+@Q 95v82l
+[보기별]
+A (정답): 필요한 재료를 묻자 허브만 빼고 다 있다고 해서, 허브가 더 필요하다는 뜻을 전합니다.
+B (오답): dish를 "접시"로 바꾼 말장난입니다. 질문의 dish는 "요리"입니다.
+C (오답): 저녁 먹는 시간을 말하는 답이라 When 질문에 어울립니다.
+D (오답): 학생 식당이 좋다는 감상이라 관계없습니다.
+[근거]
+근거 문장: What ingredients do you need for the pasta dish?
+구조: 의문사 What ingredients(어떤 재료) / 조동사 do / 주어 you / 동사 need / 수식어 for the pasta dish
+해석: 그 파스타 요리에는 어떤 재료가 필요해?
+[메모]
+정답은 재료를 나열하지 않고 "허브 빼고 다 있어"라고 돌려서 부족한 재료를 알려 줍니다. except(~을 제외하고)를 정확히 들어야 합니다. B는 dish의 두 가지 뜻(요리, 접시)을 이용한 함정입니다.
+
+@Q esk8wl
+[보기별]
+A (오답): fragile(깨지기 쉬운)은 도자기 작품에 어울리는 말이지 워크숍에 대한 감상이 아닙니다. pottery에서 연상되는 단어 함정입니다.
+B (정답): 감상을 묻자 "아주 흥미로웠어"라고 의견을 말합니다.
+C (오답): 장소를 말하는 답이라 Where 질문에 어울립니다.
+D (오답): 수업 시간과 횟수를 말하는 답이라 How long, How often 질문에 어울립니다.
+[근거]
+근거 문장: What did you think of the pottery workshop?
+구조: 의문사 What / 조동사 did / 주어 you / 동사 think of / 목적어 the pottery workshop (What do you think of ~?: ~는 어때?)
+해석: 도자기 워크숍은 어땠어?
+[메모]
+What did you think of ~?는 의견을 묻는 질문입니다. find + 목적어 + 형용사(~가 ...하다고 느끼다) 형태의 I found it very engaging이 전형적인 감상 답입니다. A의 It turned out to be quite fragile은 도자기를 말하는 것처럼 들려 끌리지만 워크숍에 대한 평가가 아닙니다.
+
+@Q 1w8ie7m
+[보기별]
+A (오답): 필기를 좋아한다는 말이라 관계없습니다.
+B (오답): Yes 뒤에 장소(in the park)가 나와 질문과 이어지지 않습니다.
+C (오답): No 뒤에 위치(on the bottom)가 나와 질문과 이어지지 않습니다.
+D (정답): 새로 사자는 제안에 "꽤 비싸"라고 해서 사기 어려운 이유를 말합니다.
+[근거]
+근거 문장: Wouldn't it be better to just buy a new computer?
+구조: 부정 의문 Wouldn't it be better (it은 가주어) / 진주어 to just buy a new computer
+해석: 그냥 새 컴퓨터를 사는 게 낫지 않아?
+[메모]
+Wouldn't it be better to ~?는 "~하는 게 낫지 않아?"라는 제안입니다. 정답은 No라고 하지 않고 비싸다는 이유로 에둘러 반대합니다. B와 C는 Yes/No로 시작하지만 뒷말이 엉뚱한 보기입니다.
+
+@Q 13kcrtq
+[보기별]
+A (오답): conference call(전화 회의)의 길이를 말하는 답이라 관계없습니다. conference를 반복한 함정입니다.
+B (정답): 누가 참석하는지 묻자 "우리 반 친구들 대부분일 거야"라고 사람으로 답합니다.
+C (오답): attending과 비슷한 attendance(출석)를 이용한 함정입니다.
+D (오답): Who 질문에 No로 답할 수 없습니다.
+[근거]
+근거 문장: Who will be attending the conference?
+구조: 의문사 Who(주어 역할) / 조동사 will / 동사 be attending (미래진행) / 목적어 the conference
+해석: 학회에는 누가 참석해?
+[메모]
+Who 질문에는 사람이나 집단으로 답해야 합니다. 정답 끝의 I think는 확실하지 않다는 느낌을 덧붙인 것입니다. A는 같은 단어 conference로, C는 attending과 비슷한 attendance로 귀를 속이는 함정입니다.
+
+@Q 1x0v68e
+[보기별]
+A (오답): hosting과 비슷한 hostess(여주인)를 이용한 함정이고, she가 가리키는 사람도 없습니다.
+B (정답): 무료 요가 수업 소식에 운동 매트를 줄지 궁금해하며 관심을 보이는 자연스러운 반응입니다.
+C (오답): 암벽장 위치라 관계없습니다. 운동과 관련된 말로 유도합니다.
+D (오답): she가 가리키는 사람이 없습니다.
+[근거]
+근거 문장: The park is hosting a free yoga class today.
+구조: 주어 The park / 동사 is hosting (현재진행: 오늘 예정된 일) / 목적어 a free yoga class / 때 today
+해석: 오늘 공원에서 무료 요가 수업을 해.
+[메모]
+소식을 전하는 평서문에는 관심을 보이거나 더 묻는 반응이 정답이 되기 쉽습니다. I wonder if ~(~인지 궁금하다)는 간접적으로 묻는 표현입니다. A는 hosting과 hostess의 비슷한 소리로 유도하는 함정입니다.
+
+@Q 1xkuv85
+[보기별]
+A (오답): 공원은 공연 장소로 나올 뿐 새 공원에 관한 이야기가 아닙니다.
+B (오답): 여자가 클래식 음악 팬이라는 말은 나오지만 좋아하는 음악 종류를 이야기하는 대화가 아닙니다.
+C (정답): 오케스트라 공연에 함께 가기로 하고 표와 자리 이야기를 하므로 행사 참석 계획에 관한 대화입니다.
+D (오답): 앞자리와 잔디밭 이야기가 나오지만 음악 듣기 좋은 장소를 비교하는 대화가 아닙니다.
+[근거]
+근거 문장: Have you heard about the concert that the university orchestra is putting on in the park?
+구조: 조동사 Have / 주어 you / 과거분사 heard about / 목적어 the concert / 관계절 that the university orchestra is putting on in the park (concert 수식, put on: 공연을 열다)
+해석: 대학 오케스트라가 공원에서 여는 콘서트 얘기 들었어?
+[메모]
+첫 말에서 콘서트가 소개되고, You should come with us와 I'd love to로 함께 가기로 합니다. concert가 보기 C의 an event로 넓게 바뀌었습니다. B는 대화 초반의 a big fan of classical music만 듣고 고르기 쉬운 함정입니다.
+
+@Q 6djccv
+[보기별]
+A (오답): 추위 걱정은 대화에 나오지 않습니다. 담요에서 연상되는 상식 함정입니다.
+B (오답): 표값이 비싸다고 말한 적은 없습니다. 무대 가까운 자리만 돈을 낸다는 정보만 있습니다.
+C (오답): 담요를 가져간다는 것은 무대 근처 유료 좌석이 아니라 잔디밭에 앉겠다는 뜻입니다.
+D (정답): 여자 일행이 담요를 가져가 잔디밭에 앉는다고 하자 자기도 담요를 가져가겠다고 했으므로 함께 앉겠다는 뜻입니다.
+[근거]
+근거 문장: We're all going to bring blankets and just sit on the grass a little farther back.
+구조: 주어 We all / 동사 are going to bring · (are going to) sit 병렬 / 목적어 blankets / 장소 on the grass / 수식어 a little farther back (조금 더 뒤쪽)
+해석: 우리는 다 담요를 가져가서 조금 뒤쪽 잔디밭에 그냥 앉을 거야.
+[메모]
+인용문의 too가 핵심입니다. 바로 앞 여자의 말(We're all going to bring blankets ...)에 자기도 끼겠다는 뜻이라 보기 D가 됩니다. A는 blanket을 추위와 연결한 상식 함정이고, B는 표 이야기를 이유로 착각하게 만듭니다.
+
+@Q xsa1tn
+[보기별]
+A (정답): 표를 잃어버려 공연장에 들어가지 못한 이야기이므로 잃어버린 물건이 주제입니다.
+B (오답): 저녁에 돈을 많이 썼다는 말은 없습니다.
+C (오답): lackluster(시시한) 공연이 아니라 공연장에 아예 들어가지 못했습니다.
+D (오답): bus는 표를 떨어뜨렸을 것 같은 장소로 나올 뿐 버스를 놓친 이야기가 아닙니다.
+[근거]
+근거 문장: I must have dropped my ticket on the bus or something on my way there.
+구조: 주어 I / 동사 must have dropped (must have p.p.: ~했던 게 분명하다, 과거 추측) / 목적어 my ticket / 장소 on the bus or something / 때 on my way there
+해석: 가는 길에 버스 같은 데서 표를 떨어뜨린 게 분명해.
+[메모]
+여자의 첫 대답 I couldn't get in과 dropped my ticket이 근거이고, 마지막에도 it was gone이라고 합니다. ticket이 보기 A의 a lost item으로 넓게 바뀌었습니다. D는 bus라는 단어만 듣고 고르기 쉬운 함정입니다.
+
+@Q 119m4nt
+[보기별]
+A (오답): 배터리 교체에 대해 추천이나 조언을 구하는 말이 아닙니다.
+B (오답): 무언가를 제안하는 말이 아닙니다.
+C (오답): 앞에서 한 말을 고치는 것이 아니라 종이 표를 산 이유를 덧붙인 것입니다.
+D (정답): 요즘은 휴대폰으로 표를 받는다는 남자의 말에, 왜 종이 표를 샀는지 설명하려고 배터리 이야기를 꺼냈습니다.
+[근거]
+근거 문장: Well, my phone battery needs to be replaced, and I was worried my phone would die.
+구조: 주어 my phone battery / 동사 needs to be replaced (수동 to부정사: 교체되어야 한다) + and + 주어 I / 동사 was worried / 목적어 (that) my phone would die
+해석: 음, 내 휴대폰 배터리를 갈아야 하는데, 휴대폰이 꺼질까 봐 걱정됐거든.
+[메모]
+남자가 you had a printed ticket?이라고 놀라자 여자가 배터리 문제를 말하고 So I just bought a paper ticket으로 결론을 냅니다. So 앞의 내용이 이유라는 점이 핵심입니다. A는 배터리를 갈아야 한다는 말에서 수리점 추천을 떠올리게 하는 함정입니다.
+
+@Q aztr7b
+[보기별]
+A (오답): 운동 이야기는 없습니다.
+B (정답): switching to a vegetarian diet가 changing his diet로 바뀌었습니다.
+C (오답): 요리를 배운다는 말은 없습니다. 식사(meals)에 채소를 넣으라는 조언에서 나온 함정입니다.
+D (오답): 채소를 더 먹으라고 했을 뿐 직접 기른다는 말은 없습니다.
+[근거]
+근거 문장: I'm thinking about switching to a vegetarian diet.
+구조: 주어 I / 동사 am thinking about / 목적어 switching to a vegetarian diet (동명사구: 채식으로 바꾸는 것)
+해석: 채식 식단으로 바꿀까 생각 중이야.
+[메모]
+남자의 첫 문장이 바로 정답입니다. thinking about(생각 중이다)이 질문의 considering으로, switching to가 보기의 changing으로 바뀌었습니다. D는 vegetables라는 단어를 이용한 함정입니다.
+
+@Q 1j584yg
+[보기별]
+A (오답): 채식 식단 이야기라 닭고기와 생선은 맞지 않습니다.
+B (오답): 치즈와 요구르트는 나오지 않습니다.
+C (정답): 단백질로 콩과 견과류를 먹어 보라고 했습니다.
+D (오답): 당근과 시금치는 채소이고 단백질로 추천된 것이 아닙니다.
+[근거]
+근거 문장: You can also try beans and nuts for protein.
+구조: 주어 You / 동사 can try (부사 also가 사이에 들어감) / 목적어 beans and nuts / 목적 for protein
+해석: 단백질로는 콩이랑 견과류도 먹어 봐.
+[메모]
+여자의 마지막 말이 근거입니다. 두부(tofu)도 단백질로 나오지만 보기에는 없고, also 뒤의 beans and nuts가 정답입니다. 채식과 맞지 않는 A, 대화에 없는 B와 D는 쉽게 지울 수 있습니다.
+
+@Q 1ygf2yq
+[보기별]
+A (오답): 설문 조사는 과거에 이미 했던 것으로 나올 뿐, 설명회에서 조사를 한다는 말은 없습니다.
+B (정답): 센터를 아는 학생이 절반도 안 돼서 널리 알리려 한다고 했으므로 캠퍼스 서비스에 대한 인지도를 높이는 것이 목적입니다.
+C (오답): 튜터들이 도와줄 수 있다고 했을 뿐 무대로 초대한다는 말은 없습니다.
+D (오답): 강당은 설명회 장소로 나올 뿐 예약 절차와 관계없습니다. outline은 튜터가 돕는 글쓰기 단계(outlining)에서 가져온 단어입니다.
+[근거]
+근거 문장: Past surveys of graduating students have found that fewer than half knew about the writing center, so we're trying to spread the word.
+구조: 주어 Past surveys (of graduating students가 수식) / 동사 have found / 목적어 that fewer than half knew about the writing center + so + 주어 we / 동사 are trying / 목적어 to spread the word (소식을 널리 알리다)
+해석: 졸업 예정 학생들을 대상으로 한 과거 조사에서 글쓰기 센터를 아는 학생이 절반도 되지 않았기 때문에, 저희는 센터를 널리 알리려고 하고 있습니다.
+[메모]
+so 뒤의 spread the word(널리 알리다)가 목적을 보여 줍니다. spread the word가 improve awareness로, the writing center가 a campus service로 바뀌었습니다. A는 surveys, D는 outlining과 auditorium처럼 들린 단어를 짜 맞춘 함정입니다.
+
+@Q 1km8qdu
+[보기별]
+A (오답): 공간이 좁다는 말은 없습니다.
+B (정답): 답안 키에 정답으로 되어 있는 보기로, 도서관이 언급된 유일한 보기입니다. 다만 대본에서 도서관 공간은 다음 학기(next term)에 생긴다고 했으므로 현재 위치의 근거로는 약합니다.
+C (오답): much easier to find에서 지금은 찾기 어렵다는 뜻이 나오므로 대본상 가장 자연스러운 추론이지만, 답안 키는 B로 되어 있습니다.
+D (오답): 오후 7시는 설명회 시작 시간이지 센터의 운영 시간이 아닙니다.
+[근거]
+근거 문장: We'll also have space in the library next term, so we'll be much easier to find.
+구조: 주어 We / 동사 will have / 목적어 space / 장소 in the library / 때 next term + so + 주어 we / 동사 will be / 보어 much easier to find (much가 비교급 강조: 훨씬)
+해석: 다음 학기에는 도서관에도 공간이 생겨서 저희를 훨씬 쉽게 찾으실 수 있을 겁니다.
+[메모]
+근거는 끝에서 둘째 문장입니다. next term(다음 학기)과 much easier to find(훨씬 찾기 쉬워진다)를 보면 지금은 도서관이 아닌 찾기 어려운 곳에 있다는 추론(C)이 자연스러워, 이 문항은 답안 키에 오류가 있을 가능성이 큽니다. D는 설명회 시각 7:00 PM을 센터 정보로 바꾼 함정입니다.
+
+@Q ew20d3
+[보기별]
+A (오답): 과학 실험실 건물은 자체 예비 시스템이 있어 영향이 없다고 했습니다.
+B (오답): 전기가 끊겼다는 말은 없습니다. 전기 히터를 쓰면 정전이 날 수 있다는 경고만 있습니다.
+C (오답): 날씨가 평소보다 춥다는 말은 없습니다.
+D (정답): 큰 증기관이 고장 나서 난방이 끊겼다고 했습니다. failed가 broke로 바뀌었습니다.
+[근거]
+근거 문장: Overnight, a large steam pipe failed.
+구조: 때 Overnight / 주어 a large steam pipe / 동사 failed (고장 나다)
+해석: 밤사이에 큰 증기관이 고장 났습니다.
+[메모]
+사과 다음 둘째 문장이 원인입니다. failed(고장 나다)가 보기 D의 broke로 바뀌었고, 그 결과 증기 시스템 전체를 멈춰 난방과 온수가 끊겼습니다. B는 뒤에 나오는 power outage(정전)를 지금 상황으로 착각하게 만드는 함정입니다.
+
+@Q 5dqz71
+[보기별]
+A (정답): 건물의 전기 시스템에 과부하(overload)를 일으킬 수 있다고 그대로 말했습니다.
+B (오답): 실험실 건물에 예비 시스템이 있다는 말만 있고, 히터가 실험에 영향을 준다는 말은 없습니다.
+C (오답): 전기 요금이 비싸다는 말은 없습니다.
+D (오답): 히터의 열이 배관을 망가뜨린다는 말은 없습니다. 배관은 고장의 원인으로 따로 나옵니다.
+[근거]
+근거 문장: These can overload building's electrical systems and cause a power outage.
+구조: 주어 These(= electric heaters) / 동사 can overload · (can) cause 병렬 / 목적어 building's electrical systems · a power outage
+해석: 전기 히터는 건물의 전기 시스템에 과부하를 일으켜 정전을 낼 수 있습니다.
+[메모]
+prohibited(금지되어 있다) 바로 다음 문장이 이유입니다. These가 electric heaters를 가리킨다는 것을 알면 바로 풀립니다. 이 문제는 대본 표현이 보기에 거의 그대로 나오므로, 대본의 다른 단어(lab, pipe)를 가져온 B와 D만 조심하면 됩니다.
+
+@Q 1y7lnwh
+[보기별]
+A (오답): 심사는 선발된 사진 전공 학생들이 한다고 했을 뿐 심사위원을 모집하지 않습니다.
+B (오답): 우승자는 제출이 모두 끝난 뒤에 정해지므로 아직 발표할 수 없습니다.
+C (오답): 전시가 끝나는 날짜는 나오지 않습니다. 사진은 다음 주 수요일에 웹사이트에 올라갑니다.
+D (정답): 오늘 오후 3시가 마감이니 잊지 말고 제출하라는 안내입니다.
+[근거]
+근거 문장: The due date for submitting photographs to the campus photography contest is today at 3:00 PM.
+구조: 주어 The due date (for submitting photographs to the campus photography contest가 수식) / 동사 is / 보어 today at 3:00 PM
+해석: 교내 사진 대회 사진 제출 마감은 오늘 오후 3시입니다.
+[메모]
+첫 문장의 due date와 둘째 문장의 remember to do so today가 목적을 보여 줍니다. due date가 보기 D의 deadline으로, remember가 remind로 바뀌었습니다. B는 뒤에 나오는 winner 이야기를 이용했지만 우승자는 아직 정해지지 않았습니다.
+
+@Q 10xud9r
+[보기별]
+A (정답): 출품된 모든 사진은 대학 웹사이트에 올라간다고 했습니다.
+B (오답): 지역 박물관은 나오지 않습니다.
+C (오답): 교내 신문에는 우승 사진만 실립니다. all과 winning을 구별해야 합니다.
+D (오답): 캠퍼스 건물에 전시한다는 말은 없습니다.
+[근거]
+근거 문장: The winner's name and winning photo will be printed in the campus newspaper, and all photographs entered will be posted on the university website next Wednesday.
+구조: 주어 The winner's name and winning photo / 동사 will be printed (수동태) / 장소 in the campus newspaper + and + 주어 all photographs entered (entered가 뒤에서 photographs 수식) / 동사 will be posted / 장소 on the university website / 때 next Wednesday
+해석: 우승자의 이름과 우승 사진은 교내 신문에 실리고, 출품된 모든 사진은 다음 주 수요일에 대학 웹사이트에 올라갑니다.
+[메모]
+마지막 문장이 and를 사이에 두고 두 가지 정보를 나눠 줍니다. 앞부분은 우승 사진(신문), 뒷부분은 모든 사진(웹사이트)입니다. 질문의 all the photographs를 놓치면 C를 고르기 쉽습니다.
+
+@Q hfunrl
+[보기별]
+A (오답): 여러 장르를 듣는 것이 아니라 기존 곡의 일부를 가져다 쓰는 것입니다.
+B (오답): 연구할 음악가를 고르는 것과는 관계없습니다.
+C (오답): 여러 음악 스타일을 섞는 것이 아니라 녹음된 곡의 일부를 다시 쓰는 것입니다. 마지막의 sonic collage라는 말 때문에 끌릴 수 있습니다.
+D (정답): the reuse of a part of an existing song이 Using pieces of recorded music으로 바뀌었습니다.
+[근거]
+근거 문장: Sampling refers to the reuse of a part of an existing song in a new composition.
+구조: 주어 Sampling / 동사 refers to (~을 뜻하다) / 목적어 the reuse of a part of an existing song / 수식어 in a new composition
+해석: 샘플링이란 기존 노래의 일부를 새 곡에 다시 쓰는 것을 말합니다.
+[메모]
+refers to(~을 뜻한다)가 정의 신호입니다. a part of an existing song이 pieces of recorded music으로, a new composition이 a new song으로 바뀌었습니다. C는 "섞는다"는 느낌이 비슷하지만, 섞는 대상이 스타일이 아니라 실제 녹음의 일부라는 점이 다릅니다.
+
+@Q 1909a4n
+[보기별]
+A (정답): 1991년 미국 지방 법원 판결 이후 허락을 받아야 해서 샘플링이 제한되었다고 했습니다.
+B (오답): 콘서트 이야기는 없습니다.
+C (오답): 새 악기의 발명은 나오지 않습니다.
+D (오답): 소송 당사자 중 하나가 음반사(Warner Brothers Records)이지만 새 음반사가 생긴 이야기는 아닙니다.
+[근거]
+근거 문장: The ruling in that case required artists to obtain permission to use samples in their recordings.
+구조: 주어 The ruling (in that case가 수식) / 동사 required / 목적어 artists / 목적격 보어 to obtain permission (require + 사람 + to부정사) / to use samples in their recordings가 permission 수식
+해석: 그 사건의 판결로 음악가들은 녹음에 샘플을 쓰려면 허락을 받아야 하게 되었습니다.
+[메모]
+landmark 1991 US District Court case와 The ruling이 핵심이고, 판결 전에는 싸고 쉬웠지만 이후에는 제한적으로 이어졌다고 해서 변화를 설명합니다. court case가 보기 A의 a legal case로 바뀌었습니다. D는 사건 이름의 Records Inc.만 듣고 고르기 쉬운 함정입니다.
+
+@Q d13stq
+[보기별]
+A (정답): 덜 창의적이라는 비판에 but I'd respond로 반박하므로 그 비판에 동의하지 않습니다.
+B (오답): 오히려 모든 예술가가 기존 작품을 빌린다고 했으므로 샘플링을 음악사에서 특별한(unique) 관행으로 보지 않습니다.
+C (오답): 판결 이후에도 오늘날까지 이어진다(continued ... down to today)고 했으므로 더 이상 쓰이지 않는다는 말은 틀립니다.
+D (오답): 분명히 반박하는 입장을 밝혔으므로 아직 정하지 못한 것이 아닙니다.
+[근거]
+근거 문장: Critics often argue that sampling is a less creative approach than traditional music making, but I'd respond that all art, especially music, is referential.
+구조: 주어 Critics / 동사 argue / 목적어 that절(sampling is a less creative approach than traditional music making: 비교급) + but + 주어 I / 동사 would respond / 목적어 that절(주어 all art, especially music / 동사 is / 보어 referential)
+해석: 비평가들은 샘플링이 전통적인 음악 만들기보다 덜 창의적인 방식이라고 흔히 주장하지만, 저는 모든 예술, 특히 음악은 무언가를 참조한다고 답하겠습니다.
+[메모]
+화자의 태도는 but 뒤에 나옵니다. 비평가의 주장(less creative)에 반대하고, 창의성은 특이한 출처를 찾거나 익숙한 소재를 새 맥락에 넣는 데서 나온다고 덧붙입니다. B는 샘플링을 칭찬하는 것처럼 보이지만 "모든 예술은 빌린다"는 화자의 논리와 반대입니다.
+
+@Q wntxrj
+[보기별]
+A (오답): But now I'd like to know what you think는 학생들의 의견을 듣겠다는 말이지 설문 조사가 아닙니다.
+B (오답): 앨범 표지 그림 이야기는 없습니다. collage라는 미술 용어에서 연상되는 함정입니다.
+C (정답): 샘플이 아주 많이 쓰인 "소리의 콜라주" 앨범을 함께 살펴보자고 했으므로 음악을 틀어 줄 가능성이 큽니다.
+D (오답): 학생들이 직접 샘플링을 해 본다는 말은 없습니다.
+[근거]
+근거 문장: Let's examine the sonic collage that is "Paul's Boutique," the 1989 album from the Beastie Boys, which utilizes a remarkable number of samples.
+구조: Let's + 동사 examine / 목적어 the sonic collage / 관계절 that is "Paul's Boutique" (동격 the 1989 album from the Beastie Boys가 덧붙음) / 관계절 , which utilizes a remarkable number of samples
+해석: Beastie Boys의 1989년 앨범으로, 놀라울 만큼 많은 샘플을 쓴 소리의 콜라주 "Paul's Boutique"를 살펴봅시다.
+[메모]
+다음 행동 문제는 마지막 문장을 봅니다. Let's examine the sonic collage에서 sonic(소리의)이 핵심으로, 소리를 살펴보려면 녹음을 들어야 합니다. A는 바로 앞의 what you think를 survey로 바꾼 함정입니다.
+
+@Q fei8k7
+[보기별]
+A (오답): 기술적인 어려움은 강의 뒷부분에 일부로 나올 뿐 중심 주제가 아닙니다.
+B (정답): 키네틱 아트의 탄생, 대표 작가와 작품, 어려움, 의의를 다루므로 특정 예술 형식의 발전과 중요성이 주제입니다.
+C (오답): 전통 예술은 정지된 그림과 대리석 조각처럼 비교 대상으로만 나옵니다.
+D (오답): 오늘날 후원자들 사이의 인기는 다루지 않습니다.
+[근거]
+근거 문장: Born in the early 20th century, kinetic art is still pushing boundaries, constantly redefining what art can be.
+구조: 분사구 Born in the early 20th century / 주어 kinetic art / 동사 is still pushing (현재진행) / 목적어 boundaries / 분사구 constantly redefining what art can be (what절: 예술이 될 수 있는 것)
+해석: 20세기 초에 탄생한 키네틱 아트는 지금도 한계를 넓히며 예술이 무엇일 수 있는지를 끊임없이 새로 정의하고 있습니다.
+[메모]
+Welcome to the world of kinetic art에서 주제가 나오고, 탄생(early 20th century) → 작가와 작품 → 어려움 → 그래도 번성한다(thrives)로 이어집니다. 이런 전체 흐름이 보기 B의 development and significance입니다. A는 일부 내용만 다룬 보기라 주제 문제의 대표적인 오답입니다.
+
+@Q xh8dc1
+[보기별]
+A (오답): 기술이 예술성을 가린다고 비판한 사람은 일부 비평가들(some critics)입니다.
+B (정답): 빛과 움직임이 예술 경험을 바꿀 수 있다고 믿고 그것을 작품으로 만들었으므로 그 생각을 발전시킨 사람입니다.
+C (오답): 바람을 이용한 작품은 Calder의 모빌과 Jansen의 Strandbeest로 나오고, "처음"이라는 말도 없습니다.
+D (오답): 박물관을 세웠다는 말은 없습니다.
+[근거]
+근거 문장: Hungarian artist László Moholy-Nagy, one of the movement's pioneers, believed light and motion could transform how we experience art.
+구조: 주어 Hungarian artist László Moholy-Nagy / 동격 one of the movement's pioneers / 동사 believed / 목적어 (that) light and motion could transform how we experience art (how절: 우리가 예술을 경험하는 방식)
+해석: 이 운동의 선구자 중 한 명인 헝가리 예술가 László Moholy-Nagy는 빛과 움직임이 우리가 예술을 경험하는 방식을 바꿀 수 있다고 믿었습니다.
+[메모]
+one of the movement's pioneers(선구자)와 believed light and motion ~이 근거이고, 그 생각을 Light Space Modulator라는 작품으로 실현했다고 이어집니다. 보기 B의 advanced the idea가 이 내용을 정리한 말입니다. C는 앞에 나온 다른 작가들의 바람 이용 작품을 Moholy-Nagy에게 붙인 함정입니다.
+
+@Q errpue
+[보기별]
+A (오답): 비디오 모니터가 필요하다는 말은 없습니다.
+B (오답): 오히려 관객을 끌어들이는(invites us) 다감각 경험이라고 했습니다.
+C (정답): 고장, 소프트웨어 오류, 끊임없는 유지 보수가 technical difficulties로 묶였습니다.
+D (오답): 큰 미술관에 거의 전시되지 않는다는 말은 없습니다.
+[근거]
+근거 문장: Incorporating motors and sensors means dealing with breakdowns, software glitches, and constant upkeep.
+구조: 주어 Incorporating motors and sensors (동명사구) / 동사 means / 목적어 dealing with breakdowns, software glitches, and constant upkeep (동명사구)
+해석: 모터와 센서를 넣는다는 것은 고장, 소프트웨어 오류, 끊임없는 유지 보수를 감당해야 한다는 뜻입니다.
+[메모]
+But kinetic art isn't all smooth sailing(순탄하지만은 않다)이 어려움이 나온다는 신호입니다. breakdowns, software glitches를 technical difficulties로 묶어 말했습니다. 비평가들의 "화려한 눈속임(gimmicks)"이라는 비판도 나오지만 관객이 참여하기 어렵다는 내용은 아니므로 B는 틀립니다.
+
+@Q a2d82z
+[보기별]
+A (정답): 강의 마지막 문장에서 키네틱 아트가 관객을 끌어들이는 방식을 정리하는 말입니다.
+B (오답): 이해하기 어렵다는 뜻이 아니라 여러 감각으로 몰입하게 한다는 긍정적인 뜻입니다. unpredictable을 어렵다는 뜻으로 오해하면 안 됩니다.
+C (오답): 비디오를 쓰는 장점은 나오지 않습니다.
+D (오답): 기술적 요구 사항은 앞의 어려움 부분 이야기이고 이 표현과 관계없습니다.
+[근거]
+근거 문장: From interactive digital landscapes to whimsical mechanical sculptures, kinetic art invites us into a multisensory experience, one that's immersive, unpredictable, and unforgettable.
+구조: 범위 From A to B / 주어 kinetic art / 동사 invites / 목적어 us / 수식어 into a multisensory experience / 동격 one that's immersive, unpredictable, and unforgettable (one = experience)
+해석: 쌍방향 디지털 풍경부터 기발한 기계 조각까지, 키네틱 아트는 우리를 몰입감 있고 예측할 수 없으며 잊을 수 없는 다감각 경험으로 초대합니다.
+[메모]
+이 표현은 Still, the genre thrives 뒤의 마지막 문장에 나와 강의 전체를 마무리합니다. invites us into(우리를 끌어들인다)가 보기 A의 engages its viewers로 바뀌었습니다. 마지막 문장은 보통 요약이므로 summarize가 들어간 보기를 먼저 확인해 보세요.

@@ -1,0 +1,387 @@
+@Q t6dynk
+[보기별]
+A (오답): development는 "발달"로, 화석에 남은 흔적이라는 문맥과 맞지 않습니다.
+B (정답): traces는 무엇이 있었음을 보여 주는 "흔적, 자국"이라는 뜻이라 signs와 같습니다.
+C (오답): copies는 "복사본"으로 뜻이 다릅니다.
+D (오답): shadows는 "그림자"로, 희미하다는 느낌만 비슷할 뿐 뜻이 다릅니다.
+[근거]
+근거 문장: These fossils, dating back approximately 126 million years, show traces of feathers around skeletons.
+구조: 주어 These fossils / 삽입 분사구 dating back approximately 126 million years / 동사 show / 목적어 traces of feathers / 수식어 around skeletons
+해석: 약 1억 2,600만 년 전으로 거슬러 올라가는 이 화석들에는 뼈대 주변에 깃털의 흔적이 남아 있습니다.
+[메모]
+지문 넷째 문장이 근거입니다. 깃털 자체가 아니라 깃털이 있었다는 것을 보여 주는 자국이 화석에 남은 것이므로 signs가 맞습니다. D의 shadows는 희미하게 남은 모습을 떠올리게 하는 함정입니다.
+
+@Q 1ayftpb
+[보기별]
+A (오답): 시노사우롭테릭스가 작은 육식 공룡이라는 말은 있지만, 모든 공룡이 그렇지 않다는 결론과는 관계없습니다.
+B (정답): 이 발견이 깃털이 생각보다 공룡 사이에 흔했다는 것을 보여 주었다고 했습니다.
+C (오답): 화석이 중국에서 발견되었을 뿐, 다른 지역보다 많이 나온다는 말은 없습니다.
+D (오답): 깃털 공룡이 더 작다는 비교는 없습니다. 오히려 뒤에 더 큰 카우딥테릭스가 나옵니다.
+[근거]
+근거 문장: This discovery showed that feathers were more common among dinosaurs than previously thought.
+구조: 주어 This discovery / 동사 showed / 목적어 that절(주어 feathers / 동사 were / 보어 more common among dinosaurs / 비교 than previously thought)
+해석: 이 발견은 깃털이 이전에 생각했던 것보다 공룡 사이에서 더 흔했다는 것을 보여 주었습니다.
+[메모]
+시노사우롭테릭스를 소개한 뒤 바로 이어지는 This discovery 문장이 근거입니다. more common among dinosaurs가 보기 B의 Many dinosaurs likely had feathers로 바뀌었습니다. D는 small이라는 단어를 깃털과 억지로 연결한 함정입니다.
+
+@Q 1d81ba8
+[보기별]
+A (오답): 털 같은 단순한 깃털은 시노사우롭테릭스의 특징이고, 카우딥테릭스는 더 크고 복잡한 깃털을 가졌습니다.
+B (오답): 두 공룡 사이의 진화 관계는 나오지 않습니다.
+C (정답): 현생 조류와 비슷한 복잡한 깃털을 근거로 깃털이 단계적으로 진화하며 점점 정교해졌다는 점을 보여 줍니다.
+D (오답): 단순한 깃털과 복잡한 깃털이 모두 나오므로 다양성이 적다는 것은 반대입니다.
+[근거]
+근거 문장: These feathers were similar to those of modern birds, suggesting that feathers evolved in stages, becoming more sophisticated over time.
+구조: 주어 These feathers / 동사 were / 보어 similar to those of modern birds (those = feathers) / 분사구 suggesting that feathers evolved in stages, becoming more sophisticated over time
+해석: 이 깃털은 현생 조류의 깃털과 비슷했는데, 이는 깃털이 단계적으로 진화하며 시간이 지나면서 더 정교해졌음을 보여 줍니다.
+[메모]
+카우딥테릭스 문장 바로 뒤의 suggesting 이하가 저자의 의도입니다. more sophisticated over time이 보기 C의 more complex over time으로 바뀌었습니다. A는 앞의 시노사우롭테릭스 특징(hairlike feathers)을 섞은 함정입니다.
+
+@Q 9b8k35
+[보기별]
+A (오답): 뒷부분은 앞의 일반적인 주장을 뒷받침하는 예가 아니라 깃털의 쓰임새라는 새로운 질문을 다룹니다.
+B (오답): 앞에서 말한 깃털에 대한 생각을 반박하지 않습니다.
+C (정답): 앞부분은 화석에 나타난 깃털의 모습을, 뒷부분은 그 깃털이 체온 조절, 짝짓기 과시, 위장 등 어떤 역할을 했는지를 다룹니다.
+D (오답): 앞 내용을 요약하지 않고 새로운 주제(기능)를 다룹니다.
+[근거]
+근거 문장: Researchers are now studying how feathered dinosaurs might have used their plumage.
+구조: 주어 Researchers / 동사 are studying (진행형) / 목적어 how절(주어 feathered dinosaurs / 동사 might have used / 목적어 their plumage)
+해석: 연구자들은 지금 깃털 공룡이 깃털을 어떻게 사용했을지 연구하고 있습니다.
+[메모]
+이 지문은 문단이 나뉘어 있지 않지만, 시노사우롭테릭스와 카우딥테릭스의 깃털 모습을 설명하는 부분이 paragraph 2, Researchers are now studying 이후 깃털의 쓰임새를 다루는 부분이 paragraph 3에 해당합니다. how ... might have used their plumage가 보기 C의 roles played by the feathers로 바뀌었습니다. A는 뒷부분을 예시로 착각하게 만드는 함정입니다.
+
+@Q 1vn4d94
+[보기별]
+A (오답): [A]에 넣으면 깃털의 쓰임새를 연구한다는 소개보다 also로 덧붙이는 용도가 먼저 나와 흐름이 어색합니다.
+B (오답): [B]에는 아직 첫 번째 용도도 나오지 않아 also가 무엇에 더하는지 알 수 없습니다.
+C (정답): 체온 조절, 짝짓기 과시, 위장이라는 용도를 나열한 문장 뒤에 also로 알을 보호하는 용도를 하나 더 덧붙이는 것이 자연스럽습니다.
+D (오답): [D]는 깃털 기능 연구의 의미를 정리한 뒤 새 화제(조류의 조상)로 넘어가는 자리라서 용도를 다시 덧붙이기 어색합니다.
+[근거]
+근거 문장: Some theories suggest that feathers helped regulate body temperature, while other theories propose that feathers were used for mating displays or camouflage.
+구조: 주어1 Some theories / 동사1 suggest / 목적어1 that feathers helped regulate body temperature + 대조 while + 주어2 other theories / 동사2 propose / 목적어2 that feathers were used for mating displays or camouflage
+해석: 어떤 이론에서는 깃털이 체온 조절을 도왔다고 하고, 또 다른 이론에서는 깃털이 짝짓기 과시나 위장에 쓰였다고 봅니다.
+[메모]
+삽입 문장의 also는 이미 나온 용도에 하나를 더한다는 신호입니다. 깃털의 용도가 처음 나열되는 문장 바로 뒤인 [C]가 가장 자연스럽고, 다음 문장 Understanding feather function이 이 용도들을 정리합니다. 문장 삽입에서는 also, another, such 같은 연결 표현이 앞에 무엇을 요구하는지 확인하세요.
+
+@Q lpwi8t
+[보기별]
+A (정답): subtle은 "미묘한, 희미한"이라는 뜻이라 faint와 같습니다.
+B (오답): quick은 "빠른"으로 뜻이 다릅니다.
+C (오답): strong은 "강한"으로, 약한 신호라는 문맥과 반대입니다.
+D (오답): constant는 "끊임없는"으로, 앞 문장의 constantly에서 연상되는 함정입니다.
+[근거]
+근거 문장: These subtle vibrations, known as microseisms, are typically caused by ocean waves.
+구조: 주어 These subtle vibrations / 삽입 분사구 known as microseisms / 동사 are caused (수동태) / 수식어 typically, by ocean waves
+해석: 미세 지진동이라고 불리는 이 미묘한 진동은 대개 바다의 파도 때문에 생깁니다.
+[메모]
+첫 문단 둘째 문장이 근거이고, 셋째 문단의 The mild signals are easily masked도 같은 진동을 "약한 신호"라고 다시 부릅니다. 지진이 없을 때도 느끼기 어려울 만큼 약하게 흔들린다는 뜻이므로 faint가 맞습니다. D는 첫 문장의 constantly vibrating과 헷갈리게 만드는 함정입니다.
+
+@Q hbm2yh
+[보기별]
+A (오답): 폭풍 때 지각과 맨틀이 더 활발해진다는 말은 없습니다.
+B (정답): 미세 지진동은 파도가 부딪쳐 생기고 폭풍 때 파도가 더 강하므로, 파도가 더 세게 부딪쳐 진동이 강해진다고 추론할 수 있습니다.
+C (오답): 지진계가 폭풍 때 가장 잘 작동하도록 만들어졌다는 말은 없습니다.
+D (오답): 지질 구조가 폭풍 때 더 잘 드러난다는 말은 없습니다.
+[근거]
+근거 문장: Interestingly, microseisms are strongest during storms when ocean waves are more powerful.
+구조: 부사 Interestingly / 주어 microseisms / 동사 are / 보어 strongest / 시간 during storms / 관계부사절 when ocean waves are more powerful (storms 수식)
+해석: 흥미롭게도 미세 지진동은 파도가 더 강해지는 폭풍 때 가장 강합니다.
+[메모]
+첫 문단의 When waves collide 문장(원인)과 마지막 문장(폭풍 때 파도가 더 강함)을 연결하는 추론 문제입니다. ocean waves are more powerful이 보기 B의 larger and collide more vigorously로 바뀌었습니다. A와 D는 둘째 문단의 crust and mantle, geological structures를 엉뚱하게 가져온 함정입니다.
+
+@Q 1d1ynry
+[보기별]
+A (오답): 미세 지진동과 지진의 관계를 더 연구해야 한다는 말은 없습니다.
+B (오답): 지각과 맨틀의 가장 중요한 특징을 꼽는 것이 아니라 미세 지진동이 알려 주는 정보의 예입니다.
+C (오답): 미세 지진동이 지질 구조를 바꾼다는 것이 아니라 드러낸다(reveal)고 했습니다.
+D (정답): 미세 지진동이 지구 내부에 대해 어떤 정보를 주는지 구체적인 예로 든 것입니다.
+[근거]
+근거 문장: Microseisms travel through the Earth's crust and mantle, revealing details about the geological structures they pass through, including variations in rock density and the presence of faults or fractures.
+구조: 주어 Microseisms / 동사 travel / 수식어 through the Earth's crust and mantle / 분사구 revealing details about the geological structures (they pass through가 structures 수식) / 예시 including variations in rock density and the presence of faults or fractures
+해석: 미세 지진동은 지구의 지각과 맨틀을 지나가면서, 통과하는 지질 구조에 관한 세부 정보, 예를 들어 암석 밀도의 차이와 단층이나 균열의 존재를 드러냅니다.
+[메모]
+둘째 문단 첫 문장 important information about the Earth's interior 뒤에 그 정보의 예로 including 이하가 나옵니다. revealing details가 보기 D의 information microseisms can provide로 바뀌었습니다. C는 reveal(드러내다)을 alter(바꾸다)로 바꾼 함정입니다.
+
+@Q 14v2kem
+[보기별]
+A (오답): 과거 바다 상태 자료는 기후 연구에 쓰이는 예입니다.
+B (정답): 지하 구조를 드러내 시추 후보지를 찾아낸다고 했습니다.
+C (오답): 지진파의 세기를 잰다는 말은 석유·가스 탐사와 관련해 나오지 않습니다.
+D (오답): 지진계가 덜 필요해진다는 말은 없습니다. 줄어드는 것은 땅을 파헤치는 방법입니다.
+[근거]
+근거 문장: They identify potential drilling sites by highlighting subsurface structures without more invasive techniques.
+구조: 주어 They (= microseisms) / 동사 identify / 목적어 potential drilling sites / 방법 by highlighting subsurface structures / 수식어 without more invasive techniques
+해석: 미세 지진동은 땅을 더 많이 파헤치는 방법을 쓰지 않고도 지하 구조를 드러내 시추 후보지를 찾아냅니다.
+[메모]
+둘째 문단 마지막 문장이 근거이고, identify가 보기 B의 pinpointing으로 바뀌었습니다. A는 바로 앞 기후 연구 부분의 historical data를 가져온 함정이고, D는 without more invasive techniques를 잘못 읽은 함정입니다.
+
+@Q ay1vqp
+[보기별]
+A (정답): 미세 지진동을 연구하기 어려워 연구자들이 이런 방법을 쓴다고 했으므로 미세 지진동 연구 기법입니다.
+B (오답): 지진계가 낡았다는 말은 없고, 최첨단 장비가 필요하다고 했습니다.
+C (오답): 여러 지진 잡음을 연구하는 것이 아니라 잡음 속에서 미세 지진동을 골라내는 방법입니다.
+D (오답): 현재 연구 방법의 결점이 아니라 어려움을 해결하는 방법입니다.
+[근거]
+근거 문장: Researchers often employ filtering methods and cross-referencing data from multiple seismometers.
+구조: 주어 Researchers / 동사 employ / 목적어 filtering methods and cross-referencing data from multiple seismometers (두 방법 병렬) / 부사 often
+해석: 연구자들은 흔히 걸러 내는 방법을 쓰고 여러 지진계의 자료를 서로 대조합니다.
+[메모]
+셋째 문단은 Studying microseisms is challenging으로 시작해 어려움과 그 해결 방법을 차례로 설명합니다. employ(사용하다)가 보기 A의 techniques used로 바뀌었습니다. C는 seismic noises라는 단어를 가져와 연구 대상을 바꾼 함정입니다.
+
+@Q 2jwmsk
+[보기별]
+A (오답): 자연 과정을 그대로 두는 것이 아니라 지구의 과정을 조작(manipulating)한다고 했습니다.
+B (정답): 공학, 환경 과학, 정책 결정을 합쳐 해결책을 만든다고 했으므로 여러 학문 분야의 자원을 씁니다.
+C (오답): 기후 변화와 다른 문제들(other issues)도 다룬다고 했으므로 지구 온난화에만 집중하지 않습니다.
+D (오답): 지구 공학은 ESEM의 한 방법(One method)일 뿐 같은 이름이 아닙니다.
+[근거]
+근거 문장: This field combines engineering, environmental science, and policy-making to devise solutions for climate change and other issues.
+구조: 주어 This field / 동사 combines / 목적어 engineering, environmental science, and policy-making / 목적 to devise solutions for climate change and other issues
+해석: 이 분야는 공학, 환경 과학, 정책 결정을 합쳐 기후 변화와 그 밖의 문제에 대한 해결책을 고안합니다.
+[메모]
+첫 문단 둘째 문장이 근거이고, 세 분야를 combines한다는 내용이 보기 B의 resources of multiple disciplines로 바뀌었습니다. D는 One method of ESEM is geoengineering을 "ESEM = 지구 공학"으로 잘못 읽게 만드는 함정입니다.
+
+@Q 1kbmwp
+[보기별]
+A (오답): CDR이 없애는 것은 태양 복사가 아니라 이산화탄소 같은 온실가스입니다.
+B (오답): 에어로졸 주입과 반사 거울 설치는 둘 다 SRM의 기법입니다.
+C (오답): 온실가스 농도를 낮추는 것은 CDR이고, 공기 중 이산화탄소 직접 포집도 CDR의 방법입니다.
+D (정답): SRM은 햇빛을 반사해 지구를 식히는 것(온난화의 결과에 대응)이고, CDR은 온난화의 원인인 온실가스 농도를 줄입니다.
+[근거]
+근거 문장: CDR focuses on reducing greenhouse gas concentrations through methods like afforestation, ocean fertilization, and direct air capture of CO2.
+구조: 주어 CDR / 동사 focuses on / 목적어 reducing greenhouse gas concentrations (동명사구) / 방법 through methods like afforestation, ocean fertilization, and direct air capture of CO2
+해석: CDR은 숲 조성, 해양 비옥화, 공기 중 이산화탄소 직접 포집 같은 방법으로 온실가스 농도를 줄이는 데 초점을 둡니다.
+[메모]
+둘째 문단에서 SRM은 reflect sunlight into space to cool the planet, CDR은 reducing greenhouse gas concentrations입니다. 햇빛을 막아 식히는 것은 결과를 줄이는 것이고, 온실가스는 온난화의 원인이므로 D로 정리됩니다. B와 C는 한쪽의 방법을 다른 쪽에 붙인 함정입니다.
+
+@Q vqh77l
+[보기별]
+A (오답): cost는 "비용"으로 뜻이 다릅니다.
+B (정답): feasibility는 실제로 "실행할 수 있는 가능성"이라는 뜻이라 workability와 같습니다.
+C (오답): specialty는 "전문 분야"로 뜻이 다릅니다.
+D (오답): risk는 "위험"으로, 뒤에 나오는 unintended consequences와 헷갈리게 만드는 함정입니다.
+[근거]
+근거 문장: Technological feasibility is a concern, as many techniques are experimental.
+구조: 주어 Technological feasibility / 동사 is / 보어 a concern / 이유 as many techniques are experimental (as = 때문에)
+해석: 많은 기법이 아직 실험 단계여서 기술적으로 실현 가능한지가 걱정거리입니다.
+[메모]
+셋째 문단 둘째 문장이 근거입니다. 이유가 many techniques are experimental(아직 실험 단계)이므로, 실제로 작동할 수 있느냐가 문제라는 뜻입니다. feasible(실현 가능한)의 명사형이라는 점을 기억하면 쉽게 풀 수 있습니다.
+
+@Q c7pfdp
+[보기별]
+A (오답): 협력이 중요하다고 했을 뿐, 어떤 협력이 필요한지가 남은 질문이라는 말은 없습니다.
+B (오답): 실험적 기법이 계속 유지될 수 있는지가 아니라 실현 가능한지가 걱정이라고 했습니다.
+C (정답): 누가 이런 개입을 통제하는지가 윤리와 관리의 문제로 제기된다고 했습니다.
+D (오답): 환경 관리와의 통합은 해결책으로 나오지 질문으로 나오지 않습니다.
+[근거]
+근거 문장: There are ethical and governance issues, such as who controls these interventions and how impacts are monitored.
+구조: 유도 부사 There / 동사 are / 주어 ethical and governance issues / 예시 such as who controls these interventions and how impacts are monitored (간접의문문 두 개 병렬)
+해석: 누가 이런 개입을 통제하는지, 그 영향을 어떻게 감시하는지 같은 윤리와 관리의 문제도 있습니다.
+[메모]
+셋째 문단 셋째 문장이 근거입니다. who controls these interventions가 보기 C의 Who bears responsibility for implementing changes로 바뀌었습니다. A와 D는 마지막 문장들의 해결책을 질문처럼 바꾼 함정입니다.
+
+@Q 4lal77
+[보기별]
+A (오답): [A]는 어려움을 소개하는 첫 문장 뒤라 아직 장기적 영향을 말할 단계가 아닙니다.
+B (오답): 기술적 실현 가능성 문제는 장기적 영향 평가와 직접 이어지지 않습니다.
+C (오답): 영향을 감시하는 문제가 나오지만, 바로 다음 문장이 Additionally로 새 문제를 덧붙이므로 흐름이 끊깁니다.
+D (정답): 예상치 못한 결과가 득보다 해가 될 수 있다는 말 뒤에 장기적 영향을 신중히 평가해야 한다는 문장이 오는 것이 자연스럽습니다.
+[근거]
+근거 문장: Additionally, unintended consequences may arise, causing more harm than good.
+구조: 연결어 Additionally / 주어 unintended consequences / 동사 may arise / 분사구 causing more harm than good (결과)
+해석: 게다가 의도하지 않은 결과가 생겨 득보다 해가 더 클 수도 있습니다.
+[메모]
+삽입 문장의 the long-term impacts는 예상하지 못한 결과(unintended consequences)와 자연스럽게 이어집니다. 해가 생길 수 있으니 신중히 평가해야 한다는 흐름이고, 그 뒤 Despite these challenges로 문단이 전환됩니다. C는 monitored라는 단어 때문에 끌리지만 다음 문장 Additionally와의 연결이 어색해집니다.
+
+@Q 9a5833
+[보기별]
+A (오답): 정확한 계산은 시간과 힘이 너무 많이 들어서 오히려 피하는 것입니다.
+B (오답): 단순한 함수로 알고리즘을 만든다고 했으므로 알고리즘에 기대지 않는다는 것은 반대입니다.
+C (오답): 시간이 지나며 점점 더 효과적으로 다룬다는 말은 없습니다.
+D (정답): 단순한 함수로 문제를 효율적으로 푸는 단계별 절차, 즉 알고리즘을 만든다고 했습니다.
+[근거]
+근거 문장: These simplified functions are often used to build algorithms—step-by-step procedures that solve problems efficiently.
+구조: 주어 These simplified functions / 동사 are used (수동태) / 목적 to build algorithms / 줄표 뒤 동격 step-by-step procedures (that solve problems efficiently가 수식)
+해석: 이렇게 단순해진 함수는 흔히 알고리즘, 즉 문제를 효율적으로 푸는 단계별 절차를 만드는 데 쓰입니다.
+[메모]
+첫 문단 셋째 문장이 근거입니다. step-by-step procedures가 보기 D의 develop steps로, solve problems efficiently가 solving problems relatively quickly로 바뀌었습니다. A는 다음 문장의 exact calculations를 거꾸로 이용한 함정입니다.
+
+@Q tqpwwm
+[보기별]
+A (오답): 한 지점에서의 성질을 바탕으로 하는 것은 테일러 급수의 설명이고, 지점마다 달라진다는 말은 없습니다.
+B (오답): 푸리에 급수보다 덜 정확하다는 비교는 없습니다.
+C (오답): 테일러 급수는 다항식 근사의 한 종류이므로 둘을 비교하는 것은 지문과 맞지 않습니다.
+D (정답): 기본적인 수식(다항식)으로 더 복잡한 함수를 대신한다고 했습니다.
+[근거]
+근거 문장: One common method is polynomial approximation, which uses basic math expressions (polynomials) to stand in for more complicated functions.
+구조: 주어 One common method / 동사 is / 보어 polynomial approximation / 관계절 , which uses basic math expressions (polynomials) to stand in for more complicated functions (stand in for: ~을 대신하다)
+해석: 흔히 쓰는 방법 하나는 다항식 근사로, 기본적인 수식(다항식)을 써서 더 복잡한 함수를 대신합니다.
+[메모]
+둘째 문단 첫 문장이 근거이고, stand in for more complicated functions가 보기 D의 make complex functions easier to work with로 바뀌었습니다. C는 A special type, called the Taylor series를 별개의 방법으로 오해하게 만드는 함정입니다.
+
+@Q 14brgo6
+[보기별]
+A (오답): runs는 "달리다, 운영하다"로 뜻이 다릅니다.
+B (정답): decompose는 "분해하다"라는 뜻이라 breaks down과 같습니다.
+C (오답): mixes는 "섞다"로, 뒤에 나오는 a mix of에서 연상되는 반대 방향 함정입니다.
+D (오답): enters는 "들어가다"로 뜻이 다릅니다.
+[근거]
+근거 문장: Another key tool is the Fourier series, which decomposes repeating patterns—like sound waves-into a mix of sine and cosine waves.
+구조: 주어 Another key tool / 동사 is / 보어 the Fourier series / 관계절 which decomposes repeating patterns (like sound waves 삽입) into a mix of sine and cosine waves (decompose A into B: A를 B로 분해하다)
+해석: 또 다른 핵심 도구는 푸리에 급수로, 소리 파동 같은 반복되는 패턴을 사인파와 코사인파의 조합으로 분해합니다.
+[메모]
+셋째 문단 첫 문장이 근거입니다. decompose A into B 구조로 복잡한 패턴을 여러 기본 파동으로 나눈다는 뜻입니다. 결과가 a mix(조합)라서 C를 고르기 쉽지만, 동사 자체는 "나누다"입니다.
+
+@Q mdjr8e
+[보기별]
+A (오답): 사인파와 코사인파는 단순하게 만드는 대상이 아니라 분해한 결과입니다.
+B (정답): 신호 처리에서 엔지니어가 잡음을 걸러 내는 데 푸리에 급수를 쓴다고 했습니다.
+C (오답): 이미지 압축은 이 지문에 나오지 않습니다.
+D (오답): 열 분포 모델링은 나오지 않습니다.
+[근거]
+근거 문장: This is widely used in signal processing; engineers use Fourier series to filter out noise and enhance data quality.
+구조: 주어1 This / 동사1 is used (수동태) / 수식어 widely, in signal processing ; 주어2 engineers / 동사2 use / 목적어2 Fourier series / 목적 to filter out noise and enhance data quality
+해석: 이것은 신호 처리에서 널리 쓰이는데, 엔지니어들은 잡음을 걸러 내고 데이터의 질을 높이기 위해 푸리에 급수를 사용합니다.
+[메모]
+셋째 문단 둘째 문장이 근거이고, filter out noise가 보기 B의 Removing unwanted noise로 바뀌었습니다. C와 D는 다른 지문에서 볼 법한 활용 예로, 이 지문에는 근거가 없습니다.
+
+@Q 11o42gy
+[보기별]
+A (정답): 정확성이 과제라고 한 뒤 원래 함수와 단순화한 함수의 차이인 오차를 설명해 정확성 문제를 보여 줍니다.
+B (오답): 다항식 근사의 원리를 추가로 설명하는 것이 아닙니다.
+C (오답): 푸리에 급수의 장점과 관계없고, 오히려 근사 방법의 한계입니다.
+D (오답): 새 기법이 부족하다는 말은 없고, 적응형 근사가 정확도에 맞춰 조절한다고 소개합니다.
+[근거]
+근거 문장: The difference between the original and the simplified version—called the error—needs to be as small as possible.
+구조: 주어 The difference between the original and the simplified version (줄표 사이 called the error 삽입) / 동사 needs / 목적어 to be as small as possible (as ~ as possible: 가능한 한 ~하게)
+해석: 원래 함수와 단순화한 함수의 차이, 즉 오차는 가능한 한 작아야 합니다.
+[메모]
+마지막 문단의 Accuracy remains a challenge 바로 뒤에 오차가 나오므로, 오차는 정확성 문제를 구체적으로 설명하는 개념입니다. D는 New techniques가 나오는 마지막 문장을 부정적으로 비튼 함정입니다.
+
+@V t6dynk
+paleontologist: 고생물학자
+overturn: 뒤집다
+trace: 흔적
+date back: (시기가) ~로 거슬러 올라가다
+
+@V 1ayftpb
+meat-eating: 육식의
+hairlike: 털 같은
+than previously thought: 이전에 생각했던 것보다
+insulation: 보온, 단열
+
+@V 1d81ba8
+sophisticated: 정교한
+in stages: 단계적으로
+evolve: 진화하다
+modern birds: 현생 조류
+
+@V 9b8k35
+plumage: 깃털 (전체)
+regulate body temperature: 체온을 조절하다
+camouflage: 위장
+mating display: 짝짓기 과시 행동
+
+@V 1vn4d94
+descendant: 후손
+theropod: 수각류 (두 발로 걷는 육식 공룡 무리)
+quill knob: 깃혹 (깃털이 붙는 뼈의 돌기)
+branching pattern: 가지 뻗은 구조
+
+@V lpwi8t
+vibrate: 진동하다
+subtle: 미묘한, 희미한
+microseism: 미세 지진동
+faint: 희미한
+
+@V hbm2yh
+collide: 부딪치다
+pressure variation: 압력 변화
+seismic wave: 지진파
+vigorously: 힘차게, 세게
+
+@V 1d1ynry
+crust: 지각
+mantle: 맨틀
+density: 밀도
+fault: 단층
+fracture: 균열
+
+@V 14v2kem
+exploration: 탐사
+drilling site: 시추 장소
+subsurface: 지하의
+invasive: (땅을) 파헤치는, 침습적인
+pinpoint: 정확히 찾아내다
+
+@V ay1vqp
+mask: 가리다, 묻어 버리다
+state-of-the-art: 최첨단의
+cross-reference: 서로 대조하다
+seismometer: 지진계
+outdatedness: 낡음, 시대에 뒤떨어짐
+
+@V 2jwmsk
+manipulate: 조작하다
+devise: 고안하다
+discipline: 학문 분야
+deliberate intervention: 의도적인 개입
+exclusively: 오로지
+
+@V 1kbmwp
+solar radiation: 태양 복사
+stratosphere: 성층권
+aerosol: 에어로졸 (공기 중의 미세 입자)
+afforestation: 숲 조성, 조림
+direct air capture: 공기 중 직접 포집
+
+@V vqh77l
+feasibility: 실현 가능성
+workability: 실행 가능성
+experimental: 실험 단계의
+concern: 걱정거리
+
+@V c7pfdp
+governance: 관리, 통치
+intervention: 개입
+bear responsibility: 책임을 지다
+monitor: 감시하다
+
+@V 4lal77
+unintended consequence: 의도하지 않은 결과
+more harm than good: 득보다 실
+assess: 평가하다
+long-term impact: 장기적인 영향
+
+@V 9a5833
+approximation theory: 근사 이론
+simplify: 단순화하다
+close enough: 충분히 가까운
+step-by-step procedure: 단계별 절차
+efficiently: 효율적으로
+
+@V tqpwwm
+polynomial: 다항식
+approximation: 근사
+stand in for: ~을 대신하다
+Taylor series: 테일러 급수
+infinite sum: 무한합
+
+@V 14brgo6
+decompose: 분해하다
+repeating pattern: 반복되는 패턴
+sound wave: 음파, 소리 파동
+a mix of: ~의 조합
+
+@V mdjr8e
+Fourier series: 푸리에 급수
+signal processing: 신호 처리
+filter out noise: 잡음을 걸러 내다
+data quality: 데이터 품질
+
+@V 11o42gy
+accuracy: 정확성
+error: 오차
+as small as possible: 가능한 한 작게
+adaptive approximation: 적응형 근사
+inadequate: 부족한, 불충분한

@@ -1,0 +1,194 @@
+@Q 723qgk
+[보기별]
+A (정답): 교사(학교)와 부모(가정)는 둘 다 미시 체계라서, 그 둘의 소통은 미시 체계 사이의 관계인 중간 체계의 예입니다.
+B (오답): 아이에게 직접 영향을 주는 기관은 바로 앞 문장의 미시 체계 설명입니다.
+C (오답): 이 이론은 이전의 단선적인 모델을 뛰어넘는다고 했으므로 반대입니다.
+D (오답): 미시 체계가 중간 체계보다 더 중요하다는 비교는 없습니다.
+[근거]
+근거 문장: The mesosystem encompasses the relationships among the microsystems, such as the impact of a teacher's communication with parents on a child's education.
+구조: 주어 The mesosystem / 동사 encompasses / 목적어 the relationships among the microsystems / 예시 such as the impact of a teacher's communication with parents on a child's education (the impact of A on B: A가 B에 미치는 영향)
+해석: 중간 체계는 미시 체계들 사이의 관계를 포함하는데, 예를 들어 교사와 부모의 소통이 아이의 교육에 미치는 영향이 있습니다.
+[메모]
+such as(예를 들어)가 바로 앞의 relationships among the microsystems를 받습니다. 미시 체계의 예가 가족과 학교였으므로 교사와 부모의 소통은 두 미시 체계를 잇는 관계입니다. B는 바로 앞 문장의 미시 체계 설명을 가져온 함정입니다.
+
+@Q 1j6gcq8
+[보기별]
+A (오답): 직장 스트레스의 영향은 해가 없는(harmless) 것이 아니고, 예측할 수 없다는 말도 없습니다.
+B (오답): 오래간다는 시간의 의미는 없습니다.
+C (오답): 좋고 나쁜 영향을 모두 준다는 말은 없습니다.
+D (정답): subtly는 "은근히, 잘 드러나지 않게"라는 뜻이라 작고 거의 눈에 띄지 않는 방식으로 영향을 준다는 것입니다.
+[근거]
+근거 문장: Beyond these, the exosystem consists of indirect influences like a parent's workplace stress subtly affecting the home environment.
+구조: 연결어 Beyond these / 주어 the exosystem / 동사 consists of / 목적어 indirect influences / 예시 like a parent's workplace stress (subtly affecting the home environment가 stress를 뒤에서 수식)
+해석: 그 너머의 외부 체계는 부모의 직장 스트레스가 가정 환경에 은근히 영향을 주는 것 같은 간접적인 영향으로 이루어집니다.
+[메모]
+같은 문장의 indirect influences(간접적인 영향)가 단서입니다. 부모의 직장 스트레스는 아이에게 직접 드러나지 않고 집안 분위기에 조금씩 스며드는 영향이라 보기 D가 맞습니다. A는 unpredictable이 그럴듯하지만 harmless 부분이 틀린 함정입니다.
+
+@Q 1qwc2v6
+[보기별]
+A (오답): 덜 정교한 틀로 바꾸라는 비판은 없습니다.
+B (정답): 모델이 기술의 역할을 과소평가한다는 비판이므로, 가상의 교류를 포함하도록 고치라는 요구입니다.
+C (오답): 가상 미시 체계는 지리적 한계를 넘어선다고 했으므로 지리적 경계를 더 고려하라는 것은 반대입니다.
+D (오답): 비판에도 불구하고 교육과 공공 정책 분야에서 여전히 영향력이 있다고 했습니다.
+[근거]
+근거 문장: Some argue that the model underestimates the role of technology, which has created virtual microsystems that transcend geographical limits.
+구조: 주어 Some / 동사 argue / 목적어 that절(주어 the model / 동사 underestimates / 목적어 the role of technology) / 관계절 , which has created virtual microsystems (that transcend geographical limits가 수식)
+해석: 어떤 사람들은 이 모델이 기술의 역할을 과소평가한다고 주장하는데, 기술은 지리적 한계를 넘어서는 가상의 미시 체계를 만들어 냈습니다.
+[메모]
+underestimates(과소평가한다)는 빠진 부분을 보태야 한다는 뜻이라, 모델을 버리라는 것이 아니라 가상 교류를 넣어 고치라는 보기 B가 됩니다. C는 geographical이라는 단어를 가져왔지만 transcend(넘어서다)와 반대 방향입니다.
+
+@Q 9n8udh
+[보기별]
+A (오답): 첫 문장에서 인간의 심리 발달에 대한 인식을 크게 바꾸었다(revolutionized)고 했으므로 심리학에 영향이 적었다는 것은 반대입니다.
+B (오답): 교육과 공공 정책 분야에서도 여전히 영향력이 있다고 했으므로 다른 분야에서 무시된다는 것은 반대입니다.
+C (정답): 심리 발달을 이해하는 방식을 바꾸었고, 지금도 교육에서 공공 정책까지 여러 분야에 영향을 준다고 했습니다.
+D (오답): 심리학과 다른 분야 모두에서 영향이 컸으므로 두 부분 다 반대입니다.
+[근거]
+근거 문장: Despite these critiques, the theory remains influential in fields ranging from education to public policy, prompting continuous exploration of its applications and adaptations.
+구조: 양보 Despite these critiques / 주어 the theory / 동사 remains / 보어 influential / 수식어 in fields ranging from education to public policy (from A to B) / 분사구 prompting continuous exploration of its applications and adaptations
+해석: 이런 비판에도 불구하고 이 이론은 교육에서 공공 정책에 이르는 여러 분야에서 여전히 영향력이 있으며, 그 적용과 변형에 대한 탐구가 계속 이어지고 있습니다.
+[메모]
+첫 문장의 revolutionized our perception of human psychological development와 마지막 문장의 remains influential을 합치면 보기 C가 됩니다. 나머지 보기는 이 두 내용 중 하나 이상을 뒤집은 것이라 지문의 처음과 끝만 확인해도 지울 수 있습니다.
+
+@Q 1193dl
+[보기별]
+A (오답): [A]는 이론을 소개하는 첫 문장 뒤라 Each one이 가리킬 여러 대상이 아직 나오지 않았습니다.
+B (정답): multiple overlapping environmental systems 바로 뒤라 Each one이 각 환경 체계를 가리키고, shaping behavior도 앞 문장의 are shaped와 이어집니다.
+C (오답): [C] 앞의 earlier, linear models는 이 이론이 뛰어넘은 옛 모델이라 행동을 형성하는 역할과 맞지 않습니다.
+D (오답): [D] 앞에는 a person and their environment가 있어 Each one이 사람과 환경을 가리키게 되어 어색합니다.
+[근거]
+근거 문장: It posits that individuals are shaped by interactions among multiple overlapping environmental systems.
+구조: 주어 It (= Ecological Systems Theory) / 동사 posits (주장하다) / 목적어 that절(주어 individuals / 동사 are shaped / 행위자 by interactions among multiple overlapping environmental systems)
+해석: 이 이론은 개인이 여러 겹으로 겹치는 환경 체계들 사이의 상호작용으로 형성된다고 주장합니다.
+[메모]
+삽입 문장의 Each one은 바로 앞에 나온 복수 명사의 하나하나를 가리킵니다. 행동을 형성하는(shaping behavior) 여러 대상은 multiple overlapping environmental systems이므로 그 바로 뒤인 [B]가 맞습니다. 둘째 문단에서 체계를 하나씩 설명하는 흐름과도 잘 이어집니다.
+
+@Q qhj7jl
+[보기별]
+A (오답): 겨울나기 장소와 번식지의 거리가 예전에 더 가까웠다는 말은 없습니다.
+B (오답): 번식에 알맞은 지역의 크기는 언급되지 않았습니다.
+C (오답): 예전에 새가 더 많았다는 말은 없습니다.
+D (정답): 평균 기온이 매우 추웠던 빙하기에 이동하는 새가 생존에 유리해 이 행동이 퍼졌다고 했습니다.
+[근거]
+근거 문장: During the Ice Age, when average temperatures were frigid, migrating birds had a survival advantage, and the behavior became widespread.
+구조: 때 During the Ice Age / 관계부사절 , when average temperatures were frigid (Ice Age 보충 설명) / 주어 migrating birds / 동사 had / 목적어 a survival advantage + and + 주어 the behavior / 동사 became / 보어 widespread
+해석: 평균 기온이 매우 추웠던 빙하기에 이동하는 새들은 생존에 유리했고, 그래서 이 행동이 널리 퍼졌습니다.
+[메모]
+첫 문단의 evolved in response to climatic changes와 Ice Age, frigid(몹시 추운)가 근거입니다. frigid가 보기 D의 much colder로 바뀌었습니다. 나머지 보기는 이동과 관련 있어 보이는 조건이지만 지문에 전혀 나오지 않습니다.
+
+@Q kin4tv
+[보기별]
+A (정답): 햇빛이 늘어 조류가 많아지면 먹이 사슬을 따라 먹잇감이 풍부해지므로, 제비갈매기가 이동하면 먹이를 더 많이 얻게 되는 이유를 설명합니다.
+B (오답): 작은 바다 생물이 먼 거리를 이동한다는 말은 없습니다.
+C (오답): 햇빛은 조류를 늘리는 원인이지, 제비갈매기가 이동 중에 햇빛에 의존한다는 뜻이 아닙니다.
+D (오답): 동물성 플랑크톤이 이동한다는 말은 없습니다.
+[근거]
+근거 문장: These prey are most abundant when increased sunlight results in the increased availability of algae, the microscopic marine plantlike organisms that are food for the tiny marine animals known as zooplankton, which are in turn consumed by terns' prey.
+구조: 주어 These prey / 동사 are / 보어 most abundant / 때 when increased sunlight results in the increased availability of algae / 동격 the microscopic marine plantlike organisms (that are food for the tiny marine animals known as zooplankton) / 관계절 , which are in turn consumed by terns' prey
+해석: 이 먹잇감은 햇빛이 늘어 조류가 많아질 때 가장 풍부한데, 조류는 동물성 플랑크톤이라는 아주 작은 바다 동물의 먹이가 되는 미세한 식물 같은 해양 생물이고, 동물성 플랑크톤은 다시 제비갈매기의 먹잇감에게 먹힙니다.
+[메모]
+햇빛 → 조류 → 동물성 플랑크톤 → 작은 물고기 → 제비갈매기로 이어지는 먹이 사슬입니다. 문단 첫 문장 Migration is also linked to resource availability가 이 설명의 목적을 알려 주므로, 햇빛이 많은 시기의 극지방으로 이동하면 먹이가 늘어난다는 보기 A가 됩니다. D는 zooplankton을 이동하는 생물처럼 꾸민 함정입니다.
+
+@Q g31asn
+[보기별]
+A (정답): 북극 번식지에서 남극 겨울나기 장소로 가는 경로 하나만 나오고, 자원에 따라 경로를 바꾼다는 말은 없습니다.
+B (오답): 모든 동물 가운데 가장 긴 이동을 한다고 했으므로 다른 모든 새보다 멀리 이동합니다.
+C (오답): 북극 지역과 남극 지역을 오가며 지내므로 극지방 주변에서 삶의 대부분을 보냅니다.
+D (오답): 주로 작은 물고기와 다른 작은 바다 동물을 먹는다고 했습니다.
+[근거]
+근거 문장: Arctic terns, which undertake the longest migrations of any animal by flying from their summer breeding grounds in Earth's north polar (Arctic) regions to their wintering grounds in Earth's south polar regions, feed primarily on small fish and other small marine animals.
+구조: 주어 Arctic terns / 관계절 , which undertake the longest migrations of any animal by flying from ... to ... (삽입되어 terns 설명) / 동사 feed on / 부사 primarily / 목적어 small fish and other small marine animals
+해석: 지구 북극 지역의 여름 번식지에서 남극 지역의 겨울나기 장소까지 날아가 모든 동물 가운데 가장 긴 이동을 하는 북극제비갈매기는 주로 작은 물고기와 다른 작은 바다 동물을 먹습니다.
+[메모]
+이 긴 한 문장에 B, C, D의 근거가 모두 들어 있습니다. longest migrations of any animal이 B로, north polar ... south polar가 C로, small fish and other small marine animals가 D로 바뀌었습니다. A는 문단 첫 문장의 resource availability를 가져와 그럴듯하게 만든 함정입니다.
+
+@Q 14w2i9u
+[보기별]
+A (오답): 눈 굴은 바위뇌조의 생활을 설명하는 세부 내용일 뿐 언급한 목적이 아닙니다.
+B (정답): 같은 북극 지역에 살면서도 이동하지 않는 바위뇌조를 들어, 이동하는 북극제비갈매기와 대조합니다.
+C (오답): 자작나무와 버드나무를 먹는 것은 바위뇌조뿐이고, 제비갈매기는 작은 바다 동물을 먹습니다.
+D (오답): 바위뇌조는 이동하지 않는 새의 예입니다.
+[근거]
+근거 문장: The divergence between migratory and sedentary species represents different adaptations to environmental pressures.
+구조: 주어 The divergence (between migratory and sedentary species가 수식) / 동사 represents / 목적어 different adaptations to environmental pressures
+해석: 이동하는 종과 머무는 종의 차이는 환경의 압력에 대한 서로 다른 적응 방식을 보여 줍니다.
+[메모]
+셋째 문단 첫 문장 Not all birds migrate와 마지막 문장의 migratory vs. sedentary가 대조 구도를 알려 줍니다. Rock ptarmigans also live in Arctic regions의 also도 앞의 북극제비갈매기와 비교하라는 신호입니다. D는 문단 첫 문장만 봐도 반대임을 알 수 있습니다.
+
+@Q 9mv57n
+[보기별]
+A (오답): 이동하지 않고 머무는 새라서 "옮겨 가다"는 반대입니다.
+B (오답): land는 "내려앉다"로 뜻이 다릅니다.
+C (오답): 먹이를 찾는 이야기는 다음 문장의 feed on에서 나오는 함정입니다.
+D (정답): 눈 굴 속에 들어가 추위를 피한다는 뜻이라 take protection(보호를 받다, 피하다)과 같습니다.
+[근거]
+근거 문장: Instead of flying to warmer climes in winter, they shelter in snow burrows and reduce activity to conserve energy.
+구조: 대조 Instead of flying to warmer climes in winter / 주어 they (= rock ptarmigans) / 동사 shelter (in snow burrows) and reduce (activity) 병렬 / 목적 to conserve energy
+해석: 바위뇌조는 겨울에 따뜻한 곳으로 날아가는 대신 눈 굴 속에 몸을 피하고 활동을 줄여 에너지를 아낍니다.
+[메모]
+Instead of flying(날아가는 대신)과 snow burrows(눈 굴)에서 추위를 피해 몸을 숨긴다는 뜻을 알 수 있습니다. 명사 shelter(피난처)를 알면 동사 뜻도 쉽게 떠올릴 수 있습니다. 보기를 넣어 읽으면 take protection in snow burrows만 자연스럽습니다.
+
+@Q 1cgm8tn
+[보기별]
+A (오답): 빙하를 기후 역사의 도서관에 비유해 주제를 소개하는 문장이지 보존 과정을 설명하지 않습니다.
+B (정답): 눈이 수백 년 동안 쌓이고 눌리면서 공기 방울을 가둔다는, 자연이 기후 자료를 보존하는 과정을 설명합니다.
+C (오답): 공기 방울이 중요하다는 평가일 뿐 과정이 아닙니다.
+D (오답): 연구자들이 공기 방울을 분석하는 방법이라 자연적 과정이 아니라 사람의 연구 과정입니다.
+[근거]
+근거 문장: As snow accumulates and compresses over centuries, it traps air bubbles that create tiny atmospheric snapshots.
+구조: 때 As snow accumulates and compresses over centuries / 주어 it (= snow) / 동사 traps / 목적어 air bubbles / 관계절 that create tiny atmospheric snapshots
+해석: 눈이 수백 년에 걸쳐 쌓이고 눌리면서 공기 방울을 가두는데, 이 공기 방울이 그 시대 대기의 작은 스냅사진이 됩니다.
+[메모]
+질문의 natural process(자연적 과정)가 핵심입니다. accumulates, compresses, traps는 자연이 하는 일이고, D의 researchers are able to reconstruct는 사람이 하는 분석이라 구별해야 합니다. A는 비유로 주제를 여는 문장이라 과정이 들어 있지 않습니다.
+
+@Q qhz8h1
+[보기별]
+A (정답): escalating은 "점점 커지는"이라는 뜻이라 increasing과 같습니다.
+B (오답): continuing은 "계속되는"이라서 점점 커진다는 뜻이 없습니다.
+C (오답): powerful은 "강력한"으로 변화의 방향이 아니라 세기를 말합니다.
+D (오답): damaging은 "해로운"이라서 문맥상 그럴듯하지만 단어의 뜻이 다릅니다.
+[근거]
+근거 문장: By analyzing the gases within the bubbles, researchers are able to reconstruct past concentrations of greenhouse gases like carbon dioxide and methane, revealing both natural climate cycles and the escalating impact of human activity.
+구조: 방법 By analyzing the gases within the bubbles / 주어 researchers / 동사 are able to reconstruct / 목적어 past concentrations of greenhouse gases (like carbon dioxide and methane은 예시) / 분사구 revealing both natural climate cycles and the escalating impact of human activity (both A and B)
+해석: 공기 방울 속 기체를 분석해 연구자들은 이산화탄소와 메탄 같은 온실가스의 과거 농도를 재구성할 수 있고, 이를 통해 자연적인 기후 주기와 점점 커지는 인간 활동의 영향을 모두 밝혀냅니다.
+[메모]
+자연적으로 되풀이되는 주기(cycles)와 대비해 인간 활동의 영향은 갈수록 커진다는 흐름입니다. 에스컬레이터(escalator)가 올라가는 것을 떠올리면 escalate의 뜻을 기억하기 쉽습니다. D는 배경지식 때문에 끌리는 함정입니다.
+
+@Q ebzm0n
+[보기별]
+A (오답): 얼음 깊숙이 구멍을 뚫어 코어를 뽑아낸다고 했습니다.
+B (오답): 층마다 서로 다른 시기에 해당한다고 했습니다.
+C (정답): 층에 과거 환경 사건의 흔적이 담겨 있다고 했을 뿐, 그런 사건 때문에 층이 파괴된다는 말은 없습니다.
+D (오답): 화산재와 황산염 층으로 화산 폭발에 대한 자료를 알 수 있다고 했습니다.
+[근거]
+근거 문장: Scientists drill deep into the ice to extract cylindrical cores, whose layers, much like tree rings, correspond to distinct time periods.
+구조: 주어 Scientists / 동사 drill / 수식어 deep into the ice / 목적 to extract cylindrical cores / 관계절 , whose layers (much like tree rings 삽입) correspond to distinct time periods (whose = cores의)
+해석: 과학자들은 얼음 깊숙이 구멍을 뚫어 원통 모양의 코어를 뽑아내는데, 그 층들은 나무의 나이테처럼 서로 다른 시기에 해당합니다.
+[메모]
+이 문장이 A와 B의 근거이고, D는 Ice cores can reveal data about volcanic eruptions에서 확인됩니다. C는 environmental events라는 지문 표현을 가져와 "기록을 담는다"를 "파괴된다"로 뒤집은 함정입니다. 자료를 잃을 위험은 빙하가 녹기 때문이지 과거의 사건 때문이 아닙니다.
+
+@Q f7czfj
+[보기별]
+A (오답): 나무와 얼음 코어 중 어느 쪽이 더 쓸모 있는지 비교하지 않습니다.
+B (오답): 층이 아주 오래되었다는 것을 강조하려는 비유가 아닙니다.
+C (정답): 나이테처럼 층마다 다른 시기가 쌓여 있다는 얼음 코어의 층 구조를 쉽게 보여 주려는 비유입니다.
+D (오답): 나이테의 표지와 얼음 코어의 표지를 대조하는 내용은 없습니다.
+[근거]
+근거 문장: Scientists drill deep into the ice to extract cylindrical cores, whose layers, much like tree rings, correspond to distinct time periods.
+구조: 관계절 whose layers (= 코어의 층) / 삽입 much like tree rings (~와 아주 비슷하게: 비유) / 동사 correspond to / 목적어 distinct time periods
+해석: 과학자들은 얼음 깊숙이 구멍을 뚫어 원통 모양의 코어를 뽑아내는데, 그 층들은 나무의 나이테처럼 서로 다른 시기에 해당합니다.
+[메모]
+much like(~와 아주 비슷하게)는 비유의 신호입니다. 나이테가 해마다 한 겹씩 생기듯 얼음 코어의 층도 시기마다 쌓인다는 점을 보여 주므로 보기 C의 layering이 핵심입니다. A와 D는 비교나 대조처럼 보이게 만든 보기지만 지문은 나무 자체를 다루지 않습니다.
+
+@Q 12nhanb
+[보기별]
+A (오답): 다른 자료를 찾으라는 것이 아니라 바로 이 얼음 기록을 서둘러 연구하고 보존하라는 것입니다.
+B (오답): 코어의 크기를 키우라는 말은 없습니다.
+C (오답): 해수면 상승은 빙하가 녹은 결과로 나왔을 뿐, 과학자가 할 일로 제시되지 않았습니다.
+D (정답): 기록을 연구하고 보존해야 할 긴급함이 커지고 과학자들이 시간과 경주한다고 했으므로 최대한 빨리 얼음 코어를 모아야 합니다.
+[근거]
+근거 문장: The urgency to study and preserve these records grows.
+구조: 주어 The urgency (to study and preserve these records가 수식하는 to부정사) / 동사 grows
+해석: 이 기록을 연구하고 보존해야 할 긴급함이 커지고 있습니다.
+[메모]
+빙하가 녹으면 귀중한 기후 자료를 잃을 위험이 커진다고 한 뒤 urgency(긴급함)와 race against time(시간과의 경주)이 이어집니다. 그래서 서둘러 얼음 코어를 모아야 한다는 보기 D를 추론할 수 있습니다. C는 rising sea levels라는 지문 표현을 이용한 함정입니다.

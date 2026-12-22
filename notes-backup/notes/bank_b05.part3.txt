@@ -1,0 +1,420 @@
+@Q lgalda
+[보기별]
+A (오답): 쌀겨는 백미를 만들 때 벗겨 내는 바깥층이므로 백미에는 없습니다.
+B (오답): 돼지고기, 콩류와 영양가를 비교하는 말은 없습니다.
+C (정답): 쌀겨에는 첫 비타민인 티아민이 들어 있고, 비타민은 생명에 꼭 필요한 영양소라고 했습니다.
+D (오답): 쌀겨는 병을 일으키는 것이 아니라 각기병을 고칠 수 있다고 했습니다.
+[근거]
+근거 문장: It is found in pork, legumes, and rice bran —the outer layer of brown rice that is removed during the milling process to make white rice.
+구조: 주어 It (= thiamine) / 동사 is found (수동태) / 수식어 in pork, legumes, and rice bran / 동격 —the outer layer of brown rice (that is removed during the milling process to make white rice가 수식)
+해석: 티아민은 돼지고기, 콩류, 그리고 쌀겨에 들어 있는데, 쌀겨는 백미를 만드는 도정 과정에서 벗겨 내는 현미의 바깥층입니다.
+[메모]
+첫 문단 둘째 문장에서 쌀겨에 티아민이 있다고 하고, 뒤에서 이런 물질이 essential for life라서 vitamine이라는 이름이 붙었다고 합니다. 두 정보를 합치면 C가 됩니다. A는 is removed ... to make white rice를 놓치면 고르는 함정입니다.
+
+@V lgalda
+rice bran: 쌀겨
+legume: 콩류
+milling: 도정, 빻기
+beriberi: 각기병
+nutritious: 영양가 높은
+
+@Q xthz3x
+[보기별]
+A (오답): 당시의 믿음은 비타민의 중요성이 아니라 병이 독소나 감염 때문에 생긴다는 것이었습니다.
+B (오답): 펑크의 생각이 틀린 이유를 말하려는 것이 아니라, 당시 믿음과 달랐다는 점을 보여 줍니다.
+C (오답): 독소나 감염이 영양소를 잃게 만든다는 내용은 없습니다.
+D (정답): 병이 독소나 감염 때문이라는 당시 믿음과 대조해 영양 결핍이 병을 일으킨다는 펑크의 생각이 왜 혁명적이었는지 설명합니다.
+[근거]
+근거 문장: The idea that disease could arise from the absence of nutrients was revolutionary.
+구조: 주어 The idea (that disease could arise from the absence of nutrients가 동격절) / 동사 was / 보어 revolutionary
+해석: 영양소가 없어서 병이 생길 수 있다는 생각은 혁명적이었습니다.
+[메모]
+당시 믿음을 소개한 문장 바로 뒤에 이 문장이 나옵니다. 당시 상식과 정반대였기 때문에 펑크의 주장이 revolutionary했다는 흐름입니다. B는 둘째 문단의 "분석이 불완전했다"는 내용과 섞어 만든 함정입니다.
+
+@V xthz3x
+predominant: 지배적인, 주된
+toxin: 독소
+infection: 감염
+revolutionary: 혁명적인
+arise from: ~에서 생기다
+
+@Q pwuro5
+[보기별]
+A (오답): 쌀겨에 티아민이 있다는 것은 사실로 나옵니다.
+B (오답): 티아민은 실제로(indeed) 아민이었다고 했으므로 펑크가 맞았습니다.
+C (오답): 티아민이 부족하면 각기병이 생길 수 있다는 것도 맞았습니다.
+D (정답): 펑크의 추출물은 여러 물질이 섞인 혼합물이었을 가능성이 크고, 순수한 티아민은 나중에야 분리되었습니다.
+[근거]
+근거 문장: Thiamine was indeed an amine whose absence can cause beriberi, but Funk’s extract likely contained a mixture of substances, and his chemical analysis was incomplete.
+구조: 절1 주어 Thiamine / 동사 was / 보어 indeed an amine (whose absence can cause beriberi가 수식) + but + 절2 주어 Funk’s extract / 동사 likely contained / 목적어 a mixture of substances + and + 절3 주어 his chemical analysis / 동사 was / 보어 incomplete
+해석: 티아민은 실제로 아민이었고 부족하면 각기병을 일으킬 수 있었지만, 펑크의 추출물에는 여러 물질이 섞여 있었을 가능성이 크고 그의 화학 분석도 불완전했습니다.
+[메모]
+but 앞은 펑크가 맞은 점(B, C), 뒤는 틀린 점입니다. a mixture of substances와 다음 문장의 Only later ... in its pure form이 보기 D의 근거입니다. B는 indeed(실제로)를 놓치면 고르기 쉬운 함정입니다.
+
+@V pwuro5
+extract: 추출물
+isolate: 분리해 내다
+amine: 아민(질소 화합물의 한 종류)
+mixture: 혼합물
+pure form: 순수한 형태
+
+@Q 15q0m4c
+[보기별]
+A (오답): 펑크가 vitamine이라는 용어를 만들었다(coined)고 했습니다.
+B (오답): 생명을 뜻하는 vita와 amine에서 이름을 따왔다고 했습니다.
+C (정답): 용어가 바뀐 이유는 새 영양소들이 아민이 아니었기 때문이지, 생명에 필수적이지 않아서가 아닙니다.
+D (오답): 아민이 아닌 영양소가 많아 오해를 줄이려고 e를 뺐다고 했으므로 지문과 맞습니다.
+[근거]
+근거 문장: The final e was thus dropped from vitamine to make the term less misleading.
+구조: 주어 The final e / 동사 was dropped (수동태) / 연결어 thus / 수식어 from vitamine / 목적 to make the term less misleading (make + 목적어 + 형용사)
+해석: 그래서 용어가 오해를 덜 사도록 vitamine에서 마지막 e를 뺐습니다.
+[메모]
+바로 앞 문장 many of them were not amines가 이름을 바꾼 이유입니다. 새 영양소도 life-essential nutrients라고 했으므로 C는 이유를 바꿔치기한 보기입니다. 이유를 묻는 NOT 문제는 thus 앞 문장을 꼭 확인하세요.
+
+@V 15q0m4c
+coin: (새 말을) 만들다
+drop: 빼다
+essential: 필수적인
+association: 연관
+inaccurate: 부정확한
+
+@Q pxflzy
+[보기별]
+A (오답): [A]는 펑크의 분석이 불완전했다는 문장 뒤라 비타민 C가 갑자기 등장합니다.
+B (오답): [B]는 마지막 문단 맨 앞이라 새 영양소 이야기가 아직 나오지 않았습니다.
+C (오답): [C]는 새 영양소가 발견되었다는 문장 뒤인데, 아직 아민이 아니라는 말이 나오지 않아 for example이 무엇의 예인지 불분명합니다.
+D (정답): 많은 영양소가 아민이 아니었다는 문장 바로 뒤라, 질소가 전혀 없는 비타민 C가 그 예로 딱 맞습니다.
+[근거]
+근거 문장: The problem was that many of them were not amines.
+구조: 주어 The problem / 동사 was / 보어 that절(주어 many of them / 동사 were not / 보어 amines)
+해석: 문제는 그중 많은 것이 아민이 아니었다는 점입니다.
+[메모]
+첫 문단 괄호에서 아민은 질소 화합물이라고 했습니다. 그래서 contains no nitrogen at all은 아민이 아니라는 것의 구체적인 예가 됩니다. [D] 뒤의 The final e was thus dropped가 결론으로 자연스럽게 이어집니다.
+
+@V pxflzy
+acid: 산
+nitrogen: 질소
+compound: 화합물
+misleading: 오해를 부르는
+
+@T khjonx
+처음 발견된 비타민은 티아민(비타민 B1)이었습니다. 티아민은 돼지고기, 콩류, 그리고 쌀겨에 들어 있는데, 쌀겨는 백미를 만드는 도정 과정에서 벗겨 내는 현미의 바깥층입니다. 1900년 무렵 연구자들은 쌀겨가 각기병이라는 병을 고칠 수 있다는 것을 알게 되었습니다. 1912년 카시미르 펑크는 쌀겨에서 추출물을 분리해 냈고, 그것이 아민(질소 화합물의 한 종류)이라고 판단했습니다. 펑크는 식단에 특정 아민이 없으면 각기병뿐 아니라 다른 병도 생길 수 있다고 주장했습니다. 이 아민들은 생명(라틴어로 vita)에 꼭 필요했기 때문에 펑크는 vitamine이라는 용어를 만들었습니다. 당시 질병에 대한 지배적인 믿음은 병이 독소나 감염 때문에 생긴다는 것이었습니다. 영양소가 없어서 병이 생길 수 있다는 생각은 혁명적이었습니다.
+
+티아민은 실제로 아민이었고 부족하면 각기병을 일으킬 수 있었지만, 펑크의 추출물에는 여러 물질이 섞여 있었을 가능성이 크고 그의 화학 분석도 불완전했습니다. [A] 나중에야 연구자들은 티아민을 순수한 형태로 분리하는 데 성공했습니다.
+
+[B] 곧 생명에 꼭 필요한 다른 영양소들도 발견되었습니다. [C] 문제는 그중 많은 것이 아민이 아니었다는 점입니다. [D] 그래서 용어가 오해를 덜 사도록 vitamine에서 마지막 e를 뺐습니다.
+
+@Q ni1jhy
+[보기별]
+A (오답): 고래류와 다른 동물을 비교하지 않고, 고래류 안에서 돌고래와 향유고래를 비교합니다.
+B (오답): 소음에 약하다는 점은 둘째 문단에서 덧붙인 내용이고, 글의 중심은 반향정위가 종과 환경에 맞게 어떻게 다른지입니다.
+C (오답): 음파의 성질은 반향정위를 설명하기 위한 배경일 뿐 주제가 아닙니다.
+D (정답): 반향정위 방식이 종의 환경과 필요에 따라 다르다는 설명, 즉 반향정위에 담긴 생물학적 적응이 글의 중심 내용입니다.
+[근거]
+근거 문장: Echolocation techniques vary among species, depending on their environments and needs.
+구조: 주어 Echolocation techniques / 동사 vary / 수식어 among species / 분사구 depending on their environments and needs
+해석: 반향정위 방식은 종마다 다르며, 각자의 환경과 필요에 따라 달라집니다.
+[메모]
+첫 문단 대부분이 돌고래(고주파, 작은 물고기)와 향유고래(저주파, 깊은 바다)가 각자 환경에 맞게 반향정위를 쓰는 모습을 설명합니다. 이것이 보기 D의 biological adaptations입니다. B도 둘째 문단에 나와 끌리지만, 정답은 글의 더 큰 부분을 차지하는 D입니다.
+
+@V ni1jhy
+cetacean: 고래류
+echolocation: 반향정위(메아리로 위치를 파악하는 능력)
+adaptation: 적응
+vulnerability: 취약함
+navigate: 길을 찾다
+
+@Q 1fxm5n
+[보기별]
+A (정답): 돌고래의 먹이는 작고 날쌘(agile) 물고기인 반면, 향유고래는 대왕오징어 같은 먹이를 사냥하므로 상대적으로 느린 먹이라고 추론할 수 있습니다.
+B (오답): 사냥하는 시간의 길이는 나오지 않습니다.
+C (오답): 향유고래는 깊이 잠수한다고 했으므로 반대입니다.
+D (오답): 돌고래가 더 자주(more frequent) 내는 것은 딸깍 소리이지 사냥 횟수가 아닙니다.
+[근거]
+근거 문장: Sperm whales, on the other hand, dive deep to hunt prey such as giant squid and use lower-frequency clicks that travel farther in the deep ocean.
+구조: 주어 Sperm whales / 연결어 on the other hand / 동사 dive · use 병렬 / 목적 to hunt prey (such as giant squid는 예시) / 목적어 lower-frequency clicks (that travel farther in the deep ocean이 수식)
+해석: 반면 향유고래는 대왕오징어 같은 먹이를 사냥하려고 깊이 잠수하며, 깊은 바다에서 더 멀리 퍼지는 낮은 주파수의 딸깍 소리를 사용합니다.
+[메모]
+on the other hand가 앞 문장의 돌고래 먹이(small, agile fish)와 대조해 줍니다. agile의 반대 방향이 보기 A의 slower prey입니다. D는 소리의 frequent를 사냥 횟수로 바꾼 함정입니다.
+
+@V 1fxm5n
+sperm whale: 향유고래
+prey: 먹이, 사냥감
+agile: 날쌘, 민첩한
+giant squid: 대왕오징어
+shallow: 얕은
+
+@Q 1ckr7z2
+[보기별]
+A (정답): 날쌘 물고기를 찾아낸 뒤 "뒤쫓는다"는 뜻이므로 follow와 같습니다.
+B (오답): consume은 "먹다"로, 쫓는 단계와 다릅니다.
+C (오답): see는 find와 비슷해 끌리지만, track은 계속 따라간다는 뜻입니다.
+D (오답): attack은 "공격하다"로 뜻이 다릅니다.
+[근거]
+근거 문장: This enables dolphins to find and track small, agile fish that make up their diet.
+구조: 주어 This (= 고주파로 세밀한 부분을 가려내는 것) / 동사 enables / 목적어 dolphins / 목적격 보어 to find and track small, agile fish / 관계절 that make up their diet
+해석: 이 덕분에 돌고래는 먹이가 되는 작고 날쌘 물고기를 찾아내고 뒤쫓을 수 있습니다.
+[메모]
+find(찾다) 다음에 track이 오고, 대상이 날쌔게 움직이는 물고기이므로 "움직임을 따라가다"라는 뜻입니다. C see는 find와 겹치는 뜻이라 track의 핵심이 빠집니다. 동사가 and로 이어질 때는 순서(찾고 나서 따라감)를 생각해 보세요.
+
+@V 1ckr7z2
+track: 뒤쫓다, 추적하다
+make up: ~을 이루다
+diet: 먹이, 식단
+locate: 위치를 찾아내다
+wavelength: 파장
+
+@Q y05yu4
+[보기별]
+A (오답): 깊은 물에 빛이 없다는 것은 반향정위를 쓰는 배경이지 좌초의 원인이 아닙니다.
+B (오답): 먹이 찾기가 어려워진다는 것도 소음의 결과로 나오지만, 지문은 좌초를 스트레스와 방향 감각 상실에 연결합니다.
+C (정답): 배 엔진 같은 인공 소음이 반향정위를 방해해 방향 감각을 잃게 하고 좌초 위험을 높인다고 했습니다.
+D (오답): 서식지 변화는 방해의 또 다른 결과일 뿐, 새 서식지를 못 찾아 좌초한다는 말은 없습니다.
+[근거]
+근거 문장: The disruption can cause stress and disorientation, increasing the risk of collisions and strandings, and it can also induce changes in behavior or habitat.
+구조: 주어 The disruption / 동사 can cause / 목적어 stress and disorientation / 분사구문 increasing the risk of collisions and strandings + and + 주어 it / 동사 can induce / 목적어 changes in behavior or habitat
+해석: 이런 방해는 스트레스와 방향 감각 상실을 일으켜 충돌과 좌초의 위험을 높이며, 행동이나 서식지의 변화를 불러올 수도 있습니다.
+[메모]
+The disruption은 앞 문장의 sonar and ship engines 같은 인공 소음이 일으키는 방해를 가리킵니다. ship engines가 보기 C의 sounds from passing ships로 바뀌었습니다. B는 같은 문단에 있어 끌리지만 좌초와 직접 연결된 것은 스트레스와 방향 상실입니다.
+
+@V y05yu4
+stranding: (해변으로의) 좌초
+disorientation: 방향 감각 상실
+collision: 충돌
+induce: 일으키다, 유발하다
+sonar: 수중 음파 탐지기
+orient oneself: 방향을 잡다
+
+@Q 9kuevd
+[보기별]
+A (정답): 햇빛이 닿지 않는 깊은 물이라는 첫 문장 뒤라 such environments가 그 환경을 가리키고, 이어서 소리를 내는 이야기로 자연스럽게 넘어갑니다.
+B (오답): environments라는 단어가 앞에 있어 끌리지만, 종마다 다른 환경 일반을 말하는 자리라 시각보다 청각이 중요하다는 말과 이어지지 않습니다.
+C (오답): 돌고래와 향유고래를 비교하는 중간이라 흐름이 끊깁니다.
+D (오답): 고주파의 장점을 설명하는 중간이라 맞지 않습니다.
+[근거]
+근거 문장: Cetaceans—a group of mammals that includes whales, dolphins, and porpoises—use echolocation to navigate and hunt in waters too deep for sunlight to penetrate.
+구조: 주어 Cetaceans (대시 사이 a group of mammals that includes whales, dolphins, and porpoises는 동격 설명) / 동사 use / 목적어 echolocation / 목적 to navigate and hunt / 장소 in waters too deep for sunlight to penetrate (too ~ to: 너무 ~해서 …할 수 없는)
+해석: 고래, 돌고래, 쇠돌고래를 포함하는 포유류 무리인 고래류는 햇빛이 닿지 못할 만큼 깊은 물속에서 길을 찾고 사냥하기 위해 반향정위를 사용합니다.
+[메모]
+such environments는 앞에 나온 빛이 들어오지 않는 깊은 물을 가리켜야 합니다. 빛이 없으니 눈보다 귀가 중요하다는 말이 이어지고, 그다음 딸깍 소리 설명으로 넘어가는 흐름이 완성됩니다. B는 environments라는 단어만 겹치는 함정입니다.
+
+@V 9kuevd
+penetrate: 뚫고 들어가다
+porpoise: 쇠돌고래
+emit: 내보내다
+bounce off: ~에 부딪혀 튕겨 나오다
+sight: 시각
+
+@T 16iwvpk
+고래, 돌고래, 쇠돌고래를 포함하는 포유류 무리인 고래류는 햇빛이 닿지 못할 만큼 깊은 물속에서 길을 찾고 사냥하기 위해 반향정위를 사용합니다. [A] 많은 고래류는 딸깍거리는 소리를 내는데, 이 소리가 만든 음파가 물체에 부딪혀 메아리로 되돌아옵니다. 반향정위 방식은 종마다 다르며, 각자의 환경과 필요에 따라 달라집니다. [B] 예를 들어 돌고래는 향유고래 같은 더 큰 고래류보다 더 자주, 더 높은 음의 딸깍 소리를 냅니다. [C] 높은 주파수의 소리는 낮은 주파수만큼 멀리 가지 못하지만, 파장이 아주 짧은 고주파는 돌고래가 작은 물체의 위치를 찾고 세밀한 부분을 가려내는 데 도움이 됩니다. 주파수가 높을수록 더 세밀하게 알 수 있습니다. [D] 이 덕분에 돌고래는 먹이가 되는 작고 날쌘 물고기를 찾아내고 뒤쫓을 수 있습니다. 반면 향유고래는 대왕오징어 같은 먹이를 사냥하려고 깊이 잠수하며, 깊은 바다에서 더 멀리 퍼지는 낮은 주파수의 딸깍 소리를 사용합니다.
+
+소음 공해는 고래류가 사용하는 반향정위 신호를 방해할 수 있습니다. 수중 음파 탐지기나 배의 엔진에서 나는 소리 같은 인공 소음은 고래와 돌고래가 먹이의 위치를 찾고, 방향을 잡고, 다른 개체와 소통하는 것을 어렵게 만들 수 있습니다. 이런 방해는 스트레스와 방향 감각 상실을 일으켜 충돌과 좌초의 위험을 높이며, 행동이나 서식지의 변화를 불러올 수도 있습니다.
+
+@Q dfa5jd
+[보기별]
+A (오답): combining with는 "~와 결합하다"로, 물이 빠져나간다는 문맥과 반대입니다.
+B (오답): heating은 "가열하다"로 지문에 열 이야기는 없습니다.
+C (정답): 위층의 무게로 눌러 부피가 줄면서 물을 밀어낸다는 뜻이므로 forcing out과 같습니다.
+D (오답): accumulating은 "쌓이다"로, 퇴적물이 쌓이는 것을 말할 때 쓴 단어입니다.
+[근거]
+근거 문장: As layers are deposited, the weight of the overlying layers exerts pressure on the sediments below, reducing their volume and ejecting water, a process known as compaction.
+구조: 시간 As layers are deposited / 주어 the weight of the overlying layers / 동사 exerts / 목적어 pressure / 수식어 on the sediments below / 분사구문 reducing their volume and ejecting water / 동격 a process known as compaction
+해석: 층이 쌓이면서 위에 놓인 층의 무게가 아래 퇴적물을 누르면 부피가 줄고 물이 밀려 나가는데, 이 과정을 다짐 작용이라고 합니다.
+[메모]
+압력을 받아 부피가 줄어드는(reducing their volume) 것과 나란히 나오므로 물이 "밖으로 밀려 나간다"는 뜻입니다. 스펀지를 누르면 물이 빠지는 모습을 떠올리면 쉽습니다. D는 지문 둘째 문장의 accumulate에서 가져온 함정입니다.
+
+@V dfa5jd
+eject: 밀어내다, 내보내다
+overlying: 위에 놓인
+exert pressure: 압력을 가하다
+compaction: 다짐 작용, 압축
+sediment: 퇴적물
+
+@Q qit3af
+[보기별]
+A (오답): erosion(침식)은 지문에 나오지 않습니다.
+B (정답): 다짐 작용과 교결 작용을 합친 암석화 작용이 느슨한 퇴적물을 단단한 암석으로 바꾼다고 했습니다.
+C (오답): fragments는 쇄설성 암석을 이루는 재료로 나올 뿐, 암석이 되는 과정이 아닙니다.
+D (오답): evaporation(증발)은 지문에 나오지 않습니다.
+[근거]
+근거 문장: This dual process is called lithification, transforming loose sediments into solid rock.
+구조: 주어 This dual process (= 다짐 작용 + 교결 작용) / 동사 is called (수동태) / 보어 lithification / 분사구문 transforming loose sediments into solid rock (transform A into B: A를 B로 바꾸다)
+해석: 이 두 가지 과정을 합쳐 암석화 작용이라고 하며, 이것이 느슨한 퇴적물을 단단한 암석으로 바꿉니다.
+[메모]
+dual process가 앞의 compaction과 cementation을 하나로 묶습니다. 질문의 solid sedimentary rock이 지문의 solid rock과 그대로 겹칩니다. C는 뒤에 나오는 fragments라는 단어를 이용한 함정입니다.
+
+@V qit3af
+lithification: 암석화 작용
+cementation: 교결 작용(광물이 입자를 붙이는 과정)
+loose: 느슨한, 흩어진
+erosion: 침식
+evaporation: 증발
+
+@Q 1piouvv
+[보기별]
+A (오답): 다짐 작용을 일으키는 것은 위층의 무게입니다.
+B (오답): 지하수가 입자를 녹이는 것이 아니라, 지하수 속에 녹아 있던 광물이 입자 사이를 채웁니다.
+C (오답): 지하수가 퇴적물을 운반한다는 말은 없습니다.
+D (정답): 녹아 있던 광물이 지하수에서 빠져나와 빈틈을 채우고 입자들을 붙인다고 했습니다.
+[근거]
+근거 문장: Cementation occurs when dissolved minerals leave groundwater and fill the spaces between compacted particles, binding them together.
+구조: 주어 Cementation / 동사 occurs / 시간절 when dissolved minerals leave groundwater and fill the spaces between compacted particles (동사 leave · fill 병렬) / 분사구문 binding them together
+해석: 교결 작용은 녹아 있던 광물이 지하수에서 빠져나와 다져진 입자 사이의 빈틈을 채우고 입자들을 서로 붙일 때 일어납니다.
+[메모]
+지하수 속 녹은 광물이 빈틈을 채우고 입자를 붙이는 과정이 교결 작용입니다. binding them together가 보기 D의 bind sediments together로 이어집니다. B는 dissolved(녹은)를 "입자를 녹인다"로 바꾼 함정입니다.
+
+@V 1piouvv
+groundwater: 지하수
+dissolved: 녹아 있는
+bind: 붙이다, 묶다
+deposit: 남겨 쌓다, 침전시키다
+particle: 입자
+
+@Q ynahvd
+[보기별]
+A (정답): 사암은 이미 있던 암석의 조각으로 이루어진 쇄설성 퇴적암이므로 다른 암석의 조각이 들어 있습니다.
+B (오답): 석회암은 물에서 빠져나온 광물로 만들어지는 화학적 퇴적암입니다.
+C (오답): 석탄은 식물과 동물의 잔해로 만들어지는 유기적 퇴적암입니다.
+D (오답): 화석은 고대 생물의 잔해이지 다른 암석의 조각이 아닙니다.
+[근거]
+근거 문장: Clastic sedimentary rocks, such as sandstone and shale, are composed of fragments of preexisting rocks.
+구조: 주어 Clastic sedimentary rocks (such as sandstone and shale은 예시) / 동사 are composed of (수동태) / 목적어 fragments of preexisting rocks
+해석: 사암과 셰일 같은 쇄설성 퇴적암은 이미 있던 암석의 조각들로 이루어져 있습니다.
+[메모]
+질문의 pieces of other types of rock이 지문의 fragments of preexisting rocks와 같은 말입니다. 세 가지 분류와 각각의 예(사암, 석회암, 석탄)를 짝지어 두면 쉽게 풀립니다. D는 둘째 문단에서 암석 속에 있다고 나와 헷갈리지만 암석 조각이 아닙니다.
+
+@V ynahvd
+clastic: 쇄설성의(부서진 조각으로 된)
+sandstone: 사암
+preexisting: 이미 존재하는
+limestone: 석회암
+be composed of: ~으로 이루어지다
+
+@Q zdh6ve
+[보기별]
+A (오답): 생물이 어떻게 보존되는지 자세히 설명하지 않습니다.
+B (오답): 퇴적암을 이루는 재료는 첫 문단에서 이미 다뤘습니다.
+C (정답): 퇴적암 연구가 지구의 역사를 알려 준다는 주제문 뒤에 화석이 그 예로 나오므로, 화석이 지구 역사 이해에 쓰인다는 점을 강조하려는 것입니다.
+D (오답): 과거 기후는 화석이 알려 주는 것 중 하나일 뿐이라 범위가 너무 좁습니다.
+[근거]
+근거 문장: The study of sedimentary rocks offers insights into Earth's history.
+구조: 주어 The study of sedimentary rocks / 동사 offers / 목적어 insights / 수식어 into Earth's history
+해석: 퇴적암을 연구하면 지구의 역사를 이해할 수 있는 통찰을 얻습니다.
+[메모]
+둘째 문단 첫 문장이 주제문이고, 화석은 이 주장을 뒷받침하는 예입니다. 화석이 과거 환경, 기후, 진화를 알려 준다는 내용이 모두 Earth's history로 묶입니다. D는 climate conditions 한 가지만 잡은 좁은 보기입니다.
+
+@V zdh6ve
+fossil: 화석
+insight: 통찰, 이해
+remains: 잔해, 유해
+organism: 생물
+volcanic eruption: 화산 폭발
+
+@T 1cc5egk
+퇴적암은 광물 입자, 유기물, 화학적 침전물 같은 물질이 쌓이고, 다져지고, 서로 붙으면서 만들어집니다. 이런 퇴적물은 대개 강, 호수, 바다 같은 물속에서 층층이 쌓입니다. 층이 쌓이면서 위에 놓인 층의 무게가 아래 퇴적물을 누르면 부피가 줄고 물이 밀려 나가는데, 이 과정을 다짐 작용이라고 합니다. 교결 작용은 녹아 있던 광물이 지하수에서 빠져나와 다져진 입자 사이의 빈틈을 채우고 입자들을 서로 붙일 때 일어납니다. 이 두 가지 과정을 합쳐 암석화 작용이라고 하며, 이것이 느슨한 퇴적물을 단단한 암석으로 바꿉니다. 퇴적암은 크게 쇄설성, 화학적, 유기적 퇴적암의 세 가지로 나뉩니다. 사암과 셰일 같은 쇄설성 퇴적암은 이미 있던 암석의 조각들로 이루어져 있습니다. 석회암과 석고 같은 화학적 퇴적암은 물에 녹아 있던 광물이 빠져나와 만들어집니다. 석탄 같은 유기적 퇴적암은 식물과 동물의 잔해가 쌓이고 암석화되어 생겨납니다.
+
+퇴적암을 연구하면 지구의 역사를 이해할 수 있는 통찰을 얻습니다. 이 암석에는 고대 생물의 잔해가 보존된 화석이 들어 있는 경우가 많습니다. 화석은 과거의 환경, 기후 조건, 진화 과정에 대해 많은 것을 알려 줄 수 있습니다. 또한 퇴적암의 층은 화산 폭발이나 해수면 변화 같은 중요한 지질학적 사건을 보여 줄 수 있습니다.
+
+@Q 192yfyx
+[보기별]
+A (오답): 현지 자철석은 여러 설명 중 지질학적 설명 하나에 불과하므로 글 전체의 요지가 아닙니다.
+B (오답): 군사적 압력은 "~에도 불구하고"가 아니라 혁신의 원인으로 제시된 설명입니다.
+C (정답): 지질학적 설명과 군사적 설명을 소개한 뒤, 농촌 생산과 왕실 지원, 여러 사람의 협력이 함께 작용했다고 결론짓습니다.
+D (오답): 마을 대장간 발견은 비판의 근거 하나일 뿐, 그것만으로 학계의 견해가 크게 바뀌었다고 하지 않았습니다.
+[근거]
+근거 문장: Questioning this idea has led scholars to consider rural production alongside royal support as joint drivers of early ironworking.
+구조: 주어 Questioning this idea (동명사구) / 동사 has led / 목적어 scholars / 목적격 보어 to consider rural production alongside royal support as joint drivers of early ironworking (consider A as B: A를 B로 여기다)
+해석: 이 생각에 의문을 품으면서 학자들은 농촌의 생산과 왕실의 지원을 함께 초기 철 가공을 이끈 공동의 원동력으로 보게 되었습니다.
+[메모]
+글은 두 설명을 소개하고, 둘의 공통 전제를 의심한 뒤, joint drivers와 complex network라는 말로 결론을 냅니다. 이것이 보기 C의 a range of factors입니다. A는 첫 번째 설명만 잡은 부분 정답 함정입니다.
+
+@V 192yfyx
+ironworking: 철 가공
+innovation: 혁신
+joint: 공동의
+driver: 원동력
+transition: 전환
+
+@Q 1g2t7vy
+[보기별]
+A (오답): 오히려 광석을 찾고 캐고 가공하는 숙련된 솜씨(mastery)가 중요했다고 했습니다.
+B (오답): 인 함량이 낮은 것은 질 좋은 "현지" 광석의 표시이므로 다른 곳에서 들여왔다는 것은 반대입니다.
+C (오답): 왕실의 제철소 지원은 군사적 설명에 속하며, 인 함량과는 관계가 없습니다.
+D (정답): 낮은 인 함량은 질 좋은 현지 광석의 표시로, 가까운 광물 자원이 금속 가공 발전에 역할을 했다는 지질학적 설명을 뒷받침합니다.
+[근거]
+근거 문장: This geological explanation is supported by archaeological evidence, including evidence of metalworking at excavated workshops near the fortified city of Teishebaini and analysis of iron artifacts showing unusually low phosphorus content, a sign of high-quality local ore.
+구조: 주어 This geological explanation / 동사 is supported (수동태) / 수단 by archaeological evidence / 분사구 including evidence of metalworking at excavated workshops ... and analysis of iron artifacts (showing unusually low phosphorus content가 수식) / 동격 a sign of high-quality local ore
+해석: 이 지질학적 설명은 고고학적 증거로 뒷받침되는데, 요새 도시 테이셰바이니 근처에서 발굴된 작업장의 금속 가공 흔적과, 인 함량이 유난히 낮아 질 좋은 현지 광석임을 보여 주는 철 유물 분석이 그것입니다.
+[메모]
+문장 끝의 동격 a sign of high-quality local ore가 인 함량 정보의 역할을 알려 줍니다. 이 증거는 This geological explanation을 뒷받침하므로 D입니다. A는 "광석이 좋았으니 기술은 상관없다"로 비약한 함정입니다.
+
+@V 1g2t7vy
+phosphorus: 인(화학 원소)
+artifact: 유물
+ore: 광석
+excavate: 발굴하다
+fortified: 요새화된
+archaeological: 고고학의
+
+@Q 1if9y16
+[보기별]
+A (오답): 아시리아가 먼저 제철소를 세웠다는 말은 없습니다.
+B (정답): 우라르투 왕들이 아시리아보다 더 빨리 전차를 만들려고 제철소를 지원했다는 것은 두 나라가 군사적 경쟁 관계였다는 뜻입니다.
+C (오답): 아시리아가 우라르투의 광석에 의존했다는 내용은 없습니다.
+D (오답): 무역이 아니라 전차 생산, 즉 군사적 목적이었습니다.
+[근거]
+근거 문장: An alternate view focuses on external pressures: Inscriptions suggest that Urartian kings funded iron foundries in order to produce chariots faster than neighboring Assyria could.
+구조: 주어 An alternate view / 동사 focuses on / 목적어 external pressures / 콜론 뒤 설명(주어 Inscriptions / 동사 suggest / 목적어 that절: 주어 Urartian kings / 동사 funded / 목적어 iron foundries / 목적 in order to produce chariots faster than neighboring Assyria could)
+해석: 다른 견해는 외부의 압력에 주목합니다. 비문에 따르면 우라르투 왕들은 이웃한 아시리아보다 더 빨리 전차를 만들기 위해 제철소에 자금을 댔습니다.
+[메모]
+external pressures와 chariots(전차) faster than Assyria가 경쟁 관계를 보여 주고, 뒤에서 이 설명을 military explanation이라고 부릅니다. 그래서 B의 military rivals가 됩니다. D는 이웃 나라 관계를 무역으로 바꾼 함정입니다.
+
+@V 1if9y16
+rival: 경쟁자
+external pressure: 외부 압력
+inscription: 비문, 새긴 글
+foundry: 주조 공장, 제철소
+chariot: 전차(말이 끄는 수레)
+
+@Q 1dghcad
+[보기별]
+A (정답): 작은 마을 대장간은 왕실 중심이 아닌 농촌의 생산을 보여 주며, 뒤에서 rural production을 원동력으로 보게 되었다고 이어집니다.
+B (오답): 마을 대장간은 중앙 통제를 가정하는 이론을 비판하는 근거이므로 반대입니다.
+C (오답): 큰 요새가 산업의 전체 규모를 보여 준다는 전제는 오히려 의심받습니다.
+D (오답): 글의 transition은 청동에서 철로의 전환이지, 도시에서 농촌으로의 이동이 아닙니다.
+[근거]
+근거 문장: Critics argue that this second theory assumes centralized control over raw materials and ignores small village forges identified by satellite surveys.
+구조: 주어 Critics / 동사 argue / 목적어 that절(주어 this second theory / 동사 assumes · ignores 병렬 / 목적어 centralized control over raw materials · small village forges, identified by satellite surveys가 수식)
+해석: 비판자들은 이 두 번째 이론이 원자재에 대한 중앙의 통제를 전제하고, 위성 조사로 확인된 작은 마을 대장간들을 무시한다고 주장합니다.
+[메모]
+마을 대장간은 이론이 놓친 농촌 생산의 증거로 소개되고, 뒤의 rural production alongside royal support로 이어집니다. 그래서 A입니다. D는 마지막 문장의 transition을 도시에서 농촌으로의 이동으로 바꾼 함정입니다.
+
+@V 1dghcad
+forge: 대장간
+satellite survey: 위성 조사
+centralized control: 중앙 통제
+raw material: 원자재
+rural: 농촌의
+
+@Q 1n9z91
+[보기별]
+A (오답): problem은 "문제"로, 두 설명이 공유하는 생각과 다릅니다.
+B (정답): 두 설명이 당연하게 깔고 있는 생각이므로 assumption(가정)과 같습니다.
+C (오답): detail은 "세부 사항"으로 뜻이 다릅니다.
+D (오답): effect는 "결과, 영향"으로 뜻이 다릅니다.
+[근거]
+근거 문장: The geological and military explanations do share this important premise: that large fortresses show the full scale of Urartian industry.
+구조: 주어 The geological and military explanations / 동사 do share (do는 강조) / 목적어 this important premise / 콜론 뒤 동격 that large fortresses show the full scale of Urartian industry
+해석: 지질학적 설명과 군사적 설명에는 중요한 전제가 하나 공통으로 있는데, 바로 큰 요새가 우라르투 산업의 전체 규모를 보여 준다는 것입니다.
+[메모]
+다음 문장의 Questioning this idea가 premise를 idea로 받습니다. 두 설명이 증명 없이 깔고 있다가 의심받게 된 생각이므로 assumption입니다. 앞 문장의 assumes(전제하다)도 같은 계열의 단어입니다.
+
+@V 1n9z91
+premise: 전제
+fortress: 요새
+scale: 규모
+share: 공유하다
+metallurgical: 금속 가공의, 야금의
+
+@T 8st8pu
+서남아시아의 우라르투 왕국은 기원전 9세기에서 6세기 사이에 철 기술 혁신의 중심지가 되었습니다. 우라르투가 중요했던 이유에 대한 한 가지 설명은, 철이 풍부한 물질인 현지의 자철석 광상을 찾아내고 캐내고 가공하는 우라르투 사람들의 뛰어난 솜씨가 청동에서 철로의 전환을 앞당겼다는 것입니다. 이 지질학적 설명은 고고학적 증거로 뒷받침되는데, 요새 도시 테이셰바이니 근처에서 발굴된 작업장의 금속 가공 흔적과, 인 함량이 유난히 낮아 질 좋은 현지 광석임을 보여 주는 철 유물 분석이 그것입니다. 다른 견해는 외부의 압력에 주목합니다. 비문에 따르면 우라르투 왕들은 이웃한 아시리아보다 더 빨리 전차를 만들기 위해 제철소에 자금을 댔습니다. 비판자들은 이 두 번째 이론이 원자재에 대한 중앙의 통제를 전제하고, 위성 조사로 확인된 작은 마을 대장간들을 무시한다고 주장합니다. 지질학적 설명과 군사적 설명에는 중요한 전제가 하나 공통으로 있는데, 바로 큰 요새가 우라르투 산업의 전체 규모를 보여 준다는 것입니다. 이 생각에 의문을 품으면서 학자들은 농촌의 생산과 왕실의 지원을 함께 초기 철 가공을 이끈 공동의 원동력으로 보게 되었습니다. 이런 관점에서 보면, 우라르투는 광부, 대장장이, 계획자들의 복잡한 연결망 덕분에 청동에서 철로 넘어가던 사회였던 것으로 보이며, 이들의 협력이 역사상 중요한 금속 가공 혁명 하나를 일으켰습니다.

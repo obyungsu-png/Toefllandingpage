@@ -1,0 +1,262 @@
+@Q de8agt
+[보기별]
+A (오답): 그림 점수를 묻는 말이라 투어 감상과 이어지지 않습니다. art에서 연상되는 painting으로 유도합니다.
+B (정답): 투어가 유익했다는 말에 동의하며, 연구 보고서 주제까지 얻었다고 구체적으로 이어 갑니다.
+C (오답): No 뒤에 입장료 이야기가 나와 유익했다는 말과 연결되지 않습니다. museum을 반복한 함정입니다.
+D (오답): 하이킹 투어 이야기라 관계없습니다. tour를 반복한 함정입니다.
+[근거]
+근거 문장: The museum art tour was very educational.
+구조: 주어 The museum art tour / 동사 was / 보어 very educational
+해석: 박물관 미술 투어는 아주 유익했어.
+[메모]
+감상을 말하는 평서문에는 동의하거나 반대하며 이유를 덧붙이는 답이 자연스럽습니다. educational(유익한)에 맞춰 it inspired the topic of my research paper가 구체적인 근거가 됩니다. C와 D는 질문의 museum, tour를 그대로 반복한 함정입니다.
+
+@Q 1dvyg7e
+[보기별]
+A (정답): 하이킹 코스가 어땠는지 묻자 야외에서 맑은 공기를 마셔서 좋았다고 답합니다.
+B (오답): 외부 업체 신청 승인 이야기라 관계없습니다. outside라는 단어로 유도합니다.
+C (오답): they가 누군지 알 수 없고, 누구와 갔는지를 말하는 답입니다.
+D (오답): hiking과 소리가 비슷한 hike(인상)를 이용한 함정입니다.
+[근거]
+근거 문장: How did you enjoy the hiking trail?
+구조: 의문사 How / 조동사 did / 주어 you / 동사 enjoy / 목적어 the hiking trail (How did you enjoy ~?: ~는 어땠어?)
+해석: 하이킹 코스는 어땠어?
+[메모]
+How did you enjoy ~?는 즐긴 방법을 묻는 것이 아니라 "어땠어?"라는 감상 질문입니다. wonderful이 그대로 감상을 전합니다. D의 tax hike(세금 인상)는 hiking과 소리가 겹치는 소리 함정입니다.
+
+@Q qpplrg
+[보기별]
+A (오답): 천문학 수업의 구성 이야기라 관계없습니다.
+B (오답): 시험공부 제안이라 강연 감상과 이어지지 않습니다.
+C (정답): 강연이 좋았다는 말에 그 교수가 그 분야의 진짜 전문가라고 맞장구칩니다.
+D (오답): 장소를 말하는 짧은 답이라 감상과 이어지지 않습니다. insightful 속 sight와 소리가 같은 site로 유도합니다.
+[근거]
+근거 문장: That was an insightful talk.
+구조: 주어 That / 동사 was / 보어 an insightful talk
+해석: 통찰력 있는 강연이었어.
+[메모]
+정답은 talk(강연)를 한 사람을 That professor로 받아 동의합니다. 감상을 말하는 평서문에는 이렇게 맞장구를 치며 내용을 덧붙이는 답이 정답이 되기 쉽습니다. D의 site는 insightful 속 sight와 소리가 같은 함정입니다.
+
+@Q 1oe32tu
+[보기별]
+A (정답): 문서 내용이 현재 방식과 맞지 않는다는 것은 내용이 오래되었다(outdated)는 뜻입니다.
+B (오답): 컴퓨터가 낡았다는 말은 없습니다. computer lab이라는 말을 이용한 함정입니다.
+C (오답): 컴퓨터실이 닫혔다는 말은 없습니다.
+D (오답): 인쇄가 안 된 것이 아니라 고친 뒤 새로 인쇄하자는 것입니다.
+[근거]
+근거 문장: I was training a new employee yesterday, and I noticed that several pieces of info in the documents we use don't reflect our current practices here in the computer lab.
+구조: 주어 I / 동사 was training / 목적어 a new employee / 때 yesterday + and + 주어 I / 동사 noticed / 목적어 that절(주어 several pieces of info in the documents (we use가 documents 수식) / 동사 don't reflect / 목적어 our current practices)
+해석: 어제 신입 직원을 교육하다가, 우리가 쓰는 문서의 정보 몇 가지가 지금 이 컴퓨터실에서 하는 방식과 맞지 않는다는 걸 알았어요.
+[메모]
+여자의 첫 말에서 noticed 뒤가 정답입니다. don't reflect our current practices(현재 방식을 반영하지 않는다)를 보기 A가 outdated 한 단어로 바꿨습니다. D는 print new copies를 이용한 함정입니다.
+
+@Q 1bt7pyr
+[보기별]
+A (오답): 남자가 오해한 것은 없습니다. 남자는 일하는 방식을 물었을 뿐입니다.
+B (오답): 교육 일정을 바꾸자는 것이 아니라 새 직원이 오기 전에 문서를 고치자는 것입니다.
+C (정답): 다음 주 전까지 끝내야 한다며 서둘러야 하는 이유를 알립니다.
+D (오답): 누군가의 실수를 지적하는 말이 아닙니다.
+[근거]
+근거 문장: We have three new staff members starting next week, so we should have it done by then.
+구조: 주어 We / 동사 have / 목적어 three new staff members (starting next week가 수식) + so + 주어 we / 동사 should have / 목적어 it / 목적격 보어 done (have + 목적어 + p.p.: ~을 끝내 두다) / 때 by then
+해석: 다음 주에 새 직원 세 명이 일을 시작하니까 그때까지는 끝내 놓아야 해요.
+[메모]
+여자가 Which do you think will be faster?라고 묻고 새 직원 이야기를 덧붙인 것은 빨리 끝내야 한다는 뜻입니다. should have it done by then이 sense of urgency로 바뀌었습니다. 그래서 남자도 일을 나눠서 하자(divide and conquer)고 답합니다.
+
+@Q mofwk5
+[보기별]
+A (정답): 사람이 꽉 차서 거의 움직일 수 없다는 불만이 too crowded로 바뀌었습니다. 대본에서는 이 불만이 여자(Woman)의 말로 표기되어 있습니다.
+B (오답): 아침 8시 수업이 정말 좋다고 했으므로 이른 시간은 불만이 아닙니다.
+C (오답): 강사 Julie의 경력에 대한 불만은 없습니다.
+D (오답): 장소가 자주 바뀐다는 말은 없습니다.
+[근거]
+근거 문장: They have us packed so tightly in that room that you can barely move.
+구조: 주어 They / 동사 have / 목적어 us / 목적격 보어 packed (have + 목적어 + p.p.) / so tightly ~ that you can barely move (so ~ that: 너무 ~해서 ...하다)
+해석: 그 방에 사람을 너무 빽빽하게 채워서 거의 움직일 수가 없어.
+[메모]
+The only issue involves space(유일한 문제는 공간이다)가 불만이 나온다는 신호이고, packed so tightly ~ barely move가 too crowded로 바뀌었습니다. 문제는 the man이라고 묻지만 대본에서는 요가 수업을 다니는 화자가 Woman으로 표기되어 있으니 화자 표기보다 내용으로 판단하세요. B는 8:00 a.m.이라는 시간을 듣고 너무 이르다고 착각하게 만드는 함정입니다.
+
+@Q 16a0gw7
+[보기별]
+A (오답): 초대를 거절하는 상황이 아닙니다. 저녁 수업도 있지 않냐는 말에 그 시간에는 갈 수 없는 이유를 말한 것입니다.
+B (오답): 요가 수업을 어디서 알게 되었는지와는 관계없습니다.
+C (오답): 생물학 세미나는 요가의 건강상 이점과 관계없습니다. biology에서 건강을 떠올리게 하는 함정입니다.
+D (정답): 저녁 수업은 세미나와 시간이 겹치므로 붐벼도 아침 수업에 다닐 수밖에 없는 이유를 설명합니다. 대본에서는 이 말이 여자(Woman)의 말로 표기되어 있습니다.
+[근거]
+근거 문장: But it meets at the same time as my biology seminar.
+구조: 접속사 But / 주어 it(= the evening session) / 동사 meets / 수식어 at the same time as my biology seminar (the same ~ as: ~와 같은)
+해석: 그런데 그 수업은 내 생물학 세미나랑 시간이 겹쳐.
+[메모]
+붐비면 다른 시간 수업을 들으면 되지 않냐(they must offer more than one session, right?)는 물음에 대한 답입니다. 저녁 수업이 세미나와 겹친다는 말로 아침 수업을 고른 이유를 설명합니다. 이 문제도 대본의 화자 표기(Woman)와 문제의 the man이 서로 다르니 내용 흐름으로 풀어야 합니다.
+
+@Q 1c9zjkk
+[보기별]
+A (오답): 대체 에너지로서 태양광의 역사는 다루지 않습니다.
+B (오답): 광전지 기술이 나오지만 기술 목록을 나열하는 강의가 아닙니다.
+C (오답): 성공한 사례 연구는 나오지 않습니다.
+D (정답): 앞부분은 장점(오염 없음, 낮은 탄소 발자국, 외딴 지역 공급), 마지막 문단은 어려움(폐패널 증가)이므로 장점과 어려움을 대비하는 구성입니다.
+[근거]
+근거 문장: But solar power isn't without its challenges.
+구조: 접속사 But / 주어 solar power / 동사 isn't / 수식어 without its challenges (이중 부정: 어려움이 없지 않다 = 어려움도 있다)
+해석: 하지만 태양광 발전에도 어려움이 없는 것은 아닙니다.
+[메모]
+The advantages of solar power ...로 시작해 But solar power isn't without its challenges에서 방향이 바뀝니다. 구성 문제는 이렇게 흐름을 바꾸는 신호어(But, However)를 찾으면 쉽게 풀립니다. B는 둘째 문단의 기술 설명만 보고 고르기 쉬운 함정입니다.
+
+@Q 14enlw6
+[보기별]
+A (정답): 광전지가 반도체를 통해 햇빛을 바로 전기로 바꾸는 방식을 설명하려고 언급했습니다.
+B (오답): 저장 기술은 다음 문장에서 따로 나오는 내용입니다.
+C (오답): 설치 비용은 나오지 않습니다.
+D (오답): 재활용의 어려움이 아니라 폐패널이 빨리 늘어난다는 문제가 마지막에 나옵니다.
+[근거]
+근거 문장: The core technology is the photovoltaic cell, which converts sunlight directly into electricity through a semiconductor material.
+구조: 주어 The core technology / 동사 is / 보어 the photovoltaic cell / 관계절 , which converts sunlight directly into electricity (convert A into B: A를 B로 바꾸다) / 수단 through a semiconductor material
+해석: 핵심 기술은 광전지인데, 광전지는 반도체 물질을 통해 햇빛을 바로 전기로 바꿉니다.
+[메모]
+둘째 문단 첫 문장이 근거이고, which 이하의 converts sunlight directly into electricity가 보기 A의 convert solar energy into electricity로 거의 그대로 나옵니다. B는 바로 다음 문장의 battery storage를 가져온 함정입니다.
+
+@Q idbl8z
+[보기별]
+A (정답): 모든 산업이 이산화탄소를 낸다고 먼저 말한 뒤 but으로 태양광 산업은 비교적 적다고 해서, 낮은 탄소 발자국을 설명하는 배경으로 썼습니다.
+B (오답): 태양광 산업을 의심하자는 말이 아니라 장점을 소개하는 부분입니다.
+C (오답): 발전할 때 해로운 오염 물질이 전혀 없다(zero)고 했으므로 반대입니다.
+D (오답): 외딴 지역 공급은 그다음에 나오는 별개의 장점입니다.
+[근거]
+근거 문장: The advantages of solar power are well known — zero harmful pollutants at the point of generation, and the fact that all industries produce some carbon dioxide, but the solar industry's footprint is comparatively low.
+구조: 주어 The advantages of solar power / 동사 are / 보어 well known / 대시 뒤 장점 나열 zero harmful pollutants ... and the fact that절(all industries produce some carbon dioxide, but the solar industry's footprint is comparatively low: 동격 that절 안에서 but으로 대조)
+해석: 태양광 발전의 장점은 잘 알려져 있습니다. 발전하는 곳에서 해로운 오염 물질이 전혀 나오지 않고, 모든 산업이 이산화탄소를 어느 정도 내뿜지만 태양광 산업의 탄소 발자국은 비교적 적다는 점입니다.
+[메모]
+인용 부분 바로 뒤의 but the solar industry's footprint is comparatively low가 핵심입니다. comparatively(비교적)라는 말처럼 다른 산업과 비교할 기준을 먼저 깔아 준 것입니다. C는 carbon dioxide를 태양광 패널의 해로운 오염 물질로 착각하게 만드는 함정입니다.
+
+@Q 1vjnwq5
+[보기별]
+A (오답): 재활용할 수 없다는 말은 없습니다.
+B (오답): 구름이 많은 지역 이야기는 나오지 않습니다.
+C (정답): 패널 성능이 좋아져서 옛 패널을 자주 바꾸게 되고, 그 결과 폐기물이 빨리 늘어난다고 했습니다.
+D (오답): 태양광을 너무 많이 써서 재활용 시스템이 감당하지 못한다는 말은 없습니다.
+[근거]
+근거 문장: Recent panel improvements have been so significant that older, less-efficient panels are being replaced far more frequently than manufacturers originally anticipated.
+구조: 주어 Recent panel improvements / 동사 have been / 보어 so significant + that절(주어 older, less-efficient panels / 동사 are being replaced 현재진행 수동태 / 비교 far more frequently than manufacturers originally anticipated)
+해석: 최근 패널 성능이 아주 크게 좋아져서, 오래되고 효율이 낮은 패널이 제조사들이 처음 예상한 것보다 훨씬 자주 교체되고 있습니다.
+[메모]
+마지막 문단의 so ~ that 구문이 원인과 결과를 보여 주고, As a result 문장이 폐기물 증가로 이어집니다. improvements가 Improvements in panel efficiency로, replaced far more frequently가 frequent replacement로 바뀌었습니다. A와 D는 폐기물 하면 떠오르는 재활용 문제를 끌어온 상식 함정입니다.
+
+@Q 2p9fn4
+[보기별]
+A (오답): 두 가지 농사 방법을 비교하지 않습니다. 포도밭은 복원 사례로 나옵니다.
+B (정답): Today I want to talk about 뒤에 손상된 흙을 복원하는 방법이 주제로 나옵니다.
+C (오답): 기준지와 손상된 곳을 비교하지만 여러 생태계의 차이를 설명하는 것이 목적은 아닙니다.
+D (오답): 흙 속 미생물의 역할은 배경 설명일 뿐 새로운 연구를 소개하는 것이 목적이 아닙니다.
+[근거]
+근거 문장: Today I want to talk about how scientists are repairing damaged soil by restoring its microbial communities.
+구조: 때 Today / 주어 I / 동사 want / 목적어 to talk about + how절(주어 scientists / 동사 are repairing / 목적어 damaged soil / 방법 by restoring its microbial communities)
+해석: 오늘은 과학자들이 흙 속 미생물 군집을 되살려 손상된 흙을 어떻게 복원하고 있는지 이야기하려고 합니다.
+[메모]
+첫 문단은 배경(흙 속 미생물의 역할)이고, 둘째 문단 첫 문장 Today I want to talk about이 주제를 밝힙니다. repairing damaged soil이 보기 B에 그대로 나옵니다. D는 첫 문단의 microorganisms 설명만 듣고 고르기 쉬운 함정입니다.
+
+@Q bi8qgr
+[보기별]
+A (정답): 흙 알갱이를 서로 붙잡아 주는 천연 접착제라고 했습니다.
+B (오답): 흙이 손상되었다는 신호가 아니라 오히려 건강한 흙의 구조를 만들어 줍니다.
+C (오답): 미생물의 영양원이 아니라 미생물이 만들어 내는 물질입니다.
+D (오답): 화학 비료를 대신한다는 말은 없습니다.
+[근거]
+근거 문장: They also produce something called extracellular polymeric substances — a kind of natural glue that holds soil particles together, giving the soil its structure.
+구조: 주어 They(= microorganisms) / 동사 produce / 목적어 something (called extracellular polymeric substances가 수식) / 동격 a kind of natural glue (that holds soil particles together가 수식) / 분사구 giving the soil its structure
+해석: 미생물은 세포 밖 고분자 물질이라는 것도 만드는데, 이것은 흙 알갱이를 서로 붙여 흙에 구조를 만들어 주는 일종의 천연 접착제입니다.
+[메모]
+낯선 용어 뒤의 대시(—)가 뜻을 풀어 주는 신호입니다. a kind of natural glue that holds soil particles together가 보기 A에 거의 그대로 나옵니다. C는 앞 문장의 nutrients를 이 물질과 엮은 함정입니다.
+
+@Q 140t91s
+[보기별]
+A (오답): 실험실이 아니라 근처의 실제 생태계입니다.
+B (오답): 복원이 실패한 곳이라는 말은 없습니다.
+C (오답): 손상된 곳(degraded site)은 기준지와 비교하는 대상이지 기준지가 아닙니다.
+D (정답): a healthy ecosystem nearby ... use as a model이 보기 D로 그대로 옮겨졌습니다.
+[근거]
+근거 문장: Scientists engaged in these efforts often begin by studying a reference site — that is, a healthy ecosystem nearby, which they use as a model for what restored soil should look like.
+구조: 주어 Scientists (engaged in these efforts가 수식) / 동사 begin / 방법 by studying a reference site / 바꿔 말하기 that is, a healthy ecosystem nearby / 관계절 , which they use as a model for what restored soil should look like
+해석: 이런 작업을 하는 과학자들은 보통 기준지, 즉 근처의 건강한 생태계를 연구하는 것으로 시작하는데, 이곳을 복원된 흙이 어떤 모습이어야 하는지 보여 주는 본보기로 삼습니다.
+[메모]
+that is(즉)가 앞 용어를 풀어 주는 신호입니다. 강의에서 정의를 묻는 문제는 that is, which is, called 같은 표현 뒤에 답이 있습니다. C는 다음 문장의 degraded site를 기준지와 혼동하게 만드는 함정입니다.
+
+@Q 1vh02e5
+[보기별]
+A (오답): 미생물 다양성이 줄었다(depleted)고 했으므로 세균이 많았다는 말은 반대입니다.
+B (오답): 해로운 균류에 감염되었다는 말은 없습니다.
+C (오답): 주변에 숲이 있다는 말은 없습니다.
+D (정답): 흙이 딱딱하고 말랐다(hard and dry)고 그대로 말했습니다.
+[근거]
+근거 문장: In one California vineyard, years of chemical use had depleted microbial diversity, and the soil had become hard and dry — barely able to hold water.
+구조: 장소 In one California vineyard / 주어 years of chemical use / 동사 had depleted (과거완료) / 목적어 microbial diversity + and + 주어 the soil / 동사 had become / 보어 hard and dry / 덧붙임 barely able to hold water
+해석: 캘리포니아의 한 포도밭에서는 수년간 화학 물질을 쓴 탓에 미생물 다양성이 줄었고, 흙은 딱딱하고 말라서 물을 거의 머금지 못했습니다.
+[메모]
+셋째 문단 첫 문장의 had depleted, had become은 과거완료로 개입 전의 상태를 나타냅니다. hard and dry가 보기 D에 그대로 나옵니다. A는 depleted(고갈시켰다)의 뜻을 모르면 고르기 쉬운 함정입니다.
+
+@P 1ibxflj
+Topic: Going to the university orchestra's concert in the park
+1. Man: has she heard about the concert? (she's a big classical music fan)
+2. Woman is going with friends → invites the man → he accepts
+3. Tickets: pay only for seats up close near the stage
+4. Woman's group: bring blankets, sit on the grass farther back
+   → man will bring a blanket too (= sit with them)
+
+@P 1ra7b79
+Topic: Missing a concert because of a lost ticket
+1. Woman couldn't get in
+   - probably dropped her ticket on the bus on the way
+2. Why a paper ticket? (most people use their phones)
+   - phone battery needs replacing → worried the phone would die
+   → bought a paper ticket at the box office
+3. Had it when she left home, gone when she arrived → disappointing
+
+@P 1yuvn2t
+Topic: Tips for switching to a vegetarian diet
+1. Man is thinking about going vegetarian → asks for tips
+2. Woman: add more vegetables and plant-based proteins
+3. Protein options
+   - tofu (man has heard it's good)
+   - beans and nuts
+4. Man will give it a try
+
+@P 168pext
+Topic: Information session on the campus writing center
+1. Problem: surveys → fewer than half of graduating students knew about the center
+   → trying to spread the word
+2. Next term: space in the library → much easier to find
+3. Tutors help with every stage: outlining → proofreading
+4. Session: tonight, 7 PM, campus center auditorium
+
+@P 7pjxao
+Topic: No heat in campus buildings
+1. Cause: a large steam pipe failed overnight
+   → whole steam system shut down for repairs
+2. Result: most buildings without heat and hot water
+   - science lab buildings: own backup systems → unaffected
+3. Rule: no electric heaters
+   - can overload electrical systems → power outage
+4. Updates will follow when steam service is restored
+
+@P 1jfzyk0
+Topic: Photography contest deadline
+1. Deadline: today, 3 PM → submit today if you haven't yet
+2. Judging: selected photography students choose a winner
+3. Results
+   - winner's name + photo → campus newspaper
+   - all entries → university website next Wednesday
+
+@P 15nn0us
+Topic: Updating training documents in the computer lab
+1. Woman noticed outdated info in the documents while training a new employee
+   → asks the man to help update and reprint them
+2. Man: work together or split the work in half?
+3. Urgency: three new staff start next week → must finish before then
+4. Decision: divide and conquer
+
+@P z8es33
+Topic: The yoga class at the recreation center
+1. Woman likes the morning class (8 AM, instructor Julie)
+   - man hasn't tried it yet but will look into it
+2. Problem: the room is packed → you can barely move
+3. Other option: an evening session
+   - conflicts with the woman's biology seminar → so she takes the morning class

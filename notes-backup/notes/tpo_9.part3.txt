@@ -1,0 +1,339 @@
+@Q fpmzuj
+[보기별]
+A (오답): policy라는 같은 단어를 쓴 함정으로, 주차 규정 이야기입니다.
+B (오답): attendance를 "자리에 와 있음(in attendance)"이라는 다른 맥락으로 쓴 함정입니다.
+C (정답): 새 출석 규정을 묻자 이번 학기 출석이 최종 성적에 반영된다고 구체적인 내용을 알려 줍니다.
+D (오답): tell me와 new라는 질문의 단어를 다시 쓴 함정이고, He가 가리키는 사람도 없습니다.
+[근거]
+근거 문장: Can you tell me more about the new attendance policy?
+구조: 조동사 Can / 주어 you / 동사 tell / 간접목적어 me / 직접목적어 more (about the new attendance policy가 수식)
+해석: 새 출석 규정에 대해 좀 더 알려 줄 수 있어요?
+[메모]
+Can you tell me ~?는 형태는 Yes/No 질문이지만 실제로는 정보를 달라는 요청이라, 정답처럼 바로 내용을 알려 주는 답이 자연스럽습니다. A, B, D는 policy, attendance, tell, new처럼 질문의 단어를 다시 쓴 함정입니다.
+
+@Q rg9371
+[보기별]
+A (오답): 교수가 결석했다는 말은 누가 발표할지와 관계없습니다. Professor Li라는 사람이 나와 그럴듯해 보이는 함정입니다.
+B (오답): 발표 분량(짧은 요약)을 말하는 답이라 Who 질문에 맞지 않습니다.
+C (오답): 준비 기간을 말하는 답입니다.
+D (정답): Who 질문에 사람(Lisa)을 추천하며 답합니다.
+[근거]
+근거 문장: Who will present the research findings?
+구조: 의문사 Who(주어 역할) / 조동사 will / 동사 present / 목적어 the research findings
+해석: 연구 결과는 누가 발표해요?
+[메모]
+Who는 사람을 묻습니다. 정답은 "Lisa가 할 거예요"가 아니라 "Lisa가 잘할 거예요"라고 추천하는 형태로 돌려 답했습니다. A에도 사람이 나오지만 발표자가 아니라 결석한 사람이라 함정입니다.
+
+@Q 1or15nr
+[보기별]
+A (정답): How come은 이유를 묻는 말이고, 교수가 도전 의식을 주고 싶었던 것 같다고 이유를 추측해 답합니다.
+B (오답): 교과서 어디에 나오는지를 말하는 답이라 맞지 않습니다.
+C (오답): 면담 시간에 가 본 적이 없다는 말은 이유가 되지 않습니다.
+D (오답): 이유를 묻는 질문에 No로 답할 수 없고, deadline을 반복한 함정입니다.
+[근거]
+근거 문장: How come the professor decided on such a tight deadline?
+구조: 의문사 How come(왜) / 주어 the professor / 동사 decided on (~으로 정하다) / 목적어 such a tight deadline (such + a + 형용사 + 명사)
+해석: 교수님은 왜 그렇게 빠듯한 마감을 정하셨을까요?
+[메모]
+How come 뒤에는 Why와 달리 "주어 + 동사"의 평서문 어순이 옵니다(How come the professor decided). How로 시작한다고 방법을 묻는 것으로 착각하지 말고 이유를 찾아야 합니다. D는 deadline이라는 같은 단어로 끄는 함정입니다.
+
+@Q 37qfjl
+[보기별]
+A (오답): 하드 드라이브가 손상되었다는 말은 없습니다.
+B (정답): 기술자가 꽤 고약한 바이러스였다고 했고 그 때문에 중요한 파일도 잃었으므로 바이러스가 피해를 주었습니다.
+C (오답): 배터리 이야기는 없습니다.
+D (오답): 프로그램은 다시 설치한 대상이지 시스템을 느리게 한 원인이 아닙니다.
+[근거]
+근거 문장: The technician said it was a pretty nasty virus, but he removed it and reinstalled a few programs.
+구조: 주어 The technician / 동사 said / 목적어 (that) it was a pretty nasty virus / but 주어 he / 동사 removed (it)와 reinstalled (a few programs) 병렬
+해석: 기술자 말로는 꽤 고약한 바이러스였는데, 그걸 없애고 프로그램 몇 개를 다시 깔아 줬어.
+[메모]
+컴퓨터 문제를 겪은 사람의 첫 대답이 근거입니다. 질문은 woman의 컴퓨터라고 묻지만 대본에서는 Man으로 표시된 사람이 자기 컴퓨터 이야기를 하므로, 컴퓨터 주인의 말에서 답을 찾으면 됩니다. D는 reinstalled a few programs의 programs를 원인으로 바꾼 함정입니다.
+
+@Q 5edx2j
+[보기별]
+A (오답): 비밀번호를 잃었다는 말은 없고, 잃은 것은 파일입니다.
+B (정답): should have backed them up to the cloud는 파일을 백업하지 않은 것을 후회하는 말입니다.
+C (오답): 수리 비용은 언급되지 않았습니다.
+D (오답): 수리를 더 일찍 하지 않은 것을 후회하는 말은 없습니다.
+[근거]
+근거 문장: I guess I should have backed them up to the cloud.
+구조: 주어 I / 동사 guess / 목적어 (that) I should have backed them up to the cloud (should have + 과거분사: ~했어야 했는데 하지 않았다)
+해석: 클라우드에 백업해 뒀어야 했나 봐.
+[메모]
+should have + 과거분사는 과거에 하지 않은 일에 대한 후회를 나타냅니다. them은 바로 앞의 a few important files를 가리킵니다. 이 문제도 질문은 woman이라고 하지만 대본에서 후회하는 말은 Man으로 표시된 사람이 합니다.
+
+@Q 1000wq4
+[보기별]
+A (오답): 남자가 초밥을 좋아한다는 말은 없고, 초밥이 최고라고 한 사람은 여자입니다.
+B (오답): downtown이 나오지만 위치가 불편하다는 말은 없습니다.
+C (오답): 상을 받은 요리사라는 것은 여자의 소개이고 남자의 생각이 아닙니다.
+D (정답): 가고 싶지만 휴가 때문에 돈을 모으는 중이라고 했으므로 지금 자기에게는 비싸다는 뜻입니다.
+[근거]
+근거 문장: I'd love to, but I'm saving money for a vacation.
+구조: 주어 I / 동사 would love to ('d love to: 가고 싶다, 뒤에 go가 생략됨) / but 주어 I / 동사 am saving (현재진행) / 목적어 money / 목적 for a vacation
+해석: 가 보고 싶은데 휴가 가려고 돈을 모으는 중이야.
+[메모]
+"I'd love to, but ~"은 정중하게 거절할 때 쓰는 정해진 표현이고, but 뒤에 거절 이유가 나옵니다. saving money에서 too expensive를 추론해야 합니다. C는 여자가 말한 award-winning chef를 남자의 생각처럼 바꾼 함정입니다.
+
+@Q 1l7n0h5
+[보기별]
+A (오답): 침낭에서 자는 캠핑이 내키지 않는다는 뜻이라 반대입니다.
+B (오답): 새 침대를 사려고 돈을 모은다는 말은 없습니다. 돈은 휴가를 위해 모읍니다.
+C (오답): 호텔이 불편하다는 말은 없습니다.
+D (정답): 캠핑을 권하자 바쁜 하루 끝에는 편한 침대가 좋다고 해서, 그 제안이 별로라는 뜻을 돌려 전합니다.
+[근거]
+근거 문장: Well, I do love a comfortable bed at the end of an eventful day.
+구조: 담화 표지 Well (망설임) / 주어 I / 동사 do love (do가 love를 강조) / 목적어 a comfortable bed / 시간 at the end of an eventful day
+해석: 글쎄, 난 다사다난한 하루를 보내고 나면 편한 침대가 정말 좋더라.
+[메모]
+텐트와 침낭으로 캠핑장에서 자라는 제안에 대한 대답이라, 편한 침대가 좋다는 말은 그 제안이 마음에 들지 않는다는 뜻입니다. 망설이는 Well과 강조의 do가 거절의 느낌을 더해 줍니다. A는 말의 뜻을 정반대로 받아들인 함정입니다.
+
+@Q ezcn2g
+[보기별]
+A (오답): 공원이 주민에게 주는 이점은 도입부에서 짧게 말했을 뿐입니다.
+B (정답): 공간 부족, 비용과 관리 같은 어려움을 말하고 옥상 녹화, 빈 땅 재활용, 수직 정원, 녹지 할당제 같은 해결책을 설명합니다.
+C (오답): 도시 오염 문제를 다루는 강의가 아닙니다.
+D (오답): 도시 계획에서 녹지를 활용한 역사는 나오지 않습니다.
+[근거]
+근거 문장: Creating and maintaining urban green spaces can be challenging, however, especially in densely populated cities.
+구조: 주어 Creating and maintaining urban green spaces (동명사구 주어) / 동사 can be / 보어 challenging / 연결어 however (삽입) / 수식어 especially in densely populated cities
+해석: 하지만 도시 녹지를 만들고 유지하는 것은 어려울 수 있는데, 특히 인구가 밀집한 도시에서 그렇습니다.
+[메모]
+둘째 문단의 however가 강의의 방향을 바꾸는 신호입니다. 이후 One way cities address this is ~처럼 해결책이 이어지므로 B가 전체 내용을 담습니다. A는 도입부의 장점만 다룬 보기입니다.
+
+@Q wer0j
+[보기별]
+A (오답): 도시의 땅값이 비싼 이유를 설명하지 않았습니다.
+B (오답): 주차 공간을 아끼는 방법이 아니라 버려진 주차장을 공원으로 바꾸는 이야기입니다.
+C (정답): 버려진 주차장 같은 빈 땅을 작은 공원이나 정원으로 바꾼다고 했으므로 용도를 바꿀 수 있는 공간의 예입니다.
+D (오답): 도시의 차량을 줄이자는 말은 없습니다.
+[근거]
+근거 문장: Cities also often repurpose unused lots, such as abandoned parking areas or vacant lots, turning them into small parks or gardens.
+구조: 주어 Cities / 동사 repurpose (also often이 수식) / 목적어 unused lots / 예시 such as abandoned parking areas or vacant lots / 분사구 turning them into small parks or gardens (turn A into B: A를 B로 바꾸다)
+해석: 도시는 또 버려진 주차장이나 빈터처럼 쓰지 않는 땅의 용도를 바꿔 작은 공원이나 정원으로 만드는 경우가 많습니다.
+[메모]
+such as 뒤에 나오는 것은 앞의 unused lots의 예입니다. 동사 repurpose가 보기 C에 그대로 나오므로 예시 표현과 그 앞의 말을 함께 들으면 됩니다. B는 parking이라는 단어만 보고 주차 문제로 생각하게 만드는 함정입니다.
+
+@Q 1bz0s7a
+[보기별]
+A (오답): 시민의 여가 공간을 제공한다는 말은 둘 다에 없습니다.
+B (정답): 옥상 녹화는 땅을 차지하지 않고, 수직 정원은 가로 공간이 부족한 곳에 쓸모 있다고 했으므로 둘 다 추가 땅이 필요 없습니다.
+C (오답): 빗물을 흡수하는 것은 옥상 녹화에 대한 설명이고, 나중에 쓰려고 모은다는 말은 없습니다.
+D (오답): 비용과 관리는 녹지 전체의 걱정거리로 나왔고, 두 방법이 싸다는 말은 없습니다.
+[근거]
+근거 문장: Green roofs help cool buildings, absorb rainwater, and add greenery without taking up ground space.
+구조: 주어 Green roofs / 동사 help / 목적어 cool buildings, absorb rainwater, and add greenery (help 뒤 동사원형 세 개 병렬) / 수식어 without taking up ground space (~하지 않고)
+해석: 옥상 녹화는 건물을 시원하게 하고, 빗물을 흡수하며, 땅을 차지하지 않고도 녹지를 늘려 줍니다.
+[메모]
+공통점 문제는 두 대상의 설명을 각각 찾아 겹치는 부분을 골라야 합니다. 옥상 녹화의 without taking up ground space와 수직 정원의 where horizontal space is limited가 함께 보기 B로 정리됩니다. C는 옥상 녹화에만 해당하는 absorb rainwater를 바꿔 만든 함정입니다.
+
+@Q hppl
+[보기별]
+A (오답): 시행하기 어렵다는 말은 없습니다.
+B (정답): 많은 도시 계획가가 할당제를 지지하는 이유가 도시가 커질 때 녹지가 소홀히 되지 않게 해 주기 때문이라고 했습니다.
+C (오답): 새 주민을 끌어들인다는 말은 없습니다.
+D (오답): 건축비를 올릴 수 있다고 인정했지만(Though), 그래도 지지한다는 흐름이라 반대입니다.
+[근거]
+근거 문장: Though they may raise construction costs, many urban planners support them because they ensure that green space is not overlooked in city growth.
+구조: 양보 Though they may raise construction costs / 주어 many urban planners / 동사 support / 목적어 them (= quotas) / 이유 because they ensure that green space is not overlooked in city growth (ensure + that절, 수동태 is not overlooked)
+해석: 할당제가 건축비를 올릴 수는 있지만, 도시가 성장할 때 녹지가 소홀히 되지 않도록 보장해 주기 때문에 많은 도시 계획가들이 지지합니다.
+[메모]
+Though 절은 단점을 인정하는 부분이고, 진짜 의견은 주절과 because 뒤에 있습니다. not overlooked가 보기 B의 not neglected로 바뀌었습니다. D는 Though 절의 단점만 듣고 고르게 되는 함정입니다.
+
+@Q pk5mow
+[보기별]
+A (오답): 바이오해킹의 역사는 다루지 않았습니다.
+B (정답): 처음부터 과학적 뒷받침이 부족한 경우가 많다고 하고, 방법마다 연구 근거가 얼마나 있는지 따져 보므로 가장 알맞은 제목입니다.
+C (오답): 기분(mood)은 녹차 추출물 사용자가 기록하는 항목 중 하나일 뿐입니다.
+D (오답): 수면은 마지막 문단의 주제라 전체 제목으로는 범위가 좁습니다.
+[근거]
+근거 문장: Biohacking is an increasingly popular self-directed approach to enhancing physical and mental performance, often through methods that lack full scientific support.
+구조: 주어 Biohacking / 동사 is / 보어 an increasingly popular self-directed approach (to enhancing physical and mental performance: 전치사 to 뒤 동명사) / 수식어 often through methods (that lack full scientific support가 methods 수식)
+해석: 바이오해킹은 신체적, 정신적 능력을 높이기 위한 자기 주도적 방법으로 점점 인기를 얻고 있는데, 과학적 뒷받침이 충분하지 않은 방법을 쓰는 경우가 많습니다.
+[메모]
+정의 문장 끝의 lack full scientific support가 강의 전체의 관점입니다. 이후 방법마다 research is ongoing, long-term data are often lacking, most strongly supported by research처럼 과학적 근거를 평가하므로 B가 맞습니다. D는 마지막 문단만 다룬 일부 내용입니다.
+
+@Q 1qdry8c
+[보기별]
+A (정답): 녹차 추출물은 기억력, 주의력, 집중력을 높이려고 쓴다고 했으므로 정신 기능 향상이 목적입니다.
+B (오답): 수면-각성 주기는 빛 노출에 관한 내용입니다.
+C (오답): 심박수는 착용형 기기가 측정하는 항목입니다.
+D (오답): 대사 효율은 간헐적 단식의 효과로 나왔습니다.
+[근거]
+근거 문장: Green tea extract, for example, is intended to improve memory, attention, and focus.
+구조: 주어 Green tea extract (for example: 삽입) / 동사 is intended (수동태: ~하려고 의도되다) / to improve memory, attention, and focus (목적어 세 개 병렬)
+해석: 예를 들어 녹차 추출물은 기억력, 주의력, 집중력을 높이려고 쓰입니다.
+[메모]
+녹차 추출물은 cognitive enhancers(인지 능력 향상제)의 예로 나옵니다. memory, attention, focus를 보기 A가 mental functioning으로 묶어 말했습니다. 나머지 보기는 모두 강의의 다른 방법에 붙은 효과를 가져온 함정입니다.
+
+@Q 5u98nr
+[보기별]
+A (오답): 건강을 위해 실제로 찾아가는 장소가 아니라 소리 풍경(soundscapes)의 예입니다.
+B (오답): 정신을 깨어 있게 하는 것이 아니라 잠을 깊게 하는 데 쓰입니다.
+C (정답): 파도와 숲 소리 같은 소리 풍경으로 뇌파에 영향을 주고 잠을 깊게 한다고 했습니다.
+D (오답): 단식보다 낫다고 비교하지 않았습니다.
+[근거]
+근거 문장: Some people use soundscapes, for example ocean waves or forest sounds, to influence brainwave activity and deepen their sleep.
+구조: 주어 Some people / 동사 use / 목적어 soundscapes (for example ocean waves or forest sounds: 예시 삽입) / 목적 to influence brainwave activity and deepen their sleep
+해석: 어떤 사람들은 파도나 숲 소리 같은 소리 풍경을 이용해 뇌파 활동에 영향을 주고 잠을 더 깊게 합니다.
+[메모]
+수면 추적을 다루는 마지막 문단에 나오는 예입니다. 목적을 나타내는 to ... deepen their sleep이 보기 C에 그대로 나옵니다. B는 인지 능력 향상제 부분의 attention, focus를 끌어와 효과를 바꾼 함정입니다.
+
+@Q 1h8ic9r
+[보기별]
+A (오답): 간헐적 단식은 대사상의 이점이 일부 보이지만 연구가 아직 진행 중이라고 했습니다.
+B (오답): 인지 능력 향상제는 장기 자료가 부족하다고 했습니다.
+C (오답): 소리 풍경은 연구 근거를 평가하지 않았습니다.
+D (정답): 강의 마지막에 연구로 가장 강하게 뒷받침되는 방법은 빛 노출 조절이라고 직접 말했습니다.
+[근거]
+근거 문장: The biohacking method that seems most strongly supported by research is manipulating light exposure, since it does appear to significantly affect sleep quality.
+구조: 주어 The biohacking method (that seems most strongly supported by research가 method 수식) / 동사 is / 보어 manipulating light exposure (동명사구) / 이유 since it does appear to significantly affect sleep quality (does가 appear 강조)
+해석: 연구로 가장 강하게 뒷받침되는 것 같은 바이오해킹 방법은 빛 노출 조절인데, 수면의 질에 실제로 큰 영향을 주는 것으로 보이기 때문입니다.
+[메모]
+질문의 most strongly supported by research가 마지막 문장에 그대로 나옵니다. 주어가 길어서 동사 is 뒤의 보어 manipulating light exposure를 놓치지 않아야 합니다. A는 results so far do show some metabolic benefits라는 긍정적인 말 때문에 끌리는 함정입니다.
+
+@S 1slnot4
+주어 The one(= the laptop) 뒤에 관계절 that has the fastest processor가 길게 붙고, 그다음에 진짜 동사 will fit이 옵니다. 부사 perfectly는 목적어 my needs 뒤 문장 끝에 둡니다.
+
+@S 1yf8hym
+주어 The invitation 뒤에 목적격 관계대명사가 생략된 I received가 붙어 "내가 받은 초대장"이 됩니다. 진짜 동사는 had이고 목적어 the wrong address가 이어집니다(received를 문장의 동사로 착각하지 않기).
+
+@S i3l3g7
+Can you tell me 뒤에 간접의문문이 오므로 whether + 주어 it + 동사 focuses의 평서문 어순을 씁니다(does it focus가 아님). whether A or B는 "A인지 B인지"라는 뜻입니다.
+
+@S 1xq4apa
+I believe 뒤에 that이 생략된 절이 오고, 그 안은 가주어 it + would be best + 진주어 to ask ~ 구조입니다. who know her schedule은 friends를 꾸미는 관계절이라 복수 동사 know를 씁니다.
+
+@S rhaxle
+과거 부정문 didn't + 동사원형 watch이고, 목적어 it(= the match)은 동사 바로 뒤에 둡니다. 이유는 because + 주어 + 동사(I had other plans)로 문장 뒤에 붙입니다.
+
+@S 1kdm9x7
+Do you know 뒤에 if절(~인지)이 간접의문문으로 옵니다. if 뒤는 주어 they + 동사 will hold의 평서문 어순이고, "~인지"라는 명사절 if는 조건의 if와 달리 미래의 일에 will을 그대로 씁니다.
+
+@S pjv5ae
+주어 The topic 뒤에 목적격 관계대명사가 생략된 they are discussing이 붙고, 진짜 동사는 is입니다. be relevant to(~과 관련 있다)의 부정은 is not relevant to로, not은 be동사 뒤에 둡니다.
+
+@S jknmke
+주어 They + be동사 are + 장소 in the classroom 순서이고, that has the blue walls는 classroom을 꾸미는 관계절입니다. 선행사 classroom이 단수라서 have가 아니라 has를 씁니다.
+
+@S 1ugpmp9
+What kind of things(어떤 종류의 것들)를 한 덩어리로 맨 앞에 두고, 일반동사 의문문이므로 does + 주어 your classmate + 동사원형 like 순서가 됩니다(likes가 아님).
+
+@S 10fph8u
+주어 The book을 관계절 that my professor had assigned가 꾸미고, 진짜 동사는 was입니다. 책이 도서관에 있었던 때보다 교수님이 지정한 일이 먼저라 과거완료 had assigned를 씁니다.
+
+@P sscp2i
+Topic: Booking a restaurant for the theater awards night
+1. Woman reserved The Wave Restaurant for the awards night
+2. Man is surprised: the place usually has a very long wait list
+3. How: the manager helped them get a private room
+   - the manager = Chloe, in the theater program 2–3 years ago
+   → Man: the program has dedicated alumni
+
+@P 1thhg7r
+Topic: The woman's cooking class
+1. Woman learned how to make crumpets yesterday
+2. Crumpet = bread made in a pan or on a griddle
+   - like English muffins
+3. How to eat them
+   - Man: English muffins with butter and jam
+   - Woman: crumpets with honey, or as lunch sandwiches
+4. Man wants to try → woman will show him how to make them
+
+@P 1407nqz
+Topic: A new boutique on Andre Avenue
+1. Megan went yesterday: packed, stunning summer collection
+   - floral prints, skirts, vintage hats
+2. Tried on five dresses, debated sizes with the clerk
+   → bought a lightweight blue dress (the last one in stock)
+3. Price: "my bank account is greatly reduced" → expensive
+   - still happy: friends will be jealous
+
+@P 1v6u4w5
+Topic: New computer lab policy (from next week)
+1. All lab computers: log out and shut down by 10 p.m.
+   - reason: nightly system maintenance
+   → keeps equipment in optimal condition
+2. Peak hours (esp. afternoons) → reserve a workstation in advance
+
+@P hm6wqu
+Topic: Instructions for tonight's gala
+1. On arrival: check in at the registration desk
+   → name badge + program booklet
+2. Schedule: dinner at 7 p.m. → speeches → musical performance
+3. QR code in the booklet → information on participants
+4. Thanks to the student government for financial backing
+
+@P 1my6ido
+Topic: Weekly paper assignment
+1. A paper due every Friday
+   - response to the week's reading, at least two pages
+2. Upload to the class portal by 5 p.m. on Fridays
+3. Professor grades it and sends feedback by the end of the weekend
+4. Late papers: down one letter grade per day
+   - unless you talk to the professor ahead of time and get an extension
+
+@P 1dlf5l0
+Topic: Why ice floats and why it matters
+1. Usually solids are denser than liquids, but water is different
+2. Cause: freezing water forms a crystal structure that takes up more space
+   → ice is less dense than liquid water → it floats
+3. Effect 1: surface ice = insulating layer
+   - water below stays liquid → fish and other animals survive winter
+4. Effect 2: floating ice reflects sunlight back into space
+   → helps regulate global temperatures
+5. If ice sank: darker water absorbs more solar energy
+   → warmer water, faster global warming, disrupted climate
+
+@P bc5rhf
+Topic: Musical borrowing
+1. Music can make you feel you're somewhere else
+   - musical borrowing = blending elements from different global traditions
+2. Example: bossa nova = U.S. jazz swing + Brazilian samba rhythm
+3. Key to success: respect, understanding the meaning behind the music
+   - Tan Dun (Crouching Tiger, Hidden Dragon): erhu, pipa + Western orchestra
+   → honors centuries of Chinese musical storytelling
+4. Challenge: the mix can feel forced, or the original meaning gets lost
+5. When it works → music as a universal language across borders
+
+@P 1qkf3q3
+Topic: A computer virus problem
+1. A technician found a nasty virus
+   - removed it, reinstalled a few programs
+   → the computer runs better now
+2. But some important files were lost
+   → regret: should have backed them up to the cloud
+
+@P 1j1un1k
+Topic: Saving money for a vacation
+1. Woman recommends a new sushi restaurant downtown (award-winning chef)
+2. Man: would love to, but he's saving money for a vacation
+3. No plans yet; wants to spend a month somewhere in nature
+4. Woman suggests camping: tent, sleeping bag, campsites
+   → no hotels or plane tickets
+5. Man loves a comfortable bed → not keen on camping
+
+@P 2u6ve6
+Topic: Overcoming the challenges of urban green spaces
+1. Benefits: better air quality, less heat, healthier residents
+2. Challenge 1: limited space in dense cities
+   - green roofs: cool buildings, absorb rainwater, no ground space needed
+   - repurposed unused lots (e.g., abandoned parking areas) → small parks/gardens
+   - vertical gardens: plant-covered walls for limited horizontal space
+3. Challenge 2: cost and upkeep
+   - green space quotas: minimum greenery required in new developments
+   → may raise costs, but green space is not overlooked
+4. Takeaway: balance development and environmental health
+
+@P fged62
+Topic: Biohacking and its scientific support
+1. Definition: self-directed ways to boost physical/mental performance
+   - often lack full scientific support
+2. Intermittent fasting: eat only in set time windows
+   → some metabolic benefits, research ongoing
+3. Cognitive enhancers (e.g., green tea extract): memory, attention, focus
+   → long-term data lacking, need larger studies
+4. Sleep tracking: wearables, soundscapes (ocean waves, forest sounds)
+5. Light exposure: less screen light at night, bright light in the morning
+   → most strongly supported by research

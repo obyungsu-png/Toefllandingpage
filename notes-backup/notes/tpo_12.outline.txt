@@ -1,0 +1,113 @@
+@P bkugkf
+Topic: Returning a sweater
+1. Man bought a sweater yesterday → too small for him
+2. He has the receipt → the return can be processed
+3. Choice: exchange for a larger size or get a refund
+   - man chooses an exchange
+4. Woman will get another one in the same color from stock
+
+@P 13pzpi0
+Topic: Asking a friend for a favor
+1. Woman is about to go to the post office → can help after that
+2. Man is hosting a dinner party tonight
+   - needs last-minute groceries: vegetables, dessert ingredients
+   - gives her a list
+3. Woman will stop by the market after mailing her package
+   → man thanks her ("You're a lifesaver")
+
+@P 1gyhglo
+Topic: An orchestra concert in the park
+1. University orchestra concert in the park; woman loves classical music
+2. Woman is going with friends → invites the man
+3. Tickets: pay only for seats close to the stage
+   - the group will sit on the grass farther back with blankets
+4. Man will bring a blanket too (→ will sit on the grass with them)
+
+@P 16iotef
+Topic: Tour plan for a donated painting collection
+1. Collection recently acquired from a donor
+2. Tour order
+   - late 18th-century works (hallway on the left)
+   - early 19th-century works (next room)
+   - modern art (next floor)
+3. First: hand out a detailed map (artist information on the back)
+
+@P 1i54v3w
+Topic: A guest speaker next week
+1. Part of the unit on environmental policy
+2. Dr. Maya Chen, Thursday
+   - international climate agreements, youth activism, challenges in global sustainability
+3. Q&A at the end → prepare questions in advance
+4. Useful for upcoming projects → make sure to attend
+
+@P 1djn6qh
+Topic: The final required course for the business degree
+1. Format: independent study
+2. Each student selects an area of focus
+   - examples on the professor's website
+3. Weekly short essays answering the professor's questions
+4. Refer to other business courses → cite theories or strategies
+
+@P 16s3azh
+Topic: Inertia and gravity when turning a bicycle
+1. Law of inertia: an object moving straight keeps moving straight unless another force acts
+2. Riding straight: inertia keeps the bike going
+3. Turning only the front wheel → body and bike keep going straight → fall
+4. Solution: lean in
+   - shift weight toward the turn → gravity works against inertia
+5. Professional cyclists at high speed: find the sweet spot
+   - lean more to avoid sliding out, but not too much → gravity pulls them down
+
+@P 19fpd3i
+Topic: Lean startup methodology
+1. Problem: many decisions with limited resources and time
+2. Lean startup (Eric Ries): speed, experimentation, customer feedback
+3. Minimum viable product (MVP)
+   - basic version released quickly → feedback from early users
+   → development guided by real user experience, not assumptions
+4. Validated learning
+   - test ideas in the real world instead of surveys or focus groups
+   → check whether the product meets customers' needs
+5. Drawbacks: confusion, unclear direction; cutting corners → lower quality
+6. Still helpful for handling the uncertainty of a new business
+
+@P j30bpr
+Topic: The university mural project
+1. Man encourages the woman to enter
+2. Mural on the side of the student center
+   - students submit paintings → judges pick the top five
+   → winners lead the official mural committee
+3. Woman: are you doing it? (his art class paintings are amazing)
+4. Man: already in the newspaper club and student council (→ no time)
+5. Woman will look into it
+
+@P 1ysd5vx
+Topic: A canceled yoga class
+1. Man went to the conference room at noon → no one was there
+2. Woman: instructor had a personal conflict → canceled by email (around 11:15)
+3. Man has been away from his desk since midmorning → missed the email
+4. Class rescheduled for tomorrow
+
+@P 4y220f
+Topic: Classic vs. multispecies anthropology
+1. Classic anthropology: humans at the center
+   - animals = resources, symbols, background; humans = culture, animals = nature
+2. Example: Arctic hunting rituals (seals as symbols only)
+   → overlooked the complexity of interspecies relationships
+3. Multispecies anthropology flips the perspective
+   - humans, animals, plants, fungi = co-participants with agency
+4. Example: mushroom foraging in Siberia
+   - fungi, trees, humans → interdependent networks
+5. Point: life = a web of relationships among many beings
+6. Next: how this perspective reshapes research methods
+
+@P hb6mvw
+Topic: The Eastgate Centre and termite mounds
+1. Eastgate Centre (Harare, Zimbabwe): shops + offices
+2. Challenge (early 1990s): stay cool without traditional AC during an economic crisis
+3. Inspiration: termite mounds
+   - tunnels link underground chambers to chimneys; warm air out the top, cool air in from below
+   - thick soil walls absorb heat by day, release it at night
+   - termites open and close vents to control airflow
+4. Pearce's design: thick concrete and brick walls + ducts and adjustable louvers
+   → far less energy than conventional buildings
