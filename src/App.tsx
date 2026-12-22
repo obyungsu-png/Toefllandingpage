@@ -86,6 +86,7 @@ import type { TestResult } from './types/testResult';
 import type { ReviewDifficulty, ReviewPatternTrainingRequest, ReviewSection, ReviewVariant } from './components/ReviewAssistantPanel';
 const ReviewAssistantPanel = lazy(() => import('./components/ReviewAssistantPanel').then(m => ({ default: m.ReviewAssistantPanel })));
 import { ToeflAiWidget } from './components/ToeflAiWidget';
+import { PenTool } from './components/pen/PenTool';
 import { tutorQuestionsFor } from './utils/tutorQuestions';
 const TpoReview = lazy(() => import('./components/review/TpoReview').then(m => ({ default: m.TpoReview })));
 const ReviewTrainingOverlay = lazy(() => import('./components/ReviewTrainingOverlay').then(m => ({ default: m.ReviewTrainingOverlay })));
@@ -7739,6 +7740,15 @@ function AppContent() {
         </Suspense>
       )}
       
+      {/* 펜(필기) — 자료방 보조자료와 같은 펜. 시험·복습 문제 화면에서 오른쪽 아래 버튼으로 연다. 다음 문제로 넘어가면 필기를 지운다 */}
+      {isInQuestionMode && !tpoReviewSection && (
+        <PenTool resetKey={[
+          module1LegacyKey, module2LegacyKey, currentListeningReviewScreen, activeListeningM1Screen, activeListeningM2Screen,
+          currentWritingReviewScreen, activeWritingScreen, currentSpeakingReviewScreen, activeSpeakingScreen,
+          showModule1ReadingEngine, showModule2ReadingEngine, showEndModule1, showEndModule2,
+        ].map(String).join('|')} />
+      )}
+
       {/* Volume Control */}
       <VolumeControl isOpen={isVolumeOpen} onClose={closeVolume} buttonRef={volumeButtonRef as any} />
       

@@ -12,7 +12,7 @@ import { tutorQuestionsFor } from '../../utils/tutorQuestions';
 import { callAi, readPreferredAiModel } from '../../utils/aiClient';
 import { fetchBuildSentenceExplanation } from '../../utils/buildSentenceExplain';
 import { Choices, Essay, LETTERS, Material, Script, Sentence, Speak } from './ReviewParts';
-import { InkLayer, type InkPage } from './InkLayer';
+import { InkLayer, usePenLive, type InkPage } from './InkLayer';
 import { buildReview, isOpen, rightCount, splitExplanation, tally, vocabOf, type Progress, type Rec, type ReviewItem, type SectionName } from './reviewModel';
 import './tpoReview.css';
 
@@ -47,6 +47,7 @@ export function TpoReview({ test, title, bank, initialSection, onExit }: TpoRevi
   const [secName, setSecName] = useState<SectionName>(initialSection);
   const [dark, setDark] = useState(() => localStorage.getItem('tpo-review-dark') === '1');
   const [pen, setPen] = useState(false);
+  const penLive = usePenLive();
   const [tab, setTab] = useState<Tab | null>(null);
   const [pdfOpen, setPdfOpen] = useState(false);
   const [tutorOpen, setTutorOpen] = useState(false);
@@ -165,7 +166,7 @@ export function TpoReview({ test, title, bank, initialSection, onExit }: TpoRevi
           ); })}
         </div>
 
-        <div className={`tr-board${pen || ink[it.key] ? ' inked' : ''}`}>
+        <div className={`tr-board${pen || penLive || ink[it.key] ? ' inked' : ''}`}>
           <section className="tr-pane tr-left"><Material it={it} rec={rec} set={setRec} testId={`${bank}-${test.testNumber}-reading`} passageKey={`reading-m${it.module}-q${groupItems[0].q.questionNumber}`} /></section>
           <section className="tr-pane tr-right" key={`q-${it.key}`}>
             <div className="tr-qhead"><span className="tr-qnum">{it.label}</span><span className="tr-tag">{sec.twoModules ? `Module ${it.module} · ` : ''}{it.type}</span></div>
@@ -196,7 +197,7 @@ export function TpoReview({ test, title, bank, initialSection, onExit }: TpoRevi
         onOpenAiTutor={() => { setAsk(undefined); setTutorOpen(true); }} audioUrl={it.audioUrl || undefined} scriptText={it.scriptText || undefined}
         sentenceTimestamps={it.q.sentenceTimestamps} translationNote={it.q.translationNote} hidePlay
         extraTools={<>
-          <button type="button" className="review-widget-card" data-active={pen || undefined} aria-pressed={pen} style={{ ['--w-accent' as string]: 'var(--accent)', ['--w-soft' as string]: 'var(--soft)', ['--w-border' as string]: 'var(--accent)' }} onClick={() => setPen(!pen)}><Pen size={20} /><span className="review-widget-label">펜</span></button>
+          <button type="button" className="review-widget-card" data-active={pen || undefined} data-pen-live={(penLive && !pen) || undefined} aria-pressed={pen} style={{ ['--w-accent' as string]: 'var(--accent)', ['--w-soft' as string]: 'var(--soft)', ['--w-border' as string]: 'var(--accent)' }} onClick={() => setPen(!pen)}><Pen size={20} /><span className="review-widget-label">펜</span></button>
           {toolBtn('exp', '해설', Lightbulb)}{toolBtn('voc', '단어', BookOpen)}
         </>} />
       <ToeflAiWidget position="right" zIndex={86} showFab={false} open={tutorOpen} onOpenChange={setTutorOpen} pinnable initialQuestion={ask}
