@@ -1173,13 +1173,14 @@ function AppContent() {
         //  모든 테스트 데이터에서 이미지/오디오 URL을 추출하여
         //  IndexedDB에 다운로드 및 캐싱합니다.
         //  첫 실행 후 오프라인에서도 미디어가 작동합니다.
+        //  웹에서는 전체(수백 MB)를 받지 않고, 영역을 열 때 그 영역만 받는다 (openedSection).
         // ───────────────────────────────────────────────────────────
         const allTestData = [
           ...(batch1a[0].status === 'fulfilled' && Array.isArray(batch1a[0].value) ? batch1a[0].value : []),
           ...(batch1a[1].status === 'fulfilled' && Array.isArray(batch1a[1].value) ? batch1a[1].value : []),
           ...(batch1b[1].status === 'fulfilled' && Array.isArray(batch1b[1].value) ? batch1b[1].value : []),
         ];
-        if (allTestData.length > 0) {
+        if ((window as any).electronAPI?.isElectron && allTestData.length > 0) {
           preloadAllMedia(allTestData, (cached, total) => {
             if (cached % 5 === 0 || cached === total) {
             }
@@ -2450,6 +2451,15 @@ function AppContent() {
     else if (bankAccess === 'code') setShowActivationModal(true);
     else setBankAccessTry(n => n + 1);
   };
+
+  // 지금 연 영역의 음성·이미지만 미리 받아 둔다 (아직 못 받은 파일은 재생할 때 원래 주소로 바로 재생된다)
+  const openedSection = currentTest
+    ? (testBankType === 'tpo' ? tpoTests : testTests)
+        .find(t => t.testNumber === currentTest.tpoNumber)?.sections?.find(s => s.sectionType === currentTest.section)
+    : undefined;
+  useEffect(() => {
+    if (openedSection) void preloadAllMedia([openedSection]).catch(() => {});
+  }, [openedSection]);
 
   const launchSection = async (
     testNumber: number,
