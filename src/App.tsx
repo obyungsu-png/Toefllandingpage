@@ -20,6 +20,7 @@ const QuestionTypesSection = lazy(() => import('./components/QuestionTypesSectio
 const AdManagement = lazy(() => import('./components/AdManagement').then(m => ({ default: m.AdManagement })));
 const TPOPage = lazy(() => import('./components/TPOPage').then(m => ({ default: m.TPOPage })));
 const BankPage = lazy(() => import('./components/bank/BankPage'));
+import type { BankAccess } from './components/bank/BankPage';
 import { ResizableReadingLayout } from './components/ResizableReadingLayout';
 import { ImageWithFallback } from './components/figma/ImageWithFallback';
 import { VolumeControl, useVolumeControl } from './components/VolumeControl';
@@ -2425,6 +2426,30 @@ function AppContent() {
     accessInflightRef.current = null;
     try { localStorage.removeItem(ACCESS_CACHE_STORAGE_KEY); } catch { /* ignore */ }
     invalidateUserProfileCache(); // 프로필 캐시도 함께 무효화
+  };
+
+  // 문제은행(Test 탭)은 수강생만 풀 수 있다. TPO 와 같은 검사(로그인 + 수강 기간 + 기기)를 쓴다
+  const [bankAccess, setBankAccess] = useState<BankAccess>('checking');
+  const [bankAccessTry, setBankAccessTry] = useState(0);
+  useEffect(() => {
+    if (activeTab !== 'Test') return;
+    if (isPasswordCorrect) { setBankAccess('ok'); return; }
+    let gone = false;
+    setBankAccess('checking');
+    // 로그인 전 결과가 캐시에 남으면 로그인 직후 TPO 가 막히므로, 로그인한 뒤에만 캐시하는 검사를 쓴다
+    (isLoggedIn ? runAccessCheck() : checkUserAccess(true)).then(r => {
+      if (gone) return;
+      if (!r.allowed) setActivationReason(r.reason || '등록된 활성화 코드가 필요합니다. 코드를 입력해주세요.');
+      setBankAccess(r.allowed ? 'ok' : isLoggedIn ? 'code' : 'login');
+    }).catch(() => { if (!gone) setBankAccess('error'); });
+    return () => { gone = true; };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [activeTab, isLoggedIn, isPasswordCorrect, bankAccessTry]);
+  const unlockBank = () => {
+    setPendingPaidTest(null);
+    if (bankAccess === 'login') { setShowLoginForm(true); setLoginFormKey(prev => prev + 1); }
+    else if (bankAccess === 'code') setShowActivationModal(true);
+    else setBankAccessTry(n => n + 1);
   };
 
   const launchSection = async (
@@ -7942,6 +7967,7 @@ function AppContent() {
           // 활성화로 접근 상태가 바뀌었으니 캐시를 버리고 새 기준으로 다시 예열
           invalidateAccessCache();
           prewarmAccess();
+          setBankAccessTry(n => n + 1);
           // 활성화 성공 시 pending 테스트 진입
           if (pendingPaidTest) {
             proceedLaunch(pendingPaidTest.testNumber, pendingPaidTest.section, pendingPaidTest.bankType, pendingPaidTest.mode);
@@ -8316,7 +8342,7 @@ function AppContent() {
 
       {!showLoginForm && activeTab === 'Test' && (
         <Suspense fallback={<div className="min-h-screen bg-white flex items-center justify-center text-gray-400">Loading Test...</div>}>
-        <BankPage isAdmin={isPasswordCorrect} onAdmin={() => { stayAfterPasswordRef.current = true; setShowPasswordModal(true); }} />
+        <BankPage access={bankAccess} accessReason={activationReason} onUnlock={unlockBank} isAdmin={isPasswordCorrect} onAdmin={() => { stayAfterPasswordRef.current = true; setShowPasswordModal(true); }} />
         </Suspense>
       )}
 

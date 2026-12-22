@@ -8,12 +8,14 @@ import { BankEdit, BankUpload } from './BankUpload';
 import '../review/tpoReview.css';
 import './bank.css';
 
+/** ok 만 문제를 열 수 있다. login: 로그인 전, code: 수강 등록이 없거나 끝남 */
+export type BankAccess = 'checking' | 'ok' | 'login' | 'code' | 'error';
 type Sort = 'date' | 'title';
 const VIEW_KEY = 'qbank-view', DONE_KEY = 'qbank-done';
 const read = <T,>(k: string, d: T): T => { try { return JSON.parse(localStorage.getItem(k) || '') as T; } catch { return d; } };
 const write = (k: string, v: unknown) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* 저장 공간 부족 */ } };
 
-export default function BankPage({ isAdmin, onAdmin }: { isAdmin: boolean; onAdmin: () => void }) {
+export default function BankPage({ isAdmin, onAdmin, access, accessReason, onUnlock }: { isAdmin: boolean; onAdmin: () => void; access: BankAccess; accessReason?: string; onUnlock: () => void }) {
   const [view] = useState(() => read<{ section?: SectionName; sort?: Sort }>(VIEW_KEY, {}));
   const [section, setSection] = useState<SectionName>(view.section && SECTIONS.includes(view.section) ? view.section : 'Speaking');
   const [sort, setSort] = useState<Sort>(view.sort === 'title' ? 'title' : 'date');
@@ -132,7 +134,15 @@ export default function BankPage({ isAdmin, onAdmin }: { isAdmin: boolean; onAdm
 
         <main className="qb-main">
           <button type="button" className="tr-btn qb-back" onClick={() => setReading(false)}><ArrowLeft size={16} />목록</button>
-          {set ? (
+          {set && access === 'checking' ? <p className="qb-empty">수강 정보를 확인하는 중이에요.</p>
+          : set && access !== 'ok' ? (
+            <div className="qb-blank">
+              <Lock size={26} />
+              <h2>{access === 'error' ? '수강 정보를 확인하지 못했어요' : '수강생만 풀 수 있어요'}</h2>
+              <p>{access === 'login' ? '로그인하면 바로 연습할 수 있어요.' : access === 'code' ? accessReason : '인터넷 연결을 확인하고 다시 눌러 주세요.'}</p>
+              <button type="button" className="tr-btn primary" onClick={onUnlock}>{access === 'login' ? '로그인' : access === 'code' ? '활성화 코드 넣기' : '다시 확인'}</button>
+            </div>
+          ) : set ? (
             <BankPractice key={set.id} meta={set} startAt={current?.id === set.id ? current.at : 'first'} before={before} total={total}
               onPrev={active > 0 ? () => open(shown[active - 1].id, 'last') : undefined} onNext={active < shown.length - 1 ? () => open(shown[active + 1].id) : undefined}
               onDone={n => setDone(d => (d[set.id] || 0) === n ? d : { ...d, [set.id]: n })} />
