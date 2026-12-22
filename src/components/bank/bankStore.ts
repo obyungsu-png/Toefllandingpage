@@ -16,6 +16,13 @@ export const TYPES: Record<SectionName, string[]> = {
   Writing: ['Build a Sentence', 'Write an Email', 'Academic Discussion'],
   Speaking: ['Listen and Repeat', 'Take an Interview'],
 };
+/** 좁은 목록 칸에서 한 줄에 다 보이도록 줄인 유형 이름 (TYPES 와 같은 순서) */
+export const SHORT_TYPES: Record<SectionName, string[]> = {
+  Reading: ['빈칸', '실생활', '학술 지문'],
+  Listening: ['응답', '대화', '공지', '강의'],
+  Writing: ['문장', '이메일', '토론'],
+  Speaking: ['따라 말하기', '인터뷰'],
+};
 
 export interface BankMeta {
   id: string;
