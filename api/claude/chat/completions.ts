@@ -35,7 +35,8 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
   }
 
   try {
-    const { model, messages, max_tokens, temperature, stream } = req.body;
+    // temperature 는 보내지 않는다 — claude-opus-5-6 이 받지 않아 400 오류가 난다
+    const { model, messages, max_tokens, stream } = req.body;
 
     const response = await fetch(CLAUDE_API_URL, {
       method: 'POST',
@@ -48,7 +49,6 @@ export default async function handler(req: VercelRequest, res: VercelResponse) {
         model: model || 'claude-opus-5-6',
         messages,
         max_tokens: max_tokens || 1200,
-        temperature: temperature || 0.6,
         stream: stream || false,
       }),
     });

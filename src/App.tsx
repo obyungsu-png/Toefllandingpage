@@ -299,6 +299,9 @@ function AppContent() {
     } else if (path.startsWith('/test')) {
       setActiveTab('Test');
       setShowWelcomePage(false);
+    } else if (path.startsWith('/board')) {
+      setActiveTab('Board');
+      setShowWelcomePage(false);
     }
 
     // ── OAuth Callback: process auth tokens from URL ──
