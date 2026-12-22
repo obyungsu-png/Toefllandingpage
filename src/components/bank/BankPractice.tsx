@@ -5,7 +5,7 @@ import { ReviewAssistantPanel } from '../ReviewAssistantPanel';
 import { ToeflAiWidget } from '../ToeflAiWidget';
 import { tutorQuestionsFor } from '../../utils/tutorQuestions';
 import { createCachedAudio, getGlobalAudioVolume } from '../../utils/mediaCache';
-import { InkLayer, type InkPage } from '../review/InkLayer';
+import { InkLayer, usePenLive, type InkPage } from '../review/InkLayer';
 import { Analysis, Explain, GUIDE, Modal, Verdict, Words } from '../review/TpoReview';
 import { Choices, Essay, interviewText, Material, Player, Ring, Script, Sentence, Speak, speakLimit } from '../review/ReviewParts';
 import { speakWithBritishFemaleVoice } from '../../utils/tts';
@@ -31,7 +31,7 @@ export function BankPractice({ meta, startAt, before, total, onPrev, onNext, onD
   const [at, setAt] = useState(0);
   const [error, setError] = useState('');
   const [progress, setProgress] = useState<Progress>(() => read<Progress>(key));
-  const [ink, setInk] = useState(() => read<Record<string, InkPage>>(inkKey)), [pen, setPen] = useState(false);
+  const [ink, setInk] = useState(() => read<Record<string, InkPage>>(inkKey)), [pen, setPen] = useState(false), penLive = usePenLive();
   useEffect(() => write(inkKey, ink), [inkKey, ink]);
   const [tries, setTries] = useState(0);
   const [tool, setTool] = useState<Tool | null>(null), [tutor, setTutor] = useState(false), [ask, setAsk] = useState<string>();
@@ -143,7 +143,7 @@ export function BankPractice({ meta, startAt, before, total, onPrev, onNext, onD
           onOpenAiTutor={() => { setAsk(undefined); setTutor(true); }} audioUrl={it.audioUrl || undefined} scriptText={it.scriptText || undefined}
           sentenceTimestamps={it.q.sentenceTimestamps} translationNote={it.q.translationNote} vocabularyNote={it.q.vocabularyNote}
           extraTools={[['pen', '펜', Pen] as const, ...TOOLS].map(([id, label, Icon]) => { const on = id === 'pen' ? pen : tool === id; return (
-            <button key={id} type="button" className="review-widget-card" data-active={on || undefined} aria-pressed={on}
+            <button key={id} type="button" className="review-widget-card" data-active={on || undefined} data-pen-live={(id === 'pen' && penLive && !pen) || undefined} aria-pressed={on}
               style={{ ['--w-accent' as string]: 'var(--accent)', ['--w-soft' as string]: 'var(--soft)', ['--w-border' as string]: 'var(--accent)' }} onClick={() => (id === 'pen' ? setPen(!pen) : setTool(on ? null : id))}>
               <Icon size={20} /><span className="review-widget-label">{label}</span>
             </button>

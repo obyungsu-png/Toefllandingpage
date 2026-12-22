@@ -1,4 +1,4 @@
-/* 보조자료 HTML(자료방)의 펜과 같은 모양 — 오른쪽 아래 유리 버튼, "펜" 창, 캔버스 */
+/* 내신 사이트 보조자료(화학 HTML)의 최신 펜과 같은 모양 — 오른쪽 아래 버튼, 세로 도구막대, 캔버스 */
 .pt-scope{--pt-surface:#ffffff;--pt-bg:#ffffff;--pt-line:#B7C3D0;--pt-ink:#1a1a1a;--pt-muted:#555;--pt-accent:#1F3A68;--pt-accent-soft:#EEF3F8;--pt-ok:#1B7A3D;
   font-family:Arial,"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-serif;font-size:16px;line-height:1.65;color:var(--pt-ink)}
 .pt-scope *,.pt-scope *::before,.pt-scope *::after{box-sizing:border-box}
@@ -6,7 +6,8 @@
 /* 캔버스 — 펜이 꺼져 있으면 클릭이 그대로 아래로 지나간다 */
 .pt-ink{position:fixed;left:0;top:0;z-index:9990;pointer-events:none;touch-action:none}
 .pt-ink.pt-fill{position:absolute;z-index:5}
-.pt-ink.pt-on{pointer-events:auto;cursor:crosshair}
+.pt-ink.pt-on{pointer-events:auto;cursor:url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20width%3D'28'%20height%3D'28'%20viewBox%3D'0%200%2028%2028'%3E%3Ccircle%20cx%3D'7'%20cy%3D'21'%20r%3D'5'%20fill%3D'%23ffd400'%20fill-opacity%3D'.25'%20stroke%3D'%23ff6a00'%20stroke-opacity%3D'.5'%20stroke-width%3D'1'%2F%3E%3Cg%20stroke-linejoin%3D'round'%3E%3Cpath%20d%3D'M7%2021l2-6L20%204l4%204L13%2019z'%20fill%3D'%23fff'%20stroke%3D'%23fff'%20stroke-width%3D'3.5'%2F%3E%3Cpath%20d%3D'M7%2021l2-6L20%204l4%204L13%2019z'%20fill%3D'%23ff6a00'%20stroke%3D'%2317232d'%20stroke-width%3D'1.3'%2F%3E%3Cpath%20d%3D'M7%2021l1-3%202%202z'%20fill%3D'%2317232d'%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E") 7 21,crosshair}
+.pt-ink.pt-on.pt-erase{cursor:url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20width%3D'22'%20height%3D'22'%20viewBox%3D'0%200%2022%2022'%3E%3Ccircle%20cx%3D'11'%20cy%3D'11'%20r%3D'7.5'%20fill%3D'none'%20stroke%3D'%23fff'%20stroke-width%3D'5'%2F%3E%3Ccircle%20cx%3D'11'%20cy%3D'11'%20r%3D'7.5'%20fill%3D'%23ffd400'%20fill-opacity%3D'.2'%20stroke%3D'%2317232d'%20stroke-width%3D'3.4'%2F%3E%3Ccircle%20cx%3D'11'%20cy%3D'11'%20r%3D'7.5'%20fill%3D'none'%20stroke%3D'%23ff6a00'%20stroke-width%3D'1.8'%2F%3E%3Ccircle%20cx%3D'11'%20cy%3D'11'%20r%3D'1.4'%20fill%3D'%2317232d'%2F%3E%3C%2Fsvg%3E") 11 11,cell}
 
 /* 오른쪽 아래 버튼 */
 .pt-fab{position:fixed;right:14px;bottom:14px;z-index:10000;display:grid;gap:8px;transform-origin:100% 100%}
@@ -21,33 +22,27 @@
 /* 복습 화면의 펜 위젯 버튼에도 같은 빨간 테두리 */
 .review-widget-card[data-pen-live]{box-shadow:inset 0 0 0 2px #D32F2F;color:#D32F2F}
 
-/* 창 */
-.pt-modal{position:fixed;inset:0;z-index:10050;background:rgb(10 14 24 / .45);display:grid;place-items:center;padding:16px}
-.pt-mbox{background:var(--pt-surface);color:var(--pt-ink);border-radius:14px;width:min(430px,100%);max-height:min(82vh,900px);display:flex;flex-direction:column;box-shadow:0 18px 50px rgb(0 0 0 / .3);overflow:hidden}
-.pt-mhead{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px 12px 22px;border-bottom:1px solid var(--pt-line);font-weight:700}
-.pt-mx{all:unset;cursor:pointer;width:32px;height:32px;display:grid;place-items:center;border-radius:8px;font-size:1rem}.pt-mx:hover{background:var(--pt-accent-soft)}
-.pt-panel{padding:20px 24px;display:grid;gap:14px;overflow:auto}
-.pt-tcard{border:1px solid var(--pt-line);border-radius:14px;padding:16px 18px;display:grid;gap:14px;background:var(--pt-bg);align-content:start}
-.pt-tcard header{display:flex;align-items:center;justify-content:space-between;gap:10px}
-.pt-tcard header b{font-size:1rem}.pt-tcard header small{display:block;font-size:.76rem;color:var(--pt-muted);font-weight:400}
-.pt-tcard.off .pt-trow{opacity:.5}
-.pt-tgl{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:.88rem}
-.pt-tgl i{width:38px;height:22px;border-radius:999px;background:var(--pt-line);position:relative;transition:background-color .15s}
-.pt-tgl i::after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:#fff;transition:left .15s}
-.pt-tgl[aria-checked="true"] i{background:var(--pt-ok)}.pt-tgl[aria-checked="true"] i::after{left:19px}
-.pt-trow{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.pt-tl{width:40px;font-size:.78rem;font-weight:700;color:var(--pt-muted)}
-.pt-sw2{all:unset;cursor:pointer;display:grid;justify-items:center;gap:5px;min-width:50px;padding:7px 6px;border-radius:10px;border:2px solid transparent;font-size:.72rem;color:var(--pt-muted);font-weight:600}
-.pt-sw2:hover{background:var(--pt-surface)}.pt-sw2.sel{border-color:var(--pt-accent);background:var(--pt-surface);color:var(--pt-ink)}
-.pt-sw2 i{display:block}
-.pt-sw2 i.dot{width:22px;height:22px;border-radius:50%;border:0}
-.pt-sw2 i.bar{width:30px;border:0;border-radius:4px;background:var(--pt-ink);margin:auto 0}
-.pt-tcard footer{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:.76rem;color:var(--pt-muted);border-top:1px solid var(--pt-line);padding-top:10px}
-.pt-linkbtn{all:unset;cursor:pointer;color:var(--pt-accent);font-weight:600;font-size:.8rem;white-space:nowrap}
-.pt-tgl:focus-visible,.pt-sw2:focus-visible,.pt-linkbtn:focus-visible,.pt-mx:focus-visible{outline:2px solid var(--pt-accent);outline-offset:2px}
-@media print{.pt-ink,.pt-fab,.pt-modal{display:none!important}}
-/* 도구(펜 · 형광펜 · 지우개) · 되돌리기 */
-.pt-sw2 i.ico{font-style:normal;font-size:18px;line-height:22px;height:22px}
-.pt-links{display:flex;gap:12px;align-items:center}
-.pt-linkbtn:disabled{opacity:.4;cursor:default}
-.pt-ink.pt-on.pt-erase{cursor:cell}
+/* 세로 도구막대 — 펜 버튼 왼쪽 */
+.pt-bar{position:absolute;right:calc(100% + 8px);bottom:0;display:grid;gap:1px;padding:3px;background:#25272c;border-radius:10px;box-shadow:0 8px 24px rgb(0 0 0 / .28);color:#e9ebef}
+.pt-beside{position:fixed;z-index:87}.pt-beside .pt-bar{position:static}
+.pt-b{all:unset;cursor:pointer;width:30px;height:30px;display:grid;place-items:center;border-radius:7px;color:#e9ebef;position:relative}
+.pt-b:hover,.pt-o:hover{background:rgb(255 255 255 / .08)}.pt-b.on,.pt-o.on{background:#1a73e8;color:#fff}
+.pt-b.opt::after{content:"";position:absolute;right:2px;bottom:2px;border:2px solid transparent;border-right-color:currentColor;border-bottom-color:currentColor;opacity:.7}
+.pt-b:disabled{opacity:.35;cursor:default;background:none}
+.pt-b:focus-visible,.pt-o:focus-visible,.pt-act:focus-visible{outline:2px solid #8ab4f8;outline-offset:1px}
+.pt-bar svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.pt-sep{height:1px;background:rgb(255 255 255 / .14);margin:2px 3px}
+.pt-dot{display:block;width:14px;height:14px;border-radius:50%;border:2px solid rgb(255 255 255 / .85)}
+/* 도구 옵션 */
+.pt-pop{position:absolute;right:calc(100% + 8px);bottom:0;width:236px;max-width:calc(100vw - 130px);display:grid;gap:5px;padding:10px 12px;border-radius:14px;background:#25272c;color:#e9ebef;box-shadow:0 8px 24px rgb(0 0 0 / .28);font-size:12.5px;line-height:1.4}
+.pt-pop>b{font-size:11.5px;font-weight:600;color:#aeb3bd}.pt-pop>div{display:flex;flex-wrap:wrap;gap:3px}.pt-pop p{margin:0;font-size:11.5px;color:#aeb3bd}
+.pt-o{all:unset;cursor:pointer;width:36px;height:30px;display:grid;place-items:center;border-radius:8px}.pt-o svg{width:18px;height:18px}
+.pt-o i{display:block;width:20px;border-radius:3px;background:#e9ebef}.pt-o span{display:block;width:17px;height:17px;border-radius:50%}.pt-o.on span{outline:2px solid #fff;outline-offset:2px}
+.pt-act{all:unset;cursor:pointer;text-align:center;padding:6px 8px;border-radius:9px;background:rgb(255 255 255 / .1);font-weight:600}.pt-act:hover{background:rgb(255 255 255 / .18)}
+/* 텍스트 형광펜 */
+::highlight(pt-hl-y){background-color:#FFE866;color:#1a1a1a}
+::highlight(pt-hl-b){background-color:#A9D4FF;color:#1a1a1a}
+::highlight(pt-hl-r){background-color:#FFB3C1;color:#1a1a1a}
+.pt-hlpop{position:fixed;z-index:10060;transform:translateX(-50%);cursor:pointer;border:0;border-radius:999px;background:#17232d;color:#fff;padding:7px 13px;font-size:13px;font-weight:600;line-height:1.4;white-space:nowrap;box-shadow:0 4px 14px rgb(0 0 0 / .2)}
+.pt-hlpop span{display:inline-block;width:10px;height:10px;margin-right:6px;border-radius:50%}
+@media print{.pt-ink,.pt-fab,.pt-beside,.pt-hlpop{display:none!important}}
