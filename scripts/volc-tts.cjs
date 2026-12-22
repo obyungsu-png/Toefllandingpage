@@ -232,6 +232,24 @@ async function buildNarration(args) {
     manifest[key] = rel;
     made++;
   }
+  // 리스닝·스피킹 공통 안내는 세트(TPO)별 목소리로도 만든다 → 키 "<문장키>@<음색>", 어떤 TPO 가 어떤 음색인지는 narrationSetVoices.json
+  const { voicesForSet } = require('./listening-casting.cjs');
+  const setVoices = {};
+  for (let n = 1; n <= 300; n++) setVoices[n] = voicesForSet(n).intro;
+  const shared = items.filter((x) => /^(Listening|SpeakingIntro|SpeakingListenRepeatIntro|SpeakingTakeInterviewIntro)/.test(x.from));
+  const done = new Set();
+  for (const { text } of shared) for (const v of new Set(Object.values(setVoices))) {
+    const key = `${narrationKey(text)}@${v}`;
+    if (v === ROLES.narrator || done.has(key)) continue; // 기본 음색은 위에서 만든 파일
+    done.add(key);
+    const rel = `tts/narration/${narrationKey(text)}-${v}.mp3`;
+    if (manifest[key] && fs.existsSync(path.join(ROOT, 'public', rel))) { skipped++; continue; }
+    if (dry) { console.log(`· ${key}`); continue; }
+    fs.writeFileSync(path.join(ROOT, 'public', rel), await synth(text, v));
+    manifest[key] = rel;
+    made++;
+  }
+  if (!dry) fs.writeFileSync(path.join(ROOT, 'src', 'data', 'narrationSetVoices.json'), JSON.stringify(setVoices) + '\n');
   if (!dry) fs.writeFileSync(manifestPath, JSON.stringify(manifest, null, 2) + '\n');
   console.log(`\n문장 ${seen.size}개 — 새로 생성 ${made}, 이미 있음 ${skipped}${dry ? ' (dry run)' : ''}`);
 }

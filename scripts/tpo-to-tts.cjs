@@ -2,23 +2,22 @@
 /**
  * TPO 리스닝/스피킹 음성을 화산엔진 TTS 로 교체.
  *
- *   node scripts/tpo-to-tts.cjs 27            # 생성만 (로컬 미리듣기: tts_samples/tpo27/)
- *   node scripts/tpo-to-tts.cjs 27 --apply    # 업로드 + TPO 데이터의 audioUrl 교체 (백업 후)
+ *   node scripts/tpo-to-tts.cjs 27            # 만들기 (로컬: tts_samples/tpo27/), 멈추면 다시 실행해 이어서
+ *   node scripts/tpo-to-tts.cjs 27 --check    # 음성 인식으로 대본과 비교
+ *   node scripts/tpo-to-tts.cjs 27 --apply    # 백업 → 업로드 → 음원·사진 교체 (만든 파일 그대로)
  *   … --section listening                     # 한 섹션만 (listening | speaking)
- *   node scripts/tpo-to-tts.cjs 27 --delete-old <backup.json>   # 교체 후 옛 오디오 파일 삭제
+ *   node scripts/tpo-to-tts.cjs 27 --delete-old <replaced.json>   # 교체 후 옛 오디오 파일 삭제
  *
- * - 스크립트의 "Narrator:/Man:/Woman:/Lecturer:/Professor:/Announcer:" 라벨로 화자 구분
- * - 사진 속 인물의 성별·얼굴에 맞는 음색 사용 (listening-casting.cjs), 모르는 사진이면 기본 음색
- * - 같은 스크립트를 공유하는 문항은 한 번만 생성, 원래 audioUrl 이 있던 문항만 교체
- * - 안내 / Listen and Repeat / Interview 는 세트마다 목소리 하나씩, 세트가 바뀌면 다른 목소리 (voicesForSet)
- * - Take an Interview 중 영상 질문은 건드리지 않음
- * - 백업: backups/tpo<N>-<시각>/ (원본 JSON + 원본 오디오 파일)
+ * 누가 무엇을 읽는지는 tpo-plan.cjs, 인물별 음색은 listening-casting.cjs. 영상 질문은 건드리지 않는다.
+ * 백업: backups/tpo<N>-<시각>/ (원본 JSON + 원본 오디오)
  */
 const fs = require('fs');
 const path = require('path');
+const crypto = require('crypto');
 const { execFileSync } = require('child_process');
 const { synth, ROLES } = require('./volc-tts.cjs');
-const { castFor, fileOf, voicesForSet, PHOTO_FIXES } = require('./listening-casting.cjs');
+const { MIRROR } = require('./listening-casting.cjs');
+const { planTpo, urlOf } = require('./tpo-plan.cjs');
 
 const ROOT = path.resolve(__dirname, '..');
 const info = fs.readFileSync(path.join(ROOT, 'src/utils/supabase/info.tsx'), 'utf8');
@@ -61,10 +60,8 @@ function styleFor(type) {
 const RESPONSE_VOICE = ROLES.responseQ; // Listen and Response 질문 (M3)
 const REPEAT_VOICE = 'F3';              // Speaking Listen and Repeat
 
-const LABEL_ROLE = { narrator: 'narrator', man: 'man', m: 'man', woman: 'woman', w: 'woman', lecturer: 'solo', professor: 'solo', announcer: 'solo', speaker: 'solo' };
-
-/** 스크립트 → [[voice, text], …] (같은 화자 연속 줄은 합침). cast = 사진에 맞춘 음색 {solo} | {man, woman} */
-function parseTurns(script, defaultVoice, cast = null) {
+/** 스크립트 → [[voice, text], …] (같은 화자 연속 줄은 합침). */
+function parseTurns(script, defaultVoice) {
   const turns = [];
   let voice = defaultVoice;
   for (const raw of script.split('\n')) {
@@ -73,8 +70,7 @@ function parseTurns(script, defaultVoice, cast = null) {
     const m = line.match(/^\[?([A-Za-z][A-Za-z ]{0,20})(?:\]:?|:)\s*(.*)$/); // "Man: …", "[M] …"
     let text = line;
     if (m && SPEAKER_VOICE[m[1].trim().toLowerCase()]) {
-      const label = m[1].trim().toLowerCase();
-      voice = (cast && cast[LABEL_ROLE[label]]) || SPEAKER_VOICE[label];
+      voice = SPEAKER_VOICE[m[1].trim().toLowerCase()];
       text = m[2];
     }
     if (!text.trim()) continue;
@@ -141,142 +137,138 @@ async function uploadMp3(file, name) {
   return `${STORAGE}/object/public/${BUCKET}/${name}`;
 }
 
-/** 대화 사진 교체: 먼저 말하는 사람이 왼쪽에 있도록 (PHOTO_FIXES) */
-async function applyPhotoFixes(n, tpo, outDir, upload) {
-  const L = (tpo.sections || []).find((s) => /listening/i.test(s.sectionType || ''));
-  for (const fix of PHOTO_FIXES[n] || []) {
-    for (const at of fix.at) {
-      const q = L.questions[at - 1];
-      let url = fix.url;
-      if (fix.mirrorOf) {
-        const name = `tts-mirror-${fix.mirrorOf}`;
-        if (fileOf(q.imageUrl) === name) continue; // 이미 반전본
-        if (fileOf(q.imageUrl) !== fix.mirrorOf) throw new Error(`${at}번 사진이 예상과 다름: ${q.imageUrl}`);
-        url = q.imageUrl.replace(fix.mirrorOf, name);
-        if (upload && at === fix.at[0]) {
-          const src = path.join(outDir, fix.mirrorOf), out = path.join(outDir, name);
-          fs.writeFileSync(src, Buffer.from(await (await fetch(q.imageUrl)).arrayBuffer()));
-          execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', src, '-vf', 'hflip', '-q:v', '2', out]);
-          const r = await fetch(url.replace('/object/public/', '/object/'), { method: 'POST', headers: { ...H, 'Content-Type': 'image/jpeg', 'x-upsert': 'true', 'cache-control': '3600' }, body: fs.readFileSync(out) });
-          if (!r.ok) throw new Error(`사진 업로드 실패: ${r.status} ${(await r.text()).slice(0, 200)}`);
+/** 음원 하나를 문장 조각으로 */
+function piecesOf(g) {
+  const st = styleFor(g.type);
+  const out = [];
+  g.turns.forEach(([voice, text]) => {
+    const narr = voice === g.intro && g.turns.length > 1;
+    const opts = narr ? {} : { speechRate: st.speechRate, context: st.context };
+    const sents = splitSentences(text);
+    sents.forEach((t, k) => out.push({ voice, text: t, opts, gap: k < sents.length - 1 ? st.sentGap : (narr ? 0.8 : st.turnGap) }));
+  });
+  return out;
+}
+const samplesDir = (n) => path.join(ROOT, 'tts_samples', `tpo${n}`);
+const stampOf = (g) => crypto.createHash('sha1').update(JSON.stringify(piecesOf(g))).digest('hex');
+const isReady = (n, g) => { const f = path.join(samplesDir(n), g.name); return fs.existsSync(`${f}.mp3`) && fs.existsSync(`${f}.sha`) && fs.readFileSync(`${f}.sha`, 'utf8') === stampOf(g); };
+
+/** 음성 만들기. 목소리·대본이 그대로인 파일은 건너뛰므로 멈춰도 이어서 할 수 있다 */
+async function generate(n, groups) {
+  const dir = samplesDir(n), tmp = path.join(dir, '_parts');
+  fs.mkdirSync(tmp, { recursive: true });
+  const todo = groups.filter((g) => !isReady(n, g));
+  const failed = [];
+  let next = 0;
+  await Promise.all(Array.from({ length: 5 }, async () => {
+    while (next < todo.length) {
+      const g = todo[next++];
+      try {
+        const pieces = piecesOf(g), files = [];
+        for (let i = 0; i < pieces.length; i++) {
+          const f = path.join(tmp, `${g.name}-${i}.mp3`);
+          const buf = await synthRetry(pieces[i].text, pieces[i].voice, pieces[i].opts);
+          if (!buf.length) throw new Error('빈 음성');
+          fs.writeFileSync(f, buf);
+          files.push(f);
         }
-      }
-      q.imageUrl = url;
-      if (q.introImageUrl) q.introImageUrl = url;
+        const out = path.join(dir, g.name);
+        joinWithPauses(files, pieces.map((x) => x.gap), `${out}.mp3`);
+        fs.writeFileSync(`${out}.sha`, stampOf(g));
+        files.forEach((f) => fs.unlinkSync(f));
+      } catch (e) { failed.push(g.name); console.log(`  실패 ${g.name}: ${e.message}`); }
     }
+  }));
+  console.log(`TPO ${n}: 음성 ${groups.length}개 (새로 만듦 ${todo.length - failed.length}, 실패 ${failed.length})`);
+  return failed.length === 0;
+}
+
+/** 만든 음성을 음성 인식으로 대본과 비교. 이상한 것만 출력 */
+async function check(n, groups) {
+  const env = fs.readFileSync(path.join(ROOT, '.env.local'), 'utf8');
+  const dg = env.match(/^DEEPGRAM_API_KEY=(.*)$/m)[1].trim().replace(/^["']|["']$/g, '');
+  const words = (t) => t.toLowerCase().replace(/[\u2018\u2019']/g, '').match(/[a-z]+/g) || [];
+  const lcs = (x, y) => { let p = new Array(y.length + 1).fill(0); for (const w of x) { const c = [0]; y.forEach((v, j) => c.push(w === v ? p[j] + 1 : Math.max(p[j + 1], c[j]))); p = c; } return p[y.length]; };
+  const q = [...groups]; const bad = [];
+  await Promise.all(Array.from({ length: 6 }, async () => {
+    while (q.length) {
+      const g = q.shift();
+      const r = await fetch('https://api.deepgram.com/v1/listen?model=nova-3', { method: 'POST', headers: { Authorization: `Token ${dg}`, 'Content-Type': 'audio/mpeg' }, body: fs.readFileSync(path.join(samplesDir(n), `${g.name}.mp3`)) });
+      if (!r.ok) { bad.push(`${g.name}: 인식 실패 ${r.status}`); continue; }
+      const j = await r.json(); const alt = j.results.channels[0].alternatives[0];
+      const want = words(g.turns.map((t) => t[1]).join(' ')), got = words(alt.transcript);
+      const same = lcs(want, got) / want.length, ws = alt.words || [];
+      let gap = 0; for (let k = 1; k < ws.length; k++) gap = Math.max(gap, ws[k].start - ws[k - 1].end);
+      const rate = want.length / j.metadata.duration;
+      if (same < 0.93 || got.length > want.length * 1.12 + 2 || gap > 2.2 || rate < 1.3 || rate > 4.5) bad.push(`${g.name}  일치 ${Math.round(same * 100)}%  단어 ${want.length}/${got.length}  최대쉼 ${gap.toFixed(1)}s  ${rate.toFixed(1)}단어/초  | ${want.length < 40 ? `${g.turns.map((t) => t[1]).join(' ')} → ${alt.transcript}` : ''}`);
+    }
+  }));
+  console.log(`TPO ${n}: 확인 ${groups.length}개, 다시 볼 것 ${bad.length}개`);
+  bad.sort().forEach((b) => console.log('  ' + b));
+}
+
+/** 좌우 반전 사진이 저장소에 없으면 만들어 올린다 */
+async function ensureMirror(file) {
+  if (!file.startsWith(MIRROR) || (await fetch(urlOf(file), { method: 'HEAD' })).ok) return;
+  const src = file.slice(MIRROR.length), u = urlOf(src);
+  const dir = fs.mkdtempSync(path.join(require('os').tmpdir(), 'mirror-'));
+  const inF = path.join(dir, src), outF = path.join(dir, file);
+  fs.writeFileSync(inF, u.startsWith('http') ? Buffer.from(await (await fetch(u)).arrayBuffer()) : fs.readFileSync(path.join(ROOT, 'public', u)));
+  execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', inF, '-vf', 'hflip', '-q:v', '2', outF]);
+  const r = await fetch(urlOf(file).replace('/object/public/', '/object/'), { method: 'POST', headers: { ...H, 'Content-Type': file.endsWith('.png') ? 'image/png' : 'image/jpeg', 'x-upsert': 'true', 'cache-control': '3600' }, body: fs.readFileSync(outF) });
+  if (!r.ok) throw new Error(`사진 업로드 실패 ${file}: ${r.status} ${(await r.text()).slice(0, 200)}`);
+}
+
+async function pool(items, size, fn) { const q = [...items]; await Promise.all(Array.from({ length: size }, async () => { while (q.length) await fn(q.shift()); })); }
+
+/** 백업 → 업로드 → 연결 교체 */
+async function applyAll(n, tpo, groups) {
+  const missing = groups.filter((g) => !isReady(n, g));
+  if (missing.length) throw new Error(`아직 만들지 않은 음성 ${missing.length}개 — 먼저 만들기`);
+  const bdir = path.join(ROOT, 'backups', `tpo${n}-${new Date().toISOString().replace(/[:.]/g, '-')}`);
+  fs.mkdirSync(path.join(bdir, 'audio'), { recursive: true });
+  fs.writeFileSync(path.join(bdir, `tpo${n}.json`), JSON.stringify(tpo, null, 2));
+  const olds = [...new Set(groups.flatMap((g) => g.targets.map((t) => t.q.audioUrl)).filter(Boolean))];
+  await pool(olds, 6, async (u) => {
+    const r = await fetch(u);
+    if (!r.ok) throw new Error(`백업 실패 ${u}: ${r.status} — 중단 (아무것도 바뀌지 않음)`);
+    fs.writeFileSync(path.join(bdir, 'audio', decodeURIComponent(u.split('/').pop())), Buffer.from(await r.arrayBuffer()));
+  });
+  for (const f of new Set(groups.filter((g) => g.newPhoto).map((g) => g.photoFile))) await ensureMirror(f);
+  const tag = Date.now().toString(36);
+  await pool(groups, 5, async (g) => { g.url = await uploadMp3(path.join(samplesDir(n), `${g.name}.mp3`), `tts-${g.name}-${tag}.mp3`); });
+
+  // 저장 직전에 다시 받아서, 그 사이 다른 곳에서 고친 내용을 덮어쓰지 않는다
+  const fresh = await fetchTpo(n);
+  const replaced = [];
+  for (const g of groups) for (const t of g.targets) {
+    const si = tpo.sections.indexOf(t.sec), q = fresh.sections[si]?.questions?.[t.idx];
+    if (!q || q.id !== t.q.id || (q.audioUrl || '') !== (t.q.audioUrl || '') || (q.scriptText || '') !== (t.q.scriptText || '')) throw new Error(`${g.name}: 그 사이 문항이 바뀜 — 저장하지 않음`);
+    const rec = { section: t.sec.sectionType, idx: t.idx + 1, old: q.audioUrl, new: g.url };
+    if (q.audioUrl) q.audioUrl = g.url; // 원래 음원이 있던 문항만
+    if (g.newPhoto) { rec.oldImage = q.imageUrl; rec.newImage = g.photo; q.imageUrl = g.photo; if (q.introImageUrl) q.introImageUrl = g.photo; }
+    replaced.push(rec);
   }
+  fresh.updatedAt = new Date().toISOString();
+  const r = await fetch(`${API}/tpo-tests`, { method: 'POST', headers: { ...H, 'Content-Type': 'application/json' }, body: JSON.stringify(fresh) });
+  if (!r.ok) throw new Error(`TPO 저장 실패: ${r.status} ${(await r.text()).slice(0, 200)}`);
+  fs.writeFileSync(path.join(bdir, 'replaced.json'), JSON.stringify(replaced, null, 2));
+  console.log(`TPO ${n} 적용 완료 — 음원 ${groups.length}개, 사진 바꾼 문항 ${replaced.filter((x) => x.newImage).length}개. 백업 ${path.basename(bdir)}`);
 }
 
 async function main() {
   const [nArg, ...rest] = process.argv.slice(2);
   const n = Number(nArg);
-  if (!n) { console.log('사용법: node scripts/tpo-to-tts.cjs <TPO번호> [--apply] | --delete-old <backup.json>'); return; }
+  if (!n) { console.log('사용법: node scripts/tpo-to-tts.cjs <TPO번호> [--check | --apply] [--section listening|speaking] | --delete-old <replaced.json>'); return; }
   if (rest[0] === '--delete-old') return deleteOld(n, rest[1]);
-  const apply = rest.includes('--apply');
-
   const only = rest.includes('--section') ? rest[rest.indexOf('--section') + 1] : '';
-
   const tpo = await fetchTpo(n);
-  const original = JSON.stringify(tpo, null, 2); // 백업용 (사진 교체 전)
-  const outDir = path.join(ROOT, 'tts_samples', `tpo${n}`);
-  const tmpDir = path.join(outDir, '_parts');
-  fs.mkdirSync(tmpDir, { recursive: true });
-  await applyPhotoFixes(n, tpo, outDir, apply);
-
-  const repeatQ = (tpo.sections || []).filter((s) => /speaking/i.test(s.sectionType || '')).flatMap((s) => s.questions || []).find((q) => /repeat/i.test(q.questionType || ''));
-  const setVoice = voicesForSet(n, repeatQ?.context || '');
-  console.log(`이 세트 목소리: 안내 ${setVoice.intro}, Listen and Repeat ${setVoice.repeat}, Interview ${setVoice.interview}`);
-
-  // 스크립트 그룹 만들기
-  const groups = new Map(); // script → { turns, targets: [{sec, idx}], file }
-  for (const sec of tpo.sections || []) {
-    const st = (sec.sectionType || '').toLowerCase();
-    if (st !== 'listening' && st !== 'speaking') continue;
-    if (only && st !== only) continue;
-    (sec.questions || []).forEach((q, idx) => {
-      const type = q.questionType || '';
-      if (/interview/i.test(type) && q.videoUrl) return;   // 영상 질문 제외
-      const script = (q.scriptText || '').trim();
-      if (!script || !q.audioUrl) return;                   // 원래 오디오가 있던 문항만 교체
-      const photo = q.introImageUrl || q.imageUrl;
-      const cast = st === 'listening' ? castFor(photo, setVoice.intro) : null;
-      if (st === 'listening' && photo && !cast) console.log(`  ⚠️ ${idx + 1}번: 배정표에 없는 사진 ${fileOf(photo)} — 기본 음색 사용`);
-      if (cast && cast.left) {
-        const first = (script.match(/^\[?(man|woman|m|w)(?:\]|:)/im) || [])[1];
-        if (first && LABEL_ROLE[first.toLowerCase()] !== cast.left) console.log(`  ⚠️ ${idx + 1}번: 먼저 말하는 사람(${first})이 사진 왼쪽에 없음`);
-      }
-      const def = st === 'speaking' ? (/interview/i.test(type) ? setVoice.interview : setVoice.repeat) : (/listen and response/i.test(type) ? ((cast && cast.solo) || RESPONSE_VOICE) : setVoice.intro);
-      if (!groups.has(script)) groups.set(script, { turns: parseTurns(script, def, { ...cast, narrator: setVoice.intro }), targets: [], type: `${sec.sectionType} ${type}` });
-      groups.get(script).targets.push({ sec, idx, q });
-    });
-  }
-
-  console.log(`TPO ${n}: 생성할 음성 ${groups.size}개 (교체 문항 ${[...groups.values()].reduce((a, g) => a + g.targets.length, 0)}개)`);
-  let i = 0;
-  for (const [script, g] of groups) {
-    i++;
-    // 섹션 내 위치(1부터) 기준 — questionNumber 는 모듈마다 겹칠 수 있어 파일명 충돌
-    const base = `tpo${n}-${(g.type.split(' ')[0] || 'x').toLowerCase()}-${String(g.targets[0].idx + 1).padStart(2, '0')}`;
-    // 화자 턴 → 문장 조각 (조각 사이 0.3초, 화자 바뀔 때 0.5초, 내레이터 뒤 0.8초)
-    // --reuse: 미리듣기로 이미 확인한 파일을 그대로 업로드 (다시 합성하지 않음)
-    const ready = path.join(outDir, `${base}.mp3`);
-    if (rest.includes('--reuse') && fs.existsSync(ready)) {
-      g.file = ready;
-      g.name = `tts-${base}-${Date.now().toString(36)}.mp3`;
-      console.log(`  [${i}/${groups.size}] ${path.basename(ready)} (기존 파일 사용)`);
-      continue;
-    }
-    const st = styleFor(g.type);
-    const jobs = [];
-    g.turns.forEach(([voice, text]) => {
-      const isNarr = voice === setVoice.intro && g.turns.length > 1;
-      const opts = isNarr ? {} : { speechRate: st.speechRate, context: st.context };
-      const sents = splitSentences(text);
-      sents.forEach((sent, k) => jobs.push({ voice, text: sent, opts, gap: k < sents.length - 1 ? st.sentGap : (isNarr ? 0.8 : st.turnGap) }));
-    });
-    const parts = jobs.map((_, k) => path.join(tmpDir, `${base}-${k}.mp3`));
-    for (let k = 0; k < jobs.length; k += 3) {
-      await Promise.all(jobs.slice(k, k + 3).map(async (j, m) => fs.writeFileSync(parts[k + m], await synthRetry(j.text, j.voice, j.opts))));
-    }
-    const out = path.join(outDir, `${base}.mp3`);
-    joinWithPauses(parts, jobs.map((j) => j.gap), out);
-    g.file = out;
-    g.name = `tts-${base}-${Date.now().toString(36)}.mp3`;
-    const voices = [...new Set(g.turns.map((x) => x[0]))].join('/');
-    console.log(`  [${i}/${groups.size}] ${path.basename(out)}  ${(fs.statSync(out).size / 1024).toFixed(0)}KB  ${g.type}  voices=${voices}`);
-  }
-  fs.rmSync(tmpDir, { recursive: true, force: true });
-
-  if (!apply) { console.log(`\n미리듣기: ${outDir}\n적용하려면 --apply`); return; }
-
-  // ── 백업 (원본 JSON + 원본 오디오) ──
-  const stamp = new Date().toISOString().replace(/[:.]/g, '-');
-  const bdir = path.join(ROOT, 'backups', `tpo${n}-${stamp}`);
-  fs.mkdirSync(path.join(bdir, 'audio'), { recursive: true });
-  fs.writeFileSync(path.join(bdir, `tpo${n}.json`), original);
-  const oldUrls = [];
-  for (const g of groups.values()) for (const t of g.targets) oldUrls.push(t.q.audioUrl);
-  for (const u of [...new Set(oldUrls)]) {
-    const r = await fetch(u);
-    if (!r.ok) throw new Error(`백업 실패 ${u}: ${r.status} — 중단 (아무것도 바뀌지 않음)`);
-    fs.writeFileSync(path.join(bdir, 'audio', decodeURIComponent(u.split('/').pop())), Buffer.from(await r.arrayBuffer()));
-  }
-  console.log(`\n백업 완료: ${bdir} (오디오 ${new Set(oldUrls).size}개)`);
-
-  // ── 업로드 + audioUrl 교체 ──
-  const replaced = [];
-  for (const g of groups.values()) {
-    const url = await uploadMp3(g.file, g.name);
-    for (const t of g.targets) {
-      replaced.push({ section: t.sec.sectionType, idx: t.idx + 1, old: t.q.audioUrl, new: url });
-      t.sec.questions[t.idx].audioUrl = url;
-    }
-  }
-  tpo.updatedAt = new Date().toISOString();
-  const r = await fetch(`${API}/tpo-tests`, { method: 'POST', headers: { ...H, 'Content-Type': 'application/json' }, body: JSON.stringify(tpo) });
-  if (!r.ok) throw new Error(`TPO 저장 실패: ${r.status} ${(await r.text()).slice(0, 200)} — 업로드된 새 파일만 남고 데이터는 그대로`);
-  fs.writeFileSync(path.join(bdir, 'replaced.json'), JSON.stringify(replaced, null, 2));
-  console.log(`TPO ${n} 저장 완료 — ${replaced.length}개 문항 audioUrl 교체. 기록: ${path.join(bdir, 'replaced.json')}`);
+  const { set, groups: all } = planTpo(n, tpo);
+  const groups = all.filter((g) => !only || g.section === only);
+  if (rest.includes('--check')) return check(n, groups);
+  if (rest.includes('--apply')) return applyAll(n, tpo, groups);
+  console.log(`TPO ${n} 목소리: 안내 ${set.intro}, Repeat ${set.repeat}, Interview ${set.interview}`);
+  if (!(await generate(n, groups))) process.exitCode = 1;
 }
 
 /** 교체된 옛 오디오 삭제 — 다른 TPO/Test 가 같은 파일을 쓰면 건너뜀 */

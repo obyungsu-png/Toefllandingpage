@@ -5,6 +5,7 @@ import { MobileQuestionNav } from './MobileQuestionNav';
 import { VolumeControl, useVolumeControl } from './VolumeControl';
 import { createCachedAudio, stopAllAudio } from '../utils/mediaCache';
 import { speakHighQuality, stopAllSpeech } from '../utils/cloudTts';
+import { setNarrationSet } from '../utils/narration';
 import { isModule2Question } from '../utils/readingQuestionUtils';
 import { hideMobileBrowserChrome, isMobileViewport } from '../utils/fullscreen';
 
@@ -91,6 +92,9 @@ export function ListeningTestEngine({
   onSegmentChange,
   isReviewMode = false,
 }: ListeningTestEngineProps) {
+  // 안내 음성은 TPO 마다 다른 목소리 (화면의 음성 재생 effect 보다 먼저 정해져야 해서 렌더 중에 설정)
+  setNarrationSet(testBankType === 'tpo' ? currentTest?.tpoNumber : null);
+
   // 모바일 URL바·하단 툴바 숨김 유지 — 섹션 진입 및 재마운트 시마다 재적용.
   useEffect(() => {
     if (isMobileViewport()) hideMobileBrowserChrome();

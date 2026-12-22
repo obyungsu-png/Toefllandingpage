@@ -18,6 +18,8 @@ const PEOPLE = {
   '1785799673530-ngxvf0q0ajj.jpg': 'F6',  // 주황 상의
   '1785799690029-zvxxtyovc7b.jpg': 'F2',  // 초록 상의, 청바지
   '1785661823247-nep33geiyb7.jpg': 'F3',  // 보라 폴로
+  '1785799062825-zr74s16z3gb.jpg': 'F6',  // 민트 셔츠, 곱슬머리
+  'woman-purple-scarf.png': 'F3',         // 보라 상의, 스카프
   // 남자
   'man-green-polo.png': 'M5',             // 초록 폴로
   'man-burgundy-turtleneck.png': 'M2',    // 버건디 터틀넥, 안경
@@ -32,17 +34,10 @@ const PAIRS = {
   'two-people-conversation-2.png': { left: 'man', man: 'M3', woman: 'F5' },
   '1785799114052-0ew3ggotoolv.jpg': { left: 'man', man: 'M6', woman: 'F6' },
   '1785799101536-na7xju6tadn.jpg': { left: 'man', man: 'M2', woman: 'F6' },
-  'tts-mirror-1785799101536-na7xju6tadn.jpg': { left: 'woman', man: 'M2', woman: 'F6' },
+  '1785799133944-v127liflac.jpg': { left: 'woman', woman: 'F4', man: 'M5' },
 };
-
-/** TPO별 사진 교체: 섹션 내 문항 위치(1부터) → 새 사진. mirrorOf 는 좌우 반전본을 만들어 올린다 */
-const PHOTO_FIXES = {
-  27: [
-    { at: [25, 27], url: '/listening-images/two-people-conversation-2.png' }, // 남자가 먼저 말함
-    { at: [29, 31], url: '/listening-images/two-people-conversation-1.png' }, // 여자가 먼저 말함
-    { at: [32, 33], mirrorOf: '1785799101536-na7xju6tadn.jpg' },              // 여자가 먼저 말함
-  ],
-};
+const MIRROR = 'tts-mirror-'; // 좌우 반전본 파일 이름 앞부분
+for (const [f, p] of Object.entries({ ...PAIRS })) PAIRS[MIRROR + f] = { ...p, left: p.left === 'man' ? 'woman' : 'man' };
 
 const fileOf = (url) => decodeURIComponent(String(url || '').split('?')[0].split('/').pop());
 
@@ -62,7 +57,7 @@ function castFor(imageUrl, intro = 'F1') {
  * 한 세트 안에서는 끝까지 같고, 세트 번호가 바뀌면 다음 음색으로 넘어간다 (같은 번호는 항상 같은 결과).
  * Repeat 안내문에 "what she/he says" 가 있으면 그 성별을 따른다.
  */
-function voicesForSet(n, repeatContext = '') {
+function voicesForSet(n, repeatContext = '', interviewer = '') {
   const k = (((n - 27) % 30) + 30) % 30;
   const pick = (pool, not = []) => { const p = pool.filter((v) => !not.includes(v)); return p[k % p.length]; };
   const intro = pick(['F1', 'M3', 'F5', 'M1', 'F2', 'M6']);
@@ -70,7 +65,10 @@ function voicesForSet(n, repeatContext = '') {
   const says = (repeatContext.match(/\b(she|he)\s+says\b/i) || [])[1];
   const female = says ? says.toLowerCase() === 'she' : k % 2 === 0;
   const repeat = pick(female ? women : men, [intro]);
-  const interview = pick(female ? men : women, [intro, repeat]);
+  // interviewer: 인터뷰 사진 속 성별 ('man' | 'woman'), 사진이 없으면 Repeat 과 반대 성별
+  const interview = pick((interviewer ? interviewer === 'man' : female) ? men : women, [intro, repeat]);
   return { intro, repeat, interview };
 }
-module.exports = { castFor, fileOf, voicesForSet, PHOTO_FIXES };
+/** 인터뷰 사진이 있는 TPO 의 질문자 성별 */
+const INTERVIEWER = { 1: 'man' };
+module.exports = { PEOPLE, PAIRS, MIRROR, INTERVIEWER, castFor, fileOf, voicesForSet };

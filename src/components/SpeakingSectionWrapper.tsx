@@ -8,6 +8,7 @@ import { SpeakingQ8Prep } from './SpeakingQ8Prep';
 import { SpeakingQ8Record } from './SpeakingQ8Record';
 import { SpeakingEndSession } from './SpeakingEndSession';
 import { VolumeControl, useVolumeControl } from './VolumeControl';
+import { setNarrationSet } from '../utils/narration';
 import { useTestProgress } from '../hooks/useTestProgress';
 import { TestProgressRestoreModal } from './TestProgressRestoreModal';
 import { TPOQuestion, TPOTest } from './ContentManagement';
@@ -53,6 +54,9 @@ export function SpeakingSectionWrapper({
   onScreenChange,
   isReviewMode = false,
 }: SpeakingSectionWrapperProps) {
+  // 안내 음성은 TPO 마다 다른 목소리 (화면의 음성 재생 effect 보다 먼저 정해져야 해서 렌더 중에 설정)
+  setNarrationSet(String(testData?.testType || 'tpo').toLowerCase() === 'tpo' ? testData?.testNumber : null);
+
   const [screen, setScreen] = useState<SpeakingScreen>(initialScreen);
   const { isOpen: isVolumeOpen, buttonRef: volumeButtonRef, toggleVolume, closeVolume } = useVolumeControl();
 

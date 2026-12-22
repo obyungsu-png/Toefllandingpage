@@ -9,7 +9,18 @@
  */
 import manifest from '../data/narrationManifest.json';
 
+import setVoices from '../data/narrationSetVoices.json';
+
 const MANIFEST = manifest as Record<string, string>;
+const SET_VOICES = setVoices as Record<string, string>;
+
+/** 지금 보고 있는 TPO 의 안내 목소리 ('' = 기본 목소리) */
+let currentVoice = '';
+
+/** 세트(TPO)마다 안내 목소리를 다르게 — 리스닝/스피킹 화면이 열릴 때 TPO 번호를 알려 준다. TPO 가 아니면 null */
+export function setNarrationSet(tpoNumber: number | null | undefined): void {
+  currentVoice = (tpoNumber && SET_VOICES[String(tpoNumber)]) || '';
+}
 
 export function normalizeNarrationText(text: string): string {
   return text
@@ -34,7 +45,8 @@ export function narrationKey(text: string): string {
 /** 저장된 안내 음성 URL (없으면 null) */
 export function getNarrationUrl(text: string): string | null {
   if (!text || !text.trim()) return null;
-  const file = MANIFEST[narrationKey(text)];
+  const key = narrationKey(text);
+  const file = (currentVoice && MANIFEST[`${key}@${currentVoice}`]) || MANIFEST[key];
   if (!file) return null;
   return /^https?:\/\//.test(file) ? file : `${import.meta.env.BASE_URL || '/'}${file.replace(/^\//, '')}`;
 }
