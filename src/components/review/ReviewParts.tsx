@@ -279,18 +279,36 @@ export function Essay({ it, rec, set }: { it: ReviewItem; rec: Rec; set: SetRec 
   );
 }
 
-export function Speak({ it, rec, set }: { it: ReviewItem; rec: Rec; set: SetRec }) {
+/** 말하는 시간(초). 실전 화면과 같이 문제에 적힌 값이 없으면 인터뷰 45초, 따라 말하기 8초 */
+export const speakLimit = (it: ReviewItem) => Number(it.q.duration) || (/interview/i.test(it.type) ? 45 : 8);
+const RING = 2 * Math.PI * 62;
+export function Ring({ left, limit, label }: { left: number; limit: number; label?: string }) {
+  return (
+    <div className="tr-ring" role="timer" aria-label={`남은 시간 ${Math.ceil(left)}초`}>
+      <svg viewBox="0 0 140 140" aria-hidden="true"><circle cx="70" cy="70" r={62} /><circle className="on" cx="70" cy="70" r={62} strokeDasharray={RING} strokeDashoffset={RING * (1 - left / limit)} /></svg>
+      <div><b>{Math.ceil(left)}</b>{label && <span>{label}</span>}</div>
+    </div>
+  );
+}
+
+/** onTime 을 주면 남은 시간을 부모가 그리고(문제은행의 큰 타이머), 없으면 녹음 버튼 옆에 작게 그린다 */
+export function Speak({ it, rec, set, onTime }: { it: ReviewItem; rec: Rec; set: SetRec; onTime?: (left: number) => void }) {
   const mic = useAudioRecorder(), { transcribe } = useStt();
   const [sec, setSec] = useState(0), [busy, setBusy] = useState(false), [error, setError] = useState('');
-  const interview = /interview/i.test(it.type);
+  const interview = /interview/i.test(it.type), limit = speakLimit(it), left = Math.max(0, limit - sec);
   const stop = useRef(mic.stopRecording); stop.current = mic.stopRecording;
+  const tell = useRef(onTime); tell.current = onTime;
   useEffect(() => {
     if (!mic.isRecording) return;
     setSec(0);
-    const from = Date.now(), id = setInterval(() => setSec((Date.now() - from) / 1000), 250);
-    return () => clearInterval(id);
+    const from = Date.now(), id = setInterval(() => setSec((Date.now() - from) / 1000), 100);
+    return () => { clearInterval(id); setSec(0); }; // 다음 녹음이 0초부터 시작하게 한다
   }, [mic.isRecording]);
-  useEffect(() => { if (interview && mic.isRecording && sec >= 45) stop.current(); }, [interview, mic.isRecording, sec]);
+  useEffect(() => {
+    if (!mic.isRecording) return;
+    tell.current?.(left);
+    if (!left) stop.current();
+  }, [mic.isRecording, left]);
 
   const grade = async () => {
     if (!mic.audioBlob) return;
@@ -315,8 +333,9 @@ export function Speak({ it, rec, set }: { it: ReviewItem; rec: Rec; set: SetRec 
   return (
     <div className="tr-rec">
       <div className="tr-row">
+        {!onTime && <Ring left={mic.isRecording ? left : limit} limit={limit} />}
         {mic.isRecording
-          ? <><button type="button" className="tr-btn primary" onClick={mic.stopRecording}><Square size={14} fill="currentColor" />녹음 끝내기</button><span className="tr-live"><i />{clock(sec)}{interview ? ' / 0:45' : ''}</span></>
+          ? <><button type="button" className="tr-btn primary" onClick={mic.stopRecording}><Square size={14} fill="currentColor" />녹음 끝내기</button><span className="tr-live"><i />녹음 중</span></>
           : <button type="button" className="tr-btn primary" disabled={mic.status === 'requesting'} onClick={mic.startRecording}>{mic.audioUrl ? <RotateCcw size={16} /> : <Mic size={16} />}{mic.audioUrl ? '다시 녹음' : '녹음 시작'}</button>}
         {mic.audioBlob && !mic.isRecording && <button type="button" className="tr-btn" disabled={busy} onClick={grade}>{busy ? <Loader2 size={16} className="animate-spin" /> : <Sparkles size={16} />}{busy ? '채점하는 중' : 'AI 채점'}</button>}
       </div>

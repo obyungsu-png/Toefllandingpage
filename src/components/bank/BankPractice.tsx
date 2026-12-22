@@ -7,7 +7,7 @@ import { tutorQuestionsFor } from '../../utils/tutorQuestions';
 import { createCachedAudio, getGlobalAudioVolume } from '../../utils/mediaCache';
 import { InkLayer, type InkPage } from '../review/InkLayer';
 import { Analysis, Explain, GUIDE, Modal, Verdict, Words } from '../review/TpoReview';
-import { Choices, Essay, Material, Player, Script, Sentence, Speak } from '../review/ReviewParts';
+import { Choices, Essay, Material, Player, Ring, Script, Sentence, Speak, speakLimit } from '../review/ReviewParts';
 import { isOpen, rightCount, splitExplanation, tally, vocabOf, type Progress, type Rec, type ReviewItem } from '../review/reviewModel';
 import { itemsOf, loadSet, type BankMeta, type BankSet } from './bankStore';
 
@@ -162,7 +162,7 @@ export function BankPractice({ meta, startAt, before, total, onPrev, onNext, onD
 }
 
 function SpeakCard({ it, set, rec, setRec }: { it: ReviewItem; set: BankSet; rec: Rec; setRec: (p: Partial<Rec>) => void }) {
-  const interview = /interview/i.test(it.type), limit = Number(it.q.duration) || (interview ? 45 : 8);
+  const interview = /interview/i.test(it.type), limit = speakLimit(it);
   const audio = useRef<HTMLAudioElement | null>(null);
   const [playing, setPlaying] = useState(false), [t, setT] = useState({ now: 0, all: 0 }), [failed, setFailed] = useState(false);
   const [script, setScript] = useState(false);
@@ -198,7 +198,8 @@ function SpeakCard({ it, set, rec, setRec }: { it: ReviewItem; set: BankSet; rec
   const play = () => { const a = audio.current; if (a) a.play().catch(e => { if (e?.name !== 'AbortError') setFailed(true); }); };
   const toggle = () => { const a = audio.current; if (a && !a.paused) a.pause(); else play(); };
   const again = () => { if (audio.current) audio.current.currentTime = 0; play(); };
-  const R = 62, C = 2 * Math.PI * R;
+  /** 녹음하는 동안에는 녹음 시간이 타이머를 움직인다 */
+  const onTime = (s: number) => { if (audio.current && !audio.current.paused) audio.current.pause(); setUntil(null); setLeft(s); };
 
   return (
     <>
@@ -222,16 +223,13 @@ function SpeakCard({ it, set, rec, setRec }: { it: ReviewItem; set: BankSet; rec
           ) : !it.q.videoUrl && <p className="tr-note">이 문제에는 음원이 없어요.</p>}
           {failed && <p className="tr-note" role="alert">음원을 불러오지 못했어요. 인터넷 연결을 확인하고 다시 열어 주세요.</p>}
           <div className="qb-timer">
-            <div className="qb-ring" role="timer" aria-label={`남은 시간 ${Math.ceil(left)}초`}>
-              <svg viewBox="0 0 140 140" aria-hidden="true"><circle cx="70" cy="70" r={R} /><circle className="on" cx="70" cy="70" r={R} strokeDasharray={C} strokeDashoffset={C * (1 - left / limit)} /></svg>
-              <div><b>{Math.ceil(left)}</b><span>{interview ? '답하는 시간' : '따라 말하기'}</span></div>
-            </div>
+            <Ring left={left} limit={limit} label={interview ? '답하는 시간' : '따라 말하기'} />
             <div className="tr-row">
               <button type="button" className="tr-btn" disabled={!it.audioUrl} onClick={again}><RotateCcw size={15} />다시 듣기</button>
               <button type="button" className="tr-btn" onClick={start}><RotateCcw size={15} />시간 다시 재기</button>
             </div>
           </div>
-          <Speak it={it} rec={rec} set={p => setRec({ ...p, done: 1 })} />
+          <Speak it={it} rec={rec} set={p => setRec({ ...p, done: 1 })} onTime={onTime} />
           {interview && sample && <details className="qb-intro"><summary>예시 답안 보기</summary><p className="tr-sample">{sample}</p></details>}
           {!rec.done && <button type="button" className="tr-btn" onClick={() => setRec({ done: 1 })}>연습했어요</button>}
         </div>
