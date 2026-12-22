@@ -59,7 +59,7 @@ export interface Rec {
 export type Progress = Record<string, Rec>;
 
 const baseType = (t: string) => t.replace(/\s*\((module|모듈)\s*\d\)\s*/i, '').trim() || 'Question';
-const loose = (s: unknown) => String(s ?? '').toLowerCase().replace(/[\u2018\u2019]/g, "'").replace(/[^a-z0-9가-힣' ]+/g, ' ').replace(/\s+/g, ' ').trim();
+export const loose = (s: unknown) => String(s ?? '').toLowerCase().replace(/[\u2018\u2019]/g, "'").replace(/[^a-z0-9가-힣' ]+/g, ' ').replace(/\s+/g, ' ').trim();
 const hash = (s: string) => { let h = 7; for (const c of s) h = (h * 31 + c.charCodeAt(0)) >>> 0; return h; };
 
 function kindOf(section: SectionName, q: any, options: string[]): ItemKind {
@@ -86,6 +86,11 @@ function answerIndex(options: string[], raw: unknown): number {
   return -1;
 }
 
+/** 문장 첫 글자를 대문자로 */
+export const capFirst = (s: string) => s.replace(/^(\W*)(\p{Ll})/u, (_, a: string, b: string) => a + b.toUpperCase());
+/** "The", "Do you" 처럼 평범한 첫 단어만 소문자로. I, I'm, 이름 속 대문자(McDonald)는 그대로 */
+const lowerFirst = (s: string) => (/^(?!I\b)[A-Z][a-z]*(?=[\s,'\u2019]|$)/.test(s) ? s[0].toLowerCase() + s.slice(1) : s);
+
 /** 정답 문장 순서대로 자리를 만들고, 학생이 놓을 단어 은행을 섞는다. */
 function buildSentence(q: any, key: string): ReviewItem['sentence'] {
   const tokens = String(q.correctAnswer || '').trim().replace(/[.?!]+\s*$/, '').split(/\s+/).filter(Boolean);
@@ -105,6 +110,8 @@ function buildSentence(q: any, key: string): ReviewItem['sentence'] {
     if (hit) { hit.used = true; parts.push({ text: hit.text, fixed: hit.fixed }); i += len; }
     else { parts.push({ text: tokens[i], fixed: true }); i += 1; }
   }
+  // 맨 앞 단어가 대문자면 단어 은행에서 첫 자리가 드러나므로 소문자로 둔다. 화면에서는 첫 자리를 늘 대문자로 보인다
+  if (parts[0] && !parts[0].fixed) parts[0] = { ...parts[0], text: lowerFirst(parts[0].text) };
   const bank = [...parts.filter(p => !p.fixed).map(p => p.text), ...words.filter((w: any) => !w.used && !w.fixed).map((w: any) => w.text)];
   if (!bank.length) return undefined;
   const mixed = bank.map((text, i) => ({ text, r: hash(key + i + text) })).sort((a, b) => a.r - b.r).map(x => x.text);
@@ -140,10 +147,11 @@ export function buildReview(test: TPOTest): ReviewSectionData[] {
       const answer = answerIndex(options, q.correctAnswer);
       const range = parseQuestionRange(q.questionNumber);
       const count = kind === 'blanks' ? Math.max(1, cloze?.blanks.length || (range ? range.end - range.start + 1 : 1)) : 1;
+      const answerText = String(Array.isArray(q.correctAnswer) ? q.correctAnswer.join(', ') : q.correctAnswer ?? '').trim();
       items.push({
         key, section: name, module, kind, type, start, count, q, options, answer, cloze, group,
         label: count > 1 ? `${start}–${start + count - 1}` : String(start),
-        answerText: String(Array.isArray(q.correctAnswer) ? q.correctAnswer.join(', ') : q.correctAnswer ?? '').trim(),
+        answerText: kind === 'sentence' ? capFirst(answerText) : answerText,
         sentence: kind === 'sentence' ? buildSentence(q, key) : undefined,
         passageText: q.passageText || from?.passageText || '',
         passageTitle: q.passageTitle || from?.passageTitle || '',

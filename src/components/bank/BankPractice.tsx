@@ -1,13 +1,14 @@
 /** 문제은행 묶음 하나를 푸는 화면 */
 import { useEffect, useRef, useState } from 'react';
-import { ArrowLeft, ArrowRight, BookOpen, Eye, EyeOff, Lightbulb, Pause, Pen, Play, RotateCcw } from 'lucide-react';
+import { ArrowLeft, ArrowRight, BookOpen, Eye, EyeOff, Lightbulb, Pause, Pen, Play, RotateCcw, Volume2 } from 'lucide-react';
 import { ReviewAssistantPanel } from '../ReviewAssistantPanel';
 import { ToeflAiWidget } from '../ToeflAiWidget';
 import { tutorQuestionsFor } from '../../utils/tutorQuestions';
 import { createCachedAudio, getGlobalAudioVolume } from '../../utils/mediaCache';
 import { InkLayer, type InkPage } from '../review/InkLayer';
 import { Explain, GUIDE, Modal, Verdict, Words } from '../review/TpoReview';
-import { Choices, Essay, Material, Player, Ring, Script, Sentence, Speak, speakLimit } from '../review/ReviewParts';
+import { Choices, Essay, interviewText, Material, Player, Ring, Script, Sentence, Speak, speakLimit } from '../review/ReviewParts';
+import { speakWithBritishFemaleVoice } from '../../utils/tts';
 import { isOpen, rightCount, splitExplanation, tally, vocabOf, type Progress, type Rec, type ReviewItem } from '../review/reviewModel';
 import { itemsOf, loadSet, type BankMeta, type BankSet } from './bankStore';
 
@@ -170,8 +171,27 @@ function SpeakCard({ it, set, rec, setRec }: { it: ReviewItem; set: BankSet; rec
   const [until, setUntil] = useState<number | null>(null), [left, setLeft] = useState(limit);
   const text = it.scriptText || it.q.questionText || '';
   const sample = it.q.modelAnswer || splitExplanation(it.q).samples[0]?.text;
+  /** 음원 파일이 아직 없으면 같은 문장을 기계 음성으로 읽어 준다 */
+  const said = (interview ? interviewText(it) : it.scriptText || it.q.questionText || '').trim();
+  const voice = !it.audioUrl && !it.q.videoUrl && !!said;
+  const intro = set.context || it.q.context || '';
+  const [reading, setReading] = useState<'q' | 'intro' | null>(null);
+  const run = useRef(0), stop = useRef<(() => void) | null>(null);
+  const hush = () => { run.current++; stop.current?.(); stop.current = null; setReading(null); };
+  useEffect(() => () => { run.current++; stop.current?.(); }, []);
 
   const start = () => { setLeft(limit); setUntil(Date.now() + limit * 1000); };
+  const say = (what: 'q' | 'intro') => {
+    hush();
+    const mine = run.current, line = what === 'q' ? said : intro;
+    if (what === 'q') { setUntil(null); setLeft(limit); }
+    setReading(what);
+    // 일부 휴대폰은 다 읽고도 끝났다는 신호를 주지 않는다
+    const safety = setTimeout(() => end(), Math.max(8000, line.length * 130));
+    const end = () => { clearTimeout(safety); if (run.current !== mine) return; stop.current = null; setReading(null); if (what === 'q') start(); };
+    const cancel = speakWithBritishFemaleVoice({ text: line, delay: 0, onend: end });
+    stop.current = () => { clearTimeout(safety); cancel(); };
+  };
   useEffect(() => {
     if (!it.audioUrl) return;
     let gone = false, el: HTMLAudioElement | null = null;
@@ -195,24 +215,22 @@ function SpeakCard({ it, set, rec, setRec }: { it: ReviewItem; set: BankSet; rec
     return () => clearInterval(id);
   }, [until]);
 
-  const play = () => { const a = audio.current; if (a) a.play().catch(e => { if (e?.name !== 'AbortError') setFailed(true); }); };
+  const play = () => { hush(); const a = audio.current; if (a) a.play().catch(e => { if (e?.name !== 'AbortError') setFailed(true); }); };
   const toggle = () => { const a = audio.current; if (a && !a.paused) a.pause(); else play(); };
-  const again = () => { if (audio.current) audio.current.currentTime = 0; play(); };
+  const again = () => { if (voice) { say('q'); return; } if (audio.current) audio.current.currentTime = 0; play(); };
   /** 녹음하는 동안에는 녹음 시간이 타이머를 움직인다 */
-  const onTime = (s: number) => { if (audio.current && !audio.current.paused) audio.current.pause(); setUntil(null); setLeft(s); };
+  const onTime = (s: number) => { if (audio.current && !audio.current.paused) audio.current.pause(); if (stop.current) hush(); setUntil(null); setLeft(s); };
 
+  const media = it.q.videoUrl ? <video className="tr-video" src={it.q.videoUrl} controls playsInline preload="metadata" /> : it.imageUrl ? <img className="qb-photo" src={it.imageUrl} alt="" /> : null;
+  const busy = reading === 'q';
   return (
     <>
       <div className="qb-task"><span className="tr-tag">{it.type}</span><p>{it.q.context || (interview ? 'Listen to the question and answer it.' : 'Listen and repeat only once.')}</p></div>
-      {set.introAudioUrl && <details className="qb-intro"><summary>상황 안내 듣기</summary><Player url={set.introAudioUrl} label="안내 듣기" /></details>}
-      <div className="qb-speak">
-        <div className="qb-left">
-          {it.q.videoUrl ? <video className="tr-video" src={it.q.videoUrl} controls playsInline preload="metadata" /> : it.imageUrl && <img className="qb-photo" src={it.imageUrl} alt="" />}
-          <div className="qb-script">
-            <button type="button" className="tr-btn" aria-expanded={script} disabled={!text} onClick={() => setScript(!script)}>{script ? <EyeOff size={16} /> : <Eye size={16} />}{!text ? '원문 없음' : script ? '원문 숨기기' : '원문 보기'}</button>
-            {script && <Script text={text} />}
-          </div>
-        </div>
+      {set.introAudioUrl ? <details className="qb-intro"><summary>상황 안내 듣기</summary><Player url={set.introAudioUrl} label="안내 듣기" /></details>
+        : intro && <button type="button" className="qb-link" aria-pressed={reading === 'intro'} onClick={() => (reading === 'intro' ? hush() : say('intro'))}>{reading === 'intro' ? <Pause size={15} /> : <Volume2 size={15} />}{reading === 'intro' ? '안내 멈추기' : '상황 안내 듣기'}</button>}
+      {/* 사진이나 영상이 있으면 실제 시험처럼 왼쪽에 크게, 없으면 한 줄로 가운데 */}
+      <div className={`qb-speak${media ? '' : ' solo'}`}>
+        {media && <div className="qb-left">{media}</div>}
         <div className="qb-right">
           {it.audioUrl ? (
             <div className="qb-play">
@@ -220,18 +238,27 @@ function SpeakCard({ it, set, rec, setRec }: { it: ReviewItem; set: BankSet; rec
               <input type="range" min={0} max={t.all || 1} step={0.1} value={Math.min(t.now, t.all || 1)} disabled={!t.all} aria-label="재생 위치" onChange={e => { if (audio.current) audio.current.currentTime = Number(e.target.value); }} />
               <span>{clock(t.now)} / {clock(t.all)}</span>
             </div>
+          ) : voice ? (
+            <div className="qb-play">
+              <button type="button" data-play className="qb-round" aria-label={busy ? '멈추기' : '문제 듣기'} onClick={() => (busy ? hush() : say('q'))}>{busy ? <Pause size={26} fill="currentColor" /> : <Play size={26} fill="currentColor" />}</button>
+              <span className="qb-voice">{busy ? '읽는 중이에요' : '녹음 파일이 준비되기 전이라 기계 음성으로 읽어요'}</span>
+            </div>
           ) : !it.q.videoUrl && <p className="tr-note">이 문제에는 음원이 없어요.</p>}
           {failed && <p className="tr-note" role="alert">음원을 불러오지 못했어요. 인터넷 연결을 확인하고 다시 열어 주세요.</p>}
           <div className="qb-timer">
             <Ring left={left} limit={limit} label={interview ? '답하는 시간' : '따라 말하기'} />
             <div className="tr-row">
-              <button type="button" className="tr-btn" disabled={!it.audioUrl} onClick={again}><RotateCcw size={15} />다시 듣기</button>
+              <button type="button" className="tr-btn" disabled={!it.audioUrl && !voice} onClick={again}><RotateCcw size={15} />다시 듣기</button>
               <button type="button" className="tr-btn" onClick={start}><RotateCcw size={15} />시간 다시 재기</button>
             </div>
           </div>
           <Speak it={it} rec={rec} set={p => setRec({ ...p, done: 1 })} onTime={onTime} />
           {interview && sample && <details className="qb-intro"><summary>예시 답안 보기</summary><p className="tr-sample">{sample}</p></details>}
           {!rec.done && <button type="button" className="tr-btn" onClick={() => setRec({ done: 1 })}>연습했어요</button>}
+          <div className="qb-script">
+            <button type="button" className="tr-btn" aria-expanded={script} disabled={!text} onClick={() => setScript(!script)}>{script ? <EyeOff size={16} /> : <Eye size={16} />}{!text ? '원문 없음' : script ? '원문 숨기기' : '원문 보기'}</button>
+            {script && <Script text={text} />}
+          </div>
         </div>
       </div>
     </>
