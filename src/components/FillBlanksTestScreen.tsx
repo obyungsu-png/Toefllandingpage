@@ -5,6 +5,7 @@ import { VolumeControl, useVolumeControl } from './VolumeControl';
 import { ReadingReviewPassage } from './ReadingReviewPassage';
 import { ReadingReviewActions } from './ReadingReviewToolbar';
 import {
+  completeWordsAnswerKey,
   getQuestionRangeLabel,
   isCompleteWordsType,
   isModule2Question,
@@ -110,12 +111,7 @@ const FillBlanksTestScreen: React.FC<FillBlanksTestScreenProps> = ({
 
   // 문제별로 고유한 키 — id/questionNumber 가 둘 다 없거나 겹쳐도 지문 첫 40자
   // 를 조합해 유일성 보장 (Q1-10 과 Q11-20 이 같은 키를 공유하지 않도록).
-  const effectiveQuestionKey = React.useMemo(() => {
-    const q = fillBlanksQuestion;
-    if (!q) return '';
-    const passageFingerprint = String(q.passageText || '').replace(/\s+/g, ' ').trim().slice(0, 40);
-    return `cw::${q.id ?? ''}::${q.questionNumber ?? ''}::${passageFingerprint}`;
-  }, [fillBlanksQuestion]);
+  const effectiveQuestionKey = React.useMemo(() => completeWordsAnswerKey(fillBlanksQuestion), [fillBlanksQuestion]);
 
   // 문제가 변경되면 이전 답을 복원(있으면), 없으면 무조건 초기화.
   // 이전엔 [id, questionNumber] 만 dep 였는데 둘 다 undefined 인 경우

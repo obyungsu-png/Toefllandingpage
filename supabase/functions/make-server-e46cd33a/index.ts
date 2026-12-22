@@ -1688,6 +1688,21 @@ app.post('/make-server-e46cd33a/users/register', async (c) => {
       return c.json({ error: 'Username already taken' }, 400);
     }
 
+    // 로그인 계정을 먼저 만든다. 이미 있는 계정이면 비밀번호를 바꾸지 않고 거절한다.
+    // (본인 확인 없이 비밀번호를 바꾸면 남의 계정을 가져갈 수 있다. 재설정은 관리자만 한다)
+    const { error: createErr } = await supabase.auth.admin.createUser({
+      email: emailLower,
+      password,
+      email_confirm: true,
+    });
+    if (createErr) {
+      if (/already|registered|exists/i.test(createErr.message)) {
+        return c.json({ error: 'Email already registered' }, 400);
+      }
+      console.error('createUser error:', createErr.message);
+      return c.json({ error: 'Registration failed' }, 500);
+    }
+
     // Create user object
     const user = {
       id: `user_${Date.now()}`,
@@ -1702,44 +1717,6 @@ app.post('/make-server-e46cd33a/users/register', async (c) => {
     await kv.set(`user:email:${emailLower}`, user);
     await kv.set(`user:username:${username}`, user);
     await kv.set(`user:id:${user.id}`, user);
-
-    // Supabase Auth 유저 생성 (password + email_confirm) — 가입 후 자동 로그인 지원
-    // 이미 유저가 있으면(과거 이메일 세션 등으로 password 없이 생성됐을 수 있음)
-    // password 를 업데이트해 로그인이 되도록 보정한다.
-    try {
-      const { error: createErr } = await supabase.auth.admin.createUser({
-        email: emailLower,
-        password,
-        email_confirm: true,
-      });
-      if (createErr) {
-        if (/already|registered|exists/i.test(createErr.message)) {
-          // 이미 존재 → 유저 id 조회 후 password 세팅
-          const { data: linkData } = await supabase.auth.admin.generateLink({
-            type: 'magiclink',
-            email: emailLower,
-          });
-          const existingId = linkData?.user?.id;
-          if (existingId) {
-            const { error: updateErr } = await supabase.auth.admin.updateUserById(existingId, {
-              password,
-              email_confirm: true,
-            });
-            if (updateErr) {
-              console.error('updateUserById error (legacy):', updateErr.message);
-            } else {
-              console.log('🔑 Existing Auth user password set:', emailLower);
-            }
-          } else {
-            console.error('Could not resolve existing Auth user id for', emailLower);
-          }
-        } else {
-          console.error('createUser error (legacy):', createErr.message);
-        }
-      }
-    } catch (err) {
-      console.error('Supabase Auth user creation failed (legacy):', err);
-    }
 
     console.log('✅ User registered:', username);
     return c.json({
@@ -1756,86 +1733,11 @@ app.post('/make-server-e46cd33a/users/register', async (c) => {
   }
 });
 
-// Send email verification code via Resend
-app.post('/make-server-e46cd33a/auth/send-email-code', async (c) => {
-  try {
-    const { email } = await c.req.json();
-
-    if (!email) {
-      return c.json({ error: 'Email is required' }, 400);
-    }
-
-    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    if (!emailRegex.test(email)) {
-      return c.json({ error: 'Invalid email format' }, 400);
-    }
-
-    // Backend generates the code (single source of truth)
-    const code = Math.floor(100000 + Math.random() * 900000).toString();
-
-    // Get Resend API key from environment
-    const RESEND_API_KEY = Deno.env.get('RESEND_API_KEY');
-    if (!RESEND_API_KEY) {
-      console.error('RESEND_API_KEY is not configured');
-      return c.json({ error: 'Email service not configured' }, 500);
-    }
-
-    const FROM_EMAIL = Deno.env.get('RESEND_FROM_EMAIL') || 'onboarding@resend.dev';
-    const FROM_NAME = Deno.env.get('RESEND_FROM_NAME') || 'TOEFL ALLMYEXAM';
-
-    // Store the code in KV (5 minutes TTL)
-    await kv.set(`email_code:${email.toLowerCase()}`, {
-      code,
-      expiresAt: Date.now() + 5 * 60 * 1000,
-    });
-
-    // Send via Resend API
-    const resendResponse = await fetch('https://api.resend.com/emails', {
-      method: 'POST',
-      headers: {
-        'Authorization': `Bearer ${RESEND_API_KEY}`,
-        'Content-Type': 'application/json',
-      },
-      body: JSON.stringify({
-        from: `${FROM_NAME} <${FROM_EMAIL}>`,
-        to: [email],
-        subject: '[TOEFL] 이메일 인증 코드',
-        html: `
-          <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 560px; margin: 0 auto; padding: 32px 24px; color: #1a1a1a;">
-            <div style="text-align: center; margin-bottom: 32px;">
-              <h1 style="font-size: 24px; font-weight: 700; color: #005f61; margin: 0;">TOEFL ALLMYEXAM</h1>
-            </div>
-            <div style="background: #f5f7fa; border-radius: 16px; padding: 32px; text-align: center;">
-              <p style="font-size: 16px; color: #4a5568; margin: 0 0 16px 0;">이메일 인증 코드</p>
-              <div style="font-size: 36px; font-weight: 700; letter-spacing: 8px; color: #005f61; padding: 16px 0;">${code}</div>
-              <p style="font-size: 13px; color: #718096; margin: 16px 0 0 0;">이 코드는 5분 후 만료됩니다.</p>
-            </div>
-            <div style="margin-top: 32px; padding-top: 24px; border-top: 1px solid #e2e8f0;">
-              <p style="font-size: 12px; color: #a0aec0; text-align: center; line-height: 1.6; margin: 0;">
-                본인이 요청하지 않은 경우 이 메일을 무시해주세요.<br/>
-                이 메일은 발신 전용입니다.
-              </p>
-            </div>
-          </div>
-        `,
-      }),
-    });
-
-    if (!resendResponse.ok) {
-      const errorText = await resendResponse.text();
-      console.error('Resend API error:', errorText);
-      return c.json({ error: 'Failed to send email', detail: errorText }, 500);
-    }
-
-    const data = await resendResponse.json();
-    console.log('✅ Email sent to', email, '— Resend ID:', data.id);
-    // Return code to frontend so it can verify locally
-    return c.json({ success: true, messageId: data.id, code });
-  } catch (error) {
-    console.error('Send email code error:', error);
-    return c.json({ error: 'Failed to send email code' }, 500);
-  }
-});
+// 이메일 인증번호 발송은 꺼 둔다. 예전에는 번호를 요청한 사람에게 그대로 돌려줘서
+// 이메일 주소만 알면 남의 계정으로 로그인할 수 있었다. 지금 로그인 화면은 이 경로를 쓰지 않는다.
+// 다시 켜려면 번호는 메일로만 보내고, 입력 횟수를 제한해야 한다.
+app.post('/make-server-e46cd33a/auth/send-email-code', (c) =>
+  c.json({ error: '이메일 인증번호 로그인은 지원하지 않아요. 아이디와 비밀번호로 로그인해 주세요.' }, 410));
 
 // Verify email code (optional — frontend can also check, but server-side is more secure)
 app.post('/make-server-e46cd33a/auth/verify-email-code', async (c) => {

@@ -1,14 +1,19 @@
 import { Button } from "./ui/button";
-import { useState, useEffect, useRef } from "react";
+import { useState, useEffect, useMemo, useRef } from "react";
 import { useNavigate, useLocation } from "react-router";
-import { BookOpen, Target, BarChart3, Zap, Play, Hash, Check } from "lucide-react";
+import { BookOpen, Target, BarChart3, Zap, Play, Hash, Check, ListFilter } from "lucide-react";
 // motion removed - using CSS animations
 import { AdModal } from './AdModal';
 import { Advertisement } from './AdManagement';
 import { TrainingInterface } from './TrainingInterface';
 import { LMSContent } from './LMSSection';
 import { TPOTest, TPOQuestion } from './ContentManagement';
-import { isCompleteWordsType, getCompleteWordsBlankCount } from '../utils/readingQuestionUtils';
+import { isCompleteWordsType } from '../utils/readingQuestionUtils';
+import { loadTrainingLog, saveTrainingLog, type TrainingLog } from '../utils/trainingLog';
+import type { BankAccess } from './bank/BankPage';
+import type { SectionName } from './review/reviewModel';
+import { loadType } from './bank/bankStore';
+import { bankTypeOf, dropRepeats, renumber, sample, sampleFirst, shareAudio, solvedKey, toTraining, type TrainingQuestion } from './bank/bankTraining';
 
 // ============================================================================
 // Question Types Data by Subject
@@ -89,6 +94,19 @@ const matchesTrainingQuestionType = (question: TPOQuestion, typeName: string): b
   return qt.includes(target) || target.includes(qt);
 };
 
+/** 한 번 받은 유형은 다시 받지 않는다. 실패하면 다음에 다시 받는다 */
+const bankLoads = new Map<string, Promise<TrainingQuestion[]>>();
+function loadBankQuestions(subject: SectionName, typeName: string): Promise<TrainingQuestion[]> {
+  const key = `${subject}|${typeName}`;
+  let load = bankLoads.get(key);
+  if (!load) {
+    load = loadType(subject, bankTypeOf(typeName)).then(sets => sets.flatMap(toTraining));
+    load.catch(() => bankLoads.delete(key));
+    bankLoads.set(key, load);
+  }
+  return load;
+}
+
 // ============================================================================
 // TrainingSection Component
 // ============================================================================
@@ -104,6 +122,9 @@ interface TrainingSectionProps {
   savedConfig?: any;
   onSaveConfig?: (config: any) => void;
   practiceResults?: any[];
+  /** 문제은행은 수강생만 풀 수 있다 (Test 탭과 같은 검사) */
+  bankAccess?: BankAccess;
+  onUnlockBank?: () => void;
 }
 
 interface ActiveTrainingSession {
@@ -113,6 +134,8 @@ interface ActiveTrainingSession {
   questions: TPOQuestion[];
   startTime: number;
   sessionTitle: string;
+  /** 있으면 모드를 고르지 않고 바로 문제로 들어간다 */
+  startMode?: 'start' | 'review';
 }
 
 export function TrainingSection({ 
@@ -126,6 +149,8 @@ export function TrainingSection({
   savedConfig,
   onSaveConfig,
   practiceResults = [],
+  bankAccess = 'checking',
+  onUnlockBank,
 }: TrainingSectionProps) {
   const navigate = useNavigate();
   const location = useLocation();
@@ -203,28 +228,15 @@ export function TrainingSection({
     </button>
   );
 
-  // Filter tpoTests based on year/month selections
-  const getFilteredTests = (): TPOTest[] => {
-    if (yearFilter === 'all' && monthFilter === 'all') return tpoTests;
-    
-    return tpoTests.filter(test => {
-      if (yearFilter !== 'all') {
-        const y = parseInt(yearFilter);
-        if (!test.year || test.year !== y) return false;
-      }
-      if (monthFilter !== 'all' && test.month) {
-        const m = test.month;
-        if (monthFilter === 'jan-mar' && (m < 1 || m > 3)) return false;
-        if (monthFilter === 'apr-jun' && (m < 4 || m > 6)) return false;
-        if (monthFilter === 'jul-sep' && (m < 7 || m > 9)) return false;
-        if (monthFilter === 'oct-dec' && (m < 10 || m > 12)) return false;
-      } else if (monthFilter !== 'all' && !test.month) {
-        return false;
-      }
-      return true;
-    });
+  /** 고른 연도 · 월에 드는지 */
+  const inPeriod = (year?: number, month?: number): boolean => {
+    if (yearFilter !== 'all' && year !== parseInt(yearFilter)) return false;
+    if (monthFilter === 'all') return true;
+    const first = { 'jan-mar': 1, 'apr-jun': 4, 'jul-sep': 7, 'oct-dec': 10 }[monthFilter];
+    return !!month && month >= first && month <= first + 2;
   };
-  
+  const getFilteredTests = (): TPOTest[] => tpoTests.filter(test => inPeriod(test.year, test.month));
+
   const themeColor = '#2d7a7c';
   
   // Get active advertisements for Training page
@@ -276,81 +288,76 @@ export function TrainingSection({
     return uploadedTrainingFiles.filter(file => file.subcategory === typeId).length;
   };
 
-  // Get questions by difficulty from TPO tests (filtered by year/month)
-  // - 유형 매칭: Complete Words 등 변형 유형 자동 인식 (matchesTrainingQuestionType)
+  // 고른 유형의 문제은행(Test 탭) 문제 — 유형을 골랐을 때 한 번만 내려받는다
+  const typeName: string = selectedQuestionType?.name || '';
+  const bankKey = typeName ? `${selectedSubject}|${typeName}` : '';
+  const [bankPools, setBankPools] = useState<Record<string, TrainingQuestion[] | 'error'>>({});
+  const [bankTry, setBankTry] = useState(0);
+  const bankPool = bankAccess === 'ok' ? bankPools[bankKey] : undefined;
+  useEffect(() => {
+    if (!bankKey || bankAccess !== 'ok') return;
+    let gone = false;
+    loadBankQuestions(selectedSubject as SectionName, typeName)
+      .then(list => { if (!gone) setBankPools(p => ({ ...p, [bankKey]: list })); })
+      .catch(() => { if (!gone) setBankPools(p => ({ ...p, [bankKey]: 'error' })); });
+    return () => { gone = true; };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [bankKey, bankAccess, bankTry]);
+
+  // 고른 유형의 전체 문제: TPO + 문제은행. 겹치는 문제는 TPO 쪽만 남긴다
   // - 난이도: 미기입 문제는 '보통'으로 간주 (normalizeTrainingDifficulty)
-  // - module 정보 제거: 훈련은 단일 모듈로 진행 (엔진이 module 2로 오분류하지 않도록)
-  const getQuestionsByDifficulty = (
-    subject: string,
-    questionTypeName: string,
-    difficulty: '쉬움' | '보통' | '어려움'
-  ): TPOQuestion[] => {
-    const allQuestions: TPOQuestion[] = [];
-    const filteredTests = getFilteredTests();
-
-    filteredTests.forEach(test => {
-      const section = test.sections.find(s => s.sectionType === subject);
-      if (section) {
-        const filteredQuestions = section.questions
-          .filter(q =>
-            matchesTrainingQuestionType(q, questionTypeName) &&
-            normalizeTrainingDifficulty(q.difficulty as string | undefined) === difficulty
-          )
-          .map(q => ({
-            ...q,
-            difficulty: normalizeTrainingDifficulty(q.difficulty as string | undefined),
-            module: undefined,
-            moduleName: undefined,
-          } as TPOQuestion));
-        allQuestions.push(...filteredQuestions);
-      }
+  // - module 정보 제거: 훈련은 단일 모듈로 진행. 유형 이름의 '(Module 2)' 도 떼야 화면에서 빠지지 않는다
+  const pools = useMemo(() => {
+    const out: Record<'쉬움' | '보통' | '어려움', TPOQuestion[]> = { '쉬움': [], '보통': [], '어려움': [] };
+    if (!typeName) return out;
+    const from = new Map<TPOQuestion, string>();
+    const fromTests = getFilteredTests().flatMap(test => {
+      const questions = (test.sections.find(s => s.sectionType === selectedSubject)?.questions || []).filter(q => matchesTrainingQuestionType(q, typeName));
+      const ready = selectedSubject === 'Listening' ? shareAudio(questions) : questions;
+      for (const q of ready) from.set(q, `tpo:${test.testNumber}`);
+      return ready;
     });
-
-    return allQuestions;
-  };
-
-  const getSampledQuestions = (
-    subject: string,
-    questionTypeName: string,
-    difficulty: '쉬움' | '보통' | '어려움',
-    requestedCount: number
-  ) => {
-    const pool = [...getQuestionsByDifficulty(subject, questionTypeName, difficulty)];
-
-    for (let index = pool.length - 1; index > 0; index -= 1) {
-      const randomIndex = Math.floor(Math.random() * (index + 1));
-      [pool[index], pool[randomIndex]] = [pool[randomIndex], pool[index]];
+    const fromBank = Array.isArray(bankPool)
+      ? bankPool.filter(q => inPeriod(Number(q.bankDate?.slice(0, 4)) || undefined, Number(q.bankDate?.slice(5, 7)) || undefined))
+      : [];
+    for (const q of dropRepeats<TPOQuestion>([...fromTests, ...fromBank])) {
+      const difficulty = normalizeTrainingDifficulty(q.difficulty as string | undefined);
+      out[difficulty].push({ ...q, difficulty, questionType: (q.questionType || '').replace(/\s*\(?(?:module|모듈)\s*\d\)?/gi, '').trim(), module: undefined, moduleName: undefined, noteScope: from.get(q) } as TPOQuestion);
     }
+    return out;
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [typeName, selectedSubject, bankPool, tpoTests, yearFilter, monthFilter]);
 
-    // Complete Words는 1개 그룹이 여러 빈칸(보통 10문제)을 포함하므로
-    // 요청 문제 수에 도달할 때까지 그룹을 누적
-    if (questionTypeName.toLowerCase().includes('complete words')) {
-      const selected: TPOQuestion[] = [];
-      let blankTotal = 0;
-      for (const q of pool) {
-        if (blankTotal >= requestedCount) break;
-        selected.push(q);
-        blankTotal += Math.max(1, getCompleteWordsBlankCount(q));
+  // 이 과목에서 푼 기록 — 로그인하면(bankAccess 가 바뀌면) 그 학생의 기록으로 다시 읽는다
+  const [log, setLog] = useState<TrainingLog>({});
+  useEffect(() => {
+    let gone = false;
+    setLog({});
+    loadTrainingLog(selectedSubject).then(l => { if (!gone) setLog(l); }).catch(() => {});
+    return () => { gone = true; };
+  }, [selectedSubject, bankAccess]);
+
+  const [pick, setPick] = useState<'new' | 'wrong' | 'all'>('new');
+  /** 난이도별로 안 푼 문제 · 푼 문제 · 마지막에 틀린 문제 */
+  const solvedPools = useMemo(() => {
+    const split = (list: TPOQuestion[]) => {
+      const fresh: TPOQuestion[] = [], done: TPOQuestion[] = [], wrong: TPOQuestion[] = [];
+      for (const q of list) {
+        const entry = log[solvedKey(q)];
+        (entry ? done : fresh).push(q);
+        if (entry?.[1] === 0) wrong.push(q);
       }
-      return selected;
-    }
-
-    return pool.slice(0, Math.min(requestedCount, pool.length));
-  };
-
-  // Get statistics for difficulty levels
-  const getDifficultyStats = (subject: string, questionTypeName: string) => {
-    return {
-      '쉬움': getQuestionsByDifficulty(subject, questionTypeName, '쉬움').length,
-      '보통': getQuestionsByDifficulty(subject, questionTypeName, '보통').length,
-      '어려움': getQuestionsByDifficulty(subject, questionTypeName, '어려움').length,
+      return { fresh, done, wrong };
     };
-  };
+    return { '쉬움': split(pools['쉬움']), '보통': split(pools['보통']), '어려움': split(pools['어려움']) };
+  }, [pools, log]);
+  const chosen = solvedPools[selectedDifficulty];
+  const available = pick === 'wrong' ? chosen.wrong.length : pools[selectedDifficulty].length;
 
-  const handleStartTraining = () => {
+  const handleStartTraining = (startMode?: 'start' | 'review') => {
     if (!selectedQuestionType) return;
     const totalQuestions = parseInt(selectedQuestionCount, 10) || 0;
-    const sampledQuestions = getSampledQuestions(selectedSubject, selectedQuestionType.name, selectedDifficulty, totalQuestions);
+    const sampledQuestions = renumber(pick === 'new' ? sampleFirst(chosen.fresh, chosen.done, totalQuestions) : sample(pick === 'wrong' ? chosen.wrong : pools[selectedDifficulty], totalQuestions));
 
     if (sampledQuestions.length === 0) {
       return;
@@ -364,6 +371,7 @@ export function TrainingSection({
       questions: sampledQuestions,
       startTime: Date.now(),
       sessionTitle,
+      startMode,
     });
     setShowTrainingInterface(true);
 
@@ -441,6 +449,12 @@ export function TrainingSection({
         resumeIndex={resumeProgress?.currentIndex || 0}
         resumeCorrectCount={resumeProgress?.correctCount || 0}
         resumeAnswers={resumeProgress?.answers || {}}
+        startMode={activeTrainingSession.startMode}
+        log={log}
+        onSolved={solved => {
+          const section = activeTrainingSession.subject;
+          saveTrainingLog(section, solved).then(l => { if (section === selectedSubject) setLog(l); }).catch(() => {});
+        }}
         onComplete={(result) => {
           // 완료 시 localStorage 삭제 + completed 저장
           localStorage.removeItem('training_progress');
@@ -587,6 +601,7 @@ export function TrainingSection({
               <button
                 key={subject}
                 onClick={() => {
+                  setPick('new');
                   handleSubjectChange(subject);
                   setSelectedQuestionType(null);
                 }}
@@ -658,7 +673,7 @@ export function TrainingSection({
                 return (
                   <button
                     key={type.id}
-                    onClick={() => setSelectedQuestionType(type)}
+                    onClick={() => { setSelectedQuestionType(type); setPick('new'); }}
                     className={`inline-flex items-center gap-1.5 rounded-full border px-4 py-2 text-sm font-medium transition-colors ${
                       isSelected
                         ? 'border-[#2d7a7c] bg-[#2d7a7c] text-white'
@@ -696,8 +711,7 @@ export function TrainingSection({
                     { key: '보통' as const, label: '보통' },
                     { key: '어려움' as const, label: '어려움' },
                   ]).map((d) => {
-                    const stats = getDifficultyStats(selectedSubject, selectedQuestionType.name);
-                    const questionCount = stats[d.key];
+                    const questionCount = pools[d.key].length;
                     const isActive = selectedDifficulty === d.key;
 
                     return (
@@ -712,11 +726,41 @@ export function TrainingSection({
                       >
                         {d.label}
                         <span className={`text-xs ${isActive ? 'text-white/80' : 'text-gray-400'}`}>
-                          {questionCount}문제
+                          {questionCount}문제{solvedPools[d.key].done.length > 0 && ` · 푼 문제 ${solvedPools[d.key].done.length}`}
                         </span>
                       </button>
                     );
                   })}
+                </div>
+              </div>
+
+              {/* 풀 문제 고르기 */}
+              <div className="p-5">
+                <div className="flex items-center gap-2 mb-3">
+                  <ListFilter className="w-4 h-4 text-[#2d7a7c]" />
+                  <span className="text-sm font-semibold text-gray-800">풀 문제</span>
+                </div>
+                <div className="flex flex-wrap gap-2">
+                  {([
+                    { key: 'new' as const, label: '안 푼 문제 먼저', count: chosen.fresh.length },
+                    // 쓰기 서술형과 말하기는 자동 채점이 없어 틀린 문제를 가릴 수 없다
+                    ...(selectedSubject === 'Speaking' || /email|discussion/i.test(typeName) ? [] : [{ key: 'wrong' as const, label: '틀린 문제만', count: chosen.wrong.length }]),
+                    { key: 'all' as const, label: '전체에서 섞어서', count: pools[selectedDifficulty].length },
+                  ]).map(p => (
+                    <button
+                      key={p.key}
+                      aria-pressed={pick === p.key}
+                      onClick={() => setPick(p.key)}
+                      className={`inline-flex items-center gap-1.5 rounded-full border px-4 py-2 text-sm font-medium transition-colors ${
+                        pick === p.key
+                          ? 'border-[#2d7a7c] bg-[#2d7a7c] text-white'
+                          : 'border-gray-200 bg-white text-gray-600 hover:border-[#2d7a7c]/50 hover:text-[#2d7a7c]'
+                      }`}
+                    >
+                      {p.label}
+                      <span className={`text-xs ${pick === p.key ? 'text-white/80' : 'text-gray-400'}`}>{p.count}문제</span>
+                    </button>
+                  ))}
                 </div>
               </div>
 
@@ -754,7 +798,7 @@ export function TrainingSection({
               {/* 안내 + 시작 버튼 */}
               <div className="p-5 space-y-3">
                 {(() => {
-                  const availableQuestions = getQuestionsByDifficulty(selectedSubject, selectedQuestionType.name, selectedDifficulty).length;
+                  const availableQuestions = available;
                   const hasQuestions = availableQuestions > 0;
                   return (
                     <div className={`flex items-start gap-2 rounded-lg px-4 py-3 text-xs leading-5 ${
@@ -764,20 +808,46 @@ export function TrainingSection({
                       <span>
                         {hasQuestions
                           ? `${selectedSubject} · ${selectedQuestionType.name} · ${selectedDifficulty} 기준으로 ${availableQuestions}개의 실전형 문제가 연동되어 있습니다.`
+                          : pick === 'wrong' && pools[selectedDifficulty].length > 0
+                          ? '이 난이도에는 마지막에 틀린 문제가 없어요. 다른 난이도나 "안 푼 문제 먼저"를 골라 보세요.'
                           : '현재 선택(유형 · 난이도 · 연도/월) 기준으로 연동된 문제가 없습니다. 난이도를 바꾸거나, 상단 Year/Month 필터를 "전체"로 넓혀보세요.'}
                       </span>
                     </div>
                   );
                 })()}
 
+                {bankPool === 'error' ? (
+                  <p className="text-xs text-amber-700" role="alert">
+                    Test 탭 문제를 불러오지 못했어요.{' '}
+                    <button type="button" className="font-semibold underline" onClick={() => { setBankPools(({ [bankKey]: _, ...rest }) => rest); setBankTry(n => n + 1); }}>다시 불러오기</button>
+                  </p>
+                ) : bankAccess === 'checking' || (bankAccess === 'ok' && !bankPool) ? (
+                  <p className="text-xs text-gray-500" role="status">Test 탭 문제를 불러오는 중이에요. 지금 시작하면 TPO 문제만 나와요.</p>
+                ) : bankAccess !== 'ok' && (
+                  <p className="text-xs text-gray-600">
+                    {bankAccess === 'error' ? '수강 정보를 확인하지 못해 Test 탭 문제가 빠져 있어요.' : 'Test 탭 문제는 수강생만 풀 수 있어서 빠져 있어요.'}{' '}
+                    {onUnlockBank && <button type="button" className="font-semibold text-[#2d7a7c] underline" onClick={onUnlockBank}>{bankAccess === 'login' ? '로그인' : bankAccess === 'code' ? '활성화 코드 넣기' : '다시 확인'}</button>}
+                  </p>
+                )}
+
                 <button
-                  onClick={handleStartTraining}
-                  disabled={getQuestionsByDifficulty(selectedSubject, selectedQuestionType.name, selectedDifficulty).length === 0}
+                  // 듣기는 모드를 고르거나 안내를 듣지 않고 바로 첫 녹음으로 들어간다
+                  onClick={() => handleStartTraining(selectedSubject === 'Listening' ? 'start' : undefined)}
+                  disabled={available === 0}
                   className="flex w-full items-center justify-center gap-2 rounded-lg bg-[#2d7a7c] px-6 py-3 text-white transition-colors hover:bg-[#256668] active:bg-[#1e5557] disabled:cursor-not-allowed disabled:bg-slate-300"
                 >
                   <Play className="h-4 w-4 fill-white" />
                   <span className="text-sm font-semibold">Start Training</span>
                 </button>
+                {selectedSubject === 'Listening' && (
+                  <button
+                    onClick={() => handleStartTraining('review')}
+                    disabled={available === 0}
+                    className="flex w-full items-center justify-center rounded-lg border border-[#2d7a7c] px-6 py-2.5 text-sm font-semibold text-[#2d7a7c] transition-colors hover:bg-[#f7fbfb] disabled:cursor-not-allowed disabled:border-slate-300 disabled:text-slate-400"
+                  >
+                    복습 모드로 시작
+                  </button>
+                )}
               </div>
             </>
           )}

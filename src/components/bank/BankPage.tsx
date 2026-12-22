@@ -1,8 +1,8 @@
 /** Test 탭: 실제 시험 문제은행. 왼쪽에서 영역 · 유형 · 날짜 · 제목으로 고르고 오른쪽에서 바로 푼다 */
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowLeft, ChevronDown, ChevronRight, Lock, Moon, PanelLeftClose, PanelLeftOpen, Pencil, Search, Sun, Upload } from 'lucide-react';
+import { ArrowLeft, ChevronRight, Lock, Moon, PanelLeftClose, PanelLeftOpen, Pencil, Search, Sun, Upload } from 'lucide-react';
 import { SECTIONS, type SectionName } from '../review/reviewModel';
-import { cachedIndex, loadIndex, shownTitle, TYPES, type BankMeta } from './bankStore';
+import { cachedIndex, loadIndex, SHORT_TYPES, shownTitle, TYPES, type BankMeta } from './bankStore';
 import { BankPractice } from './BankPractice';
 import { BankEdit, BankUpload } from './BankUpload';
 import '../review/tpoReview.css';
@@ -112,13 +112,11 @@ export default function BankPage({ isAdmin, onAdmin, access, accessReason, onUnl
         <aside className="qb-list" aria-label="문제 목록">
           <div className="qb-filter">
             <label className="qb-search"><Search size={16} /><input type="search" value={query} placeholder="제목 · 날짜 검색" aria-label="제목이나 날짜 검색" onChange={e => { setQuery(e.target.value); setToggled({}); }} /></label>
-            <label className={`qb-type${type ? ' on' : ''}`}>
-              <span>유형</span>
-              <select value={type} onChange={e => { setType(e.target.value); setToggled({}); }}>
-                {['', ...TYPES[section]].map(t => <option key={t} value={t}>{t || '전체'}{sets ? ` (${t ? found.filter(s => s.type === t).length : found.length})` : ''}</option>)}
-              </select>
-              <ChevronDown size={17} />
-            </label>
+            <div className="qb-types" role="group" aria-label="유형">
+              {['', ...TYPES[section]].map((t, i) => (
+                <button key={t} type="button" aria-pressed={t === type} aria-label={t || '전체'} title={t || undefined} onClick={() => { setType(t); setToggled({}); }}>{t ? SHORT_TYPES[section][i - 1] : '전체'}</button>
+              ))}
+            </div>
           </div>
           <div className="qb-scroll" ref={list}>
             {!sets && <p className="qb-empty">목록을 불러오는 중이에요.</p>}
@@ -132,7 +130,7 @@ export default function BankPage({ isAdmin, onAdmin, access, accessReason, onUnl
             ))}
           </div>
           <div className="qb-foot">
-            <span>{shown.length}세트 · {total}문제</span>
+            <span>{(isAdmin || !!query) && `${shown.length}세트 · ${total}문제`}</span>
             {isAdmin ? <button type="button" className="tr-btn primary" onClick={() => setUpload(true)}><Upload size={15} />자료 올리기</button>
               : <button type="button" className="qb-admin" onClick={onAdmin}><Lock size={13} />관리자</button>}
           </div>

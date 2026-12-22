@@ -7,9 +7,8 @@
 .qb-list{display:flex;flex-direction:column;height:var(--qb-h);min-width:0;background:var(--surface);border-right:1px solid var(--line)}
 .qb-filter{display:grid;gap:8px;padding:14px 16px;border-bottom:1px solid var(--line)}
 .qb-search{display:flex;align-items:center;gap:8px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--muted)}.qb-search:focus-within{border-color:var(--accent)}.qb-search input{flex:1;min-width:0;height:40px;border:0;background:none;outline:none;color:var(--ink);font-size:15px}
-/* 고르는 칸 전체가 눌린다. 유형을 고르면 색이 바뀌어 걸러진 상태가 보인다 */
-.qb-type{position:relative;display:flex;align-items:center;height:42px;border:1px solid var(--line);border-radius:10px;background:var(--surface)}.qb-type:hover,.qb-type:focus-within{border-color:var(--accent)}.qb-type.on{border-color:var(--accent);background:var(--soft)}
-.qb-type span{position:absolute;left:12px;font-size:13.5px;color:var(--muted);pointer-events:none}.qb-type svg{position:absolute;right:12px;color:var(--muted);pointer-events:none}.qb-type select{appearance:none;width:100%;height:100%;padding:0 36px 0 50px;border:0;border-radius:10px;outline:none;background:none;font-size:15px;font-weight:600;color:var(--ink);cursor:pointer}.qb-type.on select,.qb-type.on svg{color:var(--accent)}.qb-type option{background:var(--surface);color:var(--ink);font-weight:400}
+/* 유형 탭: 한 줄에 모두 보이고, 고른 것만 떠 보인다. 큰 개수는 부담스러워 적지 않는다 */
+.qb-types{display:flex;gap:2px;padding:3px;border-radius:10px;background:var(--bg)}.qb-types button{flex:1 1 auto;min-width:0;height:36px;padding:0 6px;border-radius:8px;font-size:14px;font-weight:600;white-space:nowrap;color:var(--muted)}.qb-types button:hover{color:var(--accent)}.qb-types [aria-pressed='true']{background:var(--surface);color:var(--accent);box-shadow:0 1px 3px rgb(0 0 0/.14)}
 .qb-scroll{position:relative;flex:1;min-height:0;overflow-y:auto;padding:8px}
 .qb-date{display:flex;align-items:center;gap:7px;width:100%;padding:9px 8px;border-radius:8px;font-size:14px;color:var(--muted);font-variant-numeric:tabular-nums}.qb-date b{color:var(--ink)}.qb-date:hover{background:var(--bg)}.qb-date svg{transition:transform .15s}.qb-date[aria-expanded='true'] svg{transform:rotate(90deg)}
 .qb-item{display:flex;align-items:stretch}.qb-open{flex:1;min-width:0;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 12px 8px 26px;border-radius:9px;text-align:left}.qb-open:hover{background:var(--bg)}.qb-open[aria-current='true']{background:var(--soft)}.qb-open[aria-current='true'] .qb-name{color:var(--accent);font-weight:600}
@@ -42,7 +41,7 @@
  .qb-top{padding:12px}.qb-top h1{font-size:18px}.qb-sections{width:100%}.qb-sections button{flex:1;padding:8px 0;font-size:14px}
  .qb-body{display:block}.qb-list{height:auto;min-height:60vh;border-right:0;padding-bottom:70px}.qb-main{display:none;height:auto;overflow:visible;padding:12px 12px 90px}.qb.reading .qb-list{display:none}.qb.reading .qb-main{display:flex}.qb-back{display:inline-flex;align-self:flex-start}
  .qb.reading .qb-main{padding:12px 12px 150px}.qb:not(.reading) .qb-tools{display:none}.qb-tools>.fixed{right:10px;bottom:74px}
- .qb-type{height:46px}.qb-open{min-height:46px}.qb-pencil{width:44px}.qb-card{padding:18px 16px}.qb-task{flex-direction:column;gap:8px}
+ .qb-types button{height:42px;font-size:15px}.qb-open{min-height:46px}.qb-pencil{width:44px}.qb-card{padding:18px 16px}.qb-task{flex-direction:column;gap:8px}
 }
 /* 관리자: 사진 · 문장 편집 */
 .qb-photo-edit{display:grid;gap:10px;justify-items:start}.qb-photo-edit img{max-width:min(320px,100%);max-height:200px;border-radius:10px;border:1px solid var(--line);object-fit:contain;background:var(--bg)}

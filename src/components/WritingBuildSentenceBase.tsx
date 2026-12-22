@@ -22,6 +22,10 @@ export interface WritingBuildSentenceProps {
 
 interface WritingBuildSentenceBaseProps extends WritingBuildSentenceProps {
   questionNumber: number;
+  /** 'Question 1 of N' 의 N. 시험은 늘 10 */
+  totalQuestions?: number;
+  /** 정답에 쓰이지 않는 단어 — 단어 은행에만 보이고 빈칸은 만들지 않는다 */
+  extraWords?: string[];
   slotCount: number;
 }
 
@@ -39,6 +43,8 @@ export function WritingBuildSentenceBase({
   questionNumber,
   slotCount,
   correctAnswer,
+  totalQuestions = 10,
+  extraWords = [],
 }: WritingBuildSentenceBaseProps) {
   const sourceWords = words || [];
 
@@ -90,7 +96,7 @@ export function WritingBuildSentenceBase({
 
   // 슬롯(빈칸)은 prefilled 를 제외한 순서 — 힌트 빈칸 포함
   const slotDefs = parsedWords.filter(w => w.kind !== 'prefilled');
-  const draggableWords = parsedWords.filter(w => w.kind === 'draggable').map(w => w.text);
+  const draggableWords = [...parsedWords.filter(w => w.kind === 'draggable').map(w => w.text), ...extraWords];
   const effectiveSlotCount = slotDefs.length; // blanks = hint + draggable words
   const isHintSlot = (index: number) => slotDefs[index]?.kind === 'hint';
 
@@ -310,7 +316,7 @@ export function WritingBuildSentenceBase({
         {/* 모바일: 질문 번호 + 시간만 간결하게 상단 오른쪽 */}
         <div className="md:hidden flex items-center gap-2.5 text-white/95">
           <span className="text-[11px] font-['Inter',_sans-serif] font-semibold tabular-nums">
-            Q{questionNumber}/10
+            Q{questionNumber}/{totalQuestions}
           </span>
           {showTime && (
             <span className="text-[11px] font-['Inter',_sans-serif] font-semibold tabular-nums">
@@ -337,7 +343,7 @@ export function WritingBuildSentenceBase({
       <div className="hidden md:block bg-white border-b border-gray-300">
         <div className="px-8 py-3 flex items-center justify-between">
           <div className="text-gray-700 font-['Inter',_sans-serif] font-bold">
-            Writing | Question {questionNumber} of 10
+            Writing | Question {questionNumber} of {totalQuestions}
           </div>
           <div className="flex items-center gap-4">
             {showTime && (

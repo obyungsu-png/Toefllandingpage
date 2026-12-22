@@ -94,6 +94,7 @@ import { ShareConfig } from './components/ShareSettings';
 import { ReadDailyLifeTemplates, renderDailyLifePassage } from './components/ReadDailyLifeTemplates';
 import { isContentLocked } from './utils/subscriptionUtils';
 import { SERVER_BASE_URL, getServerHeaders } from './utils/apiConfig';
+import { loadResults, newResultId, removeResults, saveResult } from './utils/resultStore';
 import { idbCacheGet, idbCacheSet, fetchTpoTests, takeTpoPrefetch } from './utils/listCache';
 import { isMobileViewport, hideMobileBrowserChrome, restoreBrowserChrome } from './utils/fullscreen';
 import { preloadAllMedia, getCacheStats } from './utils/mediaCache';
@@ -615,10 +616,8 @@ function AppContent() {
   });
   const skipReportsSaveRef = React.useRef(false);
   const skipStudentsSaveRef = React.useRef(false);
-  const skipTestResultsSaveRef = React.useRef(false);
-  // 서버에서 로드된 test-results 의 초기 개수 — 이후 저장 시 급격한 축소가 발생하면
-  // 데이터 유실 신호로 경고 및 localStorage 백업으로 복구 가능.
-  const loadedTestResultsCountRef = React.useRef<number>(-1);
+  // 방금 끝낸 시험 — AI 채점 점수를 붙일 결과
+  const lastResultIdRef = React.useRef('');
   const TEST_RESULTS_BACKUP_KEY = 'amx_test_results_backup_v1';
   const skipQuestionTypesConfigSaveRef = React.useRef(false);
   const skipTrainingConfigSaveRef = React.useRef(false);
@@ -808,48 +807,6 @@ function AppContent() {
     scheduleDebouncedSave('students', saveStudents);
   }, [students, isLoadingData, dataLoadedSuccessfully]);
 
-  // Save test results to Supabase whenever they change
-  useEffect(() => {
-    if (isLoadingData || !dataLoadedSuccessfully || consumeInitialSyncSkip(skipTestResultsSaveRef)) return;
-
-    // 안전장치 — 갑작스러운 대량 축소(≥30% 감소 + 5개 이상 유실)는 잠재적 데이터 유실 신호.
-    // 초기 로드 수(loadedTestResultsCountRef) 대비 지금 상태가 급감했으면 저장을 건너뛰고
-    // localStorage 백업을 참조해 복구 안내.
-    const loaded = loadedTestResultsCountRef.current;
-    if (loaded > 5 && testResults.length < loaded && (loaded - testResults.length) / loaded >= 0.3) {
-      console.error(
-        `⚠️ [history] test-results 급감 감지 (loaded=${loaded} → now=${testResults.length}). 저장 건너뜀 — 유실 방지.`,
-        `복구가 필요하면 localStorage["${TEST_RESULTS_BACKUP_KEY}"] 확인.`
-      );
-      return;
-    }
-
-    const saveTestResults = async () => {
-      try {
-        const res = await fetch(
-          `${SERVER_BASE_URL}/test-results`,
-          {
-            method: 'POST',
-            headers: {
-              ...getServerHeaders(),
-              'Content-Type': 'application/json'
-            },
-            body: JSON.stringify(testResults)
-          }
-        );
-        if (!res.ok) console.error(`❌ Error saving Test Results: ${res.status}`);
-        else {
-          // 성공 시 baseline + localStorage 백업 갱신 (다음 앱 로드 시 서버 오류에 대비)
-          loadedTestResultsCountRef.current = testResults.length;
-          try { localStorage.setItem(TEST_RESULTS_BACKUP_KEY, JSON.stringify(testResults)); } catch { /* quota */ }
-        }
-      } catch (error) {
-        console.error('❌ Error saving Test Results:', error);
-      }
-    };
-
-    scheduleDebouncedSave('testresults', saveTestResults);
-  }, [testResults, isLoadingData, dataLoadedSuccessfully]);
 
   // Footer auto-hide on scroll
   useEffect(() => {
@@ -1127,11 +1084,9 @@ function AppContent() {
 
         // Batch 1c: ALWAYS preload test-results on app start (prevent History overwrite by empty state)
         try {
-          const resultsRes = await fetchSupabaseJson('test-results');
+          const resultsRes = await loadResults<TestResult>('test-results').catch(() => null);
           if (Array.isArray(resultsRes)) {
-            skipTestResultsSaveRef.current = true;
             setTestResults(resultsRes);
-            loadedTestResultsCountRef.current = resultsRes.length;
             // 로컬 백업 저장 — 서버 유실 시 콘솔에서 수동 복구 가능
             try { localStorage.setItem(TEST_RESULTS_BACKUP_KEY, JSON.stringify(resultsRes)); } catch { /* quota */ }
             setDeferredLoadStatus(prev => ({ ...prev, history: 'loaded' }));
@@ -1142,9 +1097,7 @@ function AppContent() {
               const backup = JSON.parse(localStorage.getItem(TEST_RESULTS_BACKUP_KEY) || '[]');
               if (Array.isArray(backup) && backup.length > 0) {
                 console.warn(`[history] 서버 응답 오류 → localStorage 백업 ${backup.length}개로 복구`);
-                skipTestResultsSaveRef.current = true;
                 setTestResults(backup);
-                loadedTestResultsCountRef.current = backup.length;
                 anySuccess = true;
               }
             } catch { /* corrupt backup */ }
@@ -1256,12 +1209,11 @@ function AppContent() {
 
         if (target === 'history') {
           const [resultsRes, reportsRes] = await Promise.allSettled([
-            fetchSupabaseJson('test-results'),
+            loadResults<TestResult>('test-results'),
             fetchSupabaseJson('reports')
           ]);
 
           if (resultsRes.status === 'fulfilled' && Array.isArray(resultsRes.value)) {
-            skipTestResultsSaveRef.current = true;
             setTestResults(resultsRes.value);
             loadedAnything = true;
           }
@@ -1276,7 +1228,7 @@ function AppContent() {
         if (target === 'questionTypes') {
           const [configRes, resultsRes] = await Promise.allSettled([
             fetchSupabaseJson('question-types-config'),
-            fetchSupabaseJson('question-types-results')
+            loadResults('question-types-results')
           ]);
 
           if (configRes.status === 'fulfilled' && configRes.value) {
@@ -1294,7 +1246,7 @@ function AppContent() {
         if (target === 'training') {
           const [configRes, resultsRes] = await Promise.allSettled([
             fetchSupabaseJson('training-config'),
-            fetchSupabaseJson('training-results')
+            loadResults('training-results')
           ]);
 
           if (configRes.status === 'fulfilled' && configRes.value) {
@@ -1440,44 +1392,10 @@ function AppContent() {
   }, [trainingConfig, isLoadingData, dataLoadedSuccessfully]);
 
   // Save Training Result to Supabase (single append)
-  const saveTrainingResultToSupabase = async (result: any) => {
-    try {
-      const res = await fetch(
-        `${SERVER_BASE_URL}/training-results`,
-        {
-          method: 'POST',
-          headers: {
-            ...getServerHeaders(),
-            'Content-Type': 'application/json'
-          },
-          body: JSON.stringify(result)
-        }
-      );
-      if (!res.ok) console.error(`❌ Error saving Training Result: ${res.status}`);
-    } catch (error) {
-      console.error('❌ Error saving Training Result:', error);
-    }
-  };
+  const saveTrainingResultToSupabase = (result: any) => saveResult('training-results', result);
 
   // Save Question Types Result to Supabase (single append)
-  const saveQuestionTypesResultToSupabase = async (result: any) => {
-    try {
-      const res = await fetch(
-        `${SERVER_BASE_URL}/question-types-results`,
-        {
-          method: 'POST',
-          headers: {
-            ...getServerHeaders(),
-            'Content-Type': 'application/json'
-          },
-          body: JSON.stringify(result)
-        }
-      );
-      if (!res.ok) console.error(`❌ Error saving Question Types Result: ${res.status}`);
-    } catch (error) {
-      console.error('❌ Error saving Question Types Result:', error);
-    }
-  };
+  const saveQuestionTypesResultToSupabase = (result: any) => saveResult('question-types-results', result);
 
   // LMS Handlers
   const handleAddLMSContent = (content: LMSContent) => {
@@ -1777,6 +1695,10 @@ function AppContent() {
     if (studentToDelete?.name) {
       const name = studentToDelete.name;
       setTestResults(prev => prev.filter(r => r.ownerName !== name));
+      // 화면에 없는 최근 결과까지 지우도록 서버 목록을 다시 읽는다
+      loadResults<TestResult>('test-results')
+        .then(all => removeResults('test-results', all.filter(r => r.ownerName === name).map(r => String(r.id))))
+        .catch(e => { console.error('❌ 학생 결과 삭제 실패:', e); toast.error('학생의 시험 기록을 지우지 못했어요. 다시 시도해 주세요.'); });
       // 단어 시험 점수도 학생과 함께 제거
       setVocabularyScores(prev => prev.filter((v: any) => v.studentName !== name && v.ownerName !== name));
       // 로컬 오답 노트·읽기 진행 등도 삭제 (학생 이름 스코프)
@@ -1810,7 +1732,7 @@ function AppContent() {
   // Test Result Handlers
   const handleAddTestResult = (result: Omit<TestResult, 'id'>) => {
     const newResult: TestResult = {
-      id: Date.now().toString(),
+      id: newResultId(),
       // Auto-attach ownership so each student sees only their own results
       ownerId: loggedInUserName || undefined,
       ownerName: loggedInUserName || undefined,
@@ -1818,22 +1740,24 @@ function AppContent() {
       testNumber: result.testNumber ?? currentTest?.tpoNumber,
       ...result
     };
+    lastResultIdRef.current = newResult.id;
     setTestResults(prev => [newResult, ...prev]); // Add to beginning for latest first
+    void saveResult('test-results', newResult);
   };
 
   // AI 채점 결과를 가장 최근 TestResult에 추가 저장
   const handleSaveAiScore = (aiScore: number, feedback: string, bandScore: number) => {
-    setTestResults(prev => {
-      if (prev.length === 0) return prev;
-      const updated = [...prev];
-      updated[0] = {
-        ...updated[0],
+    // 방금 끝낸 시험을 찾는다. 목록 맨 앞이라고 정하면 다른 학생의 결과에 점수가 붙을 수 있다
+    const target = testResults.find(r => r.id === lastResultIdRef.current) || testResults.find(r => !!loggedInUserName && r.ownerName === loggedInUserName);
+    if (!target) return;
+    const scored: TestResult = {
+      ...target,
         // 구조화된 AI 점수 필드 (History 점수 카드에서 바로 표시)
         aiScore,
         aiBandScore: bandScore,
         aiFeedback: feedback,
         wrongAnswers: [
-          ...(updated[0].wrongAnswers || []),
+          ...(target.wrongAnswers || []),
           {
             questionId: 'ai-feedback',
             questionText: `AI 채점 점수 (Raw: ${aiScore}/30, Band: ${bandScore})`,
@@ -1843,10 +1767,10 @@ function AppContent() {
           }
         ],
         // 점수를 AI 기준으로 보정 (Raw 15~27 → 정답률 보정)
-        score: Math.max(updated[0].score || 0, Math.round((aiScore / 30) * 100)),
-      };
-      return updated;
-    });
+        score: Math.max(target.score || 0, Math.round((aiScore / 30) * 100)),
+    };
+    setTestResults(prev => prev.map(r => (r.id === target.id ? scored : r)));
+    void saveResult('test-results', scored);
   };
 
   const saveSectionResultToHistory = (
@@ -2204,7 +2128,7 @@ function AppContent() {
       timeSpent: result.timeSpent ?? 0,
     };
     const newResult = {
-      id: Date.now().toString(),
+      id: newResultId(),
       ...normalizedResult,
       savedAt: new Date().toISOString(),
       source: 'training'
@@ -2218,7 +2142,7 @@ function AppContent() {
   // Question Types Result Handler - saves to both local state and Supabase
   const handleAddQuestionTypesResult = (result: any) => {
     const newResult = {
-      id: Date.now().toString(),
+      id: newResultId(),
       ...result,
       savedAt: new Date().toISOString(),
       source: 'questionTypes'
@@ -2428,11 +2352,11 @@ function AppContent() {
     invalidateUserProfileCache(); // 프로필 캐시도 함께 무효화
   };
 
-  // 문제은행(Test 탭)은 수강생만 풀 수 있다. TPO 와 같은 검사(로그인 + 수강 기간 + 기기)를 쓴다
+  // 문제은행(Test 탭 · 전문훈련)은 수강생만 풀 수 있다. TPO 와 같은 검사(로그인 + 수강 기간 + 기기)를 쓴다
   const [bankAccess, setBankAccess] = useState<BankAccess>('checking');
   const [bankAccessTry, setBankAccessTry] = useState(0);
   useEffect(() => {
-    if (activeTab !== 'Test') return;
+    if (activeTab !== 'Test' && activeTab !== 'Training') return;
     if (isPasswordCorrect) { setBankAccess('ok'); return; }
     let gone = false;
     setBankAccess('checking');
@@ -8378,6 +8302,8 @@ function AppContent() {
             savedConfig={trainingConfig}
             onSaveConfig={setTrainingConfig}
             practiceResults={trainingResults}
+            bankAccess={bankAccess}
+            onUnlockBank={unlockBank}
           />
         </Suspense>
       )}
@@ -8489,8 +8415,10 @@ function AppContent() {
               setLoginFormKey(prev => prev + 1);
             }}
             onDeleteResult={(resultId) => {
-              setTestResults(prev => prev.filter(r => r.id !== resultId));
-              toast.success('기록이 삭제되었습니다.');
+              removeResults('test-results', [String(resultId)]).then(() => {
+                setTestResults(prev => prev.filter(r => r.id !== resultId));
+                toast.success('기록이 삭제되었습니다.');
+              }).catch(e => { console.error('❌ 기록 삭제 실패:', e); toast.error('기록을 지우지 못했어요. 다시 시도해 주세요.'); });
             }}
             isAdmin={isPasswordCorrect}
           />

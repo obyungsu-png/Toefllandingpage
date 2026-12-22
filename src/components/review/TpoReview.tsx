@@ -11,7 +11,7 @@ import { ToeflAiWidget } from '../ToeflAiWidget';
 import { tutorQuestionsFor } from '../../utils/tutorQuestions';
 import { Choices, Essay, LETTERS, Material, Script, Sentence, Speak } from './ReviewParts';
 import { InkLayer, usePenLive, type InkPage } from './InkLayer';
-import { buildReview, isOpen, notesOf, rightCount, splitExplanation, tally, vocabOf, type Progress, type Rec, type ReviewItem, type SectionName } from './reviewModel';
+import { buildReview, hashOf, isOpen, notesOf, rightCount, splitExplanation, tally, vocabOf, type Progress, type Rec, type ReviewItem, type SectionName } from './reviewModel';
 import { strategyOf } from './strategy';
 import { applyNotes, useReviewNotes } from './reviewNotes';
 import './tpoReview.css';
@@ -36,14 +36,16 @@ interface TpoReviewProps {
   bank: 'tpo' | 'test' | 'training';
   initialSection: SectionName;
   onExit: () => void;
+  /** 전문훈련에서 고른 문제를 풀 때. 푼 기록은 이 화면 대신 훈련 기록에 남긴다 */
+  training?: { scopes: string[]; past: (it: ReviewItem) => string; onItemDone: (it: ReviewItem, rec: Rec) => void };
 }
 
-export function TpoReview({ test, title, bank, initialSection, onExit }: TpoReviewProps) {
+export function TpoReview({ test, title, bank, initialSection, onExit, training }: TpoReviewProps) {
   const saveKey = `tpo-review:${bank}:${test.testNumber}`, inkKey = `tpo-review-ink:${bank}:${test.testNumber}`;
   const sections = useMemo(() => buildReview(test), [test]);
-  const notes = useReviewNotes(test.testNumber != null ? `${bank}:${test.testNumber}` : null);
-  const [progress, setProgress] = useState<Progress>(() => load(saveKey, { p: {} as Progress }).p || {});
-  const [places, setPlaces] = useState<Partial<Record<SectionName, string>>>(() => load(saveKey, { at: {} } as { at: Partial<Record<SectionName, string>> }).at || {});
+  const notes = useReviewNotes(training ? training.scopes : test.testNumber != null ? `${bank}:${test.testNumber}` : null);
+  const [progress, setProgress] = useState<Progress>(() => (training ? {} : load(saveKey, { p: {} as Progress }).p || {}));
+  const [places, setPlaces] = useState<Partial<Record<SectionName, string>>>(() => (training ? {} : load(saveKey, { at: {} } as { at: Partial<Record<SectionName, string>> }).at || {}));
   const [ink, setInk] = useState<Record<string, InkPage>>(() => load(inkKey, {}));
   const [secName, setSecName] = useState<SectionName>(initialSection);
   const [dark, setDark] = useState(() => localStorage.getItem('tpo-review-dark') === '1');
@@ -55,7 +57,11 @@ export function TpoReview({ test, title, bank, initialSection, onExit }: TpoRevi
   const [ask, setAsk] = useState<string>();
   const root = useRef<HTMLDivElement>(null);
 
-  useEffect(() => { store(saveKey, { p: progress, at: places }); }, [saveKey, progress, places]);
+  const onItemDone = training?.onItemDone;
+  useEffect(() => {
+    if (!onItemDone) { store(saveKey, { p: progress, at: places }); return; }
+    for (const s of sections) for (const x of s.items) if (progress[x.key]?.done) onItemDone(x, progress[x.key]);
+  }, [saveKey, progress, places, sections, onItemDone]);
   useEffect(() => { store(inkKey, ink); }, [inkKey, ink]);
   useEffect(() => { localStorage.setItem('tpo-review-dark', dark ? '1' : '0'); }, [dark]);
   useEffect(() => {
@@ -128,7 +134,7 @@ export function TpoReview({ test, title, bank, initialSection, onExit }: TpoRevi
           <div className="tr-head"><button type="button" className="tr-btn" onClick={onExit}><ArrowLeft size={16} />나가기</button><h1>{title}</h1></div>
           <div className="tr-actions">
             <span className="tr-score">{KO[sec.name]} · 맞힌 문제 <b>{count.ok}</b> / {count.total} (푼 문제 {count.done})</span>
-            <div className="tr-pdf">
+            {!training && <div className="tr-pdf">
               <button type="button" className="tr-btn" aria-expanded={pdfOpen} onClick={() => setPdfOpen(!pdfOpen)}><FileText size={16} />PDF<ChevronDown size={14} /></button>
               {pdfOpen && (
                 <div className="tr-menu">
@@ -137,21 +143,21 @@ export function TpoReview({ test, title, bank, initialSection, onExit }: TpoRevi
                   <button type="button" onClick={() => savePdf('standard')}><b>전체 문제지</b><small>모든 영역</small></button>
                 </div>
               )}
-            </div>
+            </div>}
             <button type="button" className="tr-btn icon" title={dark ? '밝은 화면' : '어두운 화면'} aria-label={dark ? '밝은 화면' : '어두운 화면'} onClick={() => setDark(!dark)}>{dark ? <Sun size={17} /> : <Moon size={17} />}</button>
             <button type="button" className="tr-btn icon" title="이 영역 다시 풀기" aria-label="이 영역 다시 풀기" disabled={!sec.items.some(x => progress[x.key])} onClick={() => setTab('reset')}><RotateCcw size={17} /></button>
             <button type="button" className="tr-btn" onClick={() => setTab('book')}><BookOpen size={16} />단어장</button>
           </div>
         </div>
 
-        <div className="tr-sets" role="navigation" aria-label="영역">
+        {!training && <div className="tr-sets" role="navigation" aria-label="영역">
           {sections.map(s => { const c = tally(s.items, progress); return (
             <button key={s.name} type="button" className="tr-set" aria-current={s === sec || undefined} onClick={() => open(s.name)}>
               <b>{s.name}<small>{KO[s.name]}</small></b><span><i>푼 문제 </i>{c.done}/{c.total}</span>
             </button>
           ); })}
-        </div>
-        <div className="tr-parts" role="navigation" aria-label="파트">
+        </div>}
+        {!training && <div className="tr-parts" role="navigation" aria-label="파트">
           {sec.twoModules && <div className="tr-mods" role="group" aria-label="모듈">
             {[...new Set(sec.parts.map(p => p.module))].map(m => <button key={m} type="button" className="tr-mod" aria-pressed={m === part.module} aria-label={`Module ${m}`} onClick={() => { if (m !== part.module) open(sec.name, sec.parts.find(p => p.module === m)!.items[0].key); }}>M{m}</button>)}
           </div>}
@@ -160,7 +166,7 @@ export function TpoReview({ test, title, bank, initialSection, onExit }: TpoRevi
               {p.type} {partRange(p.items)}<small aria-label={`푼 문제 ${c.done}/${c.total}`}>{c.done}/{c.total}</small>
             </button>
           ); })}
-        </div>
+        </div>}
         <div className="tr-chips" role="navigation" aria-label="문제 번호">
           {part.items.map(x => { const r = progress[x.key] || EMPTY, n = rightCount(x, r); return (
             <button key={x.key} type="button" className={`tr-chip${!r.done ? '' : n == null ? ' seen' : n === x.count ? ' ok' : ' bad'}`} aria-current={x === it || undefined}
@@ -169,9 +175,9 @@ export function TpoReview({ test, title, bank, initialSection, onExit }: TpoRevi
         </div>
 
         <div className={`tr-board${pen || penLive || ink[it.key] ? ' inked' : ''}`}>
-          <section className="tr-pane tr-left"><Material it={it} rec={rec} set={setRec} testId={`${bank}-${test.testNumber}-reading`} passageKey={`reading-m${it.module}-q${groupItems[0].q.questionNumber}`} /></section>
+          <section className="tr-pane tr-left"><Material it={it} rec={rec} set={setRec} testId={`${bank}-${test.testNumber}-reading`} passageKey={training ? hashOf(it.passageText) : `reading-m${it.module}-q${groupItems[0].q.questionNumber}`} /></section>
           <section className="tr-pane tr-right" key={`q-${it.key}`}>
-            <div className="tr-qhead"><span className="tr-qnum">{it.label}</span><span className="tr-tag">{sec.twoModules ? `Module ${it.module} · ` : ''}{it.type}</span></div>
+            <div className="tr-qhead"><span className="tr-qnum">{it.label}</span><span className="tr-tag">{sec.twoModules ? `Module ${it.module} · ` : ''}{it.type}</span>{training?.past(it) && <span className="tr-note" style={{ whiteSpace: 'nowrap' }}>{training.past(it)}</span>}</div>
             <p className="tr-guide">{it.sentence || it.kind !== 'sentence' ? GUIDE[it.kind] : '이 문제는 정답 문장이 등록되지 않아 바로 채점할 수 없어요.'}</p>
             {it.kind === 'choice' && it.q.questionText && <p className="tr-stem">{it.q.questionText}</p>}
             {it.kind === 'choice' && <Choices it={it} rec={rec} set={setRec} />}
@@ -185,7 +191,9 @@ export function TpoReview({ test, title, bank, initialSection, onExit }: TpoRevi
                 ? <button type="button" className="tr-btn" onClick={() => setRec({ done: 1 })}>답 확인</button>
                 : <button type="button" className="tr-btn" disabled={!!rec.done} onClick={() => setRec({ done: 1 })}>{openItem ? '예시 답안 보기' : '정답 보기'}</button>}
               <button type="button" className="tr-btn" disabled={!progress[it.key]} onClick={retry}>다시 풀기</button>
-              {last && !nextSec
+              {last && training
+                ? <button type="button" className="tr-btn primary" onClick={onExit}>마치기</button>
+                : last && !nextSec
                 ? <button type="button" className="tr-btn primary" onClick={() => open(sec.name, sec.items[0].key)}>처음으로</button>
                 : <button type="button" className="tr-btn primary" onClick={() => (last ? open(nextSec.name, nextSec.items[0].key) : open(sec.name, sec.items[at + 1].key))}>{last ? `${nextSec.name}로` : '다음'}<ArrowRight size={15} /></button>}
             </div>

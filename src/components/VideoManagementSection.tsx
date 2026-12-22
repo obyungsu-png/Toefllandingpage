@@ -21,7 +21,7 @@ import {
   buildQuestionKey, parseQuestionKey, formatQuestionLabel, formatQuestionLabelFull,
   type QuestionFamily, type QuestionSection,
 } from '../utils/questionKey';
-import { SERVER_BASE_URL, getServerHeaders } from '../utils/apiConfig';
+import { loadResults } from '../utils/resultStore';
 import type { TestResult } from '../types/testResult';
 
 type SubTab = 'ranking' | 'all';
@@ -99,11 +99,9 @@ export function VideoManagementSection() {
     setResultsLoading(true);
     (async () => {
       try {
-        const res = await fetch(`${SERVER_BASE_URL}/test-results`, { headers: getServerHeaders() });
-        if (!res.ok) { if (!cancelled) { setResults([]); setResultsLoading(false); } return; }
-        const data = await res.json();
+        const data = await loadResults<TestResult>('test-results');
         if (!cancelled) {
-          setResults(Array.isArray(data) ? data : []);
+          setResults(data);
           setResultsLoading(false);
         }
       } catch {

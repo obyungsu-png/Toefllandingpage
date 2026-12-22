@@ -24,6 +24,13 @@ export function isCompleteWordsType(questionType?: string): boolean {
   );
 }
 
+/** 빈칸 채우기 답을 window.__completeWordsAnswers 에 저장하는 열쇠. 저장하는 화면과 채점하는 쪽이 함께 쓴다 */
+export function completeWordsAnswerKey(q: any): string {
+  if (!q) return '';
+  const passageFingerprint = String(q.passageText || '').replace(/\s+/g, ' ').trim().slice(0, 40);
+  return `cw::${q.id ?? ''}::${q.questionNumber ?? ''}::${passageFingerprint}`;
+}
+
 export function isModule2Question(question: any): boolean {
   const t = (question?.questionType || '').toLowerCase();
   // module/moduleName 필드는 정확히 '2', 'module 2', '모듈 2'인 경우만 Module 2로 분류.

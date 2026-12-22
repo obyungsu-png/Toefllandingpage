@@ -23,12 +23,18 @@ function load(scope: string) {
   return cache.get(scope)!;
 }
 
-export function useReviewNotes(scope: string | null) {
+/** 여러 시험에서 모은 문제는 출처를 모두 넘긴다. 열쇠가 문제 내용이라 한데 합쳐도 섞이지 않는다 */
+export function useReviewNotes(scopes: string | string[] | null) {
+  const scope = Array.isArray(scopes) ? scopes.join('\n') : scopes;
   const [notes, setNotes] = useState<ReviewNotes | null>(null);
   useEffect(() => {
     let live = true;
     setNotes(null);
-    if (scope) load(scope).then(n => { if (live) setNotes(n); });
+    if (scope) Promise.all(scope.split('\n').map(load)).then(all => {
+      if (!live) return;
+      const found = all.filter((n): n is ReviewNotes => !!n);
+      setNotes(found.length < 2 ? found[0] || null : { passages: Object.assign({}, ...found.map(n => n.passages)), items: Object.assign({}, ...found.map(n => n.items)) });
+    });
     return () => { live = false; };
   }, [scope]);
   return notes;
