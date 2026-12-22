@@ -144,14 +144,17 @@ export function TpoReview({ test, title, bank, initialSection, onExit }: TpoRevi
         <div className="tr-sets" role="navigation" aria-label="영역">
           {sections.map(s => { const c = tally(s.items, progress); return (
             <button key={s.name} type="button" className="tr-set" aria-current={s === sec || undefined} onClick={() => open(s.name)}>
-              <b>{s.name}<small>{KO[s.name]}</small></b><span>{c.total}문항 · 맞힌 문제 {c.ok} · 푼 문제 {c.done}</span>
+              <b>{s.name}<small>{KO[s.name]}</small></b><span><i>푼 문제 </i>{c.done}/{c.total}</span>
             </button>
           ); })}
         </div>
         <div className="tr-parts" role="navigation" aria-label="파트">
-          {sec.parts.map(p => { const c = tally(p.items, progress); return (
+          {sec.twoModules && <div className="tr-mods" role="group" aria-label="모듈">
+            {[...new Set(sec.parts.map(p => p.module))].map(m => <button key={m} type="button" className="tr-mod" aria-pressed={m === part.module} aria-label={`Module ${m}`} onClick={() => { if (m !== part.module) open(sec.name, sec.parts.find(p => p.module === m)!.items[0].key); }}>M{m}</button>)}
+          </div>}
+          {sec.parts.filter(p => p.module === part.module).map(p => { const c = tally(p.items, progress); return (
             <button key={p.id} type="button" className="tr-part" aria-current={p === part || undefined} onClick={() => open(sec.name, p.items[0].key)}>
-              {sec.twoModules ? `M${p.module} ` : ''}{p.type} {partRange(p.items)}<small>푼 문제 {c.done}/{c.total}</small>
+              {p.type} {partRange(p.items)}<small aria-label={`푼 문제 ${c.done}/${c.total}`}>{c.done}/{c.total}</small>
             </button>
           ); })}
         </div>
