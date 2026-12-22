@@ -296,6 +296,7 @@ export function Speak({ it, rec, set }: { it: ReviewItem; rec: Rec; set: SetRec 
     if (!mic.audioBlob) return;
     setBusy(true); setError('');
     try {
+      if (!(interview ? interviewText(it) : it.scriptText || it.q.questionText)) throw new Error('이 문제는 원문이 아직 없어서 채점할 수 없어요.');
       const heard = await transcribe(mic.audioBlob);
       if (!heard?.text?.trim()) throw new Error('목소리를 알아듣지 못했어요. 조금 더 크게 다시 녹음해 보세요.');
       if (interview) {

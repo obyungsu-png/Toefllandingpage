@@ -218,7 +218,7 @@ export function TpoReview({ test, title, bank, initialSection, onExit }: TpoRevi
   );
 }
 
-function Verdict({ it, rec, set }: { it: ReviewItem; rec: Rec; set: (p: Partial<Rec>) => void }) {
+export function Verdict({ it, rec, set }: { it: ReviewItem; rec: Rec; set: (p: Partial<Rec>) => void }) {
   if (!rec.done) return null;
   if (isOpen(it)) {
     const { samples } = splitExplanation(it.q);
@@ -241,7 +241,7 @@ function Verdict({ it, rec, set }: { it: ReviewItem; rec: Rec; set: (p: Partial<
   return <p className="tr-result bad" aria-live="polite">{rec.pick == null && !rec.slots ? '정답은 ' : '아쉬워요. 정답은 '}{it.kind === 'choice' ? <b>{answer}</b> : <>“{answer}”</>}예요.</p>;
 }
 
-function Modal({ title, onClose, children }: { title: string; onClose: () => void; children: ReactNode }) {
+export function Modal({ title, onClose, children }: { title: string; onClose: () => void; children: ReactNode }) {
   const box = useRef<HTMLDivElement>(null);
   useEffect(() => {
     const before = document.activeElement as HTMLElement | null;

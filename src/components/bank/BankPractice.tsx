@@ -1,0 +1,195 @@
+/** 문제은행 묶음 하나를 푸는 화면 */
+import { useEffect, useRef, useState } from 'react';
+import { ArrowLeft, ArrowRight, Eye, EyeOff, Pause, Play, RotateCcw } from 'lucide-react';
+import { createCachedAudio, getGlobalAudioVolume } from '../../utils/mediaCache';
+import { Verdict } from '../review/TpoReview';
+import { Choices, Essay, Material, Player, Script, Sentence, Speak } from '../review/ReviewParts';
+import { isOpen, splitExplanation, type Progress, type Rec, type ReviewItem } from '../review/reviewModel';
+import { itemsOf, loadSet, type BankMeta, type BankSet } from './bankStore';
+
+const EMPTY: Rec = {};
+const readProgress = (key: string): Progress => { try { return JSON.parse(localStorage.getItem(key) || '{}'); } catch { return {}; } };
+const clock = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
+
+interface Props { meta: BankMeta; startAt: 'first' | 'last'; before: number; total: number; onPrev?: () => void; onNext?: () => void; onDone: (n: number) => void }
+
+export function BankPractice({ meta, startAt, before, total, onPrev, onNext, onDone }: Props) {
+  const key = `qbank-p:${meta.id}`;
+  const [set, setSet] = useState<BankSet | null>(null);
+  const [items, setItems] = useState<ReviewItem[]>([]);
+  const [at, setAt] = useState(0);
+  const [error, setError] = useState('');
+  const [progress, setProgress] = useState<Progress>(() => readProgress(key));
+  const [tries, setTries] = useState(0);
+
+  useEffect(() => {
+    let gone = false;
+    setError('');
+    loadSet(meta.id).then(s => {
+      if (gone) return;
+      const list = s ? itemsOf(s) : [];
+      if (!list.length) { setError('이 묶음에는 아직 문제가 없어요.'); return; }
+      setSet(s); setItems(list); setAt(startAt === 'last' ? list.length - 1 : 0);
+    }).catch(() => !gone && setError('문제를 불러오지 못했어요.'));
+    return () => { gone = true; };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [meta.id, meta.updatedAt, tries]);
+
+  useEffect(() => {
+    if (!items.length) return;
+    try { if (Object.keys(progress).length) localStorage.setItem(key, JSON.stringify(progress)); else localStorage.removeItem(key); } catch { /* 저장 공간 부족 */ }
+    onDone(items.filter(x => progress[x.key]?.done).reduce((n, x) => n + x.count, 0));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [progress, items]);
+
+  const prev = at > 0 ? () => setAt(at - 1) : onPrev, next = at < items.length - 1 ? () => setAt(at + 1) : onNext;
+  const keys = useRef({ prev, next }); keys.current = { prev, next };
+  useEffect(() => {
+    const press = (e: KeyboardEvent) => {
+      const t = e.target as HTMLElement;
+      if (e.ctrlKey || e.metaKey || e.altKey || t.closest?.('input,textarea,select,[contenteditable],[role="dialog"]') || document.querySelector('.tr-shade')) return;
+      if (e.key === 'ArrowLeft') keys.current.prev?.();
+      else if (e.key === 'ArrowRight') keys.current.next?.();
+      else if (e.key === ' ' && !t.closest?.('button,a,audio,video')) {
+        const play = document.querySelector<HTMLButtonElement>('.qb-main [data-play], .qb-main .tr-player .tr-btn.primary');
+        if (play) { e.preventDefault(); play.click(); }
+      }
+    };
+    window.addEventListener('keydown', press);
+    return () => window.removeEventListener('keydown', press);
+  }, []);
+
+  if (error) return <div className="qb-blank"><p role="alert">{error}</p><button type="button" className="tr-btn" onClick={() => setTries(tries + 1)}>다시 불러오기</button></div>;
+  const it = items[at];
+  if (!it || !set) return <p className="qb-empty">문제를 불러오는 중이에요.</p>;
+
+  const rec = progress[it.key] || EMPTY;
+  const setRec = (patch: Partial<Rec>) => setProgress(p => ({ ...p, [it.key]: { ...p[it.key], ...patch } }));
+  const retry = () => setProgress(p => { const n = { ...p }; delete n[it.key]; return n; });
+  const ready = it.kind === 'blanks' ? Object.values(rec.blanks || {}).some(Boolean) : it.kind === 'sentence' && !!it.sentence && (rec.slots || []).filter(s => s >= 0).length === it.sentence.parts.filter(p => !p.fixed).length;
+  const position = before + items.slice(0, at).reduce((n, x) => n + x.count, 0) + 1;
+  const { note } = splitExplanation(it.q);
+  const explain = rec.done && note && !/^단어\s*은행|^word\s*bank/i.test(note) ? note : '';
+
+  const controls = (
+    <div className="tr-row tr-nav">
+      <button type="button" className="tr-btn" disabled={!prev} onClick={prev}><ArrowLeft size={15} />이전</button>
+      <span className="qb-count">{position}{it.count > 1 ? `–${position + it.count - 1}` : ''} / {total}</span>
+      {it.kind !== 'speak' && <button type="button" className="tr-btn" disabled={!!rec.done} onClick={() => setRec({ done: 1 })}>{ready ? '답 확인' : isOpen(it) ? '예시 답안 보기' : '정답 보기'}</button>}
+      <button type="button" className="tr-btn" disabled={!progress[it.key]} onClick={retry}>다시 풀기</button>
+      <button type="button" className="tr-btn primary" disabled={!next} onClick={next}>다음<ArrowRight size={15} /></button>
+    </div>
+  );
+
+  return (
+    <>
+      <p className="qb-crumb"><b>{meta.type}</b> · {meta.date} · {meta.title} · Q{it.label}</p>
+      {items.length > 1 && <div className="tr-chips" role="navigation" aria-label="문제 번호">
+        {items.map((x, i) => <button key={x.key} type="button" className={`tr-chip${progress[x.key]?.done ? ' seen' : ''}`} aria-current={i === at || undefined} aria-label={`${x.label}번${progress[x.key]?.done ? ', 풀었음' : ''}`} onClick={() => setAt(i)}>{x.label}</button>)}
+      </div>}
+      {it.kind === 'speak' ? (
+        <div className="qb-card" key={it.key}>
+          <SpeakCard it={it} set={set} rec={rec} setRec={setRec} />
+          {explain && <div className="tr-block"><h3>해설</h3><p className="tr-text">{explain}</p></div>}
+          {controls}
+        </div>
+      ) : (
+        <div className="tr-board">
+          <section className="tr-pane tr-left"><Material it={it} rec={rec} set={setRec} testId={meta.id} passageKey={`${meta.id}-${it.group}`} /></section>
+          <section className="tr-pane tr-right" key={it.key}>
+            <div className="tr-qhead"><span className="tr-qnum">{it.label}</span><span className="tr-tag">{it.type}</span></div>
+            {it.kind === 'blanks' && <p className="tr-guide">지문의 빈칸에 빠진 글자를 써 넣고 [답 확인]을 누르세요.</p>}
+            {it.kind === 'sentence' && <p className="tr-guide">단어를 순서대로 눌러 문장을 완성하세요. 놓은 단어를 다시 누르면 빠져요.</p>}
+            {it.kind === 'choice' && it.q.questionText && <p className="tr-stem">{it.q.questionText}</p>}
+            {it.kind === 'choice' && <Choices it={it} rec={rec} set={setRec} />}
+            {it.kind === 'sentence' && (it.sentence ? <Sentence it={it} rec={rec} set={setRec} /> : <Essay it={it} rec={rec} set={setRec} />)}
+            {it.kind === 'essay' && <Essay it={it} rec={rec} set={setRec} />}
+            <Verdict it={it} rec={rec} set={setRec} />
+            {explain && <div className="tr-block qb-explain"><h3>해설</h3><p className="tr-text">{explain}</p></div>}
+            {controls}
+          </section>
+        </div>
+      )}
+      <p className="qb-tip">스페이스 키로 듣고, ← → 키로 문제를 넘길 수 있어요.</p>
+    </>
+  );
+}
+
+function SpeakCard({ it, set, rec, setRec }: { it: ReviewItem; set: BankSet; rec: Rec; setRec: (p: Partial<Rec>) => void }) {
+  const interview = /interview/i.test(it.type), limit = Number(it.q.duration) || (interview ? 45 : 8);
+  const audio = useRef<HTMLAudioElement | null>(null);
+  const [playing, setPlaying] = useState(false), [t, setT] = useState({ now: 0, all: 0 }), [failed, setFailed] = useState(false);
+  const [script, setScript] = useState(false);
+  /** 남은 시간. null 이면 아직 시작 전 */
+  const [until, setUntil] = useState<number | null>(null), [left, setLeft] = useState(limit);
+  const text = it.scriptText || it.q.questionText || '';
+  const sample = it.q.modelAnswer || splitExplanation(it.q).samples[0]?.text;
+
+  const start = () => { setLeft(limit); setUntil(Date.now() + limit * 1000); };
+  useEffect(() => {
+    if (!it.audioUrl) return;
+    let gone = false, el: HTMLAudioElement | null = null;
+    createCachedAudio(it.audioUrl).then(a => {
+      if (gone) { a.pause(); return; }
+      el = audio.current = a;
+      const tick = () => setT({ now: a.currentTime, all: Number.isFinite(a.duration) ? a.duration : 0 });
+      a.ontimeupdate = tick; a.onloadedmetadata = tick;
+      a.onplay = () => { setPlaying(true); setUntil(null); setLeft(limit); };
+      a.onpause = () => setPlaying(false);
+      a.onended = () => { setPlaying(false); start(); };
+      a.onerror = () => setFailed(true);
+      a.volume = getGlobalAudioVolume(); a.load();
+    }).catch(() => !gone && setFailed(true));
+    return () => { gone = true; if (el) { el.onplay = el.onpause = el.onended = el.ontimeupdate = el.onerror = el.onloadedmetadata = null; el.pause(); } audio.current = null; };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [it.audioUrl]);
+  useEffect(() => {
+    if (until == null) return;
+    const id = setInterval(() => { const s = Math.max(0, (until - Date.now()) / 1000); setLeft(s); if (!s) setUntil(null); }, 100);
+    return () => clearInterval(id);
+  }, [until]);
+
+  const play = () => { const a = audio.current; if (a) a.play().catch(e => { if (e?.name !== 'AbortError') setFailed(true); }); };
+  const toggle = () => { const a = audio.current; if (a && !a.paused) a.pause(); else play(); };
+  const again = () => { if (audio.current) audio.current.currentTime = 0; play(); };
+  const R = 62, C = 2 * Math.PI * R;
+
+  return (
+    <>
+      <div className="qb-task"><span className="tr-tag">{it.type}</span><p>{it.q.context || (interview ? 'Listen to the question and answer it.' : 'Listen and repeat only once.')}</p></div>
+      {set.introAudioUrl && <details className="qb-intro"><summary>상황 안내 듣기</summary><Player url={set.introAudioUrl} label="안내 듣기" /></details>}
+      <div className="qb-speak">
+        <div className="qb-left">
+          {it.q.videoUrl ? <video className="tr-video" src={it.q.videoUrl} controls playsInline preload="metadata" /> : it.imageUrl && <img className="qb-photo" src={it.imageUrl} alt="" />}
+          <div className="qb-script">
+            <button type="button" className="tr-btn" aria-expanded={script} disabled={!text} onClick={() => setScript(!script)}>{script ? <EyeOff size={16} /> : <Eye size={16} />}{!text ? '원문 없음' : script ? '원문 숨기기' : '원문 보기'}</button>
+            {script && <Script text={text} />}
+          </div>
+        </div>
+        <div className="qb-right">
+          {it.audioUrl ? (
+            <div className="qb-play">
+              <button type="button" data-play className="qb-round" aria-label={playing ? '멈추기' : '문제 듣기'} onClick={toggle}>{playing ? <Pause size={26} fill="currentColor" /> : <Play size={26} fill="currentColor" />}</button>
+              <input type="range" min={0} max={t.all || 1} step={0.1} value={Math.min(t.now, t.all || 1)} disabled={!t.all} aria-label="재생 위치" onChange={e => { if (audio.current) audio.current.currentTime = Number(e.target.value); }} />
+              <span>{clock(t.now)} / {clock(t.all)}</span>
+            </div>
+          ) : !it.q.videoUrl && <p className="tr-note">이 문제에는 음원이 없어요.</p>}
+          {failed && <p className="tr-note" role="alert">음원을 불러오지 못했어요. 인터넷 연결을 확인하고 다시 열어 주세요.</p>}
+          <div className="qb-timer">
+            <div className="qb-ring" role="timer" aria-label={`남은 시간 ${Math.ceil(left)}초`}>
+              <svg viewBox="0 0 140 140" aria-hidden="true"><circle cx="70" cy="70" r={R} /><circle className="on" cx="70" cy="70" r={R} strokeDasharray={C} strokeDashoffset={C * (1 - left / limit)} /></svg>
+              <div><b>{Math.ceil(left)}</b><span>{interview ? '답하는 시간' : '따라 말하기'}</span></div>
+            </div>
+            <div className="tr-row">
+              <button type="button" className="tr-btn" disabled={!it.audioUrl} onClick={again}><RotateCcw size={15} />다시 듣기</button>
+              <button type="button" className="tr-btn" onClick={start}><RotateCcw size={15} />시간 다시 재기</button>
+            </div>
+          </div>
+          <Speak it={it} rec={rec} set={p => setRec({ ...p, done: 1 })} />
+          {interview && sample && <details className="qb-intro"><summary>예시 답안 보기</summary><p className="tr-sample">{sample}</p></details>}
+          {!rec.done && <button type="button" className="tr-btn" onClick={() => setRec({ done: 1 })}>연습했어요</button>}
+        </div>
+      </div>
+    </>
+  );
+}

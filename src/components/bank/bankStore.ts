@@ -1,0 +1,143 @@
+/**
+ * 문제은행(Test 탭) 저장소.
+ * 묶음(세트) 하나 = kv_store 한 줄. key 는 `qbank:영역:날짜:제목` 이라 영역별로 최신순 목록을 바로 뽑는다.
+ * 목록은 value.meta 만 읽고, 문제 내용은 묶음을 열 때 읽는다.
+ */
+import { supabase } from '../../utils/supabase/client';
+import { idbCacheGet, idbCacheSet } from '../../utils/listCache';
+import type { TPOTest } from '../ContentManagement';
+import { buildReview, type ReviewItem, type SectionName } from '../review/reviewModel';
+
+const TABLE = 'kv_store_e46cd33a';
+
+export const TYPES: Record<SectionName, string[]> = {
+  Reading: ['Complete Words', 'Read in Daily Life', 'Read an Academic Passage'],
+  Listening: ['Listen and Response', 'Campus Conversation', 'Announcements', 'Academic Lecture'],
+  Writing: ['Build a Sentence', 'Write an Email', 'Academic Discussion'],
+  Speaking: ['Listen and Repeat', 'Take an Interview'],
+};
+
+export interface BankMeta {
+  id: string;
+  section: SectionName;
+  type: string;
+  /** YYYY-MM-DD */
+  date: string;
+  title: string;
+  /** 문제 수 */
+  count: number;
+  /** 시험에 나온 횟수. 비워 두면 같은 제목의 묶음 수로 센다 */
+  seen?: number;
+  updatedAt: string;
+}
+export type BankQuestion = Record<string, any> & { questionNumber: number | string; questionType: string };
+export interface BankSet {
+  meta: BankMeta;
+  /** 묶음 전체에 쓰는 자료 */
+  context?: string;
+  introAudioUrl?: string;
+  audioUrl?: string;
+  imageUrl?: string;
+  questions: BankQuestion[];
+}
+
+const slug = (s: string) => {
+  let h = 7;
+  for (const c of s.trim().toLowerCase()) h = (h * 31 + c.codePointAt(0)!) >>> 0;
+  const ascii = s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 70);
+  return /[^\x20-\x7e]/.test(s) || !ascii ? `${ascii}-${h.toString(36)}` : ascii;
+};
+export const makeId = (m: Pick<BankMeta, 'section' | 'type' | 'date' | 'title'>) => `qbank:${m.section}:${m.date}:${slug(m.type)}:${slug(m.title)}`;
+
+/** 저장된 묶음을 연습 화면이 쓰는 문항으로 바꾼다 */
+export function itemsOf(set: Omit<BankSet, 'meta'> & { meta: Pick<BankMeta, 'section' | 'id'> }): ReviewItem[] {
+  // 상황 문장은 보통 첫 문제에만 적는다
+  const context = set.meta.section === 'Speaking' ? set.context || set.questions.find(q => q.context)?.context : undefined;
+  const questions = set.questions.map(q => ({
+    ...q,
+    audioUrl: q.audioUrl || q.passageAudioUrl || (set.meta.section === 'Listening' ? set.audioUrl : undefined),
+    imageUrl: q.imageUrl || q.passageImageUrl || set.imageUrl,
+    context: q.context || context,
+  }));
+  const test = { sections: [{ sectionType: set.meta.section, questions }] } as unknown as TPOTest;
+  return buildReview(test)[0]?.items || [];
+}
+
+/** 문제 수. 빈칸 채우기는 빈칸마다 한 문제로 센다 */
+export const countOf = (set: Parameters<typeof itemsOf>[0]) => itemsOf(set).reduce((n, x) => n + x.count, 0);
+
+/** 같은 묶음을 다시 올리면 새로 넣은 칸만 바꾸고, 비워 둔 칸(음원 등)은 그대로 둔다 */
+export function mergeSets(old: BankSet, next: BankSet): BankSet {
+  const filled = <T extends object>(o: T) => Object.fromEntries(Object.entries(o).filter(([, v]) => v !== undefined && v !== '' && !(Array.isArray(v) && !v.length)));
+  const real = [old, next].flatMap(s => s.questions).filter(q => !q.placeholder);
+  const byNumber = new Map<string, BankQuestion>();
+  for (const q of real) byNumber.set(String(q.questionNumber), { ...byNumber.get(String(q.questionNumber)), ...filled(q) } as BankQuestion);
+  const questions = real.length ? [...byNumber.values()].sort((a, b) => parseInt(String(a.questionNumber)) - parseInt(String(b.questionNumber))) : next.questions;
+  const merged = { ...old, ...filled(next), questions } as BankSet;
+  merged.meta = { ...old.meta, ...filled(next.meta), id: next.meta.id } as BankMeta;
+  return merged;
+}
+
+const cacheKey = (section: SectionName) => `qbank-index-${section}`;
+export const cachedIndex = (section: SectionName) => idbCacheGet<BankMeta[]>(cacheKey(section));
+
+export async function loadIndex(section: SectionName): Promise<BankMeta[]> {
+  const out: BankMeta[] = [];
+  for (let from = 0; ; from += 1000) {
+    const { data, error } = await supabase.from(TABLE).select('key, meta:value->meta').like('key', `qbank:${section}:%`).order('key', { ascending: false }).range(from, from + 999);
+    if (error) throw new Error(error.message);
+    for (const row of (data || []) as any[]) if (row.meta?.title) out.push({ ...row.meta, id: row.key });
+    if (!data || data.length < 1000) break;
+  }
+  out.sort((a, b) => b.date.localeCompare(a.date) || TYPES[section].indexOf(a.type) - TYPES[section].indexOf(b.type) || a.title.localeCompare(b.title, 'en', { numeric: true }));
+  void idbCacheSet(cacheKey(section), out);
+  return out;
+}
+
+export async function loadSet(id: string): Promise<BankSet | null> {
+  const { data, error } = await supabase.from(TABLE).select('value').eq('key', id).maybeSingle();
+  if (error) throw new Error(error.message);
+  return (data?.value as BankSet) ?? null;
+}
+
+export async function saveSet(set: BankSet): Promise<BankSet> {
+  const value: BankSet = { ...set, meta: { ...set.meta, count: countOf(set), updatedAt: new Date().toISOString() } };
+  const { error } = await supabase.from(TABLE).upsert({ key: value.meta.id, value }, { onConflict: 'key' });
+  if (error) throw new Error(error.message);
+  return value;
+}
+
+export async function removeSet(id: string) {
+  if (!id.startsWith('qbank:')) throw new Error('문제은행 자료가 아닙니다.');
+  const { data, error } = await supabase.from(TABLE).delete().eq('key', id).select('key');
+  if (error) throw new Error(error.message);
+  if (!data?.length) throw new Error('지워지지 않았어요. 이미 없거나 권한이 없습니다.');
+}
+
+/** 제목 · 날짜 · 유형을 고친다. 셋 중 하나라도 바뀌면 key 가 달라지므로 새로 저장하고 옛 줄을 지운다 */
+export async function editMeta(old: BankMeta, patch: Pick<BankMeta, 'title' | 'date' | 'type' | 'seen'>): Promise<BankMeta> {
+  const set = await loadSet(old.id);
+  if (!set) throw new Error('자료를 찾지 못했어요.');
+  const id = makeId({ ...old, ...patch });
+  if (id !== old.id && await loadSet(id)) throw new Error('같은 날짜, 제목, 유형의 묶음이 이미 있어요.');
+  const questions = patch.type === old.type ? set.questions : set.questions.map(q => ({ ...q, questionType: patch.type }));
+  const saved = await saveSet({ ...set, questions, meta: { ...set.meta, ...patch, id } });
+  if (id !== old.id) await removeSet(old.id);
+  return saved.meta;
+}
+
+/** 음원 저장소는 사진을 받지 않는다 */
+const bucketOf = (file: File) => (/\.(jpe?g|png|webp|gif)$/i.test(file.name) ? 'listening-images' : 'listening-audio');
+export async function uploadMedia(file: File): Promise<string> {
+  const ext = (file.name.split('.').pop() || 'bin').toLowerCase();
+  const bucket = bucketOf(file);
+  let last = '';
+  for (let i = 0; i < 3; i++) {
+    const path = `qbank/${Date.now()}-${Math.random().toString(36).slice(2)}.${ext}`;
+    const { error } = await supabase.storage.from(bucket).upload(path, file, { cacheControl: '31536000', contentType: file.type || undefined });
+    if (!error) return supabase.storage.from(bucket).getPublicUrl(path).data.publicUrl;
+    last = error.message;
+    await new Promise(r => setTimeout(r, 500 * (i + 1)));
+  }
+  throw new Error(`${file.name}: ${last}`);
+}

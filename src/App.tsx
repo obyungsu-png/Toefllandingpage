@@ -19,7 +19,7 @@ const QuestionUploader = lazy(() => import('./components/QuestionUploader').then
 const QuestionTypesSection = lazy(() => import('./components/QuestionTypesSection').then(m => ({ default: m.QuestionTypesSection })));
 const AdManagement = lazy(() => import('./components/AdManagement').then(m => ({ default: m.AdManagement })));
 const TPOPage = lazy(() => import('./components/TPOPage').then(m => ({ default: m.TPOPage })));
-const TestPage = lazy(() => import('./components/TestPage').then(m => ({ default: m.TestPage })));
+const BankPage = lazy(() => import('./components/bank/BankPage'));
 import { ResizableReadingLayout } from './components/ResizableReadingLayout';
 import { ImageWithFallback } from './components/figma/ImageWithFallback';
 import { VolumeControl, useVolumeControl } from './components/VolumeControl';
@@ -588,6 +588,8 @@ function AppContent() {
   
   // TOEFL Prep Password Protection
   const [showPasswordModal, setShowPasswordModal] = useState(false);
+  /** 문제은행에서 관리자 확인을 하면 관리 화면으로 옮기지 않고 그 자리에 머문다 */
+  const stayAfterPasswordRef = useRef(false);
   const [passwordInput, setPasswordInput] = useState('');
   const [isPasswordCorrect, setIsPasswordCorrect] = useState(false);
   const TOEFL_PREP_PASSWORD = 'sw21qa00';
@@ -887,6 +889,7 @@ function AppContent() {
 
     // Check if trying to access TOEFL Prep
     if (tab === 'TOEFL Prep' && !isPasswordCorrect) {
+      stayAfterPasswordRef.current = false;
       setShowPasswordModal(true);
       return;
     }
@@ -914,6 +917,7 @@ function AppContent() {
       setIsPasswordCorrect(true);
       setShowPasswordModal(false);
       setPasswordInput('');
+      if (stayAfterPasswordRef.current) { stayAfterPasswordRef.current = false; return; }
       setActiveTab('TOEFL Prep');
       navigate('/admin');
     } else {
@@ -7947,7 +7951,7 @@ function AppContent() {
       />
 
       {/* Banner — 모바일 ~68px 세련 버전 / 데스크탑 기존 큰 히어로 */}
-      {!showLoginForm && !isInTrainingMode && (
+      {!showLoginForm && !isInTrainingMode && activeTab !== 'Test' && (
         <>
           {/* 모바일: 직사각형, 상단 네비와 밀착 */}
           <div className="md:hidden h-[64px] bg-gradient-to-br from-[#2d7a7c] via-[#1e6b73] to-[#1e6b73] relative shrink-0 w-full overflow-hidden">
@@ -8312,27 +8316,7 @@ function AppContent() {
 
       {!showLoginForm && activeTab === 'Test' && (
         <Suspense fallback={<div className="min-h-screen bg-white flex items-center justify-center text-gray-400">Loading Test...</div>}>
-        <TestPage
-          isMobile={isMobile}
-          isLoading={isLoadingData && testTests.length === 0}
-          activeTestSetRange={activeTestSetRange}
-          setActiveTestSetRange={setActiveTestSetRange}
-          testTests={testTests}
-          isContentLocked={isContentLocked}
-          setActiveTab={setActiveTab}
-          setCurrentTest={setCurrentTest}
-          setTestBankType={setTestBankType}
-          setShowListeningIntro={(v: any) => { if (v) { clearReviewContext(); setIsReviewMode(false); setActiveListeningM1Screen('intro'); } }}
-          setShowReadingIntro={(v: boolean) => { if (v) { clearReviewContext(); setIsReviewMode(false); } setShowReadingIntro(v); }}
-          setShowWritingIntro={(v: any) => { if (v) { clearReviewContext(); setIsReviewMode(false); setActiveWritingScreen('intro'); } }}
-          setShowSpeakingIntro={(v: any) => { if (v) { clearReviewContext(); setIsReviewMode(false); setActiveSpeakingScreen('intro'); } }}
-          setShowToeflTest={setShowToeflTest}
-          onStartTest={(number: number, section: string) => launchSection(number, section, 'test', 'start')}
-          onReviewTest={(number, section) => launchSection(number, section, 'test', 'review')}
-          TestCard={TestCard}
-          advertisements={advertisements}
-          testResults={testResults}
-        />
+        <BankPage isAdmin={isPasswordCorrect} onAdmin={() => { stayAfterPasswordRef.current = true; setShowPasswordModal(true); }} />
         </Suspense>
       )}
 
