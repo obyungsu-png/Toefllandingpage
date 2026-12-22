@@ -4,7 +4,7 @@ import { ChevronLeft, Sparkles, Send, Bot, User, Pin, PinOff, X } from 'lucide-r
 import { Button } from './ui/button';
 import { Input } from './ui/input';
 import AiTutorRobot, { useDraggableFab } from './AiTutorRobot.single';
-import { AI_ENDPOINTS, AI_MODELS, readPreferredAiModel, writePreferredAiModel, type AiProvider } from '../utils/aiClient';
+import { AI_ENDPOINTS, AI_MODELS, CLAUDE_MODEL_LABEL, type AiProvider } from '../utils/aiClient';
 
 // ───────────────────────────────────────────────────────────────────────────
 //  API 설정 — GLM + Claude 모두 Vercel 서버리스 프록시 경유.
@@ -14,13 +14,6 @@ const GLM_MODEL = AI_MODELS.GLM;
 const CLAUDE_MODEL = AI_MODELS.CLAUDE;
 const GLM_API_ENDPOINT = AI_ENDPOINTS.GLM;
 const CLAUDE_PROXY_ENDPOINT = AI_ENDPOINTS.CLAUDE;
-
-type AiModel = AiProvider;
-
-const MODEL_OPTIONS: { key: AiModel; label: string; modelId: string }[] = [
-  { key: 'glm', label: 'GLM Flash (빠름)', modelId: GLM_MODEL },
-  { key: 'claude', label: 'Claude Sonnet 5', modelId: CLAUDE_MODEL },
-];
 
 const BASE_SYSTEM_PROMPT =
   'TOEFL 튜터 AI. 한국어로 간결·실용적으로 답변. 영어 예문+한글 설명. Reading/Listening/Speaking/Writing 전문.';
@@ -70,8 +63,15 @@ function buildQuestionContext(questionData: any, contextLabel?: string): string 
   push('선택지', q.options || q.choices || q.answers || q.answerOptions);
   push('정답', q.correctAnswer || q.answer || q.correctAnswers || q.correct_answer);
   push('빈칸 정답', q.blanks);
-  push('해설', q.explanation || q.analysisNote);
-  push('번역 노트', q.translationNote);
+  push('학생이 고른 답', q.userAnswer);
+  push('해설', q.explanation);
+  // 복습 화면에 미리 채워 둔 해설 · 분석 (review-notes) — 튜터도 같은 내용을 바탕으로 답한다
+  push('정답 이유', q.aiReason);
+  push('선택지별 판단', q.aiChoices);
+  push('근거 문장 구조', q.aiStructure);
+  push('근거·분석 메모', q.analysisNote);
+  push('강의 구조', q.organization);
+  push('전문해석', q.translationNote);
   push('어휘 노트', q.vocabularyNote);
   push('오디오 스크립트', q.audioText || q.transcript || q.scriptText || q.audio_text);
   push('지문 제목', q.passageTitle || q.interstitialTitle);
@@ -206,6 +206,8 @@ interface ChatMessage {
   role: 'user' | 'assistant';
   content: string;
   timestamp: number;
+  /** GLM이 실패해 Claude가 대신 답했을 때 */
+  fallback?: boolean;
 }
 
 interface ToeflAiWidgetProps {
@@ -244,11 +246,6 @@ export function ToeflAiWidget({ position = 'right', contextLabel, questionData, 
   const [chatInput, setChatInput] = useState('');
   const [isAiLoading, setIsAiLoading] = useState(false);
   const [streamingText, setStreamingText] = useState('');
-  const [selectedModel, setSelectedModelRaw] = useState<AiModel>(() => readPreferredAiModel());
-  const setSelectedModel = useCallback((model: AiModel) => {
-    setSelectedModelRaw(model);
-    writePreferredAiModel(model); // 드래그 AI 도 같은 모델 사용
-  }, []);
   const chatEndRef = useRef<HTMLDivElement>(null);
   const activeQuestions = propQuestions ?? defaultSuggestedQuestions;
 
@@ -393,34 +390,23 @@ export function ToeflAiWidget({ position = 'right', contextLabel, questionData, 
     contextParts.push(OUTPUT_FORMAT_INSTRUCTION);
     const systemPrompt = contextParts.join('\n');
 
-    try {
-      const isClaude = selectedModel === 'claude';
-      const endpoint = isClaude ? CLAUDE_PROXY_ENDPOINT : GLM_API_ENDPOINT;
-      const modelId = isClaude ? CLAUDE_MODEL : GLM_MODEL;
-
-      const headers: Record<string, string> = {
-        'Content-Type': 'application/json',
-        'User-Agent': 'OBS',
-      };
-      // GLM/Claude 모두 Vercel 프록시가 서버 환경변수에서 키를 주입 →
-      // 클라이언트에서 Authorization 헤더 불필요.
-
-      const requestBody: Record<string, any> = {
-        model: modelId,
-        messages: [
-          { role: 'system', content: systemPrompt },
-          ...newHistory.slice(-2).map((msg) => ({ role: msg.role, content: msg.content })),
-        ],
-        max_tokens: 1200,
-        temperature: 0.6,
-        stream: true,
-      };
-      // glm-4-flash는 reasoning 파라미터 없음
-
-      const response = await fetch(endpoint, {
+    // 한 모델에서 스트리밍으로 받아 온다. 오류 · 빈 답이면 throw (그러면 다음 모델로 넘어간다)
+    const streamFrom = async (provider: AiProvider): Promise<string> => {
+      const isClaude = provider === 'claude';
+      // GLM/Claude 모두 Vercel 프록시가 서버 환경변수에서 키를 주입 → 클라이언트 Authorization 헤더 불필요.
+      const response = await fetch(isClaude ? CLAUDE_PROXY_ENDPOINT : GLM_API_ENDPOINT, {
         method: 'POST',
-        headers,
-        body: JSON.stringify(requestBody),
+        headers: { 'Content-Type': 'application/json', 'User-Agent': 'OBS' },
+        body: JSON.stringify({
+          model: isClaude ? CLAUDE_MODEL : GLM_MODEL,
+          messages: [
+            { role: 'system', content: systemPrompt },
+            ...newHistory.slice(-2).map((msg) => ({ role: msg.role, content: msg.content })),
+          ],
+          max_tokens: 1200,
+          temperature: 0.6,
+          stream: true,
+        }),
       });
 
       if (!response.ok) {
@@ -437,6 +423,7 @@ export function ToeflAiWidget({ position = 'right', contextLabel, questionData, 
       const decoder = new TextDecoder();
       let fullText = '';
       let buffer = '';
+      let streamError = '';
 
       while (true) {
         const { done, value } = await reader.read();
@@ -453,6 +440,8 @@ export function ToeflAiWidget({ position = 'right', contextLabel, questionData, 
 
           try {
             const json = JSON.parse(trimmed.slice(6));
+            // 프록시는 업스트림 오류를 200 응답 안의 error 이벤트로 보낸다
+            if (json.error) streamError = String(json.error.message || json.error.code || 'stream error');
             const delta = json.choices?.[0]?.delta?.content;
             if (delta) {
               fullText += delta;
@@ -462,9 +451,25 @@ export function ToeflAiWidget({ position = 'right', contextLabel, questionData, 
         }
       }
 
+      if (!fullText.trim()) throw new Error(streamError ? `서버 오류: ${streamError.slice(0, 100)}` : 'AI 응답을 받지 못했어요.');
+      return fullText;
+    };
+
+    try {
+      // GLM이 먼저 답하고, 실패하면 Claude가 대신 답한다
+      let finalContent = '';
+      let fallback = false;
+      try {
+        finalContent = await streamFrom('glm');
+      } catch (glmError) {
+        console.warn('GLM 실패 — Claude로 다시 시도', glmError);
+        setStreamingText('');
+        finalContent = await streamFrom('claude');
+        fallback = true;
+      }
+
       // 스트리밍 완료 → 최종 메시지 저장
-      const finalContent = fullText || 'AI 응답을 받지 못했어요. 다시 시도해주세요.';
-      setChatMessages((prev) => [...prev, { role: 'assistant', content: finalContent, timestamp: Date.now() }]);
+      setChatMessages((prev) => [...prev, { role: 'assistant', content: finalContent, timestamp: Date.now(), fallback }]);
       setStreamingText('');
     } catch (err: any) {
       console.error('TOEFL AI error:', err);
@@ -473,7 +478,7 @@ export function ToeflAiWidget({ position = 'right', contextLabel, questionData, 
         {
           role: 'assistant',
           content: err.message.includes('429')
-            ? '⏳ API 사용량이 잠시 제한되었어요. 1~2분 뒤에 다시 시도하거나, Claude 모델로 전환해보세요.'
+            ? '⏳ API 사용량이 잠시 제한되었어요. 1~2분 뒤에 다시 시도해주세요.'
             : err.message.includes('인증')
             ? '🔑 인증 오류가 발생했어요. 관리자에게 문의해 주세요.'
             : `죄송해요, 오류가 발생했어요: ${err.message}. 잠시 후 다시 시도해주세요.`,
@@ -777,21 +782,9 @@ export function ToeflAiWidget({ position = 'right', contextLabel, questionData, 
                 </button>
               </div>
             </div>
-            {/* ── 모델 선택 바 ── */}
-            <div className="flex items-center gap-1.5 px-5 py-2 border-b bg-gray-50/80">
-              {MODEL_OPTIONS.map((opt) => (
-                <button
-                  key={opt.key}
-                  onClick={() => setSelectedModel(opt.key)}
-                  className={`px-3 py-1 rounded-full text-xs font-semibold transition-all duration-150 ${
-                    selectedModel === opt.key
-                      ? 'bg-teal-600 text-white shadow-sm'
-                      : 'bg-white text-gray-500 border border-gray-200 hover:border-teal-400 hover:text-teal-600'
-                  }`}
-                >
-                  {opt.label}
-                </button>
-              ))}
+            {/* ── 모델 안내: GLM이 먼저, 안 되면 Claude ── */}
+            <div className="px-5 py-1.5 border-b bg-gray-50/80 text-[11px] text-gray-400">
+              GLM이 먼저 답하고, 안 되면 {CLAUDE_MODEL_LABEL}가 이어서 답해요
             </div>
 
             {chatMessages.length === 0 ? (
@@ -824,6 +817,7 @@ export function ToeflAiWidget({ position = 'right', contextLabel, questionData, 
                         </div>
                         <div className={`toefl-chat-bubble ${msg.role === 'user' ? 'user' : 'ai'}`}>
                           {msg.role === 'assistant' ? renderRichContent(cleanContent) : cleanContent}
+                          {msg.fallback && <div className="mt-2 text-[10px] text-gray-400">GLM 대신 {CLAUDE_MODEL_LABEL}가 답했어요</div>}
                         </div>
                       </div>
                     );

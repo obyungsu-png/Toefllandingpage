@@ -488,6 +488,23 @@ async function callAi(
   maxTokens: number = 2000,
   temperature: number = 0.4,
 ): Promise<string> {
+  if (useClaude) return callAiOnce(systemPrompt, userPrompt, true, maxTokens, temperature);
+  // GLM이 먼저 — 오류나 빈 답이면 Claude가 대신 답한다
+  try {
+    return await callAiOnce(systemPrompt, userPrompt, false, maxTokens, temperature);
+  } catch (glmError) {
+    console.warn('GLM 실패 — Claude로 다시 시도', glmError);
+    return callAiOnce(systemPrompt, userPrompt, true, maxTokens, temperature);
+  }
+}
+
+async function callAiOnce(
+  systemPrompt: string,
+  userPrompt: string,
+  useClaude: boolean,
+  maxTokens: number,
+  temperature: number,
+): Promise<string> {
   const endpoint = useClaude ? CLAUDE_PROXY_ENDPOINT : GLM_API_ENDPOINT;
   const modelId = useClaude ? CLAUDE_MODEL : GLM_MODEL;
 
@@ -518,7 +535,9 @@ async function callAi(
   }
 
   const data = await response.json();
-  return data.choices?.[0]?.message?.content || '';
+  const text = data.choices?.[0]?.message?.content || '';
+  if (!text.trim()) throw new Error('AI 응답이 비어 있어요.');
+  return text;
 }
 
 // ── 헬퍼: JSON 안전 파싱 ────────────────────────────────────────────────────

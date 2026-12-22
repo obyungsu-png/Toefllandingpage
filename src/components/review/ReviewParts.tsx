@@ -10,12 +10,12 @@ import { useAudioRecorder } from '../useAudioRecorder';
 import { ReadingReviewPassage } from '../ReadingReviewPassage';
 import { renderDailyLifePassage } from '../ReadDailyLifeTemplates';
 import { buildAcademicDiscussionProps, buildEmailWritingQuestion } from '../WritingSectionWrapper';
-import { blankRight, scriptLines, sentenceOf, type Rec, type ReviewItem } from './reviewModel';
+import { blankRight, capFirst, scriptLines, sentenceOf, type Rec, type ReviewItem } from './reviewModel';
 import { discussionAvatars } from './discussionAvatars';
 
 export const LETTERS = 'ABCDEFGH';
 /** 인터뷰 질문 문장. '(Question 8 — audio only)' 같은 자리 표시 글이나 'Please answer the interviewer's question.' 같은 안내문은 질문으로 치지 않는다 */
-const interviewText = (it: ReviewItem) => (/audio only|^\s*(please )?answer the (interviewer|researcher)/i.test(it.q.questionText || '') ? it.scriptText : it.q.questionText || it.scriptText);
+export const interviewText = (it: ReviewItem) => (/audio only|^\s*(please )?answer the (interviewer|researcher)/i.test(it.q.questionText || '') ? it.scriptText : it.q.questionText || it.scriptText);
 type SetRec = (patch: Partial<Rec>) => void;
 const clock = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
 
@@ -233,12 +233,13 @@ export function Sentence({ it, rec, set }: { it: ReviewItem; rec: Rec; set: SetR
     <>
       <div className="tr-slots" aria-label="문장">
         {parts.map((p, i) => {
-          if (p.fixed) return <span key={i}>{p.text}</span>;
+          // 문장 맨 앞 글자는 무엇을 놓든 대문자로 보인다
+          if (p.fixed) return <span key={i}>{i ? p.text : capFirst(p.text)}</span>;
           const at = n++, ok = shown[i]?.toLowerCase() === p.text.toLowerCase();
           return (
             <button key={i} type="button" className={`tr-slot${rec.done ? (ok ? ' ok' : ' bad') : ''}`} disabled={!!rec.done || slots[at] < 0}
               aria-label={shown[i] ? `${at + 1}번째 자리: ${shown[i]}, 누르면 빼기` : `${at + 1}번째 빈자리`} onClick={() => set({ slots: slots.map((s, j) => (j === at ? -1 : s)) })}>
-              {shown[i] || '\u00a0'}
+              {(i ? shown[i] : shown[i] && capFirst(shown[i]!)) || '\u00a0'}
             </button>
           );
         })}

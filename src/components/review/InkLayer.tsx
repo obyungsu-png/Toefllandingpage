@@ -43,7 +43,7 @@ export function InkLayer({ page, onChange, open, onClose }: {
   );
 }
 
-/** 오른쪽 펜 위젯 바로 왼쪽에 붙인다 */
+/** 오른쪽 펜 위젯 바로 왼쪽에 붙인다 (휴대폰에서는 위쪽) */
 function BesidePenButton({ children }: { children: React.ReactNode }) {
   const [pos, setPos] = useState<{ right: number; bottom: number } | null>(null);
   const box = useRef<HTMLDivElement>(null);
@@ -52,6 +52,8 @@ function BesidePenButton({ children }: { children: React.ReactNode }) {
       const btn = [...document.querySelectorAll<HTMLElement>('.review-widget-card[aria-pressed="true"]')].find(b => b.textContent?.trim() === '펜');
       const r = btn?.getBoundingClientRect(), h = box.current?.offsetHeight || 290;
       if (!r?.width) { setPos({ right: 14, bottom: 90 }); return; }
+      /* 휴대폰: 버튼이 아래에 가로로 있으면 그 위 오른쪽 끝에 (옵션 창이 화면 밖으로 나가지 않게) */
+      if (r.left < 300) { setPos({ right: 12, bottom: window.innerHeight - r.top + 8 }); return; }
       setPos({ right: window.innerWidth - r.left + 8, bottom: Math.max(8, Math.min(window.innerHeight - h - 8, window.innerHeight - r.bottom)) });
     };
     place();
