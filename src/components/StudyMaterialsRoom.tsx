@@ -8,7 +8,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   Loader2, Download, ExternalLink, Plus, Pencil, Trash2, X, EyeOff, RefreshCw,
-  FolderOpen, FileText, FileCode2, Link2, Play, Upload, Lock, Search,
+  FolderOpen, FileText, FileCode2, Link2, Play, Upload, Lock, Search, CalendarDays,
 } from 'lucide-react';
 import {
   listMaterials, listAllMaterialsAdmin, addMaterial, updateMaterial, deleteMaterial,
@@ -18,6 +18,7 @@ import {
   ACCEPT_FILES, MATERIAL_SECTIONS, MATERIAL_SKILLS, MAX_FILE_MB, STORAGE_MESSAGE,
   fetchFile, fetchHtmlText, formatPlace, guessUnit, hasSkills, isHtmlUrl, isStoredFile,
   parsePlace, safeHref, saveMaterialState, unitLabel, uploadMaterialFile, withStorageShim,
+  splitMaterialDate, joinMaterialDate, formatMaterialDate, todayIso,
   type MaterialPlace, type MaterialSection, type MaterialSkill,
 } from '../utils/materialFiles';
 import { supabase } from '../utils/supabase/client';
@@ -33,6 +34,18 @@ type Picked = { section: MaterialSection | null; skill: MaterialSkill | null };
 
 const SKILL_COLOR: Record<MaterialSkill, string> = {
   Reading: '#2563eb', Listening: '#7c3aed', Writing: '#059669', Speaking: '#dc2626',
+};
+
+/** 목록에 보일 날짜 — 자료 날짜가 있으면 그것, 없으면 올린 날 */
+function dateLabel(m: StudyMaterial): { text: string; uploaded: boolean } {
+  const d = splitMaterialDate(m.description);
+  if (d.from) return { text: formatMaterialDate(d.from, d.to), uploaded: false };
+  return { text: formatMaterialDate((m.created_at || '').slice(0, 10)), uploaded: true };
+}
+/** 정렬 기준 — 자료 날짜(끝 날짜 우선), 없으면 올린 날 */
+const sortKey = (m: StudyMaterial) => {
+  const d = splitMaterialDate(m.description);
+  return d.to || d.from || (m.created_at || '').slice(0, 10);
 };
 
 const field = 'w-full h-10 px-3 rounded-lg border border-gray-200 bg-white text-sm text-gray-800 outline-none focus:border-[#005f61]';
@@ -67,11 +80,12 @@ export function StudyMaterialsRoom({ themeColor = '#005f61', isAdmin = false, on
     for (const { m, place } of items) {
       if (picked.section && place.section !== picked.section) continue;
       if (picked.skill && place.skill !== picked.skill) continue;
-      if (q && !`${m.title} ${m.description || ''} ${unitLabel(place)}`.toLowerCase().includes(q)) continue;
+      if (q && !`${m.title} ${m.description || ''} ${dateLabel(m).text} ${unitLabel(place)}`.toLowerCase().includes(q)) continue;
       const key = `${place.section}|${place.unit}`;
       if (!map.has(key)) map.set(key, { place, list: [] });
       map.get(key)!.list.push(m);
     }
+    for (const g of map.values()) g.list.sort((a, b) => sortKey(b).localeCompare(sortKey(a)) || (b.created_at || '').localeCompare(a.created_at || ''));
     return [...map.values()].sort((a, b) => {
       const s = MATERIAL_SECTIONS.indexOf(a.place.section) - MATERIAL_SECTIONS.indexOf(b.place.section);
       if (s) return s;
@@ -189,6 +203,8 @@ export function StudyMaterialsRoom({ themeColor = '#005f61', isAdmin = false, on
                     const stored = isStoredFile(m.download_url);
                     const skill = parsePlace(m.category).skill;
                     const Icon = html ? FileCode2 : stored ? FileText : Link2;
+                    const when = dateLabel(m);
+                    const note = splitMaterialDate(m.description).text;
                     return (
                       <li key={m.id} className={`flex flex-wrap sm:flex-nowrap items-center gap-3 px-4 py-3 ${m.is_visible ? '' : 'opacity-60'}`}>
                         <Icon className="w-5 h-5 shrink-0" style={{ color: skill ? SKILL_COLOR[skill] : '#6b7280' }} />
@@ -196,7 +212,10 @@ export function StudyMaterialsRoom({ themeColor = '#005f61', isAdmin = false, on
                           <p className="text-sm font-semibold text-gray-900 break-words">{m.title}</p>
                           <p className="text-xs text-gray-500 mt-0.5 flex flex-wrap items-center gap-x-2">
                             {skill && <span className="font-semibold" style={{ color: SKILL_COLOR[skill] }}>{skill}</span>}
-                            {m.description && <span className="break-words">{m.description}</span>}
+                            <span className="inline-flex items-center gap-1 tabular-nums" title={when.uploaded ? '올린 날' : '자료 날짜'}>
+                              <CalendarDays className="w-3 h-3" />{when.text}{when.uploaded && ' 올림'}
+                            </span>
+                            {note && <span className="break-words">{note}</span>}
                             {!m.is_visible && <span className="inline-flex items-center gap-1"><EyeOff className="w-3 h-3" />학생에게 안 보임</span>}
                           </p>
                         </div>
@@ -313,7 +332,11 @@ function MaterialForm({ initial, picked, themeColor, onClose, onSaved, onPartial
   const [files, setFiles] = useState<Pending[]>([]);
   const [title, setTitle] = useState(initial?.title ?? '');
   const [url, setUrl] = useState(initial?.download_url ?? '');
-  const [description, setDescription] = useState(initial?.description ?? '');
+  const startDate = splitMaterialDate(initial?.description ?? null);
+  const [description, setDescription] = useState(startDate.text);
+  // 자료 날짜 — 새로 올릴 때는 오늘, 편집할 때는 저장된 날짜 (예전 자료는 비어 있음)
+  const [dateFrom, setDateFrom] = useState(initial ? startDate.from : todayIso());
+  const [dateTo, setDateTo] = useState(startDate.to);
   const [visible, setVisible] = useState(initial?.is_visible ?? true);
   const [busy, setBusy] = useState('');
   const [err, setErr] = useState('');
@@ -333,7 +356,9 @@ function MaterialForm({ initial, picked, themeColor, onClose, onSaved, onPartial
 
   const save = async () => {
     setErr('');
-    const common = { description: description.trim() || null, is_visible: visible };
+    if (dateTo && !dateFrom) { setErr('끝 날짜만 넣을 수는 없어요. 자료 날짜를 먼저 골라 주세요.'); return; }
+    if (dateFrom && dateTo && dateTo < dateFrom) { setErr('끝 날짜가 자료 날짜보다 빨라요.'); return; }
+    const common = { description: joinMaterialDate(dateFrom, dateTo, description), is_visible: visible };
     const { data } = await supabase.auth.getSession();
     if (!data.session) { setErr('자료를 저장하려면 먼저 사이트에 로그인해 주세요.'); return; }
 
@@ -433,6 +458,16 @@ function MaterialForm({ initial, picked, themeColor, onClose, onSaved, onPartial
             </div>
           )}
 
+          <div className="space-y-2">
+            <p className="text-xs font-bold text-gray-600">자료 날짜 <span className="font-normal text-gray-400">— 언제 자료인지 목록에 함께 보여요</span></p>
+            <div className="flex flex-wrap items-center gap-2">
+              <input type="date" className={`${field} !w-44`} value={dateFrom} onChange={(e) => setDateFrom(e.target.value)} aria-label="자료 날짜" />
+              <span className="text-sm text-gray-400">~</span>
+              <input type="date" className={`${field} !w-44`} value={dateTo} min={dateFrom || undefined} onChange={(e) => setDateTo(e.target.value)} aria-label="끝 날짜 (기간 자료일 때)" />
+              {dateTo && <button type="button" onClick={() => setDateTo('')} className="text-xs text-gray-500 hover:underline">끝 날짜 지우기</button>}
+            </div>
+            <p className="text-[11px] text-gray-400">하루짜리 자료는 앞칸만, 기간 자료(예: 기출 2월 4일 ~ 10월 14일)는 두 칸 모두 넣으세요.</p>
+          </div>
           <input className={field} value={description} onChange={(e) => setDescription(e.target.value)} placeholder="설명 (선택)" aria-label="설명" />
           <label className="flex items-center gap-2 text-sm text-gray-700 cursor-pointer">
             <input type="checkbox" checked={visible} onChange={(e) => setVisible(e.target.checked)} /> 학생에게 보이기
