@@ -19,6 +19,7 @@ import { buildEmailWritingQuestion, buildAcademicDiscussionProps } from './Writi
 import { SpeakingListenRepeatIntro } from './SpeakingListenRepeatIntro';
 import { SpeakingQ1 } from './SpeakingQ1';
 import { SpeakingQ1Record } from './SpeakingQ1Record';
+import { repeatSeconds } from '../utils/speakingTiming';
 import { SpeakingTakeInterviewIntro } from './SpeakingTakeInterviewIntro';
 import { SpeakingInterviewIntro } from './SpeakingInterviewIntro';
 import { SpeakingQ8Prep } from './SpeakingQ8Prep';
@@ -429,7 +430,7 @@ function TrainingSpeakingFlow({ questions, isReviewMode, onComplete, onHome, onC
             questionText={q.questionText}
             responseDelay={q.responseDelay}
             stopDuration={q.stopDuration}
-            {...({ duration: q.duration } as any)}
+            {...({ duration: q.duration || repeatSeconds(q.scriptText || q.questionText) } as any)}
           />
         );
       }

@@ -8,7 +8,7 @@ import { playBeep } from '../utils/beep';
 import { uploadRecording } from '../utils/uploadRecording';
 import { MobileSectionHeader } from './MobileSectionHeader';
 import { createCachedAudioSync } from '../utils/mediaCache';
-import { resolveStopDelayMs } from '../utils/speakingTiming';
+import { repeatSeconds, resolveStopDelayMs } from '../utils/speakingTiming';
 
 interface SpeakingQ1RecordProps {
   onNext: () => void;
@@ -27,7 +27,9 @@ interface SpeakingQ1RecordProps {
 export function SpeakingQ1Record({ onNext, onHome, imageUrl, audioUrl, questionText, responseDelay, stopDuration, duration, isReviewMode = false, questionNumber, totalQuestions }: SpeakingQ1RecordProps) {
   const { isOpen, buttonRef, toggleVolume, closeVolume } = useVolumeControl();
   const questionLabel = `Question ${questionNumber ?? 1} of ${totalQuestions ?? 11}`;
-  const [timeRemaining, setTimeRemaining] = useState(duration || 8);
+  // CMS 에 적힌 시간이 없으면 문장 길이에 따라 8 · 10 · 12초
+  const limit = duration || repeatSeconds(questionText);
+  const [timeRemaining, setTimeRemaining] = useState(limit);
   const [isRecording, setIsRecording] = useState(false);
   const [showStopOverlay, setShowStopOverlay] = useState(false);
   // 질문 오디오 재생이 끝났는지 — true 가 되면 RESPONSE TIME 카드가 화면에 등장한다.
@@ -103,7 +105,7 @@ export function SpeakingQ1Record({ onNext, onHome, imageUrl, audioUrl, questionT
     startedRef.current = true;
     uploadedRef.current = false;
     setShowStopOverlay(false);
-    setTimeRemaining(duration || 8);
+    setTimeRemaining(limit);
     await playBeep();
     setIsRecording(true);
     recorder.startRecording();
@@ -227,13 +229,13 @@ export function SpeakingQ1Record({ onNext, onHome, imageUrl, audioUrl, questionT
         {audioFinished && (
           !isReviewMode ? (
             <div className="flex justify-center">
-              <SpeakingResponseTimer timeRemaining={timeRemaining} totalDuration={duration || 8} isRecording={isRecording} />
+              <SpeakingResponseTimer timeRemaining={timeRemaining} totalDuration={limit} isRecording={isRecording} />
             </div>
           ) : (
             <div className="flex justify-center">
               <SpeakingResponseTimer
                 timeRemaining={timeRemaining}
-                totalDuration={duration || 8}
+                totalDuration={limit}
                 isRecording={isRecording}
                 onRecordClick={!isRecording ? handleManualRecord : undefined}
                 recordLabel={uploadedRef.current ? 'Re-record' : 'Record'}

@@ -5,6 +5,7 @@ import { createCachedAudio, getGlobalAudioVolume, setGlobalAudioVolume } from '.
 import { calculateTotalPause, calculateWpm, useStt } from '../../hooks/useStt';
 import { scoreInterview, scoreListenRepeat } from '../../utils/speakingRater';
 import { scoreWritingQuestion } from '../../utils/writingRater';
+import { repeatSeconds } from '../../utils/speakingTiming';
 import { useAudioRecorder } from '../useAudioRecorder';
 import { ReadingReviewPassage } from '../ReadingReviewPassage';
 import { renderDailyLifePassage } from '../ReadDailyLifeTemplates';
@@ -279,8 +280,8 @@ export function Essay({ it, rec, set }: { it: ReviewItem; rec: Rec; set: SetRec 
   );
 }
 
-/** 말하는 시간(초). 실전 화면과 같이 문제에 적힌 값이 없으면 인터뷰 45초, 따라 말하기 8초 */
-export const speakLimit = (it: ReviewItem) => Number(it.q.duration) || (/interview/i.test(it.type) ? 45 : 8);
+/** 말하는 시간(초). 실전 화면과 같이 문제에 적힌 값이 없으면 인터뷰 45초, 따라 말하기는 문장 길이에 따라 8 · 10 · 12초 */
+export const speakLimit = (it: ReviewItem) => Number(it.q.duration) || (/interview/i.test(it.type) ? 45 : repeatSeconds(it.scriptText || it.q.questionText));
 const RING = 2 * Math.PI * 62;
 export function Ring({ left, limit, label }: { left: number; limit: number; label?: string }) {
   return (
