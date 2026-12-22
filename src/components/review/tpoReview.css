@@ -64,3 +64,17 @@
  .tr-board{grid-template-columns:minmax(0,1fr);min-height:0}.tr-pane{padding:18px 16px}.tr-left{border-right:0;border-bottom:1px solid var(--line)}.tr-right{position:static}.tr-cloze{font-size:17px}.tr-nav .tr-btn{flex:1 1 auto}
  .tr-penbar{right:12px;left:12px;bottom:112px;flex-wrap:wrap;gap:4px 10px;justify-content:center}.tr-penbar>div+div{padding-left:0;border-left:0}.tr-photo{max-height:190px}.tr-menu{right:auto;left:0}.tr-modalbody{padding:16px}.tr-modal>header{padding-left:16px}
 }
+/* 해설 창 — SAT 사이트 해설 창과 같은 틀 (정답 띠 · 선택지별 판단 · 접히는 칸) */
+.tr-modalnav{display:flex;align-items:center;gap:6px}
+.tr-exp{display:grid;gap:16px;align-content:start}.tr-exp p{margin:0}.tr-exp .tr-text{font-size:16px;line-height:1.75}
+.tr-ansbar{border-left:3px solid var(--accent);padding:9px 15px;background:var(--soft);border-radius:0 9px 9px 0;font-size:16.5px;font-weight:700;line-height:1.55}
+.tr-lbl{font-size:12.5px;font-weight:700;letter-spacing:.04em;color:var(--muted);margin-bottom:8px}
+.tr-judge{list-style:none;margin:0;padding:0;display:grid;gap:12px}.tr-judge li{display:flex;gap:11px;align-items:flex-start;line-height:1.65}
+.tr-judge .l{flex:none;display:grid;place-items:center;width:26px;height:26px;margin-top:1px;border:1.5px solid var(--bad);border-radius:50%;color:var(--bad);font-size:13px;line-height:1}
+.tr-judge li.is-ans .l{border-color:var(--ok);background:var(--ok);color:var(--on)}
+.tr-judge .ct{font-family:Georgia,'Times New Roman',serif;font-size:16.5px;font-weight:600;margin-right:6px}
+.tr-judge .mine{display:inline-block;margin-right:6px;padding:0 8px;border-radius:999px;background:var(--bad-soft);color:var(--bad);font-size:12.5px;font-weight:700;white-space:nowrap;vertical-align:1px}.tr-judge li.is-ans .mine{background:var(--ok-soft);color:var(--ok)}
+.tr-judge .why{display:block;margin-top:2px;font-size:15px}
+.tr-more{border:1px solid var(--line);border-radius:10px}.tr-more summary{cursor:pointer;display:flex;align-items:center;gap:8px;padding:11px 15px;font-size:15px;font-weight:700;list-style:none;border-radius:10px}
+.tr-more summary::-webkit-details-marker{display:none}.tr-more summary:hover{background:var(--bg)}.tr-more summary:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.tr-more summary svg{color:var(--muted);transition:transform .15s}.tr-more[open] summary svg{transform:rotate(180deg)}.tr-morebody{display:grid;gap:10px;padding:4px 15px 15px}.tr-morebody .tr-script h3{display:none}
