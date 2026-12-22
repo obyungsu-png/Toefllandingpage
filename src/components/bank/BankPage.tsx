@@ -1,6 +1,6 @@
 /** Test 탭: 실제 시험 문제은행. 왼쪽에서 영역 · 유형 · 날짜 · 제목으로 고르고 오른쪽에서 바로 푼다 */
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowLeft, ChevronRight, Lock, Moon, PanelLeftClose, PanelLeftOpen, Pencil, Search, Sun, Upload } from 'lucide-react';
+import { ArrowLeft, ChevronDown, ChevronRight, Lock, Moon, PanelLeftClose, PanelLeftOpen, Pencil, Search, Sun, Upload } from 'lucide-react';
 import { SECTIONS, type SectionName } from '../review/reviewModel';
 import { cachedIndex, loadIndex, shownTitle, TYPES, type BankMeta } from './bankStore';
 import { BankPractice } from './BankPractice';
@@ -10,15 +10,13 @@ import './bank.css';
 
 /** ok 만 문제를 열 수 있다. login: 로그인 전, code: 수강 등록이 없거나 끝남 */
 export type BankAccess = 'checking' | 'ok' | 'login' | 'code' | 'error';
-type Sort = 'date' | 'title';
 const VIEW_KEY = 'qbank-view', DONE_KEY = 'qbank-done';
 const read = <T,>(k: string, d: T): T => { try { return JSON.parse(localStorage.getItem(k) || '') as T; } catch { return d; } };
 const write = (k: string, v: unknown) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* 저장 공간 부족 */ } };
 
 export default function BankPage({ isAdmin, onAdmin, access, accessReason, onUnlock }: { isAdmin: boolean; onAdmin: () => void; access: BankAccess; accessReason?: string; onUnlock: () => void }) {
-  const [view] = useState(() => read<{ section?: SectionName; sort?: Sort; folded?: boolean }>(VIEW_KEY, {}));
+  const [view] = useState(() => read<{ section?: SectionName; folded?: boolean }>(VIEW_KEY, {}));
   const [section, setSection] = useState<SectionName>(view.section && SECTIONS.includes(view.section) ? view.section : 'Speaking');
-  const [sort, setSort] = useState<Sort>(view.sort === 'title' ? 'title' : 'date');
   const [type, setType] = useState('');
   const [query, setQuery] = useState('');
   const [sets, setSets] = useState<BankMeta[] | null>(null);
@@ -36,7 +34,7 @@ export default function BankPage({ isAdmin, onAdmin, access, accessReason, onUnl
   const [edit, setEdit] = useState<BankMeta | null>(null);
   const list = useRef<HTMLDivElement>(null);
 
-  useEffect(() => write(VIEW_KEY, { section, sort, folded }), [section, sort, folded]);
+  useEffect(() => write(VIEW_KEY, { section, folded }), [section, folded]);
   useEffect(() => { try { localStorage.setItem('tpo-review-dark', dark ? '1' : '0'); } catch { /* 저장 공간 부족 */ } }, [dark]);
   useEffect(() => write(DONE_KEY, done), [done]);
 
@@ -56,10 +54,7 @@ export default function BankPage({ isAdmin, onAdmin, access, accessReason, onUnl
     const words = query.toLowerCase().split(/\s+/).filter(Boolean);
     return (sets || []).filter(s => words.every(w => `${s.title} ${s.date} ${s.type}`.toLowerCase().includes(w)));
   }, [sets, query]);
-  const shown = useMemo(() => {
-    const hit = type ? found.filter(s => s.type === type) : found;
-    return sort === 'date' ? hit : [...hit].sort((a, b) => shownTitle(a.title).localeCompare(shownTitle(b.title), 'en', { numeric: true }) || b.date.localeCompare(a.date));
-  }, [found, type, sort]);
+  const shown = useMemo(() => type ? found.filter(s => s.type === type) : found, [found, type]);
 
   /** 시험에 나온 횟수: 적어 둔 값이 없으면 같은 제목이 몇 번 있는지 센다 */
   const seen = useMemo(() => {
@@ -70,9 +65,9 @@ export default function BankPage({ isAdmin, onAdmin, access, accessReason, onUnl
 
   const groups = useMemo(() => {
     const m = new Map<string, BankMeta[]>();
-    for (const s of shown) { const k = sort === 'date' ? s.date : ''; m.set(k, [...(m.get(k) || []), s]); }
+    for (const s of shown) m.set(s.date, [...(m.get(s.date) || []), s]);
     return [...m];
-  }, [shown, sort]);
+  }, [shown]);
 
   const at = current ? shown.findIndex(s => s.id === current.id) : -1;
   // 고른 것이 없거나 걸러져서 사라졌으면 맨 위 묶음을 연다
@@ -91,7 +86,6 @@ export default function BankPage({ isAdmin, onAdmin, access, accessReason, onUnl
         <button type="button" className="qb-open" aria-current={s.id === set?.id} title={isAdmin && shownTitle(s.title) !== s.title ? s.title : undefined} onClick={() => open(s.id)}>
           <span className="qb-name">{shownTitle(s.title)}{!type && <small>{s.type}</small>}</span>
           <span className="qb-side">
-            {sort === 'title' && <span>{s.date}</span>}
             {n > 1 && <span>시험 <b>{n}</b>회</span>}
             {done[s.id] > 0 && <span className={finished ? 'ok' : ''}>{finished ? '완료' : `${done[s.id]}/${s.count}`}</span>}
           </span>
@@ -118,23 +112,19 @@ export default function BankPage({ isAdmin, onAdmin, access, accessReason, onUnl
         <aside className="qb-list" aria-label="문제 목록">
           <div className="qb-filter">
             <label className="qb-search"><Search size={16} /><input type="search" value={query} placeholder="제목 · 날짜 검색" aria-label="제목이나 날짜 검색" onChange={e => { setQuery(e.target.value); setToggled({}); }} /></label>
-            <div className="qb-sort" role="group" aria-label="보는 순서">
-              <button type="button" aria-pressed={sort === 'date'} onClick={() => setSort('date')}>날짜순</button>
-              <button type="button" aria-pressed={sort === 'title'} onClick={() => setSort('title')}>제목순</button>
-            </div>
-            <div className="qb-types" role="group" aria-label="문제 유형">
-              {['', ...TYPES[section]].map(t => (
-                <button key={t} type="button" aria-pressed={type === t} onClick={() => { setType(t); setToggled({}); }}>
-                  {t || '전체'}{sets && <small>{t ? found.filter(s => s.type === t).length : found.length}</small>}
-                </button>
-              ))}
-            </div>
+            <label className={`qb-type${type ? ' on' : ''}`}>
+              <span>유형</span>
+              <select value={type} onChange={e => { setType(e.target.value); setToggled({}); }}>
+                {['', ...TYPES[section]].map(t => <option key={t} value={t}>{t || '전체'}{sets ? ` (${t ? found.filter(s => s.type === t).length : found.length})` : ''}</option>)}
+              </select>
+              <ChevronDown size={17} />
+            </label>
           </div>
           <div className="qb-scroll" ref={list}>
             {!sets && <p className="qb-empty">목록을 불러오는 중이에요.</p>}
             {error && <p className="qb-empty" role="alert">{error} <button type="button" onClick={() => refresh(section)}>다시 불러오기</button></p>}
             {sets && !error && !shown.length && <p className="qb-empty">{sets.length ? '찾는 문제가 없어요.' : '아직 올린 문제가 없어요.'}</p>}
-            {groups.map(([date, items]) => sort === 'title' ? items.map(row) : (
+            {groups.map(([date, items]) => (
               <section key={date}>
                 <button type="button" className="qb-date" aria-expanded={isOpen(date, items)} onClick={() => setToggled({ ...toggled, [date]: !isOpen(date, items) })}><ChevronRight size={14} /><b>{date}</b>{items.length}세트</button>
                 {isOpen(date, items) && items.map(row)}
