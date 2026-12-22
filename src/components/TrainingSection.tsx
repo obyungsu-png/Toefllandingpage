@@ -1,7 +1,7 @@
 import { Button } from "./ui/button";
 import { useState, useEffect, useMemo, useRef } from "react";
 import { useNavigate, useLocation } from "react-router";
-import { BookOpen, Target, BarChart3, Zap, Play, Hash, Check } from "lucide-react";
+import { BookOpen, Target, BarChart3, Zap, Play, Hash, Check, ListFilter } from "lucide-react";
 // motion removed - using CSS animations
 import { AdModal } from './AdModal';
 import { Advertisement } from './AdManagement';
@@ -9,10 +9,11 @@ import { TrainingInterface } from './TrainingInterface';
 import { LMSContent } from './LMSSection';
 import { TPOTest, TPOQuestion } from './ContentManagement';
 import { isCompleteWordsType } from '../utils/readingQuestionUtils';
+import { loadTrainingLog, saveTrainingLog, type TrainingLog } from '../utils/trainingLog';
 import type { BankAccess } from './bank/BankPage';
 import type { SectionName } from './review/reviewModel';
 import { loadType } from './bank/bankStore';
-import { bankTypeOf, dropRepeats, renumber, sample, shareAudio, toTraining, type TrainingQuestion } from './bank/bankTraining';
+import { bankTypeOf, dropRepeats, renumber, sample, sampleFirst, shareAudio, solvedKey, toTraining, type TrainingQuestion } from './bank/bankTraining';
 
 // ============================================================================
 // Question Types Data by Subject
@@ -133,6 +134,8 @@ interface ActiveTrainingSession {
   questions: TPOQuestion[];
   startTime: number;
   sessionTitle: string;
+  /** 있으면 모드를 고르지 않고 바로 문제로 들어간다 */
+  startMode?: 'start' | 'review';
 }
 
 export function TrainingSection({ 
@@ -322,10 +325,36 @@ export function TrainingSection({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [typeName, selectedSubject, bankPool, tpoTests, yearFilter, monthFilter]);
 
-  const handleStartTraining = () => {
+  // 이 과목에서 푼 기록 — 로그인하면(bankAccess 가 바뀌면) 그 학생의 기록으로 다시 읽는다
+  const [log, setLog] = useState<TrainingLog>({});
+  useEffect(() => {
+    let gone = false;
+    setLog({});
+    loadTrainingLog(selectedSubject).then(l => { if (!gone) setLog(l); }).catch(() => {});
+    return () => { gone = true; };
+  }, [selectedSubject, bankAccess]);
+
+  const [pick, setPick] = useState<'new' | 'wrong' | 'all'>('new');
+  /** 난이도별로 안 푼 문제 · 푼 문제 · 마지막에 틀린 문제 */
+  const solvedPools = useMemo(() => {
+    const split = (list: TPOQuestion[]) => {
+      const fresh: TPOQuestion[] = [], done: TPOQuestion[] = [], wrong: TPOQuestion[] = [];
+      for (const q of list) {
+        const entry = log[solvedKey(q)];
+        (entry ? done : fresh).push(q);
+        if (entry?.[1] === 0) wrong.push(q);
+      }
+      return { fresh, done, wrong };
+    };
+    return { '쉬움': split(pools['쉬움']), '보통': split(pools['보통']), '어려움': split(pools['어려움']) };
+  }, [pools, log]);
+  const chosen = solvedPools[selectedDifficulty];
+  const available = pick === 'wrong' ? chosen.wrong.length : pools[selectedDifficulty].length;
+
+  const handleStartTraining = (startMode?: 'start' | 'review') => {
     if (!selectedQuestionType) return;
     const totalQuestions = parseInt(selectedQuestionCount, 10) || 0;
-    const sampledQuestions = renumber(sample(pools[selectedDifficulty], totalQuestions));
+    const sampledQuestions = renumber(pick === 'new' ? sampleFirst(chosen.fresh, chosen.done, totalQuestions) : sample(pick === 'wrong' ? chosen.wrong : pools[selectedDifficulty], totalQuestions));
 
     if (sampledQuestions.length === 0) {
       return;
@@ -339,6 +368,7 @@ export function TrainingSection({
       questions: sampledQuestions,
       startTime: Date.now(),
       sessionTitle,
+      startMode,
     });
     setShowTrainingInterface(true);
 
@@ -416,6 +446,12 @@ export function TrainingSection({
         resumeIndex={resumeProgress?.currentIndex || 0}
         resumeCorrectCount={resumeProgress?.correctCount || 0}
         resumeAnswers={resumeProgress?.answers || {}}
+        startMode={activeTrainingSession.startMode}
+        log={log}
+        onSolved={solved => {
+          const section = activeTrainingSession.subject;
+          saveTrainingLog(section, solved).then(l => { if (section === selectedSubject) setLog(l); }).catch(() => {});
+        }}
         onComplete={(result) => {
           // 완료 시 localStorage 삭제 + completed 저장
           localStorage.removeItem('training_progress');
@@ -562,6 +598,7 @@ export function TrainingSection({
               <button
                 key={subject}
                 onClick={() => {
+                  setPick('new');
                   handleSubjectChange(subject);
                   setSelectedQuestionType(null);
                 }}
@@ -633,7 +670,7 @@ export function TrainingSection({
                 return (
                   <button
                     key={type.id}
-                    onClick={() => setSelectedQuestionType(type)}
+                    onClick={() => { setSelectedQuestionType(type); setPick('new'); }}
                     className={`inline-flex items-center gap-1.5 rounded-full border px-4 py-2 text-sm font-medium transition-colors ${
                       isSelected
                         ? 'border-[#2d7a7c] bg-[#2d7a7c] text-white'
@@ -686,11 +723,41 @@ export function TrainingSection({
                       >
                         {d.label}
                         <span className={`text-xs ${isActive ? 'text-white/80' : 'text-gray-400'}`}>
-                          {questionCount}문제
+                          {questionCount}문제{solvedPools[d.key].done.length > 0 && ` · 푼 문제 ${solvedPools[d.key].done.length}`}
                         </span>
                       </button>
                     );
                   })}
+                </div>
+              </div>
+
+              {/* 풀 문제 고르기 */}
+              <div className="p-5">
+                <div className="flex items-center gap-2 mb-3">
+                  <ListFilter className="w-4 h-4 text-[#2d7a7c]" />
+                  <span className="text-sm font-semibold text-gray-800">풀 문제</span>
+                </div>
+                <div className="flex flex-wrap gap-2">
+                  {([
+                    { key: 'new' as const, label: '안 푼 문제 먼저', count: chosen.fresh.length },
+                    // 쓰기 서술형과 말하기는 자동 채점이 없어 틀린 문제를 가릴 수 없다
+                    ...(selectedSubject === 'Speaking' || /email|discussion/i.test(typeName) ? [] : [{ key: 'wrong' as const, label: '틀린 문제만', count: chosen.wrong.length }]),
+                    { key: 'all' as const, label: '전체에서 섞어서', count: pools[selectedDifficulty].length },
+                  ]).map(p => (
+                    <button
+                      key={p.key}
+                      aria-pressed={pick === p.key}
+                      onClick={() => setPick(p.key)}
+                      className={`inline-flex items-center gap-1.5 rounded-full border px-4 py-2 text-sm font-medium transition-colors ${
+                        pick === p.key
+                          ? 'border-[#2d7a7c] bg-[#2d7a7c] text-white'
+                          : 'border-gray-200 bg-white text-gray-600 hover:border-[#2d7a7c]/50 hover:text-[#2d7a7c]'
+                      }`}
+                    >
+                      {p.label}
+                      <span className={`text-xs ${pick === p.key ? 'text-white/80' : 'text-gray-400'}`}>{p.count}문제</span>
+                    </button>
+                  ))}
                 </div>
               </div>
 
@@ -728,7 +795,7 @@ export function TrainingSection({
               {/* 안내 + 시작 버튼 */}
               <div className="p-5 space-y-3">
                 {(() => {
-                  const availableQuestions = pools[selectedDifficulty].length;
+                  const availableQuestions = available;
                   const hasQuestions = availableQuestions > 0;
                   return (
                     <div className={`flex items-start gap-2 rounded-lg px-4 py-3 text-xs leading-5 ${
@@ -738,6 +805,8 @@ export function TrainingSection({
                       <span>
                         {hasQuestions
                           ? `${selectedSubject} · ${selectedQuestionType.name} · ${selectedDifficulty} 기준으로 ${availableQuestions}개의 실전형 문제가 연동되어 있습니다.`
+                          : pick === 'wrong' && pools[selectedDifficulty].length > 0
+                          ? '이 난이도에는 마지막에 틀린 문제가 없어요. 다른 난이도나 "안 푼 문제 먼저"를 골라 보세요.'
                           : '현재 선택(유형 · 난이도 · 연도/월) 기준으로 연동된 문제가 없습니다. 난이도를 바꾸거나, 상단 Year/Month 필터를 "전체"로 넓혀보세요.'}
                       </span>
                     </div>
@@ -759,13 +828,23 @@ export function TrainingSection({
                 )}
 
                 <button
-                  onClick={handleStartTraining}
-                  disabled={pools[selectedDifficulty].length === 0}
+                  // 듣기는 모드를 고르거나 안내를 듣지 않고 바로 첫 녹음으로 들어간다
+                  onClick={() => handleStartTraining(selectedSubject === 'Listening' ? 'start' : undefined)}
+                  disabled={available === 0}
                   className="flex w-full items-center justify-center gap-2 rounded-lg bg-[#2d7a7c] px-6 py-3 text-white transition-colors hover:bg-[#256668] active:bg-[#1e5557] disabled:cursor-not-allowed disabled:bg-slate-300"
                 >
                   <Play className="h-4 w-4 fill-white" />
                   <span className="text-sm font-semibold">Start Training</span>
                 </button>
+                {selectedSubject === 'Listening' && (
+                  <button
+                    onClick={() => handleStartTraining('review')}
+                    disabled={available === 0}
+                    className="flex w-full items-center justify-center rounded-lg border border-[#2d7a7c] px-6 py-2.5 text-sm font-semibold text-[#2d7a7c] transition-colors hover:bg-[#f7fbfb] disabled:cursor-not-allowed disabled:border-slate-300 disabled:text-slate-400"
+                  >
+                    복습 모드로 시작 (도구 · AI 튜터)
+                  </button>
+                )}
               </div>
             </>
           )}

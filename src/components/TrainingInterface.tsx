@@ -26,6 +26,8 @@ import { SpeakingQ8Prep } from './SpeakingQ8Prep';
 import { SpeakingQ8Record } from './SpeakingQ8Record';
 import { useVolumeControl, VolumeControl } from './VolumeControl';
 import { loose } from './review/reviewModel';
+import { solvedKey } from './bank/bankTraining';
+import type { TrainingLog, TrainingOutcome } from '../utils/trainingLog';
 
 type TrainingSubject = 'Reading' | 'Listening' | 'Writing' | 'Speaking' | 'Vocabulary';
 type TrainingDifficulty = '쉬움' | '보통' | '어려움';
@@ -54,6 +56,12 @@ interface TrainingInterfaceProps {
   resumeIndex?: number;
   resumeCorrectCount?: number;
   resumeAnswers?: Record<number, string>;
+  /** 있으면 모드 고르는 화면 없이 바로 문제로 들어간다 */
+  startMode?: 'start' | 'review';
+  /** 이 과목에서 지금까지 푼 기록 */
+  log?: TrainingLog;
+  /** 이번에 답한 문제들. 끝까지 풀었을 때와 중간에 나갔을 때 한 번 부른다 */
+  onSolved?: (solved: [key: string, outcome: TrainingOutcome][]) => void;
 }
 
 const SUBJECT_THEME: Record<TrainingSubject, { bg: string; card: string; accent: string; soft: string; border: string }> = {
@@ -650,10 +658,17 @@ export function TrainingInterface({
   questions,
   onClose,
   onComplete,
+  startMode,
+  log = {},
+  onSolved,
 }: TrainingInterfaceProps) {
   const theme = SUBJECT_THEME[subject];
-  const [step, setStep] = useState<TrainingStep>('intro');
-  const [mode, setMode] = useState<TrainingRunMode>('start');
+  // 바로 문제로 들어가면 첫 화면이 지난 훈련의 답을 읽으므로 그리기 전에 비운다
+  const [step, setStep] = useState<TrainingStep>(() => { clearAnswers(); return startMode ? 'test' : 'intro'; });
+  const [mode, setMode] = useState<TrainingRunMode>(startMode || 'start');
+  // 자동 채점이 없는 문제(쓰기 · 말하기) 가운데 지나온 것
+  const passedRef = useRef(new Set<TPOQuestion>());
+  const currentRef = useRef<TPOQuestion | null>(null);
   const [isAiTutorOpen, setIsAiTutorOpen] = useState(false);
   const [reviewQuestion, setReviewQuestion] = useState<TPOQuestion | null>(null);
   const [reviewKind, setReviewKind] = useState<string | null>(null);
@@ -662,9 +677,7 @@ export function TrainingInterface({
 
   const isReview = mode === 'review';
 
-  // 실전 엔진들이 기록하는 답안 전역 상태 초기화
   useEffect(() => {
-    clearAnswers();
     startTimeRef.current = Date.now();
   }, []);
 
@@ -713,19 +726,40 @@ export function TrainingInterface({
     }
   };
 
+  const passCurrent = (q: TPOQuestion | null) => {
+    if (currentRef.current && currentRef.current !== q) passedRef.current.add(currentRef.current);
+    currentRef.current = q;
+  };
+
   const handleWritingCurrentChange = (q: TPOQuestion | null, kind: 'bs' | 'email' | 'ad' | null) => {
+    passCurrent(q);
     setReviewQuestion(q);
     setReviewKind(kind);
   };
 
   const handleSpeakingCurrentChange = (q: TPOQuestion | null, kind: 'repeat' | 'interview' | null) => {
+    passCurrent(q);
     setReviewQuestion(q);
     setReviewKind(kind);
+  };
+
+  /** 답한 문제를 풀이 기록에 남긴다. 답하지 않은 문제는 풀지 않은 것으로 둔다 */
+  const recordSolved = (score: TrainingScoreResult, finished: boolean) => {
+    const solved: [string, TrainingOutcome][] = [];
+    questions.forEach((q, i) => {
+      const right = score.correctIndexes.includes(i);
+      if (right || score.wrongIndexes.includes(i)) {
+        // 빈칸을 채우다 나간 지문은 틀린 것으로 남기지 않는다
+        if ((score.answers[i] || '').replace(/[|\s]/g, '') && (right || finished || !isCompleteWordsType(q.questionType))) solved.push([solvedKey(q), right ? 1 : 0]);
+      } else if (finished || passedRef.current.has(q)) solved.push([solvedKey(q), 2]);
+    });
+    if (solved.length) onSolved?.(solved);
   };
 
   // 훈련 종료 — 채점 후 결과 화면
   const handleTestComplete = () => {
     const score = collectTrainingScore(questions);
+    recordSolved(score, true);
     setResult(score);
     setStep('result');
   };
@@ -743,6 +777,7 @@ export function TrainingInterface({
 
   // 중간 종료 — 진행률 저장 (기존 TrainingSection 계약 유지)
   const handleExit = () => {
+    if (step === 'test') recordSolved(collectTrainingScore(questions), false);
     const answers = countAnsweredQuestions(questions);
     const progress: TrainingProgress = {
       subject,
@@ -769,8 +804,10 @@ export function TrainingInterface({
     setResult(null);
     setReviewQuestion(null);
     setReviewKind(null);
+    passedRef.current.clear();
+    currentRef.current = null;
     startTimeRef.current = Date.now();
-    setStep('intro');
+    setStep(startMode ? 'test' : 'intro');
   };
 
   // ── 리뷰 패널 설정 ──
@@ -987,6 +1024,15 @@ export function TrainingInterface({
               </p>
             )}
 
+            {(() => {
+              const again = questions.map((q, i) => ({ n: i + 1, times: log[solvedKey(q)]?.[0] || 0 })).filter(x => x.times > 1);
+              return again.length > 0 && (
+                <p className="mt-4 text-center text-sm text-slate-600">
+                  다시 푼 문제: {again.map(x => `${x.n}번(${x.times}번째)`).join(', ')}
+                </p>
+              );
+            })()}
+
             <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:justify-center">
               <button
                 type="button"
@@ -1037,6 +1083,7 @@ export function TrainingInterface({
           module={1}
           currentTest={{ tpoNumber: 0, section: 'Listening' }}
           testBankType="training"
+          skipIntro
           handleTabChange={() => {}}
           onSegmentChange={handleListeningSegmentChange}
           onModuleEnd={handleTestComplete}
@@ -1072,6 +1119,13 @@ export function TrainingInterface({
           onComplete={handleVocabularyComplete}
           onExit={handleExit}
         />
+      )}
+
+      {/* 복습 모드에서만 지난 기록을 보여준다. 시험 모드에서는 결과 화면에서 알려준다 */}
+      {isReview && reviewQuestion && log[solvedKey(reviewQuestion)] && (
+        <div className="pointer-events-none fixed left-1/2 top-[74px] z-[96] -translate-x-1/2 rounded-full bg-[#eef8f7] px-3 py-1 text-xs font-semibold text-[#164e52] shadow-sm">
+          {log[solvedKey(reviewQuestion)][0] + 1}번째{[' · 지난번 틀림', ' · 지난번 맞음', ''][log[solvedKey(reviewQuestion)][1]]}
+        </div>
       )}
 
       {/* Review 모드 — 실전 TPO Review와 동일한 오른쪽 통합 아이콘 바 + AI 튜터 */}

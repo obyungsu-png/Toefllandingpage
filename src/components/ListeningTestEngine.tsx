@@ -25,6 +25,8 @@ interface ListeningTestEngineProps {
   /** Review 모드에서는 인트로/문제 오디오·TTS 자동재생을 하지 않는다 —
    *  dictation 패널 자막과 오디오가 어긋나는 문제 해결(사용자가 수동 재생). */
   isReviewMode?: boolean;
+  /** 섹션 · 모듈 안내를 건너뛰고 첫 녹음(문제)부터 시작한다 — 전문훈련용 */
+  skipIntro?: boolean;
 }
 
 const sortByNumber = (a: any, b: any) => {
@@ -91,6 +93,7 @@ export function ListeningTestEngine({
   initialLegacyKey,
   onSegmentChange,
   isReviewMode = false,
+  skipIntro = false,
 }: ListeningTestEngineProps) {
   // 안내 음성은 TPO 마다 다른 목소리 (화면의 음성 재생 effect 보다 먼저 정해져야 해서 렌더 중에 설정)
   setNarrationSet(testBankType === 'tpo' ? currentTest?.tpoNumber : null);
@@ -118,12 +121,12 @@ export function ListeningTestEngine({
   const segments: Segment[] = [];
 
   // 리스닝 섹션 소개 페이지 (Module 1 시작 시만)
-  if (module === 1) {
+  if (module === 1 && !skipIntro) {
     segments.push({ kind: 'section-intro', legacyKey: 'intro' });
   }
 
   // Module 안내 페이지
-  segments.push({ kind: 'module-intro', legacyKey: module === 2 ? 'm2-intro' : 'm1-intro' });
+  if (!skipIntro) segments.push({ kind: 'module-intro', legacyKey: module === 2 ? 'm2-intro' : 'm1-intro' });
 
   // 질문 + 그룹 인트로 — 대화/안내방송/강의는 항상 "인트로(지문 오디오 재생) → 문제" 순서.
   // 문제 화면에서는 시험·리뷰 모두 재생 버튼을 숨기고 자동재생도 하지 않는다.

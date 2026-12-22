@@ -4,7 +4,7 @@
  */
 import type { TPOQuestion } from '../ContentManagement';
 import { itemsOf, type BankSet } from './bankStore';
-import { buildReview, loose, type ReviewItem, type SectionName } from '../review/reviewModel';
+import { buildReview, hashOf, loose, type ReviewItem, type SectionName } from '../review/reviewModel';
 import { getCompleteWordsBlankCount, isCompleteWordsType, normalizeCompleteWordsPassage } from '../../utils/readingQuestionUtils';
 
 export type Difficulty = '쉬움' | '보통' | '어려움';
@@ -142,6 +142,9 @@ function keysOf(q: TPOQuestion): string[] {
   keyCache.set(q, keys);
   return keys;
 }
+/** 풀이 기록에 쓰는 열쇠. 문제 내용으로 만들어서, 문제은행 문제가 나중에 TPO 에 실려도 기록이 이어진다 */
+export const solvedKey = (q: TPOQuestion): string => hashOf(keysOf(q)[0] || String(q.id));
+
 /** 빈칸을 채운 지문. TPO 와 문제은행은 빈칸 표기가 달라도 채우면 같다 */
 function filledPassage(q: TPOQuestion): string {
   const { normalizedPassage, blanks } = normalizeCompleteWordsPassage(q.passageText || '', q.blanks);
@@ -216,22 +219,34 @@ const shuffled = <T,>(list: T[]): T[] => {
   return a;
 };
 
-/** 무작위로 고르되 같은 지문 · 녹음을 쓰는 문제는 붙여 둔다 */
-export function sample(pool: TPOQuestion[], wanted: number): TPOQuestion[] {
+/** 같은 지문 · 녹음을 쓰는 문제끼리 묶는다 */
+function byPassage(list: TPOQuestion[]): TPOQuestion[][] {
   const groups = new Map<string, TPOQuestion[]>();
-  pool.forEach((q, i) => {
+  list.forEach((q, i) => {
     const t = (q.questionType || '').toLowerCase();
     const shared = !isCompleteWordsType(q.questionType) && !!q.options?.length && !/respon/.test(t) ? tight(q.scriptText || q.passageText) || q.introAudioUrl || q.audioUrl : '';
     const key = shared || `#${i}`;
     groups.set(key, [...(groups.get(key) || []), q]);
   });
+  return [...groups.values()];
+}
+/** 문제 수. 빈칸 채우기는 한 지문이 빈칸 수만큼의 문제다 */
+const countOf = (q: TPOQuestion) => (isCompleteWordsType(q.questionType) ? Math.max(1, getCompleteWordsBlankCount(q)) : 1);
+
+/** 먼저 낼 문제(first)에서 고르고, 모자라면 나머지(rest)에서 채운다 */
+export function sampleFirst(first: TPOQuestion[], rest: TPOQuestion[], wanted: number): TPOQuestion[] {
+  const chosen = sample(first, wanted), left = wanted - chosen.reduce((n, q) => n + countOf(q), 0);
+  return left > 0 && rest.length ? byPassage([...chosen, ...sample(rest, left)]).flat() : chosen;
+}
+
+/** 무작위로 고르되 같은 지문 · 녹음을 쓰는 문제는 붙여 둔다 */
+export function sample(pool: TPOQuestion[], wanted: number): TPOQuestion[] {
   const out: TPOQuestion[] = [];
   let n = 0;
-  for (const q of shuffled([...groups.values()]).flat()) {
+  for (const q of shuffled(byPassage(pool)).flat()) {
     if (n >= wanted) break;
     out.push(q);
-    // 빈칸 채우기는 한 지문이 빈칸 수만큼의 문제다
-    n += isCompleteWordsType(q.questionType) ? Math.max(1, getCompleteWordsBlankCount(q)) : 1;
+    n += countOf(q);
   }
   return out;
 }
@@ -252,7 +267,7 @@ function arrangeSentence(q: TPOQuestion): Pick<TrainingQuestion, 'words' | 'extr
 export function renumber(list: TPOQuestion[]): TrainingQuestion[] {
   let next = 1;
   return list.map((q, i) => {
-    const count = isCompleteWordsType(q.questionType) ? Math.max(1, getCompleteWordsBlankCount(q)) : 1, start = next;
+    const count = countOf(q), start = next;
     next += count;
     const sentence = /build a? ?sentence/i.test(q.questionType || '') ? arrangeSentence(q) : null;
     return { ...q, ...sentence, id: q.id || `t${i + 1}`, highlightKey: q.id || undefined, questionNumber: count > 1 ? `${start}-${start + count - 1}` : start };
