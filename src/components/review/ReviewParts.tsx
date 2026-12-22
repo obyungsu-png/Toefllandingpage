@@ -12,8 +12,8 @@ import { buildAcademicDiscussionProps, buildEmailWritingQuestion } from '../Writ
 import { blankRight, scriptLines, sentenceOf, type Rec, type ReviewItem } from './reviewModel';
 
 export const LETTERS = 'ABCDEFGH';
-/** 인터뷰 질문 문장. '(Question 8 — audio only)' 같은 자리 표시 글은 질문으로 치지 않는다 */
-const interviewText = (it: ReviewItem) => (/audio only/i.test(it.q.questionText || '') ? it.scriptText : it.q.questionText || it.scriptText);
+/** 인터뷰 질문 문장. '(Question 8 — audio only)' 같은 자리 표시 글이나 'Please answer the interviewer's question.' 같은 안내문은 질문으로 치지 않는다 */
+const interviewText = (it: ReviewItem) => (/audio only|^\s*(please )?answer the (interviewer|researcher)/i.test(it.q.questionText || '') ? it.scriptText : it.q.questionText || it.scriptText);
 type SetRec = (patch: Partial<Rec>) => void;
 const clock = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
 
