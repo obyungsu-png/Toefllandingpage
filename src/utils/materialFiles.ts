@@ -1,10 +1,11 @@
 /**
  * materialFiles.ts — 자료방 분류 규칙 + 파일 업로드/HTML 실행 도우미
  * ---------------------------------------------------------------
- * 분류는 study_materials.category 한 칸에 "TPO/Writing/27" 형식으로 저장한다
- * (테이블 변경 없음). 예전 값("reading" 등)은 '기타'로 읽는다.
+ * 분류는 study_materials.category 한 칸에 "Test/Speaking/Take an Interview/Week 2"
+ * (탭/영역/유형/주차·번호) 형식으로 저장한다. 유형은 비울 수 있다 (테이블 변경 없음). 예전 값("reading" 등)은 '기타'로 읽는다.
  */
 import { SERVER_BASE_URL, getServerHeaders } from './apiConfig';
+import { TYPES } from '../components/bank/bankStore';
 
 export const MATERIAL_SECTIONS = ['TPO', 'Test', 'Training', 'Vocabulary', '기타'] as const;
 export const MATERIAL_SKILLS = ['Reading', 'Listening', 'Writing', 'Speaking'] as const;
@@ -14,26 +15,31 @@ export type MaterialSkill = (typeof MATERIAL_SKILLS)[number];
 export interface MaterialPlace {
   section: MaterialSection;
   skill: MaterialSkill | null;
+  /** 문제 유형 (Test 탭과 같은 이름). 여러 유형이 섞인 자료는 빈칸 */
+  type: string;
   /** 시험 번호(27) 또는 단원 이름(Day 3) */
   unit: string;
 }
 
+export const typesOf = (skill: MaterialSkill | null) => (skill ? TYPES[skill] : []);
 export const hasSkills = (s: MaterialSection) => s !== 'Vocabulary' && s !== '기타';
 
 export function parsePlace(category: string | null): MaterialPlace {
   const [a = '', b = '', ...rest] = (category || '').split('/').map((x) => x.trim());
   const skillOf = (v: string) => MATERIAL_SKILLS.find((s) => s.toLowerCase() === v.toLowerCase()) ?? null;
   const section = MATERIAL_SECTIONS.find((s) => s.toLowerCase() === a.toLowerCase());
-  if (!section) return { section: '기타', skill: skillOf(a), unit: '' };
-  return { section, skill: skillOf(b), unit: rest.join('/') };
+  if (!section) return { section: '기타', skill: skillOf(a), type: '', unit: '' };
+  const skill = skillOf(b);
+  const type = typesOf(skill).find((t) => t.toLowerCase() === (rest[0] || '').toLowerCase()) || '';
+  return { section, skill, type, unit: (type ? rest.slice(1) : rest).join('/') };
 }
 
 export function formatPlace(p: MaterialPlace): string {
-  return `${p.section}/${p.skill ?? ''}/${p.unit.trim()}`.replace(/\/+$/, '');
+  return `${p.section}/${p.skill ?? ''}/${p.type ? `${p.type}/` : ''}${p.unit.trim()}`.replace(/\/+$/, '');
 }
 
 export function unitLabel(p: MaterialPlace): string {
-  if (!p.unit) return '공통 자료';
+  if (!p.unit) return '';
   return /^\d+$/.test(p.unit) && (p.section === 'TPO' || p.section === 'Test') ? `${p.section} ${p.unit}` : p.unit;
 }
 
@@ -70,10 +76,49 @@ export const todayIso = () => {
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 };
 
-/** 파일 이름에서 시험 번호 추측 — "TPO27_writing.html" → 27 */
-export function guessUnit(fileName: string): string {
-  const m = fileName.match(/(?:tpo|test)[\s_\-]*0*(\d{1,3})/i);
-  return m ? m[1] : '';
+// ── 올릴 파일을 읽고 분류를 미리 채우기 ───────────────────────────
+export interface MaterialGuess { title: string; place: MaterialPlace; from: string; to: string; text: string }
+
+const DAY = String.raw`(20\d{2})\s*[년.\-/]\s*(\d{1,2})\s*[월.\-/]\s*(\d{1,2})\s*일?`;
+const iso = (y: string, m: string, d: string) => `${y}-${m.padStart(2, '0')}-${d.padStart(2, '0')}`;
+const UNIT = /(week|day|unit|chapter|lesson)[\s_\-]*0*(\d{1,3})/i;
+
+/** 파일 이름과 (HTML 이면) 내용에서 제목 · 유형 · 주차 · 기출 날짜 · 다루는 주제를 찾는다 */
+export async function guessMaterial(file: File, fallback: MaterialPlace): Promise<MaterialGuess> {
+  const name = file.name.replace(/\.[^.]+$/, '').replace(/_+/g, ' ').trim();
+  let title = name, head = '', topics: string[] = [];
+  if (/\.html?$/i.test(file.name)) {
+    const buf = await file.arrayBuffer();
+    let html: string;
+    try { html = new TextDecoder('utf-8', { fatal: true }).decode(buf); } catch { html = new TextDecoder('euc-kr').decode(buf); }
+    const doc = new DOMParser().parseFromString(html, 'text/html');
+    doc.querySelectorAll('script,style').forEach((n) => n.remove());
+    title = (doc.querySelector('title')?.textContent || doc.querySelector('h1')?.textContent || name).replace(/\s+/g, ' ').trim() || name;
+    head = (doc.body?.textContent || '').replace(/\s+/g, ' ').slice(0, 2500);
+    // 한 파일에 레슨이 여러 개면 레슨 제목들을 설명에 넣어 검색되게 한다
+    const heads = [...doc.querySelectorAll('h1')].slice(1).map((h) => (h.querySelector('small') || h).textContent?.replace(/\s+/g, ' ').trim() || '');
+    topics = [...new Set(heads.filter((t) => t && t.length <= 40))].slice(0, 12);
+  }
+  const all = `${name} ${title} ${head}`.toLowerCase();
+  // 가장 먼저 나오는 유형 이름, 없으면 영역 이름
+  const first = (words: readonly string[]) => words.map((w) => [all.indexOf(w.toLowerCase()), w] as const).filter(([i]) => i >= 0).sort((a, b) => a[0] - b[0])[0]?.[1];
+  const type = first(MATERIAL_SKILLS.flatMap((s) => TYPES[s])) || '';
+  const skill = MATERIAL_SKILLS.find((s) => TYPES[s].includes(type)) ?? (first(MATERIAL_SKILLS) as MaterialSkill | undefined) ?? null;
+
+  const label = `${title} ${name}`;
+  const u = UNIT.exec(label), numbered = /\b(tpo|test)[\s_\-]*0*(\d{1,3})/i.exec(label), ju = /(\d{1,2})\s*주차/.exec(label);
+  const unit = numbered ? numbered[2] : u ? `${u[1][0].toUpperCase()}${u[1].slice(1).toLowerCase()} ${u[2]}` : ju ? `Week ${ju[1]}` : fallback.unit;
+  const section: MaterialSection = numbered ? (/tpo/i.test(numbered[1]) ? 'TPO' : 'Test') : fallback.section;
+  // 번호는 따로 보이므로 제목 앞에서는 뺀다
+  const bare = title.replace(/^\s*(?:(?:week|day|unit|chapter|lesson)[\s_\-]*\d{1,3}|\d{1,2}\s*주차)[\s·:|.\-–—_]*/i, '').trim();
+
+  const range = new RegExp(`${DAY}\\s*[~∼–-]\\s*${DAY}`).exec(head), one = new RegExp(`기출\\s*${DAY}`).exec(head);
+  const from = range ? iso(range[1], range[2], range[3]) : one ? iso(one[1], one[2], one[3]) : '';
+  return {
+    title: bare || title,
+    place: hasSkills(section) ? { section, skill: skill ?? fallback.skill, type: type || (skill && skill !== fallback.skill ? '' : fallback.type), unit } : { section, skill: null, type: '', unit },
+    from, to: range ? iso(range[4], range[5], range[6]) : '', text: topics.join(' · '),
+  };
 }
 
 export const isHtmlUrl = (url: string) => /\.html?(\?|#|$)/i.test(url || '');
@@ -144,12 +189,14 @@ export function saveMaterialState(id: string, state: unknown) {
  * HTML 자료는 로그인 정보에 접근하지 못하도록 격리된 창에서 실행한다.
  * 격리된 창에서는 localStorage 가 막히므로, 대신 쓸 저장소를 넣고
  * 내용은 바깥 창이 자료별로 보관한다 (작성한 답이 닫아도 남음).
+ * 문서 안 이동 링크(#lesson2)도 그냥 두면 바깥 사이트 주소로 넘어가 빈 화면이 되므로 직접 처리한다.
  */
 export function withStorageShim(html: string, id: string): string {
   let saved = '{}';
   try { saved = localStorage.getItem(storeKey(id)) || '{}'; } catch { /* 무시 */ }
   const shim = `<script>(function(){var d=${saved.replace(/</g, '\\u003c')};function mk(d,s){var send=function(){if(s)parent.postMessage({type:'${STORAGE_MESSAGE}',state:d},'*')};return{getItem:function(k){return Object.prototype.hasOwnProperty.call(d,k)?d[k]:null},setItem:function(k,v){d[k]=String(v);send()},removeItem:function(k){delete d[k];send()},clear:function(){for(var k in d)delete d[k];send()},key:function(i){return Object.keys(d)[i]||null},get length(){return Object.keys(d).length}}}
-Object.defineProperty(window,'localStorage',{value:mk(d,true)});Object.defineProperty(window,'sessionStorage',{value:mk({},false)});})();</script>`;
+Object.defineProperty(window,'localStorage',{value:mk(d,true)});Object.defineProperty(window,'sessionStorage',{value:mk({},false)});
+window.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('a[href^="#"]');if(!a||e.defaultPrevented)return;e.preventDefault();var h=a.getAttribute('href');if(location.hash===h){var t=document.getElementById(decodeURIComponent(h.slice(1)));if(t)t.scrollIntoView()}else location.hash=h});})();</script>`;
   if (/<head[^>]*>/i.test(html)) return html.replace(/<head[^>]*>/i, (m) => m + shim);
   if (/<html[^>]*>/i.test(html)) return html.replace(/<html[^>]*>/i, (m) => m + shim);
   return shim + html;
