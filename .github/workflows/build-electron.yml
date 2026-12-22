@@ -10,6 +10,10 @@ on:
       - 'package.json'
       - '.github/workflows/build-electron.yml'
 
+# GitHub Releases 업로드에 필요 (저장소 기본 권한은 read)
+permissions:
+  contents: write
+
 jobs:
   build:
     runs-on: windows-latest
