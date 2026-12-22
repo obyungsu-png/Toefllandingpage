@@ -8,8 +8,7 @@ import imgImage1 from "figma:asset/e17945b43c2743639bcbfa961f9b9c7b697fb93e.png"
 import imgImage2 from "figma:asset/7615d3db1985346bf3765462a56a60209586cceb.png";
 import searchIcon from 'figma:asset/ab6582843d6eb491acced5759e69c588ae59039e.png';
 import zooMapImage from 'figma:asset/68cfb904670a085b88221992ab3b674e458ae5d2.png';
-import { BookOpen, ClipboardCheck, LayoutGrid, GraduationCap, Clock, Zap, Home, ChevronLeft, ChevronRight, KeyRound } from 'lucide-react';
-import { ChangePasswordModal } from './components/PasswordTools';
+import { BookOpen, ClipboardCheck, LayoutGrid, GraduationCap, Clock, Zap, Home, ChevronLeft, ChevronRight } from 'lucide-react';
 import { Toaster, toast } from './components/ui/sonner';
 import type { LMSContent } from './components/LMSSection';
 import type { TPOQuestion, TPOTest } from './components/ContentManagement';
@@ -208,7 +207,6 @@ function AppContent() {
   
   // Login state
   const [showLoginForm, setShowLoginForm] = useState(false);
-  const [showChangePassword, setShowChangePassword] = useState(false);
   const [loginFormKey, setLoginFormKey] = useState(0);
   const [isLoggedIn, setIsLoggedIn] = useState(() => {
     try { return localStorage.getItem('amx_isLoggedIn') === 'true'; } catch { return false; }
@@ -7889,14 +7887,6 @@ function AppContent() {
                   {loggedInUserName}
                 </span>
                 <button
-                  onClick={() => setShowChangePassword(true)}
-                  title="비밀번호 변경"
-                  aria-label="비밀번호 변경"
-                  className="p-1.5 md:p-2.5 rounded-lg transition-colors bg-[#005f61]/10 text-[#005f61] hover:bg-[#005f61]/20"
-                >
-                  <KeyRound className="w-3.5 h-3.5 md:w-4 md:h-4" />
-                </button>
-                <button
                   onClick={async () => {
                     await supabase.auth.signOut();
                     setIsLoggedIn(false);
@@ -7920,8 +7910,6 @@ function AppContent() {
       </div>
 
       {/* Login Form Below Navigation */}
-      {showChangePassword && <ChangePasswordModal onClose={() => setShowChangePassword(false)} />}
-
       {showLoginForm && (
         <div
           className="fixed inset-0 z-[70] flex items-center justify-center p-4 overflow-y-auto"
@@ -8492,6 +8480,7 @@ function AppContent() {
               setShowLoginForm(true);
               setLoginFormKey(prev => prev + 1);
             }}
+            onAdmin={() => { stayAfterPasswordRef.current = true; setShowPasswordModal(true); }}
           />
         </Suspense>
       )}

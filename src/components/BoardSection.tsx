@@ -31,6 +31,8 @@ interface BoardSectionProps {
   isLoggedIn?: boolean;
   studentName?: string;
   onRequestLogin?: () => void;
+  /** 관리자 비밀번호 창 열기 (자료방) */
+  onAdmin?: () => void;
 }
 
 type SubTab = 'qa' | 'materials';
@@ -67,11 +69,12 @@ export function BoardSection({
   isLoggedIn = false,
   studentName,
   onRequestLogin,
+  onAdmin,
 }: BoardSectionProps) {
   const [sub, setSub] = useState<SubTab>('qa');
 
   return (
-    <div className="p-3 md:p-6 max-w-5xl mx-auto">
+    <div className={`p-3 md:p-6 mx-auto ${sub === 'materials' ? 'max-w-6xl' : 'max-w-5xl'}`}>
       {/* 상단 배너 */}
       <div
         className="mb-5 rounded-2xl p-5 md:p-6 shadow-sm"
@@ -105,7 +108,7 @@ export function BoardSection({
         />
       ) : (
         <Suspense fallback={<div className="p-10 text-center text-gray-500"><Loader2 className="w-6 h-6 mx-auto animate-spin mb-2" />Materials 불러오는 중…</div>}>
-          <StudyMaterialsRoom themeColor={themeColor} isAdmin={isAdmin} />
+          <StudyMaterialsRoom themeColor={themeColor} isAdmin={isAdmin} onAdmin={onAdmin} />
         </Suspense>
       )}
     </div>

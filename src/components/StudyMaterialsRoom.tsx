@@ -1,443 +1,449 @@
 /**
- * StudyMaterialsRoom.tsx — 자료방 (History → 자료방 탭)
+ * StudyMaterialsRoom.tsx — 자료방 (Board → Materials 탭)
  * -----------------------------------------------------------------------------
- * 관리자가 올린 학습 자료를 순번대로 리스트로 보여주고, 각 자료마다
- * "다운로드" 또는 "링크 열기" 버튼으로 접근 가능. 링크는 외부(Google Drive /
- * Baidu / Dropbox / 직접 URL) 를 새 창으로 열기만 함 — 파일 저장은 하지 않음.
- *
- * 관리자(isAdmin=true) 인 경우 상단에 "+ 자료 추가" 버튼이 뜨고 각 카드에
- * 편집·삭제 버튼이 노출됨. 감춘 자료도 함께 보임.
+ * 왼쪽: TPO / Test / Training / Vocabulary / 기타 → 영역(Writing, Speaking …)
+ * 오른쪽: 고른 분류의 자료를 시험 번호별로 묶어 표시. HTML 은 바로 열기 + 다운로드.
+ * 관리자(isAdmin)는 고른 분류에 파일을 여러 개 한꺼번에 올리거나 링크를 추가한다.
  */
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import {
-  BookOpen, Loader2, Download, ExternalLink, Plus, Pencil, Trash2, X,
-  EyeOff, RefreshCw, Save, FolderOpen, FileText, Link2,
+  Loader2, Download, ExternalLink, Plus, Pencil, Trash2, X, EyeOff, RefreshCw,
+  FolderOpen, FileText, FileCode2, Link2, Play, Upload, Lock, Search,
 } from 'lucide-react';
 import {
-  listMaterials, listAllMaterialsAdmin,
-  addMaterial, updateMaterial, deleteMaterial,
+  listMaterials, listAllMaterialsAdmin, addMaterial, updateMaterial, deleteMaterial,
   type StudyMaterial,
 } from '../utils/studyMaterials';
+import {
+  ACCEPT_FILES, MATERIAL_SECTIONS, MATERIAL_SKILLS, MAX_FILE_MB, STORAGE_MESSAGE,
+  fetchFile, fetchHtmlText, formatPlace, guessUnit, hasSkills, isHtmlUrl, isStoredFile,
+  parsePlace, safeHref, saveMaterialState, unitLabel, uploadMaterialFile, withStorageShim,
+  type MaterialPlace, type MaterialSection, type MaterialSkill,
+} from '../utils/materialFiles';
+import { supabase } from '../utils/supabase/client';
 
 interface StudyMaterialsRoomProps {
   themeColor?: string;
   isAdmin?: boolean;
+  /** 관리자 비밀번호 창 열기 */
+  onAdmin?: () => void;
 }
 
-/** URL 이 외부 페이지 링크인지 직접 파일 다운로드 링크인지 대충 감지 */
-function isExternalPageLink(url: string): boolean {
-  const u = (url || '').toLowerCase();
-  return /drive\.google\.com|baidu\.com|pan\.baidu|dropbox\.com|onedrive|mega\.nz|notion\.so|docs\.google/.test(u);
-}
+type Picked = { section: MaterialSection | null; skill: MaterialSkill | null };
 
-/** URL 확장자(+ 보조로 제목 키워드) 로 파일 타입 추정 — 아이콘/뱃지 표시용 */
-function getFileKind(url: string, title: string = ''): { label: string; color: string } {
-  const hay = `${url || ''} ${title || ''}`.toLowerCase();
-  // 확장자 매치 (가장 신뢰도 높음)
-  if (/\.pdf(\?|#|$)/.test(hay)) return { label: 'PDF', color: '#dc2626' };
-  if (/\.(docx?|hwp)(\?|#|$)/.test(hay)) return { label: 'DOC', color: '#2563eb' };
-  if (/\.(xlsx?|csv)(\?|#|$)/.test(hay)) return { label: 'XLS', color: '#059669' };
-  if (/\.(pptx?)(\?|#|$)/.test(hay)) return { label: 'PPT', color: '#ea580c' };
-  if (/\.(zip|rar|7z)(\?|#|$)/.test(hay)) return { label: 'ZIP', color: '#7c3aed' };
-  if (/\.(mp3|wav|m4a)(\?|#|$)/.test(hay)) return { label: 'AUDIO', color: '#db2777' };
-  if (/\.(mp4|mov|webm)(\?|#|$)/.test(hay)) return { label: 'VIDEO', color: '#0891b2' };
-  if (/\.(png|jpe?g|webp|gif)(\?|#|$)/.test(hay)) return { label: 'IMG', color: '#ca8a04' };
-  // 키워드 fallback — 제목이나 URL 에 'pdf' 가 들어 있으면 PDF 로 추정
-  if (/\bpdf\b/.test(hay)) return { label: 'PDF', color: '#dc2626' };
-  if (/\b(docx?|word|hwp)\b/.test(hay)) return { label: 'DOC', color: '#2563eb' };
-  if (/\b(xlsx?|excel|sheet)\b/.test(hay)) return { label: 'XLS', color: '#059669' };
-  if (/\b(pptx?|slide)\b/.test(hay)) return { label: 'PPT', color: '#ea580c' };
-  if (/\b(mp3|audio|음성|듣기)\b/.test(hay)) return { label: 'AUDIO', color: '#db2777' };
-  if (/\b(mp4|video|영상)\b/.test(hay)) return { label: 'VIDEO', color: '#0891b2' };
-  return { label: 'LINK', color: '#6b7280' };
-}
+const SKILL_COLOR: Record<MaterialSkill, string> = {
+  Reading: '#2563eb', Listening: '#7c3aed', Writing: '#059669', Speaking: '#dc2626',
+};
 
-/** 카테고리 배지 색상 */
-function categoryColor(cat: string | null): string {
-  if (!cat) return '#6b7280';
-  const c = cat.toLowerCase();
-  if (c.includes('reading')) return '#2563eb';
-  if (c.includes('listen')) return '#7c3aed';
-  if (c.includes('writing')) return '#059669';
-  if (c.includes('speak')) return '#dc2626';
-  return '#6b7280';
-}
+const field = 'w-full h-10 px-3 rounded-lg border border-gray-200 bg-white text-sm text-gray-800 outline-none focus:border-[#005f61]';
 
-// ── 메인 컴포넌트 ────────────────────────────────────────────────────
-export function StudyMaterialsRoom({ themeColor = '#005f61', isAdmin = false }: StudyMaterialsRoomProps) {
+export function StudyMaterialsRoom({ themeColor = '#005f61', isAdmin = false, onAdmin }: StudyMaterialsRoomProps) {
   const [rows, setRows] = useState<StudyMaterial[]>([]);
   const [loading, setLoading] = useState(true);
   const [refreshKey, setRefreshKey] = useState(0);
-  const [showForm, setShowForm] = useState(false);
-  const [editing, setEditing] = useState<StudyMaterial | null>(null);
+  const [picked, setPicked] = useState<Picked>({ section: null, skill: null });
+  const [query, setQuery] = useState('');
+  const [form, setForm] = useState<{ editing: StudyMaterial | null } | null>(null);
+  const [playing, setPlaying] = useState<StudyMaterial | null>(null);
 
   useEffect(() => {
     let cancelled = false;
     setLoading(true);
     (async () => {
       const list = isAdmin ? await listAllMaterialsAdmin() : await listMaterials();
-      if (!cancelled) {
-        setRows(list);
-        setLoading(false);
-      }
+      if (!cancelled) { setRows(list); setLoading(false); }
     })();
     return () => { cancelled = true; };
   }, [refreshKey, isAdmin]);
 
-  const handleDelete = async (id: string, title: string) => {
-    if (!confirm(`"${title}" 자료를 삭제하시겠어요? 되돌릴 수 없어요.`)) return;
-    const r = await deleteMaterial(id);
+  const items = useMemo(() => rows.map((m) => ({ m, place: parsePlace(m.category) })), [rows]);
+  const count = (section: MaterialSection | null, skill: MaterialSkill | null = null) =>
+    items.filter(({ place }) => (!section || place.section === section) && (!skill || place.skill === skill)).length;
+
+  // 시험 번호별 묶음 (번호 큰 순, 번호 없는 공통 자료는 맨 뒤)
+  const groups = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    const map = new Map<string, { place: MaterialPlace; list: StudyMaterial[] }>();
+    for (const { m, place } of items) {
+      if (picked.section && place.section !== picked.section) continue;
+      if (picked.skill && place.skill !== picked.skill) continue;
+      if (q && !`${m.title} ${m.description || ''} ${unitLabel(place)}`.toLowerCase().includes(q)) continue;
+      const key = `${place.section}|${place.unit}`;
+      if (!map.has(key)) map.set(key, { place, list: [] });
+      map.get(key)!.list.push(m);
+    }
+    return [...map.values()].sort((a, b) => {
+      const s = MATERIAL_SECTIONS.indexOf(a.place.section) - MATERIAL_SECTIONS.indexOf(b.place.section);
+      if (s) return s;
+      if (!a.place.unit || !b.place.unit) return a.place.unit ? -1 : b.place.unit ? 1 : 0;
+      return b.place.unit.localeCompare(a.place.unit, 'ko', { numeric: true });
+    });
+  }, [items, picked, query]);
+
+  const handleDelete = async (m: StudyMaterial) => {
+    if (!confirm(`"${m.title}" 자료를 삭제하시겠어요? 되돌릴 수 없어요.`)) return;
+    const r = await deleteMaterial(m.id);
     if (!r.ok) { alert('삭제 실패: ' + (r.reason || '')); return; }
-    setRefreshKey(k => k + 1);
+    setRefreshKey((k) => k + 1);
   };
 
+  const handleDownload = async (m: StudyMaterial) => {
+    try {
+      const blob = await fetchFile(m.download_url);
+      const ext = (m.download_url.split(/[?#]/)[0].match(/\.[a-z0-9]+$/i) || [''])[0];
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = m.title.replace(/[\\/:*?"<>|]/g, '_') + ext;
+      a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+    } catch (e: any) { alert(e?.message || '다운로드 실패'); }
+  };
+
+  const pickedTitle = picked.section ? [picked.section, picked.skill].filter(Boolean).join(' · ') : '전체 자료';
+
+  const navItem = (label: string, n: number, active: boolean, onClick: () => void, sub = false, color?: string) => (
+    <button
+      key={label}
+      type="button"
+      onClick={onClick}
+      aria-current={active ? 'true' : undefined}
+      className={`shrink-0 md:w-full flex items-center gap-2 rounded-lg text-left transition-colors whitespace-nowrap ${
+        sub ? 'h-9 px-3 md:pl-7 text-[13px]' : 'h-10 px-3 text-sm font-bold'
+      } ${active ? 'text-white' : 'text-gray-700 hover:bg-gray-100'}`}
+      style={active ? { backgroundColor: themeColor } : undefined}
+    >
+      {color && <span className="w-1.5 h-1.5 rounded-full shrink-0" style={{ backgroundColor: active ? '#fff' : color }} />}
+      <span className="flex-1">{label}</span>
+      <span className={`text-[11px] tabular-nums ${active ? 'text-white/80' : 'text-gray-400'}`}>{n}</span>
+    </button>
+  );
+
   return (
-    <div className="p-3 md:p-6 max-w-5xl mx-auto">
-      {/* 헤더 — 자료방임을 강조하는 큰 배너 */}
-      <div
-        className="mb-5 rounded-2xl p-5 md:p-6 flex items-center justify-between gap-3 flex-wrap shadow-sm"
-        style={{ background: `linear-gradient(135deg, ${themeColor}, ${themeColor}dd)` }}
-      >
-        <div className="text-white">
-          <h2 className="text-xl md:text-2xl font-extrabold flex items-center gap-2">
-            <FolderOpen className="w-6 h-6" />
-            자료방
-          </h2>
-          <p className="text-xs md:text-sm text-white/90 mt-1 leading-relaxed max-w-xl">
-            학원 공식 학습 자료 모음집입니다. PDF·오디오·링크 등 다양한 형식의
-            자료를 <b>다운로드</b> 받거나 <b>외부 링크</b> 로 바로 열어볼 수 있어요.
-          </p>
+    <div className="flex flex-col md:flex-row gap-4 md:gap-6 items-stretch md:items-start">
+      {/* 왼쪽 분류 */}
+      <nav aria-label="자료 분류" className="md:w-52 shrink-0 bg-white rounded-2xl border border-gray-200 p-2">
+        <div className="flex md:flex-col gap-1 overflow-x-auto [scrollbar-width:none]">
+          {navItem('전체', count(null), !picked.section, () => setPicked({ section: null, skill: null }))}
+          {MATERIAL_SECTIONS.map((s) => (
+            <div key={s} className="contents md:block">
+              {navItem(s, count(s), picked.section === s && !picked.skill, () => setPicked({ section: s, skill: null }))}
+              {picked.section === s && hasSkills(s) && (
+                <div className="hidden md:block mt-1 space-y-0.5">
+                  {MATERIAL_SKILLS.map((k) => navItem(k, count(s, k), picked.skill === k, () => setPicked({ section: s, skill: k }), true, SKILL_COLOR[k]))}
+                </div>
+              )}
+            </div>
+          ))}
         </div>
-        <div className="flex items-center gap-2">
-          <button
-            onClick={() => setRefreshKey(k => k + 1)}
-            disabled={loading}
-            className="flex items-center gap-1.5 text-xs px-3 py-2 rounded-lg bg-white/15 border border-white/30 text-white hover:bg-white/25 disabled:opacity-50"
-          >
-            <RefreshCw className={`w-3.5 h-3.5 ${loading ? 'animate-spin' : ''}`} />
-            새로고침
+        {/* 휴대폰: 영역은 둘째 줄 */}
+        {picked.section && hasSkills(picked.section) && (
+          <div className="md:hidden flex gap-1 overflow-x-auto [scrollbar-width:none] mt-1 pt-1 border-t border-gray-100">
+            {MATERIAL_SKILLS.map((k) => navItem(k, count(picked.section, k), picked.skill === k, () => setPicked({ section: picked.section, skill: k }), true, SKILL_COLOR[k]))}
+          </div>
+        )}
+      </nav>
+
+      {/* 오른쪽 자료 */}
+      <section className="flex-1 min-w-0">
+        <div className="flex flex-wrap items-center gap-2 mb-4">
+          <h3 className="text-lg font-extrabold text-gray-900 mr-auto">{pickedTitle}</h3>
+          <label className="relative">
+            <Search className="w-4 h-4 text-gray-400 absolute left-3 top-1/2 -translate-y-1/2" />
+            <input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="자료 검색" aria-label="자료 검색"
+              className="h-10 w-40 pl-9 pr-3 rounded-lg border border-gray-200 bg-white text-sm outline-none focus:border-[#005f61]" />
+          </label>
+          <button type="button" onClick={() => setRefreshKey((k) => k + 1)} title="새로고침" aria-label="새로고침"
+            className="h-10 w-10 grid place-items-center rounded-lg border border-gray-200 bg-white text-gray-500 hover:bg-gray-50">
+            <RefreshCw className={`w-4 h-4 ${loading ? 'animate-spin' : ''}`} />
           </button>
-          {isAdmin && (
-            <button
-              onClick={() => { setEditing(null); setShowForm(true); }}
-              className="flex items-center gap-1.5 text-xs px-3 py-2 rounded-lg font-bold bg-white text-gray-800 hover:bg-gray-100"
-            >
-              <Plus className="w-3.5 h-3.5" /> 자료 추가
+          {isAdmin ? (
+            <button type="button" onClick={() => setForm({ editing: null })}
+              className="h-10 px-4 flex items-center gap-1.5 rounded-lg text-sm font-bold text-white" style={{ backgroundColor: themeColor }}>
+              <Plus className="w-4 h-4" /> 자료 올리기
+            </button>
+          ) : onAdmin && (
+            <button type="button" onClick={onAdmin} className="h-10 px-3 flex items-center gap-1.5 rounded-lg text-xs font-semibold text-gray-500 hover:bg-gray-100">
+              <Lock className="w-3.5 h-3.5" /> 관리자
             </button>
           )}
         </div>
-      </div>
 
-      {/* 리스트 */}
-      {loading ? (
-        <div className="p-12 text-center">
-          <Loader2 className="w-8 h-8 text-gray-400 mx-auto animate-spin mb-2" />
-          <p className="text-sm text-gray-500">자료를 불러오는 중…</p>
-        </div>
-      ) : rows.length === 0 ? (
-        <div className="p-10 md:p-14 text-center bg-white rounded-2xl border-2 border-dashed border-gray-200">
-          <div className="w-16 h-16 mx-auto mb-3 rounded-full flex items-center justify-center" style={{ backgroundColor: `${themeColor}15` }}>
-            <BookOpen className="w-8 h-8" style={{ color: themeColor }} />
+        {loading && rows.length === 0 ? (
+          <div className="p-12 text-center text-sm text-gray-500"><Loader2 className="w-7 h-7 mx-auto animate-spin mb-2 text-gray-400" />자료를 불러오는 중…</div>
+        ) : groups.length === 0 ? (
+          <div className="p-12 text-center bg-white rounded-2xl border border-gray-200">
+            <FolderOpen className="w-8 h-8 mx-auto mb-3 text-gray-300" />
+            <p className="text-sm font-bold text-gray-700">{query ? '찾는 자료가 없어요' : '아직 올라온 자료가 없어요'}</p>
+            {isAdmin && !query && <p className="text-sm text-gray-500 mt-1">‘자료 올리기’를 누르면 {pickedTitle === '전체 자료' ? '분류를 골라' : `${pickedTitle}에`} 올릴 수 있어요.</p>}
           </div>
-          <p className="text-base font-bold text-gray-700">아직 올라온 자료가 없어요</p>
-          <p className="text-sm text-gray-500 mt-1">
-            {isAdmin
-              ? '우측 상단의 "자료 추가" 버튼으로 첫 자료를 올려보세요.'
-              : '곧 학원 측에서 학습 자료를 업로드할 예정입니다.'}
-          </p>
-        </div>
-      ) : (
-        <div className="space-y-1.5">
-          {rows.map((m, i) => {
-            const hidden = !m.is_visible;
-            const kind = getFileKind(m.download_url, m.title);
-            const isExternal = isExternalPageLink(m.download_url);
-            const TypeIcon = isExternal ? Link2 : FileText;
-            const num = m.order_num || i + 1;
-            return (
-              <div
-                key={m.id}
-                className={`bg-white rounded-xl border transition-colors ${
-                  hidden ? 'border-dashed border-gray-300 opacity-60' : 'border-gray-200 hover:border-gray-300'
-                }`}
-              >
-                <div className="flex items-center gap-3 px-3 md:px-4 py-2.5">
-                  {/* 번호 + 아이콘 (타입 색상) */}
-                  <div className="shrink-0 flex items-center gap-2">
-                    <span className="text-[11px] font-bold text-gray-400 tabular-nums w-5 text-right">
-                      {num}
-                    </span>
-                    <TypeIcon className="w-4 h-4" style={{ color: kind.color }} />
-                  </div>
-
-                  {/* 제목 + 메타 한 줄 */}
-                  <div className="flex-1 min-w-0">
-                    <h3 className="text-sm font-semibold text-gray-900 truncate">
-                      {m.title}
-                    </h3>
-                    {(m.category || m.description || hidden) && (
-                      <div className="text-[11px] text-gray-500 mt-0.5 truncate flex items-center gap-1.5">
-                        {m.category && (
-                          <>
-                            <span
-                              className="w-1.5 h-1.5 rounded-full shrink-0"
-                              style={{ backgroundColor: categoryColor(m.category) }}
-                            />
-                            <span className="shrink-0 font-medium" style={{ color: categoryColor(m.category) }}>
-                              {m.category}
-                            </span>
-                          </>
-                        )}
-                        {m.category && (m.description || hidden) && <span className="text-gray-300">·</span>}
-                        {m.description && (
-                          <span className="truncate">{m.description}</span>
-                        )}
-                        {hidden && (
-                          <span className="shrink-0 inline-flex items-center gap-0.5 text-gray-500">
-                            <EyeOff className="w-2.5 h-2.5" /> 감춤
-                          </span>
-                        )}
-                      </div>
-                    )}
-                  </div>
-
-                  {/* 액션: 다운로드 (primary) + 링크 (ghost) */}
-                  <div className="shrink-0 flex items-center gap-1">
-                    <a
-                      href={m.download_url}
-                      download
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 text-xs font-semibold text-white px-3 py-1.5 rounded-lg hover:opacity-90 transition-opacity"
-                      style={{ backgroundColor: themeColor }}
-                      title="파일 다운로드"
-                    >
-                      <Download className="w-3.5 h-3.5" />
-                      <span className="hidden sm:inline">다운로드</span>
-                    </a>
-                    <a
-                      href={m.download_url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="p-1.5 rounded-lg text-gray-500 hover:text-gray-800 hover:bg-gray-100 transition-colors"
-                      title="새 탭에서 링크 열기"
-                    >
-                      <ExternalLink className="w-4 h-4" />
-                    </a>
-
-                    {/* 관리자 전용 — 편집/삭제 */}
-                    {isAdmin && (
-                      <div className="ml-1 pl-1 border-l border-gray-200 flex items-center gap-0.5">
-                        <button
-                          onClick={() => { setEditing(m); setShowForm(true); }}
-                          className="p-1.5 text-gray-500 hover:text-gray-800 rounded hover:bg-gray-100 transition-colors"
-                          title="편집"
-                        >
-                          <Pencil className="w-3.5 h-3.5" />
-                        </button>
-                        <button
-                          onClick={() => handleDelete(m.id, m.title)}
-                          className="p-1.5 text-red-500 hover:text-red-700 rounded hover:bg-red-50 transition-colors"
-                          title="삭제"
-                        >
-                          <Trash2 className="w-3.5 h-3.5" />
-                        </button>
-                      </div>
-                    )}
-                  </div>
-                </div>
-
-                {/* 관리자 — URL 작게 표시 (영역 분리) */}
-                {isAdmin && (
-                  <div className="px-3 md:px-4 pb-2 pt-0 text-[10px] text-gray-400 truncate" title={m.download_url}>
-                    {m.download_url}
-                  </div>
-                )}
+        ) : (
+          <div className="space-y-6">
+            {groups.map(({ place, list }) => (
+              <div key={`${place.section}|${place.unit}`}>
+                <h4 className="text-sm font-bold text-gray-500 mb-2">
+                  {picked.section || (place.unit && unitLabel(place).startsWith(place.section)) ? unitLabel(place) : `${place.section} · ${unitLabel(place)}`}
+                </h4>
+                <ul className="bg-white rounded-2xl border border-gray-200 divide-y divide-gray-100">
+                  {list.map((m) => {
+                    const html = isHtmlUrl(m.download_url) && isStoredFile(m.download_url);
+                    const stored = isStoredFile(m.download_url);
+                    const skill = parsePlace(m.category).skill;
+                    const Icon = html ? FileCode2 : stored ? FileText : Link2;
+                    return (
+                      <li key={m.id} className={`flex flex-wrap sm:flex-nowrap items-center gap-3 px-4 py-3 ${m.is_visible ? '' : 'opacity-60'}`}>
+                        <Icon className="w-5 h-5 shrink-0" style={{ color: skill ? SKILL_COLOR[skill] : '#6b7280' }} />
+                        <div className="flex-1 min-w-[60%] sm:min-w-0">
+                          <p className="text-sm font-semibold text-gray-900 break-words">{m.title}</p>
+                          <p className="text-xs text-gray-500 mt-0.5 flex flex-wrap items-center gap-x-2">
+                            {skill && <span className="font-semibold" style={{ color: SKILL_COLOR[skill] }}>{skill}</span>}
+                            {m.description && <span className="break-words">{m.description}</span>}
+                            {!m.is_visible && <span className="inline-flex items-center gap-1"><EyeOff className="w-3 h-3" />학생에게 안 보임</span>}
+                          </p>
+                        </div>
+                        <div className="flex items-center gap-1 ml-auto">
+                          {html && (
+                            <button type="button" onClick={() => setPlaying(m)} className="h-9 px-3 inline-flex items-center gap-1.5 rounded-lg text-xs font-bold text-white" style={{ backgroundColor: themeColor }}>
+                              <Play className="w-3.5 h-3.5" /> 열기
+                            </button>
+                          )}
+                          {stored ? (
+                            <button type="button" onClick={() => handleDownload(m)} className="h-9 px-3 inline-flex items-center gap-1.5 rounded-lg text-xs font-bold text-gray-700 border border-gray-200 hover:bg-gray-50">
+                              <Download className="w-3.5 h-3.5" /> 다운로드
+                            </button>
+                          ) : (
+                            <a href={safeHref(m.download_url)} target="_blank" rel="noopener noreferrer" className="h-9 px-3 inline-flex items-center gap-1.5 rounded-lg text-xs font-bold text-gray-700 border border-gray-200 hover:bg-gray-50">
+                              <ExternalLink className="w-3.5 h-3.5" /> {m.link_label || '링크 열기'}
+                            </a>
+                          )}
+                          {isAdmin && (
+                            <>
+                              <button type="button" onClick={() => setForm({ editing: m })} title="편집" aria-label={`${m.title} 편집`} className="w-9 h-9 grid place-items-center rounded-lg text-gray-500 hover:bg-gray-100"><Pencil className="w-4 h-4" /></button>
+                              <button type="button" onClick={() => handleDelete(m)} title="삭제" aria-label={`${m.title} 삭제`} className="w-9 h-9 grid place-items-center rounded-lg text-red-500 hover:bg-red-50"><Trash2 className="w-4 h-4" /></button>
+                            </>
+                          )}
+                        </div>
+                      </li>
+                    );
+                  })}
+                </ul>
               </div>
-            );
-          })}
-        </div>
-      )}
+            ))}
+          </div>
+        )}
+      </section>
 
-      {/* 관리자 폼 모달 */}
-      {showForm && (
+      {form && (
         <MaterialForm
-          initial={editing}
+          initial={form.editing}
+          picked={picked}
           themeColor={themeColor}
-          onClose={() => { setShowForm(false); setEditing(null); }}
-          onSaved={() => { setShowForm(false); setEditing(null); setRefreshKey(k => k + 1); }}
+          onClose={() => setForm(null)}
+          onSaved={(place) => {
+            setForm(null);
+            setQuery('');
+            setPicked({ section: place.section, skill: place.skill });
+            setRefreshKey((k) => k + 1);
+          }}
+          onPartial={() => setRefreshKey((k) => k + 1)}
         />
       )}
+      {playing && <HtmlPlayer material={playing} onClose={() => setPlaying(null)} />}
     </div>
   );
 }
 
-// ── 관리자용 자료 추가/편집 폼 ─────────────────────────────────────
-function MaterialForm({
-  initial, themeColor, onClose, onSaved,
-}: {
-  initial: StudyMaterial | null;
-  themeColor: string;
-  onClose: () => void;
-  onSaved: () => void;
-}) {
-  const [title, setTitle]           = useState(initial?.title || '');
-  const [description, setDesc]      = useState(initial?.description || '');
-  const [url, setUrl]               = useState(initial?.download_url || '');
-  const [linkLabel, setLinkLabel]   = useState(initial?.link_label || '다운로드');
-  const [category, setCategory]     = useState(initial?.category || '');
-  const [orderNum, setOrderNum]     = useState<string>(String(initial?.order_num ?? ''));
-  const [isVisible, setIsVisible]   = useState<boolean>(initial?.is_visible ?? true);
-  const [saving, setSaving]         = useState(false);
-  const [err, setErr]               = useState<string | null>(null);
+// ── HTML 자료 실행 창 ─────────────────────────────────────────────
+function HtmlPlayer({ material, onClose }: { material: StudyMaterial; onClose: () => void }) {
+  const [doc, setDoc] = useState<string | null>(null);
+  const [error, setError] = useState('');
+  const frame = useRef<HTMLIFrameElement>(null);
 
-  const handleSave = async () => {
-    if (!title.trim() || !url.trim()) {
-      setErr('제목과 링크 URL 은 필수입니다.');
-      return;
-    }
-    setSaving(true);
-    setErr(null);
-    const payload = {
-      title: title.trim(),
-      description: description.trim() || null,
-      download_url: url.trim(),
-      link_label: linkLabel.trim() || '다운로드',
-      category: category.trim() || null,
-      order_num: Number.isFinite(Number(orderNum)) && orderNum !== '' ? Number(orderNum) : 0,
-      is_visible: isVisible,
+  useEffect(() => {
+    let alive = true;
+    fetchHtmlText(material.download_url)
+      .then((t) => { if (alive) setDoc(withStorageShim(t, material.id)); })
+      .catch((e) => { if (alive) setError(e?.message || '자료를 불러오지 못했어요'); });
+    const onMessage = (e: MessageEvent) => {
+      if (e.source !== frame.current?.contentWindow || e.data?.type !== STORAGE_MESSAGE) return;
+      saveMaterialState(material.id, e.data.state);
     };
-    const r = initial
-      ? await updateMaterial(initial.id, payload)
-      : await addMaterial(payload);
-    setSaving(false);
-    if (!r.ok) {
-      setErr(r.reason || '저장 실패');
-      return;
-    }
-    onSaved();
-  };
+    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') onClose(); };
+    window.addEventListener('message', onMessage);
+    window.addEventListener('keydown', onKey);
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => {
+      alive = false;
+      window.removeEventListener('message', onMessage);
+      window.removeEventListener('keydown', onKey);
+      document.body.style.overflow = prev;
+    };
+  }, [material.id, material.download_url]);
 
   return (
-    <div
-      className="fixed inset-0 z-[110] bg-black/50 backdrop-blur-sm flex items-center justify-center p-3 md:p-6"
-      onClick={onClose}
-    >
-      <div
-        className="bg-white rounded-2xl shadow-2xl w-full max-w-lg max-h-[92vh] overflow-hidden flex flex-col"
-        onClick={e => e.stopPropagation()}
-      >
+    <div className="fixed inset-0 z-[200] bg-white flex flex-col" role="dialog" aria-modal="true" aria-label={material.title}>
+      <div className="h-12 shrink-0 flex items-center gap-3 px-4 border-b border-gray-200">
+        <h2 className="flex-1 min-w-0 truncate text-sm font-bold text-gray-900">{material.title}</h2>
+        <button type="button" onClick={onClose} className="h-9 px-3 flex items-center gap-1.5 rounded-lg text-sm font-semibold text-gray-700 hover:bg-gray-100"><X className="w-4 h-4" /> 닫기</button>
+      </div>
+      {error ? <p className="p-10 text-center text-sm text-red-600">{error}</p>
+        : doc === null ? <p className="p-10 text-center text-sm text-gray-500">자료를 여는 중…</p>
+          // allow-same-origin 을 주지 않음 — 올린 HTML 이 학생 로그인 정보에 접근하지 못하게
+          : <iframe ref={frame} title={material.title} srcDoc={doc} className="flex-1 w-full border-0" sandbox="allow-scripts allow-forms allow-modals allow-popups allow-downloads" />}
+    </div>
+  );
+}
+
+// ── 관리자: 자료 올리기 / 편집 ─────────────────────────────────────
+interface Pending { file: File; title: string; unit: string; error?: string }
+
+function MaterialForm({ initial, picked, themeColor, onClose, onSaved, onPartial }: {
+  initial: StudyMaterial | null;
+  picked: Picked;
+  themeColor: string;
+  onClose: () => void;
+  onSaved: (place: MaterialPlace) => void;
+  onPartial: () => void;
+}) {
+  const start = initial ? parsePlace(initial.category) : null;
+  const [section, setSection] = useState<MaterialSection>(start?.section ?? picked.section ?? 'Test');
+  const [skill, setSkill] = useState<MaterialSkill | null>(start ? start.skill : picked.skill ?? 'Writing');
+  const [unit, setUnit] = useState(start?.unit ?? '');
+  const [mode, setMode] = useState<'file' | 'link'>('file');
+  const [files, setFiles] = useState<Pending[]>([]);
+  const [title, setTitle] = useState(initial?.title ?? '');
+  const [url, setUrl] = useState(initial?.download_url ?? '');
+  const [description, setDescription] = useState(initial?.description ?? '');
+  const [visible, setVisible] = useState(initial?.is_visible ?? true);
+  const [busy, setBusy] = useState('');
+  const [err, setErr] = useState('');
+  const [over, setOver] = useState(false);
+  const picker = useRef<HTMLInputElement>(null);
+
+  const numbered = section === 'TPO' || section === 'Test';
+  const place = (u: string): MaterialPlace => ({ section, skill: hasSkills(section) ? skill : null, unit: u });
+
+  const pick = (list: FileList | null) => {
+    if (!list) return;
+    const next = [...list].map((file) => ({ file, title: file.name.replace(/\.[^.]+$/, ''), unit: guessUnit(file.name) }));
+    setFiles((p) => [...p, ...next]);
+    setErr('');
+  };
+  const patch = (i: number, p: Partial<Pending>) => setFiles((l) => l.map((f, j) => (j === i ? { ...f, ...p } : f)));
+
+  const save = async () => {
+    setErr('');
+    const common = { description: description.trim() || null, is_visible: visible };
+    const { data } = await supabase.auth.getSession();
+    if (!data.session) { setErr('자료를 저장하려면 먼저 사이트에 로그인해 주세요.'); return; }
+
+    if (initial || mode === 'link') {
+      if (!title.trim() || !url.trim()) { setErr('제목과 링크를 입력해 주세요.'); return; }
+      setBusy('저장 중…');
+      const p = place(unit);
+      const payload = { ...common, title: title.trim(), download_url: isStoredFile(url) ? url.trim() : safeHref(url), category: formatPlace(p) };
+      const r = initial ? await updateMaterial(initial.id, payload) : await addMaterial({ ...payload, link_label: '링크 열기' });
+      setBusy('');
+      if (!r.ok) { setErr('저장 실패: ' + (r.reason || '')); return; }
+      onSaved(p);
+      return;
+    }
+
+    if (!files.length) { setErr('올릴 파일을 골라 주세요.'); return; }
+    const failed: Pending[] = [];
+    let last = place(unit);
+    for (const [i, f] of files.entries()) {
+      setBusy(`올리는 중… ${i + 1}/${files.length}`);
+      try {
+        const link = await uploadMaterialFile(f.file);
+        last = place(f.unit || unit);
+        const r = await addMaterial({ ...common, title: f.title.trim() || f.file.name, download_url: link, category: formatPlace(last) });
+        if (!r.ok) throw new Error(r.reason || '목록에 저장하지 못했어요');
+      } catch (e: any) {
+        failed.push({ ...f, error: e?.message || '업로드 실패' });
+      }
+    }
+    setBusy('');
+    if (failed.length) {
+      if (failed.length < files.length) onPartial();
+      setFiles(failed);
+      setErr(`${files.length - failed.length}개는 올렸고, ${failed.length}개는 실패했어요. 다시 누르면 실패한 것만 올려요.`);
+      return;
+    }
+    onSaved(last);
+  };
+
+  const choice = (label: string, active: boolean, onClick: () => void) => (
+    <button key={label} type="button" onClick={onClick} aria-pressed={active}
+      className={`h-9 px-3 rounded-lg text-sm font-semibold border transition-colors ${active ? 'text-white border-transparent' : 'text-gray-600 border-gray-200 hover:bg-gray-50'}`}
+      style={active ? { backgroundColor: themeColor } : undefined}>{label}</button>
+  );
+  const unitPlaceholder = numbered ? '번호 (예: 27)' : '단원 (예: Day 3)';
+
+  return (
+    <div className="fixed inset-0 z-[110] bg-black/50 flex items-center justify-center p-3 md:p-6">
+      <div role="dialog" aria-modal="true" aria-label={initial ? '자료 편집' : '자료 올리기'} className="bg-white rounded-2xl shadow-xl w-full max-w-xl max-h-[92vh] flex flex-col overflow-hidden">
         <div className="flex items-center justify-between px-5 py-4 border-b border-gray-100">
-          <h3 className="text-base font-bold text-gray-900">
-            {initial ? '자료 편집' : '새 자료 추가'}
-          </h3>
-          <button onClick={onClose} className="p-1.5 rounded-lg hover:bg-gray-100 text-gray-500">
-            <X className="w-5 h-5" />
-          </button>
+          <h3 className="text-base font-bold text-gray-900">{initial ? '자료 편집' : '자료 올리기'}</h3>
+          <button type="button" onClick={onClose} disabled={!!busy} aria-label="닫기" className="p-1.5 rounded-lg hover:bg-gray-100 text-gray-500"><X className="w-5 h-5" /></button>
         </div>
 
-        <div className="flex-1 overflow-y-auto p-5 space-y-3 text-sm">
-          <div>
-            <label className="block text-xs font-semibold text-gray-600 mb-1">순번 (숫자, 작을수록 먼저)</label>
-            <input
-              type="number"
-              value={orderNum}
-              onChange={e => setOrderNum(e.target.value)}
-              placeholder="예: 1"
-              className="w-full px-3 py-2 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[color:var(--th)]"
-              style={{ ['--th' as any]: themeColor }}
-            />
+        <div className="flex-1 overflow-y-auto p-5 space-y-5">
+          <div className="space-y-2">
+            <p className="text-xs font-bold text-gray-600">어디에 올릴까요?</p>
+            <div className="flex flex-wrap gap-1.5">{MATERIAL_SECTIONS.map((s) => choice(s, section === s, () => setSection(s)))}</div>
+            {hasSkills(section) && <div className="flex flex-wrap gap-1.5">{MATERIAL_SKILLS.map((k) => choice(k, skill === k, () => setSkill(skill === k ? null : k)))}</div>}
+            <input className={field} value={unit} onChange={(e) => setUnit(e.target.value.replace(/\//g, ''))} aria-label={numbered ? '시험 번호' : '단원'}
+              placeholder={`${unitPlaceholder} — 비우면 공통 자료`} />
           </div>
-          <div>
-            <label className="block text-xs font-semibold text-gray-600 mb-1">제목 *</label>
-            <input
-              value={title}
-              onChange={e => setTitle(e.target.value)}
-              placeholder="예: TPO 3 리스닝 스크립트 PDF"
-              className="w-full px-3 py-2 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[color:var(--th)]"
-              style={{ ['--th' as any]: themeColor }}
-            />
-          </div>
-          <div>
-            <label className="block text-xs font-semibold text-gray-600 mb-1">설명 (자료 간단 소개)</label>
-            <textarea
-              value={description}
-              onChange={e => setDesc(e.target.value)}
-              placeholder="예: TPO 3 리스닝 문제의 원본 스크립트입니다. 인쇄해서 복습에 활용하세요."
-              rows={3}
-              className="w-full px-3 py-2 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[color:var(--th)] resize-none"
-              style={{ ['--th' as any]: themeColor }}
-            />
-          </div>
-          <div>
-            <label className="block text-xs font-semibold text-gray-600 mb-1">링크 URL *</label>
-            <input
-              value={url}
-              onChange={e => setUrl(e.target.value)}
-              placeholder="Google Drive / Baidu / Dropbox / 직접 파일 URL"
-              className="w-full px-3 py-2 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[color:var(--th)]"
-              style={{ ['--th' as any]: themeColor }}
-            />
-            <p className="mt-1 text-[10px] text-gray-500 leading-relaxed">
-              • Google Drive: 파일 우클릭 → 공유 → "링크가 있는 모든 사용자" 로 설정 후 링크 복사<br />
-              • Baidu 网盘: 자료 우측 "分享" → 설정 후 링크 복사 (필요시 추출 코드도 설명란에 함께 기재)<br />
-              • Dropbox / OneDrive: 공유 링크 그대로 붙여넣기<br />
-              • 직접 파일 URL 도 사용 가능 (예: 서버에 올린 PDF 링크)
-            </p>
-          </div>
-          <div className="grid grid-cols-2 gap-3">
-            <div>
-              <label className="block text-xs font-semibold text-gray-600 mb-1">버튼 라벨</label>
-              <input
-                value={linkLabel}
-                onChange={e => setLinkLabel(e.target.value)}
-                placeholder="다운로드 / 링크 열기"
-                className="w-full px-3 py-2 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[color:var(--th)]"
-                style={{ ['--th' as any]: themeColor }}
-              />
-            </div>
-            <div>
-              <label className="block text-xs font-semibold text-gray-600 mb-1">카테고리 (선택)</label>
-              <input
-                value={category}
-                onChange={e => setCategory(e.target.value)}
-                placeholder="Reading / Listening / Writing / Speaking / General"
-                className="w-full px-3 py-2 border border-gray-200 rounded-lg focus:outline-none focus:ring-2 focus:ring-[color:var(--th)]"
-                style={{ ['--th' as any]: themeColor }}
-              />
-            </div>
-          </div>
-          <label className="flex items-center gap-2 text-xs text-gray-600 cursor-pointer">
-            <input
-              type="checkbox"
-              checked={isVisible}
-              onChange={e => setIsVisible(e.target.checked)}
-            />
-            학생들에게 공개 (체크 해제 시 관리자만 볼 수 있는 감춤 상태)
-          </label>
 
-          {err && (
-            <div className="text-xs text-red-600 bg-red-50 border border-red-200 rounded-md px-2 py-1.5">
-              {err}
+          {!initial && (
+            <div className="flex gap-1.5">
+              {choice('파일', mode === 'file', () => setMode('file'))}
+              {choice('링크', mode === 'link', () => setMode('link'))}
             </div>
           )}
+
+          {!initial && mode === 'file' ? (
+            <div className="space-y-2">
+              <button type="button" onClick={() => picker.current?.click()}
+                onDragOver={(e) => { e.preventDefault(); setOver(true); }} onDragLeave={() => setOver(false)}
+                onDrop={(e) => { e.preventDefault(); setOver(false); pick(e.dataTransfer.files); }}
+                className={`w-full py-7 rounded-xl border-2 border-dashed text-center transition-colors ${over ? 'border-[#005f61] bg-[#005f61]/5' : 'border-gray-300 hover:bg-gray-50'}`}>
+                <Upload className="w-6 h-6 mx-auto mb-2 text-gray-400" />
+                <span className="block text-sm font-bold text-gray-700">HTML 파일을 끌어다 놓거나 눌러서 고르세요</span>
+                <span className="block text-xs text-gray-500 mt-1">여러 개 가능 · PDF, DOCX, MP3, 이미지, ZIP도 가능 · 파일당 {MAX_FILE_MB}MB까지</span>
+              </button>
+              <input ref={picker} type="file" multiple accept={ACCEPT_FILES} className="hidden" onChange={(e) => { pick(e.target.files); e.target.value = ''; }} />
+              {files.map((f, i) => (
+                <div key={i}>
+                  <div className="flex items-center gap-2">
+                    <input className={field} value={f.title} onChange={(e) => patch(i, { title: e.target.value })} aria-label="자료 제목" />
+                    <input className={`${field} !w-28 shrink-0`} value={f.unit} onChange={(e) => patch(i, { unit: e.target.value.replace(/\//g, '') })} placeholder={unit || (numbered ? '번호' : '단원')} aria-label="이 파일의 번호" />
+                    <button type="button" onClick={() => setFiles((l) => l.filter((_, j) => j !== i))} aria-label={`${f.title} 빼기`} className="w-9 h-9 shrink-0 grid place-items-center rounded-lg text-gray-400 hover:bg-gray-100"><X className="w-4 h-4" /></button>
+                  </div>
+                  {f.error && <p className="text-xs text-red-600 mt-1">{f.error}</p>}
+                </div>
+              ))}
+            </div>
+          ) : (
+            <div className="space-y-2">
+              <input className={field} value={title} onChange={(e) => setTitle(e.target.value)} placeholder="제목" aria-label="제목" />
+              {!(initial && isStoredFile(url)) && <input className={field} value={url} onChange={(e) => setUrl(e.target.value)} placeholder="링크 (Google Drive, Baidu 등)" aria-label="링크" />}
+            </div>
+          )}
+
+          <input className={field} value={description} onChange={(e) => setDescription(e.target.value)} placeholder="설명 (선택)" aria-label="설명" />
+          <label className="flex items-center gap-2 text-sm text-gray-700 cursor-pointer">
+            <input type="checkbox" checked={visible} onChange={(e) => setVisible(e.target.checked)} /> 학생에게 보이기
+          </label>
+          {err && <p role="alert" className="text-sm font-medium text-red-600">{err}</p>}
         </div>
 
-        <div className="flex items-center justify-end gap-2 px-5 py-3 border-t border-gray-100 bg-gray-50">
-          <button
-            onClick={onClose}
-            className="px-3 py-1.5 text-sm text-gray-600 hover:bg-gray-100 rounded-lg"
-          >
-            취소
-          </button>
-          <button
-            onClick={handleSave}
-            disabled={saving}
-            className="flex items-center gap-1.5 px-4 py-1.5 rounded-lg text-sm font-semibold text-white disabled:opacity-50"
-            style={{ backgroundColor: themeColor }}
-          >
-            {saving ? <Loader2 className="w-3.5 h-3.5 animate-spin" /> : <Save className="w-3.5 h-3.5" />}
-            {saving ? '저장 중…' : (initial ? '수정 저장' : '자료 추가')}
+        <div className="flex justify-end gap-2 px-5 py-3 border-t border-gray-100">
+          <button type="button" onClick={onClose} disabled={!!busy} className="h-10 px-4 rounded-lg text-sm font-semibold text-gray-600 hover:bg-gray-100">취소</button>
+          <button type="button" onClick={save} disabled={!!busy} className="h-10 px-5 rounded-lg text-sm font-bold text-white disabled:opacity-60" style={{ backgroundColor: themeColor }}>
+            {busy || (initial ? '저장' : mode === 'file' && files.length > 1 ? `${files.length}개 올리기` : '올리기')}
           </button>
         </div>
       </div>
