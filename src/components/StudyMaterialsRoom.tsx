@@ -122,20 +122,20 @@ export function StudyMaterialsRoom({ themeColor = '#005f61', isAdmin = false, on
       onClick={onClick}
       aria-current={active ? 'true' : undefined}
       className={`shrink-0 md:w-full flex items-center gap-2 rounded-lg text-left transition-colors whitespace-nowrap ${
-        sub ? 'h-9 px-3 md:pl-7 text-[13px]' : 'h-10 px-3 text-sm font-bold'
+        sub ? 'h-9 px-3 md:h-11 md:pl-8 text-[13px] md:text-base' : 'h-10 px-3 md:h-[52px] md:px-4 text-sm md:text-lg font-bold'
       } ${active ? 'text-white' : 'text-gray-700 hover:bg-gray-100'}`}
       style={active ? { backgroundColor: themeColor } : undefined}
     >
-      {color && <span className="w-1.5 h-1.5 rounded-full shrink-0" style={{ backgroundColor: active ? '#fff' : color }} />}
+      {color && <span className="w-1.5 h-1.5 md:w-2 md:h-2 rounded-full shrink-0" style={{ backgroundColor: active ? '#fff' : color }} />}
       <span className="flex-1">{label}</span>
-      <span className={`text-[11px] tabular-nums ${active ? 'text-white/80' : 'text-gray-400'}`}>{n}</span>
+      <span className={`text-[11px] md:text-sm tabular-nums ${active ? 'text-white/80' : 'text-gray-400'}`}>{n}</span>
     </button>
   );
 
   return (
-    <div className="flex flex-col md:flex-row gap-4 md:gap-6 items-stretch md:items-start">
+    <div className="flex flex-col md:flex-row gap-4 md:gap-7 items-stretch md:items-start">
       {/* 왼쪽 분류 */}
-      <nav aria-label="자료 분류" className="md:w-52 shrink-0 bg-white rounded-2xl border border-gray-200 p-2">
+      <nav aria-label="자료 분류" className="md:w-56 lg:w-72 shrink-0 bg-white rounded-2xl border border-gray-200 p-2 md:p-3">
         <div className="flex md:flex-col gap-1 overflow-x-auto [scrollbar-width:none]">
           {navItem('전체', count(null), !picked.section, () => setPicked({ section: null, skill: null }))}
           {MATERIAL_SECTIONS.map((s) => (
@@ -160,23 +160,23 @@ export function StudyMaterialsRoom({ themeColor = '#005f61', isAdmin = false, on
       {/* 오른쪽 자료 */}
       <section className="flex-1 min-w-0">
         <div className="flex flex-wrap items-center gap-2 mb-4">
-          <h3 className="text-lg font-extrabold text-gray-900 mr-auto">{pickedTitle}</h3>
+          <h3 className="text-lg md:text-2xl font-extrabold text-gray-900 mr-auto">{pickedTitle}</h3>
           <label className="relative">
             <Search className="w-4 h-4 text-gray-400 absolute left-3 top-1/2 -translate-y-1/2" />
             <input value={query} onChange={(e) => setQuery(e.target.value)} placeholder="자료 검색" aria-label="자료 검색"
-              className="h-10 w-40 pl-9 pr-3 rounded-lg border border-gray-200 bg-white text-sm outline-none focus:border-[#005f61]" />
+              className="h-10 md:h-11 w-40 lg:w-72 pl-9 pr-3 rounded-lg border border-gray-200 bg-white text-sm md:text-base outline-none focus:border-[#005f61]" />
           </label>
           <button type="button" onClick={() => setRefreshKey((k) => k + 1)} title="새로고침" aria-label="새로고침"
-            className="h-10 w-10 grid place-items-center rounded-lg border border-gray-200 bg-white text-gray-500 hover:bg-gray-50">
+            className="h-10 w-10 md:h-11 md:w-11 grid place-items-center rounded-lg border border-gray-200 bg-white text-gray-500 hover:bg-gray-50">
             <RefreshCw className={`w-4 h-4 ${loading ? 'animate-spin' : ''}`} />
           </button>
           {isAdmin ? (
             <button type="button" onClick={() => setForm({ editing: null })}
-              className="h-10 px-4 flex items-center gap-1.5 rounded-lg text-sm font-bold text-white" style={{ backgroundColor: themeColor }}>
+              className="h-10 md:h-11 px-4 flex items-center gap-1.5 rounded-lg text-sm md:text-base font-bold text-white" style={{ backgroundColor: themeColor }}>
               <Plus className="w-4 h-4" /> 자료 올리기
             </button>
           ) : onAdmin && (
-            <button type="button" onClick={onAdmin} className="h-10 px-3 flex items-center gap-1.5 rounded-lg text-xs font-semibold text-gray-500 hover:bg-gray-100">
+            <button type="button" onClick={onAdmin} className="h-10 md:h-11 px-3 flex items-center gap-1.5 rounded-lg text-xs md:text-sm font-semibold text-gray-500 hover:bg-gray-100">
               <Lock className="w-3.5 h-3.5" /> 관리자
             </button>
           )}
@@ -185,16 +185,16 @@ export function StudyMaterialsRoom({ themeColor = '#005f61', isAdmin = false, on
         {loading && rows.length === 0 ? (
           <div className="p-12 text-center text-sm text-gray-500"><Loader2 className="w-7 h-7 mx-auto animate-spin mb-2 text-gray-400" />자료를 불러오는 중…</div>
         ) : groups.length === 0 ? (
-          <div className="p-12 text-center bg-white rounded-2xl border border-gray-200">
+          <div className="p-12 md:py-24 text-center bg-white rounded-2xl border border-gray-200">
             <FolderOpen className="w-8 h-8 mx-auto mb-3 text-gray-300" />
-            <p className="text-sm font-bold text-gray-700">{query ? '찾는 자료가 없어요' : '아직 올라온 자료가 없어요'}</p>
+            <p className="text-sm md:text-lg font-bold text-gray-700">{query ? '찾는 자료가 없어요' : '아직 올라온 자료가 없어요'}</p>
             {isAdmin && !query && <p className="text-sm text-gray-500 mt-1">‘자료 올리기’를 누르면 {pickedTitle === '전체 자료' ? '분류를 골라' : `${pickedTitle}에`} 올릴 수 있어요.</p>}
           </div>
         ) : (
           <div className="space-y-6">
             {groups.map(({ place, list }) => (
               <div key={`${place.section}|${place.unit}`}>
-                <h4 className="text-sm font-bold text-gray-500 mb-2">
+                <h4 className="text-sm md:text-base font-bold text-gray-500 mb-2">
                   {picked.section || (place.unit && unitLabel(place).startsWith(place.section)) ? unitLabel(place) : `${place.section} · ${unitLabel(place)}`}
                 </h4>
                 <ul className="bg-white rounded-2xl border border-gray-200 divide-y divide-gray-100">
@@ -206,11 +206,11 @@ export function StudyMaterialsRoom({ themeColor = '#005f61', isAdmin = false, on
                     const when = dateLabel(m);
                     const note = splitMaterialDate(m.description).text;
                     return (
-                      <li key={m.id} className={`flex flex-wrap sm:flex-nowrap items-center gap-3 px-4 py-3 ${m.is_visible ? '' : 'opacity-60'}`}>
-                        <Icon className="w-5 h-5 shrink-0" style={{ color: skill ? SKILL_COLOR[skill] : '#6b7280' }} />
+                      <li key={m.id} className={`flex flex-wrap sm:flex-nowrap items-center gap-3 md:gap-4 px-4 md:px-5 py-3 md:py-4 ${m.is_visible ? '' : 'opacity-60'}`}>
+                        <Icon className="w-5 h-5 md:w-6 md:h-6 shrink-0" style={{ color: skill ? SKILL_COLOR[skill] : '#6b7280' }} />
                         <div className="flex-1 min-w-[60%] sm:min-w-0">
-                          <p className="text-sm font-semibold text-gray-900 break-words">{m.title}</p>
-                          <p className="text-xs text-gray-500 mt-0.5 flex flex-wrap items-center gap-x-2">
+                          <p className="text-sm md:text-lg font-semibold text-gray-900 break-words">{m.title}</p>
+                          <p className="text-xs md:text-sm text-gray-500 mt-0.5 flex flex-wrap items-center gap-x-2">
                             {skill && <span className="font-semibold" style={{ color: SKILL_COLOR[skill] }}>{skill}</span>}
                             <span className="inline-flex items-center gap-1 tabular-nums" title={when.uploaded ? '올린 날' : '자료 날짜'}>
                               <CalendarDays className="w-3 h-3" />{when.text}{when.uploaded && ' 올림'}
@@ -221,16 +221,16 @@ export function StudyMaterialsRoom({ themeColor = '#005f61', isAdmin = false, on
                         </div>
                         <div className="flex items-center gap-1 ml-auto">
                           {html && (
-                            <button type="button" onClick={() => setPlaying(m)} className="h-9 px-3 inline-flex items-center gap-1.5 rounded-lg text-xs font-bold text-white" style={{ backgroundColor: themeColor }}>
+                            <button type="button" onClick={() => setPlaying(m)} className="h-9 md:h-10 px-3 md:px-4 inline-flex items-center gap-1.5 rounded-lg text-xs md:text-sm font-bold text-white" style={{ backgroundColor: themeColor }}>
                               <Play className="w-3.5 h-3.5" /> 열기
                             </button>
                           )}
                           {stored ? (
-                            <button type="button" onClick={() => handleDownload(m)} className="h-9 px-3 inline-flex items-center gap-1.5 rounded-lg text-xs font-bold text-gray-700 border border-gray-200 hover:bg-gray-50">
+                            <button type="button" onClick={() => handleDownload(m)} className="h-9 md:h-10 px-3 md:px-4 inline-flex items-center gap-1.5 rounded-lg text-xs md:text-sm font-bold text-gray-700 border border-gray-200 hover:bg-gray-50">
                               <Download className="w-3.5 h-3.5" /> 다운로드
                             </button>
                           ) : (
-                            <a href={safeHref(m.download_url)} target="_blank" rel="noopener noreferrer" className="h-9 px-3 inline-flex items-center gap-1.5 rounded-lg text-xs font-bold text-gray-700 border border-gray-200 hover:bg-gray-50">
+                            <a href={safeHref(m.download_url)} target="_blank" rel="noopener noreferrer" className="h-9 md:h-10 px-3 md:px-4 inline-flex items-center gap-1.5 rounded-lg text-xs md:text-sm font-bold text-gray-700 border border-gray-200 hover:bg-gray-50">
                               <ExternalLink className="w-3.5 h-3.5" /> {m.link_label || '링크 열기'}
                             </a>
                           )}
