@@ -8,7 +8,6 @@ import { TPOCardMobileCompact } from './TPOCardMobileCompact';
 import { computeChronoDisplayNumbers, effectiveDay } from '../utils/testLabel';
 import { TestResult } from '../types/testResult';
 
-
 type TestSetRange = '1-5' | '1-4' | '5-8' | '9-12' | '13-16' | '17-20';
 
 interface TPOPageProps {
@@ -35,7 +34,7 @@ interface TPOPageProps {
   testResults?: TestResult[];
 }
 
-const MONTH_NAMES = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+
 
 export function TPOPage({
   isMobile,
@@ -166,34 +165,6 @@ export function TPOPage({
   const activeAds = advertisements?.filter(ad => ad.isActive && ad.locations?.includes('TPO')) || [];
   const displayAd = activeAds[0] ?? null;
   const [isAdModalOpen, setIsAdModalOpen] = useState(false);
-
-  const FilterPill = ({
-    active,
-    label,
-    onClick,
-    count,
-  }: {
-    active: boolean;
-    label: string;
-    onClick: () => void;
-    count?: number;
-  }) => (
-    <button
-      className={`flex items-center gap-1 px-3 md:px-4 py-1.5 md:py-2 rounded-full font-semibold text-xs md:text-sm transition-all duration-200 whitespace-nowrap ${
-        active
-          ? 'bg-[#2d7a7c] text-white shadow-md'
-          : 'bg-[#f5f5f5] text-gray-500 border border-gray-200 hover:bg-gray-100 hover:border-gray-300'
-      }`}
-      onClick={onClick}
-    >
-      {label}
-      {count !== undefined && count > 0 && (
-        <span className={`text-[10px] px-1.5 py-0.5 rounded-full font-bold ${active ? 'bg-white/30 text-white' : 'bg-gray-200 text-gray-600'}`}>
-          {count}
-        </span>
-      )}
-    </button>
-  );
 
   const MobileChip = ({ active, label, onClick, count }: {
     active: boolean; label: string; onClick: () => void; count?: number;
@@ -463,10 +434,11 @@ export function TPOPage({
               </button>
               <MobileChip
                 active={yearFilter === 'all' && monthFilter === 'all'}
-                label="All"
+                label="전체"
                 onClick={() => { setYearFilter('all'); setMonthFilter('all'); }}
               />
-              {availableYears.map(y => (
+              {/* 연도가 하나뿐이면 고를 것이 없으므로 숨긴다 */}
+              {availableYears.length > 1 && availableYears.map(y => (
                 <MobileChip
                   key={`y-${y}`}
                   active={yearFilter === y && monthFilter === 'all'}
@@ -479,7 +451,7 @@ export function TPOPage({
                 <MobileChip
                   key={`m-${m}`}
                   active={monthFilter === m}
-                  label={MONTH_NAMES[m - 1]}
+                  label={`${m}월`}
                   count={countByMonth[m]}
                   onClick={() => setMonthFilter(m)}
                 />
@@ -489,78 +461,55 @@ export function TPOPage({
         </div>
       ) : (
         <div className="border-b border-gray-200">
-          <div className="w-full md:max-w-7xl md:mx-auto px-4 md:px-8 py-4 md:py-5 space-y-3 md:space-y-4">
-
-            {/* Sort order toggle */}
-            <div className="flex items-center gap-3 md:gap-5">
-              <span className="text-xs md:text-sm font-bold text-gray-400 shrink-0 w-10 md:w-12">정렬</span>
-              <div className="flex gap-2 md:gap-3">
-                <FilterPill active={sortOrder === 'asc'}  label="오름차순 ↑" onClick={() => setSortOrder('asc')} />
-                <FilterPill active={sortOrder === 'desc'} label="내림차순 ↓" onClick={() => setSortOrder('desc')} />
-              </div>
-            </div>
-
-            {/* Row 1: Year */}
-            <div className="flex items-center gap-3 md:gap-5">
-              <span className="text-xs md:text-sm font-bold text-gray-400 shrink-0 w-10 md:w-12">Year</span>
-              <div className="flex gap-2 md:gap-3 overflow-x-auto scrollbar-hide">
-                <FilterPill active={yearFilter === 'all'} label="전체" onClick={() => { setYearFilter('all'); setMonthFilter('all'); }} />
-                {availableYears.map(y => (
-                  <FilterPill
-                    key={y}
-                    active={yearFilter === y}
-                    label={String(y)}
-                    count={countByYear[y]}
-                    onClick={() => { setYearFilter(y); setMonthFilter('all'); }}
-                  />
-                ))}
-                {availableYears.length === 0 && (
-                  <span className="text-xs text-gray-400 self-center">CMS에서 연도 설정 후 표시됩니다</span>
-                )}
-              </div>
-            </div>
-
-            {/* Row 2: Month */}
-            <div className="flex items-center gap-3 md:gap-5">
-              <span className="text-xs md:text-sm font-bold text-gray-400 shrink-0 w-10 md:w-12">Month</span>
-              <div className="flex gap-2 md:gap-3 overflow-x-auto scrollbar-hide">
-                <FilterPill active={monthFilter === 'all'} label="전체" onClick={() => setMonthFilter('all')} />
-                {filteredMonthOptions.map(m => (
-                  <FilterPill
-                    key={m}
-                    active={monthFilter === m}
-                    label={MONTH_NAMES[m - 1]}
-                    count={countByMonth[m]}
-                    onClick={() => setMonthFilter(m)}
-                  />
-                ))}
-                {filteredMonthOptions.length === 0 && yearFilter !== 'all' && (
-                  <span className="text-xs text-gray-400 self-center">해당 연도에 월 데이터가 없습니다</span>
-                )}
-                {filteredMonthOptions.length === 0 && yearFilter === 'all' && (
-                  <span className="text-xs text-gray-400 self-center">CMS에서 월 설정 후 표시됩니다</span>
-                )}
-              </div>
-            </div>
-
-            {(yearFilter !== 'all' || monthFilter !== 'all') && (
-              <div className="flex items-center gap-2 pt-1">
-                <span className="text-xs text-gray-500">필터:</span>
-                {yearFilter !== 'all' && (
-                  <span className="text-xs bg-[#2d7a7c]/10 text-[#2d7a7c] px-2 py-0.5 rounded-full font-medium">{yearFilter}년</span>
-                )}
-                {monthFilter !== 'all' && (
-                  <span className="text-xs bg-[#e67e22]/10 text-[#e67e22] px-2 py-0.5 rounded-full font-medium">{MONTH_NAMES[(monthFilter as number) - 1]}</span>
-                )}
-                <span className="text-xs text-gray-500">· {filteredNumbers.length}개</span>
-                <button
-                  className="text-xs text-gray-400 underline hover:text-gray-600 ml-1"
-                  onClick={() => { setYearFilter('all'); setMonthFilter('all'); }}
-                >
-                  초기화
-                </button>
-              </div>
+          {/* 한 줄 필터 — 연도 · 월 · 정렬 */}
+          <div className="w-full max-w-7xl mx-auto px-8 py-4 flex items-center gap-4">
+            {availableYears.length > 1 ? (
+              <select
+                aria-label="연도"
+                value={yearFilter}
+                onChange={e => { setYearFilter(e.target.value === 'all' ? 'all' : Number(e.target.value)); setMonthFilter('all'); }}
+                className="shrink-0 h-12 px-3 rounded-xl border border-gray-200 bg-white text-sm font-bold text-gray-700"
+              >
+                <option value="all">전체 연도</option>
+                {availableYears.map(y => <option key={y} value={y}>{y}년 ({countByYear[y]})</option>)}
+              </select>
+            ) : availableYears.length === 1 && (
+              <span className="shrink-0 text-base font-bold text-gray-700">{availableYears[0]}년</span>
             )}
+
+            <div role="group" aria-label="월" className="flex-1 min-w-0 flex gap-1 p-1 rounded-2xl bg-gray-100">
+              {(['all', ...filteredMonthOptions] as const).map(m => {
+                const active = monthFilter === m;
+                const count = m === 'all'
+                  ? filteredMonthOptions.reduce((sum, x) => sum + (countByMonth[x] || 0), 0)
+                  : countByMonth[m];
+                return (
+                  <button
+                    key={m}
+                    type="button"
+                    aria-pressed={active}
+                    aria-label={`${m === 'all' ? '전체' : `${m}월`} ${count}개`}
+                    onClick={() => setMonthFilter(m)}
+                    className={`flex-1 min-w-0 max-w-24 py-1.5 rounded-xl text-center whitespace-nowrap transition-colors ${
+                      active ? 'bg-[#2d7a7c] text-white shadow-sm' : 'text-gray-700 hover:bg-white'
+                    }`}
+                  >
+                    <span className="block text-sm font-bold leading-tight">{m === 'all' ? '전체' : `${m}월`}</span>
+                    <span className={`block text-xs leading-tight tabular-nums ${active ? 'text-white' : 'text-gray-500'}`}>{count}</span>
+                  </button>
+                );
+              })}
+            </div>
+
+            <button
+              type="button"
+              onClick={() => setSortOrder(prev => prev === 'asc' ? 'desc' : 'asc')}
+              title="누르면 순서가 바뀌어요"
+              className="shrink-0 h-12 px-3 flex items-center gap-1.5 rounded-xl border border-gray-200 bg-white text-sm font-semibold text-gray-700 hover:bg-gray-50"
+            >
+              <ArrowUpDown className="w-4 h-4" />
+              {sortOrder === 'asc' ? '오래된 순' : '최신순'}
+            </button>
           </div>
         </div>
       )}
