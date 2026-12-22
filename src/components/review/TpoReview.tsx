@@ -17,7 +17,7 @@ import { buildReview, isOpen, rightCount, splitExplanation, tally, vocabOf, type
 import './tpoReview.css';
 
 const KO: Record<SectionName, string> = { Reading: '읽기', Listening: '듣기', Writing: '쓰기', Speaking: '말하기' };
-const GUIDE: Record<ReviewItem['kind'], string> = {
+export const GUIDE: Record<ReviewItem['kind'], string> = {
   choice: '알맞은 답을 고르세요. 고르면 바로 채점돼요.',
   blanks: '지문의 빈칸에 빠진 글자를 써 넣고 [답 확인]을 누르세요.',
   sentence: '단어를 순서대로 눌러 문장을 완성하세요. 놓은 단어를 다시 누르면 빠져요.',

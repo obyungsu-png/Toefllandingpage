@@ -1,6 +1,6 @@
 /** Test 탭: 실제 시험 문제은행. 왼쪽에서 영역 · 유형 · 날짜 · 제목으로 고르고 오른쪽에서 바로 푼다 */
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowLeft, ChevronRight, Lock, Pencil, Search, Upload } from 'lucide-react';
+import { ArrowLeft, ChevronRight, Lock, Moon, PanelLeftClose, PanelLeftOpen, Pencil, Search, Sun, Upload } from 'lucide-react';
 import { SECTIONS, type SectionName } from '../review/reviewModel';
 import { cachedIndex, loadIndex, TYPES, type BankMeta } from './bankStore';
 import { BankPractice } from './BankPractice';
@@ -16,7 +16,7 @@ const read = <T,>(k: string, d: T): T => { try { return JSON.parse(localStorage.
 const write = (k: string, v: unknown) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* 저장 공간 부족 */ } };
 
 export default function BankPage({ isAdmin, onAdmin, access, accessReason, onUnlock }: { isAdmin: boolean; onAdmin: () => void; access: BankAccess; accessReason?: string; onUnlock: () => void }) {
-  const [view] = useState(() => read<{ section?: SectionName; sort?: Sort }>(VIEW_KEY, {}));
+  const [view] = useState(() => read<{ section?: SectionName; sort?: Sort; folded?: boolean }>(VIEW_KEY, {}));
   const [section, setSection] = useState<SectionName>(view.section && SECTIONS.includes(view.section) ? view.section : 'Speaking');
   const [sort, setSort] = useState<Sort>(view.sort === 'title' ? 'title' : 'date');
   const [type, setType] = useState('');
@@ -26,13 +26,18 @@ export default function BankPage({ isAdmin, onAdmin, access, accessReason, onUnl
   const [current, setCurrent] = useState<{ id: string; at: 'first' | 'last' } | null>(null);
   /** 휴대폰에서 목록과 문제 가운데 무엇을 보일지 */
   const [reading, setReading] = useState(false);
+  /** 넓은 화면에서 목록을 접어 문제판을 넓게 쓴다 */
+  const [folded, setFolded] = useState(!!view.folded);
+  /** 복습 화면과 같은 값을 써서 두 화면의 밝기가 늘 같다 */
+  const [dark, setDark] = useState(() => localStorage.getItem('tpo-review-dark') === '1');
   const [toggled, setToggled] = useState<Record<string, boolean>>({});
   const [done, setDone] = useState<Record<string, number>>(() => read(DONE_KEY, {}));
   const [upload, setUpload] = useState(false);
   const [edit, setEdit] = useState<BankMeta | null>(null);
   const list = useRef<HTMLDivElement>(null);
 
-  useEffect(() => write(VIEW_KEY, { section, sort }), [section, sort]);
+  useEffect(() => write(VIEW_KEY, { section, sort, folded }), [section, sort, folded]);
+  useEffect(() => { try { localStorage.setItem('tpo-review-dark', dark ? '1' : '0'); } catch { /* 저장 공간 부족 */ } }, [dark]);
   useEffect(() => write(DONE_KEY, done), [done]);
 
   const wanted = useRef(section); wanted.current = section;
@@ -73,7 +78,7 @@ export default function BankPage({ isAdmin, onAdmin, access, accessReason, onUnl
   const before = useMemo(() => shown.slice(0, active).reduce((n, s) => n + s.count, 0), [shown, active]);
   const total = useMemo(() => shown.reduce((n, s) => n + s.count, 0), [shown]);
   const open = (id: string, where: 'first' | 'last' = 'first') => { setCurrent({ id, at: where }); setReading(true); };
-  useEffect(() => { list.current?.querySelector('[aria-current="true"]')?.scrollIntoView({ block: 'nearest' }); }, [set?.id]);
+  useEffect(() => { list.current?.querySelector('[aria-current="true"]')?.scrollIntoView({ block: 'nearest' }); }, [set?.id, folded]);
 
   const isOpen = (date: string, items: BankMeta[]) => toggled[date] ?? (!!query || date === groups[0]?.[0] || (!!current && items.some(s => s.id === current.id)));
   const row = (s: BankMeta) => {
@@ -94,9 +99,13 @@ export default function BankPage({ isAdmin, onAdmin, access, accessReason, onUnl
   };
 
   return (
-    <div className={`tr-root qb${reading ? ' reading' : ''}`}>
+    <div className={`tr-root qb${reading ? ' reading' : ''}${folded ? ' folded' : ''}${dark ? ' dark' : ''}`}>
       <div className="qb-top">
-        <h1>TOEFL 문제은행</h1>
+        <div className="qb-title">
+          <button type="button" className="tr-btn qb-fold" aria-expanded={!folded} onClick={() => setFolded(!folded)}>{folded ? <PanelLeftOpen size={16} /> : <PanelLeftClose size={16} />}{folded ? '목록 열기' : '목록 접기'}</button>
+          <h1>TOEFL 문제은행</h1>
+          <button type="button" className="tr-btn icon" title={dark ? '밝은 화면' : '어두운 화면'} aria-label={dark ? '밝은 화면' : '어두운 화면'} onClick={() => setDark(!dark)}>{dark ? <Sun size={17} /> : <Moon size={17} />}</button>
+        </div>
         <div className="qb-sections" role="group" aria-label="영역">
           {SECTIONS.map(s => <button key={s} type="button" aria-pressed={s === section} onClick={() => { if (s === section) return; setSection(s); setType(''); setQuery(''); setCurrent(null); setToggled({}); setReading(false); }}>{s}</button>)}
         </div>

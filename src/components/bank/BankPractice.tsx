@@ -1,30 +1,35 @@
 /** 문제은행 묶음 하나를 푸는 화면 */
 import { useEffect, useRef, useState } from 'react';
-import { ArrowLeft, ArrowRight, BookOpen, Eye, EyeOff, Lightbulb, Pause, Play, RotateCcw, Search } from 'lucide-react';
+import { ArrowLeft, ArrowRight, BookOpen, Eye, EyeOff, Lightbulb, Pause, Pen, Play, RotateCcw, Search } from 'lucide-react';
 import { ReviewAssistantPanel } from '../ReviewAssistantPanel';
 import { ToeflAiWidget } from '../ToeflAiWidget';
 import { tutorQuestionsFor } from '../../utils/tutorQuestions';
 import { createCachedAudio, getGlobalAudioVolume } from '../../utils/mediaCache';
-import { Analysis, Explain, Modal, Verdict, Words } from '../review/TpoReview';
+import { InkLayer, type InkPage } from '../review/InkLayer';
+import { Analysis, Explain, GUIDE, Modal, Verdict, Words } from '../review/TpoReview';
 import { Choices, Essay, Material, Player, Script, Sentence, Speak } from '../review/ReviewParts';
-import { isOpen, rightCount, splitExplanation, vocabOf, type Progress, type Rec, type ReviewItem } from '../review/reviewModel';
+import { isOpen, rightCount, splitExplanation, tally, vocabOf, type Progress, type Rec, type ReviewItem } from '../review/reviewModel';
 import { itemsOf, loadSet, type BankMeta, type BankSet } from './bankStore';
 
 const EMPTY: Rec = {};
 const TOOLS = [['exp', '해설', Lightbulb], ['ana', '분석', Search], ['voc', '단어', BookOpen]] as const;
 type Tool = (typeof TOOLS)[number][0];
-const readProgress = (key: string): Progress => { try { return JSON.parse(localStorage.getItem(key) || '{}'); } catch { return {}; } };
+const read = <T extends object>(key: string): T => { try { return JSON.parse(localStorage.getItem(key) || '{}'); } catch { return {} as T; } };
+/** 빈 기록은 남기지 않는다 */
+const write = (key: string, v: object) => { try { if (Object.keys(v).length) localStorage.setItem(key, JSON.stringify(v)); else localStorage.removeItem(key); } catch { /* 저장 공간 부족 */ } };
 const clock = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
 
 interface Props { meta: BankMeta; startAt: 'first' | 'last'; before: number; total: number; onPrev?: () => void; onNext?: () => void; onDone: (n: number) => void }
 
 export function BankPractice({ meta, startAt, before, total, onPrev, onNext, onDone }: Props) {
-  const key = `qbank-p:${meta.id}`;
+  const key = `qbank-p:${meta.id}`, inkKey = `qbank-ink:${meta.id}`;
   const [set, setSet] = useState<BankSet | null>(null);
   const [items, setItems] = useState<ReviewItem[]>([]);
   const [at, setAt] = useState(0);
   const [error, setError] = useState('');
-  const [progress, setProgress] = useState<Progress>(() => readProgress(key));
+  const [progress, setProgress] = useState<Progress>(() => read<Progress>(key));
+  const [ink, setInk] = useState(() => read<Record<string, InkPage>>(inkKey)), [pen, setPen] = useState(false);
+  useEffect(() => write(inkKey, ink), [inkKey, ink]);
   const [tries, setTries] = useState(0);
   const [tool, setTool] = useState<Tool | null>(null), [tutor, setTutor] = useState(false), [ask, setAsk] = useState<string>();
   useEffect(() => setTool(null), [at]);
@@ -44,7 +49,7 @@ export function BankPractice({ meta, startAt, before, total, onPrev, onNext, onD
 
   useEffect(() => {
     if (!items.length) return;
-    try { if (Object.keys(progress).length) localStorage.setItem(key, JSON.stringify(progress)); else localStorage.removeItem(key); } catch { /* 저장 공간 부족 */ }
+    write(key, progress);
     onDone(items.filter(x => progress[x.key]?.done).reduce((n, x) => n + x.count, 0));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [progress, items]);
@@ -75,14 +80,17 @@ export function BankPractice({ meta, startAt, before, total, onPrev, onNext, onD
   const retry = () => setProgress(p => { const n = { ...p }; delete n[it.key]; return n; });
   const ready = it.kind === 'blanks' ? Object.values(rec.blanks || {}).some(Boolean) : it.kind === 'sentence' && !!it.sentence && (rec.slots || []).filter(s => s >= 0).length === it.sentence.parts.filter(p => !p.fixed).length;
   const position = before + items.slice(0, at).reduce((n, x) => n + x.count, 0) + 1;
-  const { note } = splitExplanation(it.q);
-  const explain = rec.done && note && !/^단어\s*은행|^word\s*bank/i.test(note) ? note : '';
+  const score = tally(items, progress), graded = items.some(x => !isOpen(x));
 
   /** 문항 id 는 묶음마다 q1, q2 로 같으므로 AI 분석을 묶음별로 따로 저장하게 한다 */
   const unique = { ...it, key: `${meta.id}|${meta.updatedAt}|${it.key}` };
   const askTutor = (text: string) => { setTool(null); setAsk(text); setTutor(true); };
   const variant = it.section === 'Reading' ? 'reading' : it.section === 'Listening' ? 'listening' : it.section === 'Writing' ? 'writing-basic' : /repeat/i.test(it.type) ? 'speaking-repeat' : 'speaking-interview';
 
+  const layer = (
+    <InkLayer key={`ink-${it.key}`} page={ink[it.key]} open={pen} onClose={() => setPen(false)}
+      onChange={page => setInk(all => { const n = { ...all }; if (page) n[it.key] = page; else delete n[it.key]; return n; })} />
+  );
   const controls = (
     <div className="tr-row tr-nav">
       <button type="button" className="tr-btn" disabled={!prev} onClick={prev}><ArrowLeft size={15} />이전</button>
@@ -95,7 +103,10 @@ export function BankPractice({ meta, startAt, before, total, onPrev, onNext, onD
 
   return (
     <>
-      <p className="qb-crumb"><b>{meta.type}</b> · {meta.date} · {meta.title} · Q{it.label}</p>
+      <div className="qb-head">
+        <p className="qb-crumb"><b>{meta.type}</b> · {meta.date} · {meta.title}</p>
+        <span className="tr-score">{graded ? <>맞힌 문제 <b>{score.ok}</b> / {score.total} (푼 문제 {score.done})</> : <>푼 문제 <b>{score.done}</b> / {score.total}</>}</span>
+      </div>
       {items.length > 1 && <div className="tr-chips" role="navigation" aria-label="문제 번호">
         {items.map((x, i) => { const r = progress[x.key] || EMPTY, n = rightCount(x, r); return (
           <button key={x.key} type="button" className={`tr-chip${!r.done ? '' : n == null ? ' seen' : n === x.count ? ' ok' : ' bad'}`} aria-current={i === at || undefined}
@@ -105,36 +116,35 @@ export function BankPractice({ meta, startAt, before, total, onPrev, onNext, onD
       {it.kind === 'speak' ? (
         <div className="qb-card" key={it.key}>
           <SpeakCard it={it} set={set} rec={rec} setRec={setRec} />
-          {explain && <div className="tr-block"><h3>해설</h3><p className="tr-text">{explain}</p></div>}
           {controls}
+          {layer}
         </div>
       ) : (
-        <div className="tr-board">
+        <div className={`tr-board${pen || ink[it.key] ? ' inked' : ''}`}>
           <section className="tr-pane tr-left"><Material it={it} rec={rec} set={setRec} testId={meta.id} passageKey={`${meta.id}-${it.group}`} /></section>
           <section className="tr-pane tr-right" key={it.key}>
             <div className="tr-qhead"><span className="tr-qnum">{it.label}</span><span className="tr-tag">{it.type}</span></div>
-            {it.kind === 'blanks' && <p className="tr-guide">지문의 빈칸에 빠진 글자를 써 넣고 [답 확인]을 누르세요.</p>}
-            {it.kind === 'sentence' && <p className="tr-guide">단어를 순서대로 눌러 문장을 완성하세요. 놓은 단어를 다시 누르면 빠져요.</p>}
+            {(it.sentence || it.kind !== 'sentence') && <p className="tr-guide">{GUIDE[it.kind]}</p>}
             {it.kind === 'choice' && it.q.questionText && <p className="tr-stem">{it.q.questionText}</p>}
             {it.kind === 'choice' && <Choices it={it} rec={rec} set={setRec} />}
             {it.kind === 'sentence' && (it.sentence ? <Sentence it={it} rec={rec} set={setRec} /> : <Essay it={it} rec={rec} set={setRec} />)}
             {it.kind === 'essay' && <Essay it={it} rec={rec} set={setRec} />}
             <Verdict it={it} rec={rec} set={setRec} />
-            {explain && <div className="tr-block qb-explain"><h3>해설</h3><p className="tr-text">{explain}</p></div>}
             {controls}
           </section>
+          {layer}
         </div>
       )}
       <div className="qb-tools">
         <ReviewAssistantPanel section={it.section} variant={variant} contentKey={unique.key} questionType={it.type} onStartTraining={() => {}} hidePlay
           onOpenAiTutor={() => { setAsk(undefined); setTutor(true); }} audioUrl={it.audioUrl || undefined} scriptText={it.scriptText || undefined}
           sentenceTimestamps={it.q.sentenceTimestamps} translationNote={it.q.translationNote} vocabularyNote={it.q.vocabularyNote}
-          extraTools={TOOLS.map(([id, label, Icon]) => (
-            <button key={id} type="button" className="review-widget-card" data-active={tool === id || undefined} aria-pressed={tool === id}
-              style={{ ['--w-accent' as string]: 'var(--accent)', ['--w-soft' as string]: 'var(--soft)', ['--w-border' as string]: 'var(--accent)' }} onClick={() => setTool(tool === id ? null : id)}>
+          extraTools={[['pen', '펜', Pen] as const, ...TOOLS].map(([id, label, Icon]) => { const on = id === 'pen' ? pen : tool === id; return (
+            <button key={id} type="button" className="review-widget-card" data-active={on || undefined} aria-pressed={on}
+              style={{ ['--w-accent' as string]: 'var(--accent)', ['--w-soft' as string]: 'var(--soft)', ['--w-border' as string]: 'var(--accent)' }} onClick={() => (id === 'pen' ? setPen(!pen) : setTool(on ? null : id))}>
               <Icon size={20} /><span className="review-widget-label">{label}</span>
             </button>
-          ))} />
+          ); })} />
       </div>
       <ToeflAiWidget position="right" zIndex={86} showFab={false} open={tutor} onOpenChange={setTutor} pinnable initialQuestion={ask}
         contextLabel={`${it.section} · ${it.type}`} suggestedQuestions={tutorQuestionsFor(it.section, it.type)}
