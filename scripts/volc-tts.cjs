@@ -29,6 +29,7 @@ const VOICES = {
   F3: 'S_RefykcZo2', // 여자 3
   M5: 'S_z1BgzjZo2', // 남자 5
   M6: 'S_7nbwkcZo2', // 남자 6
+  F4: 'S_L3NfzjZo2', // 여자 4
   F5: 'S_NovhzjZo2', // 여자 5
   F6: 'S_nHjxkcZo2', // 여자 6
 };
