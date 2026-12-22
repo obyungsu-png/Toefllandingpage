@@ -27,6 +27,10 @@ const VOICES = {
   F1: 'S_tWJzkcZo2', // 여자 1
   F2: 'S_lMazkcZo2', // 여자 2
   F3: 'S_RefykcZo2', // 여자 3
+  M5: 'S_z1BgzjZo2', // 남자 5
+  M6: 'S_7nbwkcZo2', // 남자 6
+  F5: 'S_NovhzjZo2', // 여자 5
+  F6: 'S_nHjxkcZo2', // 여자 6
 };
 
 // ── 역할별 기본 배정 (원하면 여기만 바꾸면 됨) ───────────────────
