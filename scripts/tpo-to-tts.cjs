@@ -33,6 +33,9 @@ const SPEAKER_VOICE = {
   lecturer: 'M1',
   professor: 'M3',
   announcer: 'F3',
+  m: 'M2',
+  w: 'F2',
+  speaker: 'F3',
 };
 // 유형별 말투: 속도(speechRate -50..100), 문장 사이 쉼, 화자 바뀔 때 쉼, 말투 지시
 // 내레이터(안내) 줄은 모든 세트에서 같은 톤을 쓰도록 말투 지시/속도를 적용하지 않음
@@ -61,7 +64,7 @@ function parseTurns(script, defaultVoice) {
   for (const raw of script.split('\n')) {
     const line = raw.trim();
     if (!line) continue;
-    const m = line.match(/^([A-Za-z][A-Za-z ]{0,20}):\s*(.*)$/);
+    const m = line.match(/^\[?([A-Za-z][A-Za-z ]{0,20})(?:\]:?|:)\s*(.*)$/); // "Man: …", "[M] …"
     let text = line;
     if (m && SPEAKER_VOICE[m[1].trim().toLowerCase()]) {
       voice = SPEAKER_VOICE[m[1].trim().toLowerCase()];
@@ -245,4 +248,5 @@ async function deleteOld(n, replacedJson) {
   if (!Array.isArray(deleted) || deleted.length < paths.length) console.log('⚠️ 권한(RLS) 때문에 일부/전부 삭제되지 않았을 수 있음:', body.slice(0, 300));
 }
 
-main().catch((e) => { console.error('❌', e.message); process.exit(1); });
+module.exports = { SPEAKER_VOICE, RESPONSE_VOICE, REPEAT_VOICE, API, H, ROOT, styleFor, parseTurns, splitSentences, joinWithPauses, uploadMp3 };
+if (require.main === module) main().catch((e) => { console.error('❌', e.message); process.exit(1); });
