@@ -46,3 +46,8 @@
 .pt-linkbtn{all:unset;cursor:pointer;color:var(--pt-accent);font-weight:600;font-size:.8rem;white-space:nowrap}
 .pt-tgl:focus-visible,.pt-sw2:focus-visible,.pt-linkbtn:focus-visible,.pt-mx:focus-visible{outline:2px solid var(--pt-accent);outline-offset:2px}
 @media print{.pt-ink,.pt-fab,.pt-modal{display:none!important}}
+/* 도구(펜 · 형광펜 · 지우개) · 되돌리기 */
+.pt-sw2 i.ico{font-style:normal;font-size:18px;line-height:22px;height:22px}
+.pt-links{display:flex;gap:12px;align-items:center}
+.pt-linkbtn:disabled{opacity:.4;cursor:default}
+.pt-ink.pt-on.pt-erase{cursor:cell}

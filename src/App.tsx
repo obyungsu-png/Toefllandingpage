@@ -7740,13 +7740,21 @@ function AppContent() {
         </Suspense>
       )}
       
-      {/* 펜(필기) — 자료방 보조자료와 같은 펜. 시험·복습 문제 화면에서 오른쪽 아래 버튼으로 연다. 다음 문제로 넘어가면 필기를 지운다 */}
+      {/* 펜(필기) — 자료방 보조자료와 같은 펜. 시험 문제 화면에서 오른쪽 아래 버튼으로 연다.
+          필기는 시험(TPO) · 영역 · 화면별로 이 컴퓨터에 저장돼, 다음 문제로 갔다 돌아오거나 새로고침해도 남는다 */}
       {isInQuestionMode && !tpoReviewSection && (
-        <PenTool resetKey={[
-          module1LegacyKey, module2LegacyKey, currentListeningReviewScreen, activeListeningM1Screen, activeListeningM2Screen,
-          currentWritingReviewScreen, activeWritingScreen, currentSpeakingReviewScreen, activeSpeakingScreen,
-          showModule1ReadingEngine, showModule2ReadingEngine, showEndModule1, showEndModule2,
-        ].map(String).join('|')} />
+        <PenTool
+          storageKey={`tpo-test-ink:${testBankType}:${currentTest?.tpoNumber ?? 'none'}:${isReviewMode ? 'review' : 'test'}`}
+          pageKey={
+            showModule1ReadingEngine ? `Reading:m1:${module1LegacyKey ?? 'start'}`
+            : showModule2ReadingEngine ? `Reading:m2:${module2LegacyKey ?? 'start'}`
+            : activeListeningM1Screen ? `Listening:m1:${currentListeningReviewScreen ?? activeListeningM1Screen}`
+            : activeListeningM2Screen ? `Listening:m2:${currentListeningReviewScreen ?? activeListeningM2Screen}`
+            : activeWritingScreen ? `Writing:${currentWritingReviewScreen ?? activeWritingScreen}`
+            : activeSpeakingScreen ? `Speaking:${currentSpeakingReviewScreen ?? activeSpeakingScreen}`
+            : `other:${[showEndModule1, showEndModule2, showModule1Intro, showModule1Details, showReadingIntro].map(Number).join('')}`
+          }
+        />
       )}
 
       {/* Volume Control */}
