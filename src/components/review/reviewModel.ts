@@ -217,6 +217,31 @@ export function splitExplanation(q: any): { note: string; samples: { title: stri
   return { note: bits[0].trim(), samples };
 }
 
+/**
+ * 해설 글 안에서 탭에 맞지 않는 줄을 나눈다.
+ * '핵심 문법:' 은 분석의 문장 구조로, 따라 말하기의 발음 요령은 분석의 풀이 전략으로 보낸다.
+ * 문장 만들기의 '정답 문장:' 은 맨 위 정답 줄과 같아서 뺀다.
+ */
+export function notesOf(it: ReviewItem) {
+  const { note, samples } = splitExplanation(it.q);
+  const bankNote = it.kind === 'sentence' && /^단어\s*은행/.test(note);
+  const plain = bankNote ? '' : note;
+  // '단어은행: ... (no는 미사용 오답 유인어)' — 단어 목록은 문제에 이미 보이니 괄호 속 설명만 분석으로
+  const memo = bankNote ? [...note.matchAll(/\(([^()]+)\)/g)].map(m => m[1].trim()).join('\n') : '';
+  const repeat = /repeat/i.test(it.type), grammar: string[] = [], tips: string[] = [], keep: string[] = [];
+  for (const line of plain.split('\n')) {
+    const t = line.trim();
+    if (/^핵심\s*문법\s*[:：]/.test(t)) grammar.push(t.replace(/^핵심\s*문법\s*[:：]\s*/, ''));
+    else if (it.kind === 'sentence' && it.answerText && /^정답\s*문장\s*[:：]/.test(t)) continue;
+    else if (repeat && t && !/^핵심\s*표현\s*[:：]/.test(t)) tips.push(t);
+    else keep.push(line);
+  }
+  return { reason: keep.join('\n').trim(), samples, grammar: grammar.join('\n'), tips, memo };
+}
+/** 빈칸 표시(requ[ires:4])를 채운 지문 — 번역할 때 쓴다 */
+export const filled = (text: string) => text.replace(/\[([^\]:]+):\d+\]/g, '$1');
+export const hashOf = (s: string) => { let h = 7; for (const c of s) h = (h * 31 + c.charCodeAt(0)) >>> 0; return h.toString(36); };
+
 export const scriptLines = (script: string): { who: string; text: string }[] =>
   script.split('\n').map(l => l.trim()).filter(Boolean).map(l => {
     const m = /^([A-Z][A-Za-z.' ]{0,24}):\s*(.+)$/.exec(l);
