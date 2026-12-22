@@ -37,6 +37,39 @@ export function unitLabel(p: MaterialPlace): string {
   return /^\d+$/.test(p.unit) && (p.section === 'TPO' || p.section === 'Test') ? `${p.section} ${p.unit}` : p.unit;
 }
 
+// ── 자료 날짜 ─────────────────────────────────────────────────────
+// 표에 날짜 칸이 없어 설명 맨 앞에 [2026-02-04] 또는 [2026-02-04~2026-10-14] 로 넣는다.
+// 화면에는 날짜와 나머지 설명을 나눠서 보여 준다.
+const DATE_TAG = /^\[(\d{4}-\d{2}-\d{2})(?:~(\d{4}-\d{2}-\d{2}))?\]\s*/;
+
+export interface MaterialDate { from: string; to: string; text: string }
+
+export function splitMaterialDate(description: string | null): MaterialDate {
+  const d = description || '';
+  const m = DATE_TAG.exec(d);
+  return m ? { from: m[1], to: m[2] || '', text: d.slice(m[0].length) } : { from: '', to: '', text: d };
+}
+
+export function joinMaterialDate(from: string, to: string, text: string): string | null {
+  const t = text.trim();
+  if (!from) return t || null;
+  const end = to && to > from ? `~${to}` : '';
+  return `[${from}${end}]${t ? ` ${t}` : ''}`;
+}
+
+/** 2026-02-04 → 2026.02.04, 범위면 2026.02.04 ~ 10.14 */
+export function formatMaterialDate(from: string, to = ''): string {
+  const f = (v: string) => v.replace(/-/g, '.');
+  if (!to) return f(from);
+  return from.slice(0, 4) === to.slice(0, 4) ? `${f(from)} ~ ${f(to).slice(5)}` : `${f(from)} ~ ${f(to)}`;
+}
+
+/** 오늘 날짜 (이 기기 시간대) YYYY-MM-DD */
+export const todayIso = () => {
+  const d = new Date();
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+};
+
 /** 파일 이름에서 시험 번호 추측 — "TPO27_writing.html" → 27 */
 export function guessUnit(fileName: string): string {
   const m = fileName.match(/(?:tpo|test)[\s_\-]*0*(\d{1,3})/i);
