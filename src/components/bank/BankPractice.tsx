@@ -11,6 +11,7 @@ import { Choices, Essay, interviewText, Material, Player, Ring, Script, Sentence
 import { speakWithBritishFemaleVoice } from '../../utils/tts';
 import { isOpen, rightCount, splitExplanation, tally, vocabOf, type Progress, type Rec, type ReviewItem } from '../review/reviewModel';
 import { itemsOf, loadSet, shownTitle, type BankMeta, type BankSet } from './bankStore';
+import { applyNotes, useReviewNotes } from '../review/reviewNotes';
 
 const EMPTY: Rec = {};
 const TOOLS = [['exp', '해설', Lightbulb], ['ana', '분석', Search], ['voc', '단어', BookOpen]] as const;
@@ -24,6 +25,7 @@ interface Props { meta: BankMeta; startAt: 'first' | 'last'; before: number; tot
 
 export function BankPractice({ meta, startAt, before, total, onPrev, onNext, onDone }: Props) {
   const key = `qbank-p:${meta.id}`, inkKey = `qbank-ink:${meta.id}`;
+  const notes = useReviewNotes(meta.id);
   const [set, setSet] = useState<BankSet | null>(null);
   const [items, setItems] = useState<ReviewItem[]>([]);
   const [at, setAt] = useState(0);
@@ -152,9 +154,9 @@ export function BankPractice({ meta, startAt, before, total, onPrev, onNext, onD
         questionData={{ ...it.q, passageText: it.passageText, scriptText: it.scriptText, userAnswer: rec.pick != null ? it.options[rec.pick] : rec.text }} />
       {tool && (
         <Modal title={`${it.label}번 ${TOOLS.find(t => t[0] === tool)![1]}`} onClose={() => setTool(null)}>
-          {tool === 'voc' ? <Words list={vocabOf(items.filter(x => x.group === it.group))} reading={it.section === 'Reading'} />
+          {tool === 'voc' ? <Words list={vocabOf(items.filter(x => x.group === it.group).map(x => applyNotes(x, notes)))} reading={it.section === 'Reading'} />
             : !rec.done ? <div className="tr-block"><p>아직 풀지 않은 문제예요.</p><div className="tr-row tr-nav"><button type="button" className="tr-btn primary" onClick={() => setRec({ done: 1 })}>{isOpen(it) ? '바로 보기' : '정답 보고 열기'}</button></div></div>
-            : tool === 'exp' ? <Explain key={unique.key} it={unique} rec={rec} ask={askTutor} /> : <Analysis key={unique.key} it={unique} rec={rec} ask={askTutor} />}
+            : tool === 'exp' ? <Explain key={unique.key} it={applyNotes(unique, notes)} rec={rec} ask={askTutor} /> : <Analysis key={unique.key} it={applyNotes(unique, notes)} rec={rec} ask={askTutor} />}
         </Modal>
       )}
       <p className="qb-tip">스페이스 키로 듣고, ← → 키로 문제를 넘길 수 있어요.</p>

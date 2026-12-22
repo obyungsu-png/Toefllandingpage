@@ -242,6 +242,12 @@ export function notesOf(it: ReviewItem) {
 export const filled = (text: string) => text.replace(/\[([^\]:]+):\d+\]/g, '$1');
 export const hashOf = (s: string) => { let h = 7; for (const c of s) h = (h * 31 + c.charCodeAt(0)) >>> 0; return h.toString(36); };
 
+/** 미리 써 둔 AI 해설(review-notes)을 찾는 열쇠 — 지문이나 문항이 바뀌면 열쇠도 바뀌어 옛 해설은 쓰지 않는다 */
+export const noteSourceOf = (it: ReviewItem) => (it.section === 'Reading' || it.section === 'Listening') ? filled(it.passageText || it.scriptText || '').trim() : '';
+export const noteItemHash = (it: ReviewItem) => it.kind === 'sentence'
+  ? hashOf(`s|${it.answerText}|${(it.q.words || []).join('|')}`)
+  : hashOf(`c|${it.q.questionText || ''}|${it.options.join('|')}|${it.answer}`);
+
 export const scriptLines = (script: string): { who: string; text: string }[] =>
   script.split('\n').map(l => l.trim()).filter(Boolean).map(l => {
     const m = /^([A-Z][A-Za-z.' ]{0,24}):\s*(.+)$/.exec(l);

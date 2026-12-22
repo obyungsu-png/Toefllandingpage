@@ -13,8 +13,9 @@ import { callAi, readPreferredAiModel } from '../../utils/aiClient';
 import { fetchBuildSentenceExplanation } from '../../utils/buildSentenceExplain';
 import { Choices, Essay, LETTERS, Material, Script, Sentence, Speak } from './ReviewParts';
 import { InkLayer, usePenLive, type InkPage } from './InkLayer';
-import { buildReview, filled, hashOf, isOpen, notesOf, rightCount, splitExplanation, tally, vocabOf, type Progress, type Rec, type ReviewItem, type SectionName } from './reviewModel';
+import { buildReview, hashOf, isOpen, noteSourceOf, notesOf, rightCount, splitExplanation, tally, vocabOf, type Progress, type Rec, type ReviewItem, type SectionName } from './reviewModel';
 import { strategyOf } from './strategy';
+import { applyNotes, useReviewNotes } from './reviewNotes';
 import './tpoReview.css';
 
 const KO: Record<SectionName, string> = { Reading: '읽기', Listening: '듣기', Writing: '쓰기', Speaking: '말하기' };
@@ -42,6 +43,7 @@ interface TpoReviewProps {
 export function TpoReview({ test, title, bank, initialSection, onExit }: TpoReviewProps) {
   const saveKey = `tpo-review:${bank}:${test.testNumber}`, inkKey = `tpo-review-ink:${bank}:${test.testNumber}`;
   const sections = useMemo(() => buildReview(test), [test]);
+  const notes = useReviewNotes(test.testNumber != null ? `${bank}:${test.testNumber}` : null);
   const [progress, setProgress] = useState<Progress>(() => load(saveKey, { p: {} as Progress }).p || {});
   const [places, setPlaces] = useState<Partial<Record<SectionName, string>>>(() => load(saveKey, { at: {} } as { at: Partial<Record<SectionName, string>> }).at || {});
   const [ink, setInk] = useState<Record<string, InkPage>>(() => load(inkKey, {}));
@@ -210,10 +212,10 @@ export function TpoReview({ test, title, bank, initialSection, onExit }: TpoRevi
           {tab === 'reset' ? (
             <div className="tr-block"><p>{sec.name} 영역에서 푼 기록을 지우고 처음부터 다시 풀까요? 지운 기록은 되돌릴 수 없어요. 필기는 남아요.</p>
               <div className="tr-row tr-nav"><button type="button" className="tr-btn primary" onClick={() => { setProgress(p => { const n = { ...p }; sec.items.forEach(x => delete n[x.key]); return n; }); open(sec.name, sec.items[0].key); }}>기록 지우고 다시 풀기</button><button type="button" className="tr-btn" onClick={() => setTab(null)}>취소</button></div></div>
-          ) : tab === 'book' ? <Words list={vocabOf(sec.items)} reading={sec.name === 'Reading'} />
-            : tab === 'voc' ? <Words list={vocabOf(groupItems)} reading={sec.name === 'Reading'} />
+          ) : tab === 'book' ? <Words list={vocabOf(sec.items.map(x => applyNotes(x, notes)))} reading={sec.name === 'Reading'} />
+            : tab === 'voc' ? <Words list={vocabOf(groupItems.map(x => applyNotes(x, notes)))} reading={sec.name === 'Reading'} />
             : !rec.done ? <div className="tr-block"><p>아직 풀지 않은 문제예요.</p><div className="tr-row tr-nav"><button type="button" className="tr-btn primary" onClick={() => setRec({ done: 1 })}>정답 보고 열기</button></div></div>
-            : tab === 'exp' ? <Explain key={it.key} it={it} rec={rec} ask={askTutor} /> : <Analysis key={it.key} it={it} rec={rec} ask={askTutor} />}
+            : tab === 'exp' ? <Explain key={it.key} it={applyNotes(it, notes)} rec={rec} ask={askTutor} /> : <Analysis key={it.key} it={applyNotes(it, notes)} rec={rec} ask={askTutor} />}
         </Modal>
       )}
     </div>
@@ -310,15 +312,18 @@ const Failed = () => <p className="tr-result bad" role="alert">분석하지 못�
  * 해석을 먼저 보지 않고 영어로 다시 읽어 보게 하려고 해석은 접어 둔다.
  */
 export function Explain({ it, rec, ask }: { it: ReviewItem; rec: Rec; ask: (t: string) => void }) {
-  const { reason: plain, samples } = notesOf(it);
+  const { reason, samples } = notesOf(it);
+  const plain = reason || String(it.q.aiReason || '');
   // 등록된 번역이 없으면 지문 · 스크립트를 AI 로 번역한다. 같은 지문의 문제끼리 함께 쓴다
-  const source = it.section === 'Reading' || it.section === 'Listening' ? filled(it.passageText || it.scriptText || '').trim() : '';
+  const source = noteSourceOf(it);
   const trans = useAiText(`tpo-review-trans:${hashOf(source)}`, () => callAi(SYSTEM,
     `다음 ${it.section === 'Listening' ? '듣기 스크립트' : '지문'}을 자연스러운 한국어로 빠짐없이 번역하세요. 문단과 말하는 사람 구분은 그대로 두고, 설명 없이 번역만 쓰세요.\n\n${source}`, readPreferredAiModel(), 4000));
   const choices = it.kind === 'choice' && it.options.length > 0;
   const ai = useAiText(`tpo-review-ai:${it.key}`, () => callAi(SYSTEM,
     `지문/스크립트:\n${it.passageText || it.scriptText}\n\n문제: ${it.q.questionText}\n${it.options.map((o, i) => `${LETTERS[i]}. ${o} [${i === it.answer ? '정답' : '오답'}]`).join('\n')}\n\n[정답]/[오답] 표시는 확정된 사실이니 뒤집지 마세요. 보기마다 한 줄씩 "A (오답): 이유" 형식으로 쓰고, 오답은 왜 틀렸는지, 정답은 왜 맞는지 지문의 근거를 들어 두 문장 이내로 설명하세요.`, readPreferredAiModel(), 1500));
-  const reasons = choices && it.kind === 'choice' && ai.text ? reasonsOf(ai.text, it.options.length) : [];
+  // 미리 써 둔 보기별 이유가 있으면 그것을, 없으면 버튼으로 그 자리에서 만든다
+  const why = String(it.q.aiChoices || '') || ai.text;
+  const reasons = choices && it.kind === 'choice' && why ? reasonsOf(why, it.options.length) : [];
   // 따라 말하기는 따라 할 문장이 곧 정답이다 (원문이 정답 칸에만 있는 문제도 있다)
   const repeat = it.kind === 'speak' && /repeat/i.test(it.type) ? String(it.scriptText || it.q.correctAnswer || it.q.questionText || '').trim() : '';
   const head = it.answer >= 0 && choices ? `${it.label}. 정답 (${LETTERS[it.answer]}) · ${it.options[it.answer]}` : !isOpen(it) && it.answerText ? `${it.label}. 정답 · ${it.answerText}` : repeat ? `${it.label}. 따라 할 문장 · ${repeat}` : '';
@@ -333,12 +338,12 @@ export function Explain({ it, rec, ask }: { it: ReviewItem; rec: Rec; ask: (t: s
           <span>{o}{i === it.answer && <em>정답</em>}{i === rec.pick && i !== it.answer && <em className="mine">내가 고른 답</em>}{i === rec.pick && i === it.answer && <em>내가 고른 답</em>}
             {reasons[i] && <small className="tr-reason">{reasons[i]}</small>}</span></li>
       ))}</ul>
-        {ai.text && !reasons.length && <p className="tr-text">{ai.text}</p>}
-        {!ai.text && it.answer >= 0 && <AiButton busy={ai.busy} label="AI로 보기마다 맞고 틀린 이유 보기" onClick={ai.run} />}
+        {why && !reasons.length && <p className="tr-text">{why}</p>}
+        {!why && it.answer >= 0 && <AiButton busy={ai.busy} label="AI로 보기마다 맞고 틀린 이유 보기" onClick={ai.run} />}
         {ai.error && <Failed />}
       </Block>}
       {(it.q.translationNote || source) && <More head="전문해석">
-        {it.q.translationNote ? <p className="tr-text">{it.q.translationNote}</p>
+        {it.q.translationNote ? <><p className="tr-text">{it.q.translationNote}</p>{it.q.aiTranslation && <p className="tr-note">AI가 번역했어요.</p>}</>
           : trans.text ? <><p className="tr-text">{trans.text}</p><p className="tr-note">AI가 번역했어요.</p></>
           : <AiButton busy={trans.busy} label="AI로 전문해석 만들기" onClick={trans.run} />}
         {trans.error && <Failed />}
@@ -360,6 +365,7 @@ export function Analysis({ it, rec, ask }: { it: ReviewItem; rec: Rec; ask: (t: 
     ? fetchBuildSentenceExplanation({ questionId: it.key, prompt: it.q.questionText, words: it.q.words || [], correctAnswer: it.answerText.replace(/[.?!]+$/, ''), sentenceEnding: it.q.sentenceEnding })
     : callAi(SYSTEM, `지문/스크립트:\n${source}\n\n문제: ${it.q.questionText}\n정답: ${LETTERS[it.answer]}. ${it.options[it.answer]}\n\n정답의 근거가 되는 지문 문장을 1~2개 골라 다음 형식으로만 쓰세요.\n근거 문장: (영어 원문 그대로)\n구조: 주어 / 동사 / 목적어 · 보어 / 수식어와 절을 짧게 나눠 설명\n해석: (자연스러운 한국어)\n문장이 둘이면 이 묶음을 두 번 쓰세요.`, readPreferredAiModel(), 1200)));
   const { grammar, tips, memo: bankMemo } = notesOf(it);
+  const structure = String(it.q.aiStructure || '') || ai.text;
   const plan = strategyOf(it);
   const advice = [...tips, ...(plan?.tips || []).filter(t => !tips.includes(t))];
   const memo = [it.q.analysisNote, bankMemo].filter(Boolean).join('\n');
@@ -367,10 +373,10 @@ export function Analysis({ it, rec, ask }: { it: ReviewItem; rec: Rec; ask: (t: 
   const outline = it.section === 'Listening' ? String(it.q.organization || '').trim() : '';
   return (
     <>
-      {outline && <Block head="강의 구조"><p className="tr-text tr-outline">{outline}</p></Block>}
+      {outline && <Block head={/conversation/i.test(it.type) ? '대화 흐름' : /announce/i.test(it.type) ? '안내 흐름' : '강의 구조'}><p className="tr-text tr-outline">{outline}</p></Block>}
       {(grammar || canStructure) && <Block head="문장 구조">
         {grammar && <p className="tr-text">{grammar}</p>}
-        {ai.text ? <p className="tr-text">{ai.text}</p> : canStructure && !grammar && <AiButton busy={ai.busy} label={sentence ? 'AI로 문장 구조 분석하기' : 'AI로 근거 문장 구조 보기'} onClick={ai.run} />}
+        {structure ? <p className="tr-text">{structure}</p> : canStructure && !grammar && <AiButton busy={ai.busy} label={sentence ? 'AI로 문장 구조 분석하기' : 'AI로 근거 문장 구조 보기'} onClick={ai.run} />}
         {ai.error && <Failed />}
       </Block>}
       {memo && <Block head="근거·분석 메모"><p className="tr-text">{memo}</p></Block>}
