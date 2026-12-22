@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState, ReactElement } from 'react';
+import { useEffect, useMemo, useRef, useState, ReactElement, ReactNode } from 'react';
 import { ClipboardList, Eye, EyeOff, FileText, Languages, Lightbulb, MessageSquareText, Mic, Pause, Play, Pin, PinOff, Repeat, Sparkles, Volume2, X, type LucideIcon } from 'lucide-react';
 import AiTutorRobot, { useDraggableFab } from './AiTutorRobot.single';
 import { createCachedAudioSync } from '../utils/mediaCache';
@@ -33,6 +33,10 @@ interface ReviewAssistantPanelProps {
   /** 문장별 타임스탬프 (초 단위) — CMS에 입력되면 정확한 오디오-텍스트 싱크.
    *  없으면 글자 수 비율로 근사 (기존 동작 유지) */
   sentenceTimestamps?: { start: number; end: number }[];
+  /** 아이콘 묶음 맨 위에 추가로 보여 줄 버튼들 (복습 화면의 펜 · 해설 · 분석 · 단어) */
+  extraTools?: ReactNode;
+  /** 재생 버튼 숨김 — 화면에 플레이어가 이미 있을 때 */
+  hidePlay?: boolean;
 }
 
 interface DictationExercise {
@@ -262,7 +266,7 @@ function getTabMeta(tab: string) {
   };
 }
 
-export function ReviewAssistantPanel({ section, variant, contentKey, questionType, currentDifficulty, onStartTraining, onOpenAiTutor, translationNote, analysisNote, vocabularyNote, audioUrl, scriptText, sentenceTimestamps }: ReviewAssistantPanelProps) {
+export function ReviewAssistantPanel({ section, variant, contentKey, questionType, currentDifficulty, onStartTraining, onOpenAiTutor, translationNote, analysisNote, vocabularyNote, audioUrl, scriptText, sentenceTimestamps, extraTools, hidePlay }: ReviewAssistantPanelProps) {
   const tabs = TAB_CONFIG[variant];
   // AI 튜터 로봇 — 기본 위치(위젯 맨 왼쪽), 드래그로 자유 이동 가능 (위치 저장)
   const tutorFab = useDraggableFab<HTMLDivElement>();
@@ -1387,7 +1391,8 @@ export function ReviewAssistantPanel({ section, variant, contentKey, questionTyp
   return (
     <div className={`fixed right-4 ${section === 'Speaking' ? 'bottom-4' : 'bottom-12'} md:bottom-6 z-[85] flex flex-col items-end gap-2`}>
       {/* ── 우측 하단 세로 위젯 스택 — 흰 카드(아이콘 + 라벨) · 맨 아래 AI 튜터(조금 크게) ── */}
-      <div className="flex flex-col items-center gap-2.5 shrink-0">
+      <div className={`flex items-center shrink-0 ${extraTools ? 'review-tools-row flex-row gap-1.5 md:flex-col md:gap-2' : 'flex-col gap-2.5'}`}>
+        {extraTools}
         {tabs.map((tab) => {
           const meta = getTabMeta(tab);
           const Icon = meta.icon;
@@ -1426,7 +1431,7 @@ export function ReviewAssistantPanel({ section, variant, contentKey, questionTyp
           );
         })}
 
-        {audioUrl && (
+        {audioUrl && !hidePlay && (
           <button
             type="button"
             title={isPlayingAudio ? 'Pause' : 'Play Audio'}
@@ -1487,6 +1492,8 @@ export function ReviewAssistantPanel({ section, variant, contentKey, questionTyp
           background: var(--w-soft); color: var(--w-accent); border-color: var(--w-accent);
           box-shadow: 0 0 0 3px color-mix(in srgb, var(--w-accent) 15%, transparent), 0 8px 20px rgba(15,23,42,0.10);
         }
+        .review-tools-row .review-widget-card { width: 46px; height: 46px; border-radius: 13px; }
+        @media (min-width: 768px) { .review-tools-row .review-widget-card { width: 56px; height: 54px; border-radius: 14px; } }
         .review-widget-label { font-size: 11px; font-weight: 700; line-height: 1; letter-spacing: -0.01em; }
         @media (max-width: 767px) { .review-widget-label { font-size: 10px; } }
       `}</style>
