@@ -4,17 +4,21 @@
  *
  *   node scripts/tpo-to-tts.cjs 27            # 생성만 (로컬 미리듣기: tts_samples/tpo27/)
  *   node scripts/tpo-to-tts.cjs 27 --apply    # 업로드 + TPO 데이터의 audioUrl 교체 (백업 후)
+ *   … --section listening                     # 한 섹션만 (listening | speaking)
  *   node scripts/tpo-to-tts.cjs 27 --delete-old <backup.json>   # 교체 후 옛 오디오 파일 삭제
  *
  * - 스크립트의 "Narrator:/Man:/Woman:/Lecturer:/Professor:/Announcer:" 라벨로 화자 구분
+ * - 사진 속 인물의 성별·얼굴에 맞는 음색 사용 (listening-casting.cjs), 모르는 사진이면 기본 음색
  * - 같은 스크립트를 공유하는 문항은 한 번만 생성, 원래 audioUrl 이 있던 문항만 교체
- * - Take an Interview(영상 질문)는 건드리지 않음
+ * - 안내 / Listen and Repeat / Interview 는 세트마다 목소리 하나씩, 세트가 바뀌면 다른 목소리 (voicesForSet)
+ * - Take an Interview 중 영상 질문은 건드리지 않음
  * - 백업: backups/tpo<N>-<시각>/ (원본 JSON + 원본 오디오 파일)
  */
 const fs = require('fs');
 const path = require('path');
 const { execFileSync } = require('child_process');
 const { synth, ROLES } = require('./volc-tts.cjs');
+const { castFor, fileOf, voicesForSet, PHOTO_FIXES } = require('./listening-casting.cjs');
 
 const ROOT = path.resolve(__dirname, '..');
 const info = fs.readFileSync(path.join(ROOT, 'src/utils/supabase/info.tsx'), 'utf8');
@@ -57,8 +61,10 @@ function styleFor(type) {
 const RESPONSE_VOICE = ROLES.responseQ; // Listen and Response 질문 (M3)
 const REPEAT_VOICE = 'F3';              // Speaking Listen and Repeat
 
-/** 스크립트 → [[voice, text], …] (같은 화자 연속 줄은 합침) */
-function parseTurns(script, defaultVoice) {
+const LABEL_ROLE = { narrator: 'narrator', man: 'man', m: 'man', woman: 'woman', w: 'woman', lecturer: 'solo', professor: 'solo', announcer: 'solo', speaker: 'solo' };
+
+/** 스크립트 → [[voice, text], …] (같은 화자 연속 줄은 합침). cast = 사진에 맞춘 음색 {solo} | {man, woman} */
+function parseTurns(script, defaultVoice, cast = null) {
   const turns = [];
   let voice = defaultVoice;
   for (const raw of script.split('\n')) {
@@ -67,7 +73,8 @@ function parseTurns(script, defaultVoice) {
     const m = line.match(/^\[?([A-Za-z][A-Za-z ]{0,20})(?:\]:?|:)\s*(.*)$/); // "Man: …", "[M] …"
     let text = line;
     if (m && SPEAKER_VOICE[m[1].trim().toLowerCase()]) {
-      voice = SPEAKER_VOICE[m[1].trim().toLowerCase()];
+      const label = m[1].trim().toLowerCase();
+      voice = (cast && cast[LABEL_ROLE[label]]) || SPEAKER_VOICE[label];
       text = m[2];
     }
     if (!text.trim()) continue;
@@ -88,6 +95,14 @@ function splitSentences(text) {
     else out.push(p);
   }
   return out;
+}
+
+/** 동시 요청 한도에 걸리면 잠시 쉬고 다시 (다른 작업이 함께 음성을 만들 때) */
+async function synthRetry(text, voice, opts) {
+  for (let t = 1; ; t++) {
+    try { return await synth(text, voice, opts); }
+    catch (e) { if (t >= 8 || !/concurrency/i.test(e.message)) throw e; await new Promise((r) => setTimeout(r, 1000 * t)); }
+  }
 }
 
 /** mp3 조각들을 지정한 쉼(초)과 함께 하나로 (24kHz mono 64kbps). gaps[i] = i번째 조각 뒤 쉼 */
@@ -126,6 +141,32 @@ async function uploadMp3(file, name) {
   return `${STORAGE}/object/public/${BUCKET}/${name}`;
 }
 
+/** 대화 사진 교체: 먼저 말하는 사람이 왼쪽에 있도록 (PHOTO_FIXES) */
+async function applyPhotoFixes(n, tpo, outDir, upload) {
+  const L = (tpo.sections || []).find((s) => /listening/i.test(s.sectionType || ''));
+  for (const fix of PHOTO_FIXES[n] || []) {
+    for (const at of fix.at) {
+      const q = L.questions[at - 1];
+      let url = fix.url;
+      if (fix.mirrorOf) {
+        const name = `tts-mirror-${fix.mirrorOf}`;
+        if (fileOf(q.imageUrl) === name) continue; // 이미 반전본
+        if (fileOf(q.imageUrl) !== fix.mirrorOf) throw new Error(`${at}번 사진이 예상과 다름: ${q.imageUrl}`);
+        url = q.imageUrl.replace(fix.mirrorOf, name);
+        if (upload && at === fix.at[0]) {
+          const src = path.join(outDir, fix.mirrorOf), out = path.join(outDir, name);
+          fs.writeFileSync(src, Buffer.from(await (await fetch(q.imageUrl)).arrayBuffer()));
+          execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', src, '-vf', 'hflip', '-q:v', '2', out]);
+          const r = await fetch(url.replace('/object/public/', '/object/'), { method: 'POST', headers: { ...H, 'Content-Type': 'image/jpeg', 'x-upsert': 'true', 'cache-control': '3600' }, body: fs.readFileSync(out) });
+          if (!r.ok) throw new Error(`사진 업로드 실패: ${r.status} ${(await r.text()).slice(0, 200)}`);
+        }
+      }
+      q.imageUrl = url;
+      if (q.introImageUrl) q.introImageUrl = url;
+    }
+  }
+}
+
 async function main() {
   const [nArg, ...rest] = process.argv.slice(2);
   const n = Number(nArg);
@@ -133,23 +174,39 @@ async function main() {
   if (rest[0] === '--delete-old') return deleteOld(n, rest[1]);
   const apply = rest.includes('--apply');
 
+  const only = rest.includes('--section') ? rest[rest.indexOf('--section') + 1] : '';
+
   const tpo = await fetchTpo(n);
+  const original = JSON.stringify(tpo, null, 2); // 백업용 (사진 교체 전)
   const outDir = path.join(ROOT, 'tts_samples', `tpo${n}`);
   const tmpDir = path.join(outDir, '_parts');
   fs.mkdirSync(tmpDir, { recursive: true });
+  await applyPhotoFixes(n, tpo, outDir, apply);
+
+  const repeatQ = (tpo.sections || []).filter((s) => /speaking/i.test(s.sectionType || '')).flatMap((s) => s.questions || []).find((q) => /repeat/i.test(q.questionType || ''));
+  const setVoice = voicesForSet(n, repeatQ?.context || '');
+  console.log(`이 세트 목소리: 안내 ${setVoice.intro}, Listen and Repeat ${setVoice.repeat}, Interview ${setVoice.interview}`);
 
   // 스크립트 그룹 만들기
   const groups = new Map(); // script → { turns, targets: [{sec, idx}], file }
   for (const sec of tpo.sections || []) {
     const st = (sec.sectionType || '').toLowerCase();
     if (st !== 'listening' && st !== 'speaking') continue;
+    if (only && st !== only) continue;
     (sec.questions || []).forEach((q, idx) => {
       const type = q.questionType || '';
-      if (/interview/i.test(type)) return;                 // 영상 질문 제외
+      if (/interview/i.test(type) && q.videoUrl) return;   // 영상 질문 제외
       const script = (q.scriptText || '').trim();
       if (!script || !q.audioUrl) return;                   // 원래 오디오가 있던 문항만 교체
-      const def = st === 'speaking' ? REPEAT_VOICE : (/listen and response/i.test(type) ? RESPONSE_VOICE : SPEAKER_VOICE.narrator);
-      if (!groups.has(script)) groups.set(script, { turns: parseTurns(script, def), targets: [], type: `${sec.sectionType} ${type}` });
+      const photo = q.introImageUrl || q.imageUrl;
+      const cast = st === 'listening' ? castFor(photo, setVoice.intro) : null;
+      if (st === 'listening' && photo && !cast) console.log(`  ⚠️ ${idx + 1}번: 배정표에 없는 사진 ${fileOf(photo)} — 기본 음색 사용`);
+      if (cast && cast.left) {
+        const first = (script.match(/^\[?(man|woman|m|w)(?:\]|:)/im) || [])[1];
+        if (first && LABEL_ROLE[first.toLowerCase()] !== cast.left) console.log(`  ⚠️ ${idx + 1}번: 먼저 말하는 사람(${first})이 사진 왼쪽에 없음`);
+      }
+      const def = st === 'speaking' ? (/interview/i.test(type) ? setVoice.interview : setVoice.repeat) : (/listen and response/i.test(type) ? ((cast && cast.solo) || RESPONSE_VOICE) : setVoice.intro);
+      if (!groups.has(script)) groups.set(script, { turns: parseTurns(script, def, { ...cast, narrator: setVoice.intro }), targets: [], type: `${sec.sectionType} ${type}` });
       groups.get(script).targets.push({ sec, idx, q });
     });
   }
@@ -172,14 +229,14 @@ async function main() {
     const st = styleFor(g.type);
     const jobs = [];
     g.turns.forEach(([voice, text]) => {
-      const isNarr = voice === SPEAKER_VOICE.narrator && g.turns.length > 1;
+      const isNarr = voice === setVoice.intro && g.turns.length > 1;
       const opts = isNarr ? {} : { speechRate: st.speechRate, context: st.context };
       const sents = splitSentences(text);
       sents.forEach((sent, k) => jobs.push({ voice, text: sent, opts, gap: k < sents.length - 1 ? st.sentGap : (isNarr ? 0.8 : st.turnGap) }));
     });
     const parts = jobs.map((_, k) => path.join(tmpDir, `${base}-${k}.mp3`));
-    for (let k = 0; k < jobs.length; k += 4) {
-      await Promise.all(jobs.slice(k, k + 4).map(async (j, m) => fs.writeFileSync(parts[k + m], await synth(j.text, j.voice, j.opts))));
+    for (let k = 0; k < jobs.length; k += 3) {
+      await Promise.all(jobs.slice(k, k + 3).map(async (j, m) => fs.writeFileSync(parts[k + m], await synthRetry(j.text, j.voice, j.opts))));
     }
     const out = path.join(outDir, `${base}.mp3`);
     joinWithPauses(parts, jobs.map((j) => j.gap), out);
@@ -196,7 +253,7 @@ async function main() {
   const stamp = new Date().toISOString().replace(/[:.]/g, '-');
   const bdir = path.join(ROOT, 'backups', `tpo${n}-${stamp}`);
   fs.mkdirSync(path.join(bdir, 'audio'), { recursive: true });
-  fs.writeFileSync(path.join(bdir, `tpo${n}.json`), JSON.stringify(tpo, null, 2));
+  fs.writeFileSync(path.join(bdir, `tpo${n}.json`), original);
   const oldUrls = [];
   for (const g of groups.values()) for (const t of g.targets) oldUrls.push(t.q.audioUrl);
   for (const u of [...new Set(oldUrls)]) {
