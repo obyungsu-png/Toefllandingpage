@@ -310,16 +310,19 @@ export function TrainingSection({
   const pools = useMemo(() => {
     const out: Record<'쉬움' | '보통' | '어려움', TPOQuestion[]> = { '쉬움': [], '보통': [], '어려움': [] };
     if (!typeName) return out;
+    const from = new Map<TPOQuestion, string>();
     const fromTests = getFilteredTests().flatMap(test => {
       const questions = (test.sections.find(s => s.sectionType === selectedSubject)?.questions || []).filter(q => matchesTrainingQuestionType(q, typeName));
-      return selectedSubject === 'Listening' ? shareAudio(questions) : questions;
+      const ready = selectedSubject === 'Listening' ? shareAudio(questions) : questions;
+      for (const q of ready) from.set(q, `tpo:${test.testNumber}`);
+      return ready;
     });
     const fromBank = Array.isArray(bankPool)
       ? bankPool.filter(q => inPeriod(Number(q.bankDate?.slice(0, 4)) || undefined, Number(q.bankDate?.slice(5, 7)) || undefined))
       : [];
     for (const q of dropRepeats<TPOQuestion>([...fromTests, ...fromBank])) {
       const difficulty = normalizeTrainingDifficulty(q.difficulty as string | undefined);
-      out[difficulty].push({ ...q, difficulty, questionType: (q.questionType || '').replace(/\s*\(?(?:module|모듈)\s*\d\)?/gi, '').trim(), module: undefined, moduleName: undefined } as TPOQuestion);
+      out[difficulty].push({ ...q, difficulty, questionType: (q.questionType || '').replace(/\s*\(?(?:module|모듈)\s*\d\)?/gi, '').trim(), module: undefined, moduleName: undefined, noteScope: from.get(q) } as TPOQuestion);
     }
     return out;
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -842,7 +845,7 @@ export function TrainingSection({
                     disabled={available === 0}
                     className="flex w-full items-center justify-center rounded-lg border border-[#2d7a7c] px-6 py-2.5 text-sm font-semibold text-[#2d7a7c] transition-colors hover:bg-[#f7fbfb] disabled:cursor-not-allowed disabled:border-slate-300 disabled:text-slate-400"
                   >
-                    복습 모드로 시작 (도구 · AI 튜터)
+                    복습 모드로 시작
                   </button>
                 )}
               </div>

@@ -15,6 +15,10 @@ export type TrainingQuestion = TPOQuestion & {
   extraWords?: string[];
   /** 하이라이트를 문제별로 따로 저장하는 열쇠 */
   highlightKey?: string;
+  /** 미리 써 둔 해설을 찾는 곳 (예: tpo:3). 문제은행 문제는 id 로 찾는다 */
+  noteScope?: string;
+  /** 순서를 바꾸기 전, 등록된 그대로의 단어 은행 */
+  sourceWords?: string[];
 };
 
 /** 훈련 유형 이름 → 문제은행 유형 이름 (나머지는 이름이 같다) */
@@ -270,6 +274,6 @@ export function renumber(list: TPOQuestion[]): TrainingQuestion[] {
     const count = countOf(q), start = next;
     next += count;
     const sentence = /build a? ?sentence/i.test(q.questionType || '') ? arrangeSentence(q) : null;
-    return { ...q, ...sentence, id: q.id || `t${i + 1}`, highlightKey: q.id || undefined, questionNumber: count > 1 ? `${start}-${start + count - 1}` : start };
+    return { ...q, ...(sentence && { ...sentence, sourceWords: q.words }), id: q.id || `t${i + 1}`, highlightKey: q.id || undefined, questionNumber: count > 1 ? `${start}-${start + count - 1}` : start };
   });
 }

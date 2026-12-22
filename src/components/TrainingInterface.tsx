@@ -1,10 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowRight, Bot, CheckCircle2, ClipboardCheck, Play, RotateCcw, Sparkles, Wrench, X } from 'lucide-react';
+import { ArrowLeft, ArrowRight, BookOpenCheck, CheckCircle2, ClipboardCheck, Play, RotateCcw } from 'lucide-react';
 import type { TPOQuestion } from './ContentManagement';
 import { ReadingTestEngine } from './ReadingTestEngine';
 import { ListeningTestEngine } from './ListeningTestEngine';
-import { ReviewAssistantPanel, type ReviewSection, type ReviewVariant, type ReviewDifficulty } from './ReviewAssistantPanel';
-import { ToeflAiWidget } from './ToeflAiWidget';
 import { completeWordsAnswerKey, isCompleteWordsType, normalizeCompleteWordsPassage } from '../utils/readingQuestionUtils';
 // Writing — 실전 TPO와 동일한 화면 컴포넌트 재사용
 import { WritingBuildSentenceIntro } from './WritingBuildSentenceIntro';
@@ -26,6 +24,7 @@ import { SpeakingQ8Prep } from './SpeakingQ8Prep';
 import { SpeakingQ8Record } from './SpeakingQ8Record';
 import { useVolumeControl, VolumeControl } from './VolumeControl';
 import { loose } from './review/reviewModel';
+import { TrainingReview } from './review/TrainingReview';
 import { solvedKey } from './bank/bankTraining';
 import type { TrainingLog, TrainingOutcome } from '../utils/trainingLog';
 
@@ -78,18 +77,6 @@ function normalizeAnswer(value: string) {
   return value.trim().toLowerCase().replace(/[.,!?]/g, '').replace(/\s+/g, ' ');
 }
 
-function normalizeDifficulty(difficulty?: string): TrainingDifficulty {
-  const d = (difficulty || '').trim();
-  if (d === '쉬움' || d === '어려움') return d;
-  return '보통';
-}
-
-function getDifficultyLabel(difficulty: TrainingDifficulty) {
-  if (difficulty === '쉬움') return 'Easy';
-  if (difficulty === '어려움') return 'Hard';
-  return 'Normal';
-}
-
 /** MC 문제의 정답 옵션 인덱스 (correctAnswer가 인덱스 또는 옵션 텍스트) */
 function getCorrectOptionIndex(question: TPOQuestion) {
   if (!question.options || question.options.length === 0) return -1;
@@ -108,13 +95,6 @@ function getCorrectOptionIndex(question: TPOQuestion) {
   }
   return -1;
 }
-
-const isDailyLifeType = (t: string) =>
-  t.includes('daily life') || t.includes('read in daily life') ||
-  t.includes('notice') || t.includes('email') || t.includes('social media') ||
-  t.includes('advertisement') || t.includes('article') || t.includes('form') ||
-  t.includes('review') || t.includes('text_message') || t.includes('text-message') ||
-  t.includes('실용문');
 
 const sortByNumber = (a: any, b: any) => {
   const na = typeof a.questionNumber === 'number' ? a.questionNumber : parseInt(String(a.questionNumber)) || 0;
@@ -252,13 +232,12 @@ function countAnsweredQuestions(questions: TPOQuestion[]): Record<number, string
 
 interface TrainingWritingFlowProps {
   questions: TPOQuestion[];
-  isReviewMode: boolean;
   onComplete: () => void;
   onHome: () => void;
-  onCurrentChange: (question: TPOQuestion | null, kind: 'bs' | 'email' | 'ad' | null) => void;
+  onCurrentChange: (question: TPOQuestion | null) => void;
 }
 
-function TrainingWritingFlow({ questions, isReviewMode, onComplete, onHome, onCurrentChange }: TrainingWritingFlowProps) {
+function TrainingWritingFlow({ questions, onComplete, onHome, onCurrentChange }: TrainingWritingFlowProps) {
   const sorted = useMemo(() => [...questions].sort(sortByNumber), [questions]);
 
   type WSegment =
@@ -285,8 +264,8 @@ function TrainingWritingFlow({ questions, isReviewMode, onComplete, onHome, onCu
   const current = segments[index];
 
   useEffect(() => {
-    if (current.kind === 'question') onCurrentChange(current.question, current.wtype);
-    else onCurrentChange(null, null);
+    if (current.kind === 'question') onCurrentChange(current.question);
+    else onCurrentChange(null);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [index]);
 
@@ -335,7 +314,6 @@ function TrainingWritingFlow({ questions, isReviewMode, onComplete, onHome, onCu
           onNext={goNext}
           onHome={onHome}
           writingQuestion={buildEmailWritingQuestion(q)}
-          isReviewMode={isReviewMode}
         />
       );
     }
@@ -357,7 +335,6 @@ function TrainingWritingFlow({ questions, isReviewMode, onComplete, onHome, onCu
         student2Message={adProps.student2Message}
         promptTitle={adProps.promptTitle}
         promptInstructions={adProps.promptInstructions}
-        isReviewMode={isReviewMode}
       />
     );
   }
@@ -369,13 +346,12 @@ function TrainingWritingFlow({ questions, isReviewMode, onComplete, onHome, onCu
 
 interface TrainingSpeakingFlowProps {
   questions: TPOQuestion[];
-  isReviewMode: boolean;
   onComplete: () => void;
   onHome: () => void;
-  onCurrentChange: (question: TPOQuestion | null, kind: 'repeat' | 'interview' | null) => void;
+  onCurrentChange: (question: TPOQuestion | null) => void;
 }
 
-function TrainingSpeakingFlow({ questions, isReviewMode, onComplete, onHome, onCurrentChange }: TrainingSpeakingFlowProps) {
+function TrainingSpeakingFlow({ questions, onComplete, onHome, onCurrentChange }: TrainingSpeakingFlowProps) {
   const sorted = useMemo(() => [...questions].sort(sortByNumber), [questions]);
   const { isOpen: isVolumeOpen, buttonRef: volumeButtonRef, toggleVolume, closeVolume } = useVolumeControl();
   const volumeProps = { onVolumeClick: toggleVolume, isVolumeOpen, volumeButtonRef };
@@ -427,11 +403,11 @@ function TrainingSpeakingFlow({ questions, isReviewMode, onComplete, onHome, onC
 
   useEffect(() => {
     if (current.kind === 'repeat-listen' || current.kind === 'repeat-record') {
-      onCurrentChange(current.question, 'repeat');
+      onCurrentChange(current.question);
     } else if (current.kind === 'interview-prep' || current.kind === 'interview-record' || current.kind === 'interview-scenario') {
-      onCurrentChange(current.question, 'interview');
+      onCurrentChange(current.question);
     } else {
-      onCurrentChange(null, null);
+      onCurrentChange(null);
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [index]);
@@ -448,7 +424,7 @@ function TrainingSpeakingFlow({ questions, isReviewMode, onComplete, onHome, onC
   const renderSegment = () => {
     switch (current.kind) {
       case 'repeat-intro':
-        return <SpeakingListenRepeatIntro onNext={goNext} onLogoClick={onHome} isReviewMode={isReviewMode} {...(volumeProps as any)} />;
+        return <SpeakingListenRepeatIntro onNext={goNext} onLogoClick={onHome} {...(volumeProps as any)} />;
       case 'repeat-listen': {
         const q = current.question as any;
         return (
@@ -456,7 +432,6 @@ function TrainingSpeakingFlow({ questions, isReviewMode, onComplete, onHome, onC
             key={`listen-${q.id || q.questionNumber}`}
             onNext={goNext}
             onHome={onHome}
-            isReviewMode={isReviewMode}
             imageUrl={q.introImageUrl || q.imageUrl}
             introAudioUrl={q.introAudioUrl}
             questionText={q.questionText}
@@ -470,7 +445,6 @@ function TrainingSpeakingFlow({ questions, isReviewMode, onComplete, onHome, onC
             key={`record-${q.id || q.questionNumber}`}
             onNext={goNext}
             onHome={onHome}
-            isReviewMode={isReviewMode}
             imageUrl={q.imageUrl}
             audioUrl={q.audioUrl}
             questionText={q.questionText}
@@ -481,7 +455,7 @@ function TrainingSpeakingFlow({ questions, isReviewMode, onComplete, onHome, onC
         );
       }
       case 'interview-intro':
-        return <SpeakingTakeInterviewIntro onNext={goNext} onHome={onHome} isReviewMode={isReviewMode} />;
+        return <SpeakingTakeInterviewIntro onNext={goNext} onHome={onHome} />;
       case 'interview-scenario': {
         const q = current.question as any;
         return (
@@ -489,7 +463,6 @@ function TrainingSpeakingFlow({ questions, isReviewMode, onComplete, onHome, onC
             key={`scenario-${q.id || q.questionNumber}`}
             onNext={goNext}
             onHome={onHome}
-            isReviewMode={isReviewMode}
             imageUrl={q.introImageUrl || q.imageUrl}
             introAudioUrl={q.introAudioUrl}
             introText={q.introText || q.context}
@@ -504,7 +477,6 @@ function TrainingSpeakingFlow({ questions, isReviewMode, onComplete, onHome, onC
             key={`prep-${q.id || q.questionNumber}`}
             onNext={goNext}
             onHome={onHome}
-            isReviewMode={isReviewMode}
             {...(volumeProps as any)}
             imageUrl={q.imageUrl}
             audioUrl={q.audioUrl}
@@ -521,7 +493,6 @@ function TrainingSpeakingFlow({ questions, isReviewMode, onComplete, onHome, onC
             key={`record-${q.id || q.questionNumber}`}
             onNext={goNext}
             onHome={onHome}
-            isReviewMode={isReviewMode}
             {...(volumeProps as any)}
             imageUrl={q.imageUrl}
             questionText={q.questionText}
@@ -669,78 +640,17 @@ export function TrainingInterface({
   // 자동 채점이 없는 문제(쓰기 · 말하기) 가운데 지나온 것
   const passedRef = useRef(new Set<TPOQuestion>());
   const currentRef = useRef<TPOQuestion | null>(null);
-  const [isAiTutorOpen, setIsAiTutorOpen] = useState(false);
-  const [reviewQuestion, setReviewQuestion] = useState<TPOQuestion | null>(null);
-  const [reviewKind, setReviewKind] = useState<string | null>(null);
   const [result, setResult] = useState<TrainingScoreResult | null>(null);
   const startTimeRef = useRef(Date.now());
 
-  const isReview = mode === 'review';
-
   useEffect(() => {
     startTimeRef.current = Date.now();
+    window.scrollTo({ top: 0 });
   }, []);
-
-  // Reading 엔진 세그먼트 키 → 현재 문제 매핑 (엔진의 분류/정렬과 동일한 로직)
-  const readingSegmentGroups = useMemo(() => {
-    const cw = questions.filter((q) => isCompleteWordsType(q.questionType)).sort(sortByNumber);
-    const daily = questions.filter((q) => {
-      const t = (q.questionType || '').toLowerCase();
-      return !isCompleteWordsType(q.questionType) && isDailyLifeType(t);
-    }).sort(sortByNumber);
-    const academic = questions.filter((q) => {
-      const t = (q.questionType || '').toLowerCase();
-      return !isCompleteWordsType(q.questionType) && !isDailyLifeType(t);
-    }).sort(sortByNumber);
-    return { cw, daily, academic };
-  }, [questions]);
-
-  const listeningSorted = useMemo(() => [...questions].sort(sortByNumber), [questions]);
-
-  const handleReadingSegmentChange = (legacyKey: string) => {
-    const { cw, daily, academic } = readingSegmentGroups;
-    let q: TPOQuestion | null = null;
-    if (legacyKey.startsWith('fillBlanks')) {
-      const idx = legacyKey === 'fillBlanks' ? 0 : parseInt(legacyKey.replace('fillBlanks', ''), 10) - 1;
-      q = cw[idx] || null;
-    } else if (legacyKey.startsWith('daily')) {
-      const idx = parseInt(legacyKey.replace('daily', ''), 10) - 1;
-      q = daily[idx] || null;
-    } else if (legacyKey.startsWith('academic')) {
-      const idx = parseInt(legacyKey.replace('academic', ''), 10) - 1;
-      q = academic[idx] || null;
-    }
-    setReviewQuestion(q);
-    setReviewKind(q ? (isCompleteWordsType(q.questionType) ? 'cw' : isDailyLifeType((q.questionType || '').toLowerCase()) ? 'daily' : 'academic') : null);
-  };
-
-  const handleListeningSegmentChange = (legacyKey: string) => {
-    const match = legacyKey.match(/^q(\d+)$/);
-    if (match) {
-      const idx = parseInt(match[1], 10) - 1;
-      setReviewQuestion(listeningSorted[idx] || null);
-      setReviewKind('listening');
-    } else {
-      setReviewQuestion(null);
-      setReviewKind(null);
-    }
-  };
 
   const passCurrent = (q: TPOQuestion | null) => {
     if (currentRef.current && currentRef.current !== q) passedRef.current.add(currentRef.current);
     currentRef.current = q;
-  };
-
-  const handleWritingCurrentChange = (q: TPOQuestion | null, kind: 'bs' | 'email' | 'ad' | null) => {
-    passCurrent(q);
-    setReviewQuestion(q);
-    setReviewKind(kind);
-  };
-
-  const handleSpeakingCurrentChange = (q: TPOQuestion | null, kind: 'repeat' | 'interview' | null) => {
-    passCurrent(q);
-    setReviewQuestion(q);
-    setReviewKind(kind);
   };
 
   /** 답한 문제를 풀이 기록에 남긴다. 답하지 않은 문제는 풀지 않은 것으로 둔다 */
@@ -802,37 +712,11 @@ export function TrainingInterface({
   const handleRestart = () => {
     clearAnswers();
     setResult(null);
-    setReviewQuestion(null);
-    setReviewKind(null);
     passedRef.current.clear();
     currentRef.current = null;
     startTimeRef.current = Date.now();
     setStep(startMode ? 'test' : 'intro');
   };
-
-  // ── 리뷰 패널 설정 ──
-  const reviewPanelConfig = (() => {
-    if (!isReview || step !== 'test' || subject === 'Vocabulary') return null;
-    let variant: ReviewVariant = 'reading';
-    if (subject === 'Reading') variant = 'reading';
-    else if (subject === 'Listening') variant = 'listening';
-    else if (subject === 'Writing') variant = reviewKind === 'bs' ? 'writing-basic' : 'writing-guided';
-    else if (subject === 'Speaking') variant = reviewKind === 'interview' ? 'speaking-interview' : 'speaking-repeat';
-
-    return {
-      section: subject as ReviewSection,
-      variant,
-      contentKey: `training-${subject}-${reviewQuestion?.id || reviewQuestion?.questionNumber || 'intro'}`,
-      questionType,
-      currentDifficulty: normalizeDifficulty(reviewQuestion?.difficulty as string | undefined) as ReviewDifficulty,
-      translationNote: reviewQuestion?.translationNote,
-      analysisNote: (reviewQuestion as any)?.analysisNote,
-      vocabularyNote: reviewQuestion?.vocabularyNote,
-      audioUrl: reviewQuestion?.audioUrl || (reviewQuestion as any)?.passageAudioUrl || undefined,
-      scriptText: reviewQuestion?.scriptText || reviewQuestion?.passageText || undefined,
-      sentenceTimestamps: reviewQuestion?.sentenceTimestamps,
-    };
-  })();
 
   // ── 빈 문제 ──
   if (!questions.length) {
@@ -856,96 +740,56 @@ export function TrainingInterface({
     );
   }
 
-  // ── STEP 1: 인트로 — Start / Review 선택 (실전 TPO 카드와 동일한 개념) ──
+  // ── STEP 1: 푸는 방법 고르기 — 사이트 머리글 아래에 다른 화면과 같은 틀로 보여준다 ──
   if (step === 'intro') {
+    // 빈칸 채우기는 한 지문이 10문제라서 마지막 문제 번호로 센다
+    const total = String(questions[questions.length - 1].questionNumber).split('-').pop();
+    const facts: [string, string][] = [['과목', subject], ['난이도', difficulty], ['문항 수', `${total}문제`]];
+    const modes = [
+      { mode: 'start' as const, Icon: Play, title: '시험 모드', text: '실제 시험과 같은 화면에서 풀고, 다 풀면 결과를 확인해요.', go: '시험 시작' },
+      { mode: 'review' as const, Icon: BookOpenCheck, title: '복습 모드', text: '한 문제씩 바로 채점하면서 해설, 단어, 펜, AI 튜터를 함께 써요.', go: '복습 시작' },
+    ];
     return (
-      <div className="fixed inset-0 z-[95] bg-gray-50 flex flex-col">
-        {/* 실전 TPO와 동일한 틸 헤더 */}
-        <div className="bg-[#1e6b73] h-16 flex items-center justify-between px-4 sm:px-8 shadow-lg shrink-0">
-          <div className="flex items-center">
-            <div
-              className="text-white text-lg sm:text-2xl font-['Inter',_sans-serif] font-bold tracking-wide cursor-pointer hover:opacity-80 transition-opacity flex items-center gap-1.5"
-              onClick={handleExit}
-             title="홈으로 이동" role="button" aria-label="홈으로 이동"><svg className="w-4 h-4 md:w-5 md:h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M3 11.5L12 4l9 7.5"/><path d="M5.5 10.5V20h13v-9.5"/><path d="M10 20v-5.5h4V20"/></svg><span>*toefl ibt</span></div>
-          </div>
-          <button
-            type="button"
-            onClick={handleExit}
-            className="flex items-center gap-2 bg-[#0A6068] border border-white rounded-lg px-4 py-2 hover:bg-[#084d52] transition-colors"
-          >
-            <X className="w-4 h-4 text-white" />
-            <span className="text-white font-['Inter',_sans-serif] font-semibold text-sm">Exit</span>
+      <div className="min-h-screen bg-gradient-to-b from-white to-gray-50 pb-24 md:pb-10">
+        <div className="mx-auto max-w-7xl px-4 py-6 md:px-8">
+          <button type="button" onClick={() => onClose()} className="mb-4 inline-flex items-center gap-1.5 text-sm font-medium text-gray-600 transition-colors hover:text-[#2d7a7c]">
+            <ArrowLeft className="h-4 w-4" />문제 다시 고르기
           </button>
-        </div>
+          <h1 className="mb-1 text-2xl text-[#2d5a5d]">{questionType}</h1>
+          <p className="mb-6 text-sm text-gray-600">문제를 푸는 방법을 골라 주세요.</p>
 
-        {/* Navigation tab */}
-        <div className="bg-white border-b border-gray-300 shrink-0">
-          <div className="px-4 sm:px-8 py-3">
-            <div className="text-gray-700 font-['Inter',_sans-serif] font-bold border-b-2 border-[#1e6b73] pb-2 inline-block">
-              {subject} Training
-            </div>
-          </div>
-        </div>
-
-        {/* Main content */}
-        <div className="flex-1 overflow-auto flex items-center justify-center p-4 md:p-10">
-          <div className="w-full max-w-3xl">
-            <div className="text-center">
-              <div className="inline-flex items-center gap-2 rounded-full border px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.18em]" style={{ borderColor: theme.border, color: theme.accent, backgroundColor: '#ffffffcc' }}>
-                <Sparkles className="h-3.5 w-3.5" />
-                {subject} Training
-              </div>
-              <h1 className="mt-4 text-3xl md:text-4xl font-['Inter',_sans-serif] font-bold text-gray-900">{questionType}</h1>
-              <div className="mt-4 flex flex-wrap justify-center gap-2">
-                <span className="inline-flex items-center rounded-full border px-3 py-1 text-xs font-semibold" style={{ borderColor: theme.border, color: theme.accent }}>{subject}</span>
-                <span className="inline-flex items-center rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-semibold text-slate-600">{getDifficultyLabel(difficulty)} · {difficulty}</span>
-                <span className="inline-flex items-center rounded-full border border-slate-200 bg-white px-3 py-1 text-xs font-semibold text-slate-600">{questions.length}문제</span>
-              </div>
-              <p className="mt-4 text-sm md:text-base text-gray-500">
-                실전 TPO/Test와 동일한 화면과 흐름으로 훈련합니다. 모드를 선택하세요.
-              </p>
-            </div>
-
-            {/* Start / Review 선택 카드 — 실전 TPO의 Start/Review와 동일 개념 */}
-            <div className="mt-8 grid gap-4 sm:grid-cols-2">
-              <button
-                type="button"
-                onClick={() => { setMode('start'); setStep('test'); }}
-                className="group rounded-[20px] border-2 border-gray-200 bg-white p-6 text-left transition-all hover:border-[#1e6b73] hover:shadow-xl"
-              >
-                <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#1e6b73] text-white shadow-md transition-transform group-hover:scale-105">
-                  <Play className="h-5 w-5" />
+          <div className="divide-y divide-gray-100 rounded-xl border border-gray-200 bg-white shadow-sm">
+            <dl className="flex flex-wrap gap-x-10 gap-y-3 p-5">
+              {facts.map(([name, value]) => (
+                <div key={name} className="flex items-baseline gap-2">
+                  <dt className="text-sm text-gray-500">{name}</dt>
+                  <dd className="text-sm font-semibold text-gray-800">{value}</dd>
                 </div>
-                <h3 className="mt-4 text-xl font-bold text-gray-900">Start</h3>
-                <p className="mt-2 text-sm leading-6 text-gray-500">
-                  실전 시험과 완전히 동일한 환경에서 원본 그대로 문제를 풉니다.
-                </p>
-                <span className="mt-4 inline-flex items-center gap-1 text-sm font-bold text-[#1e6b73]">
-                  시험 시작 <ArrowRight className="h-4 w-4" />
-                </span>
-              </button>
-
-              <button
-                type="button"
-                onClick={() => { setMode('review'); setStep('test'); }}
-                className="group rounded-[20px] border-2 border-gray-200 bg-white p-6 text-left transition-all hover:border-[#7c3aed] hover:shadow-xl"
-              >
-                <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-gradient-to-br from-[#667eea] to-[#8fd6ee] text-white shadow-md transition-transform group-hover:scale-105">
-                  <Wrench className="h-5 w-5" />
-                </div>
-                <h3 className="mt-4 text-xl font-bold text-gray-900">Review</h3>
-                <p className="mt-2 text-sm leading-6 text-gray-500">
-                  동일한 시험 화면에서 Tools(하이라이트/밑줄/사전)와 AI 튜터를 함께 사용합니다.
-                </p>
-                <span className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-[#667eea]">
-                  <Bot className="h-4 w-4" /> 복습 모드로 시작 <ArrowRight className="h-4 w-4" />
-                </span>
-              </button>
+              ))}
+            </dl>
+            <div className="grid gap-4 p-5 md:grid-cols-2">
+              {modes.map(({ mode: id, Icon, title, text, go }) => (
+                <button
+                  key={id}
+                  type="button"
+                  onClick={() => { setMode(id); setStep('test'); }}
+                  className="flex flex-col items-start rounded-lg border border-gray-200 bg-white p-5 text-left transition-colors hover:border-[#2d7a7c] hover:bg-[#f7fbfb]"
+                >
+                  <span className="flex items-center gap-2 text-lg font-bold text-gray-800"><Icon className="h-5 w-5 text-[#2d7a7c]" />{title}</span>
+                  <span className="mb-5 mt-2 text-sm leading-6 text-gray-600">{text}</span>
+                  <span className="mt-auto inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#2d7a7c] px-6 py-3 text-sm font-semibold text-white">{go}<ArrowRight className="h-4 w-4" /></span>
+                </button>
+              ))}
             </div>
           </div>
         </div>
       </div>
     );
+  }
+
+  // ── 복습 모드 — TPO 복습과 같은 화면. 바로 채점되므로 결과 화면 없이 끝난다 ──
+  if (mode === 'review' && subject !== 'Vocabulary') {
+    return <TrainingReview section={subject} typeName={questionType} difficulty={difficulty} questions={questions} log={log} onSolved={onSolved} onExit={() => onClose()} />;
   }
 
   // ── STEP 3: 결과 ──
@@ -966,7 +810,7 @@ export function TrainingInterface({
                 <ClipboardCheck className="h-8 w-8" style={{ color: theme.card }} />
               </div>
               <h2 className="mt-5 text-3xl font-bold text-slate-900">훈련 완료</h2>
-              <p className="mt-2 text-sm text-slate-500">{subject} · {questionType} · {mode === 'review' ? 'Review 모드' : 'Start 모드'}</p>
+              <p className="mt-2 text-sm text-slate-500">{subject} · {questionType}</p>
             </div>
 
             <div className="mt-7 grid grid-cols-3 gap-3">
@@ -1069,8 +913,6 @@ export function TrainingInterface({
           currentTest={{ tpoNumber: 0, section: 'Reading' }}
           testBankType="training"
           handleTabChange={() => {}}
-          isReviewMode={isReview}
-          onSegmentChange={handleReadingSegmentChange}
           onModuleEnd={handleTestComplete}
           onExitBack={handleExit}
           onHome={handleExit}
@@ -1085,7 +927,6 @@ export function TrainingInterface({
           testBankType="training"
           skipIntro
           handleTabChange={() => {}}
-          onSegmentChange={handleListeningSegmentChange}
           onModuleEnd={handleTestComplete}
           onExitBack={handleExit}
           onHome={handleExit}
@@ -1095,20 +936,18 @@ export function TrainingInterface({
       {subject === 'Writing' && (
         <TrainingWritingFlow
           questions={questions}
-          isReviewMode={isReview}
           onComplete={handleTestComplete}
           onHome={handleExit}
-          onCurrentChange={handleWritingCurrentChange}
+          onCurrentChange={passCurrent}
         />
       )}
 
       {subject === 'Speaking' && (
         <TrainingSpeakingFlow
           questions={questions}
-          isReviewMode={isReview}
           onComplete={handleTestComplete}
           onHome={handleExit}
-          onCurrentChange={handleSpeakingCurrentChange}
+          onCurrentChange={passCurrent}
         />
       )}
 
@@ -1121,44 +960,6 @@ export function TrainingInterface({
         />
       )}
 
-      {/* 복습 모드에서만 지난 기록을 보여준다. 시험 모드에서는 결과 화면에서 알려준다 */}
-      {isReview && reviewQuestion && log[solvedKey(reviewQuestion)] && (
-        <div className="pointer-events-none fixed left-1/2 top-[74px] z-[96] -translate-x-1/2 rounded-full bg-[#eef8f7] px-3 py-1 text-xs font-semibold text-[#164e52] shadow-sm">
-          {log[solvedKey(reviewQuestion)][0] + 1}번째{[' · 지난번 틀림', ' · 지난번 맞음', ''][log[solvedKey(reviewQuestion)][1]]}
-        </div>
-      )}
-
-      {/* Review 모드 — 실전 TPO Review와 동일한 오른쪽 통합 아이콘 바 + AI 튜터 */}
-      {reviewPanelConfig && (
-        <ReviewAssistantPanel
-          section={reviewPanelConfig.section}
-          variant={reviewPanelConfig.variant}
-          contentKey={reviewPanelConfig.contentKey}
-          questionType={reviewPanelConfig.questionType}
-          currentDifficulty={reviewPanelConfig.currentDifficulty}
-          onStartTraining={() => {}}
-          onOpenAiTutor={() => setIsAiTutorOpen(true)}
-          translationNote={reviewPanelConfig.translationNote}
-          analysisNote={reviewPanelConfig.analysisNote}
-          vocabularyNote={reviewPanelConfig.vocabularyNote}
-          audioUrl={reviewPanelConfig.audioUrl}
-          scriptText={reviewPanelConfig.scriptText}
-          sentenceTimestamps={reviewPanelConfig.sentenceTimestamps}
-/>
-      )}
-
-      {reviewPanelConfig && (
-        <ToeflAiWidget
-          position="right"
-          zIndex={86}
-          showFab={false}
-          open={isAiTutorOpen}
-          onOpenChange={setIsAiTutorOpen}
-          pinnable
-          contextLabel={`${subject} Training${questionType ? ' · ' + questionType : ''}`}
-          questionData={reviewQuestion || undefined}
-        />
-      )}
     </>
   );
 }
