@@ -94,7 +94,7 @@ import { ShareConfig } from './components/ShareSettings';
 import { ReadDailyLifeTemplates, renderDailyLifePassage } from './components/ReadDailyLifeTemplates';
 import { isContentLocked } from './utils/subscriptionUtils';
 import { SERVER_BASE_URL, getServerHeaders } from './utils/apiConfig';
-import { idbCacheGet, idbCacheSet, takeTpoPrefetch } from './utils/listCache';
+import { idbCacheGet, idbCacheSet, fetchTpoTests, takeTpoPrefetch } from './utils/listCache';
 import { isMobileViewport, hideMobileBrowserChrome, restoreBrowserChrome } from './utils/fullscreen';
 import { preloadAllMedia, getCacheStats } from './utils/mediaCache';
 import { ActivationModal } from './components/ActivationModal';
@@ -1080,7 +1080,7 @@ function AppContent() {
 
         // Batch 1a: TPO/Test lists first for faster initial rendering.
         const batch1a = await Promise.allSettled([
-          takeTpoPrefetch() ?? fetchSupabaseJson('tpo-tests'),
+          takeTpoPrefetch() ?? fetchTpoTests(),
           fetchSupabaseJson('test-tests'),
           fetchSupabaseJson('advertisements'),
         ]);
