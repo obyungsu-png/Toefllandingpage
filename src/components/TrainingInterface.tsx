@@ -5,10 +5,10 @@ import { ReadingTestEngine } from './ReadingTestEngine';
 import { ListeningTestEngine } from './ListeningTestEngine';
 import { ReviewAssistantPanel, type ReviewSection, type ReviewVariant, type ReviewDifficulty } from './ReviewAssistantPanel';
 import { ToeflAiWidget } from './ToeflAiWidget';
-import { isCompleteWordsType, getCompleteWordsBlankCount } from '../utils/readingQuestionUtils';
+import { completeWordsAnswerKey, isCompleteWordsType, normalizeCompleteWordsPassage } from '../utils/readingQuestionUtils';
 // Writing — 실전 TPO와 동일한 화면 컴포넌트 재사용
 import { WritingBuildSentenceIntro } from './WritingBuildSentenceIntro';
-import { WritingBuildSentenceQ1 } from './WritingBuildSentenceQ1';
+import { WritingBuildSentenceBase } from './WritingBuildSentenceBase';
 import { WritingEmailIntro } from './WritingEmailIntro';
 import { WritingEmailQ1 } from './WritingEmailQ1';
 import { WritingAcademicDiscussionIntro } from './WritingAcademicDiscussionIntro';
@@ -25,6 +25,7 @@ import { SpeakingInterviewIntro } from './SpeakingInterviewIntro';
 import { SpeakingQ8Prep } from './SpeakingQ8Prep';
 import { SpeakingQ8Record } from './SpeakingQ8Record';
 import { useVolumeControl, VolumeControl } from './VolumeControl';
+import { loose } from './review/reviewModel';
 
 type TrainingSubject = 'Reading' | 'Listening' | 'Writing' | 'Speaking' | 'Vocabulary';
 type TrainingDifficulty = '쉬움' | '보통' | '어려움';
@@ -85,6 +86,9 @@ function getDifficultyLabel(difficulty: TrainingDifficulty) {
 function getCorrectOptionIndex(question: TPOQuestion) {
   if (!question.options || question.options.length === 0) return -1;
   if (typeof question.correctAnswer === 'string') {
+    // 보기 자체가 숫자('3' 등)일 수 있어 글자가 같은 보기를 먼저 찾는다
+    const exact = question.options.indexOf(question.correctAnswer);
+    if (exact >= 0) return exact;
     const numericIndex = Number(question.correctAnswer);
     if (!Number.isNaN(numericIndex) && question.options[numericIndex] !== undefined) {
       return numericIndex;
@@ -133,9 +137,21 @@ interface TrainingScoreResult {
   wrongIndexes: number[];
 }
 
+const slotWords = (q: TPOQuestion) => (q.words || []).filter((w) => !/^\[.*\]$/.test(w));
+const isScoredSentence = (q: TPOQuestion) => /build a? ?sentence/i.test(q.questionType || '') && !!q.correctAnswer && slotWords(q).length > 0;
+
+function clearAnswers() {
+  if (typeof window === 'undefined') return;
+  (window as any).__moduleAnswers = {};
+  (window as any).__completeWordsAnswers = {};
+  (window as any).__fillBlanksAnswers = {};
+  (window as any).__writingBsAnswers = {};
+}
+
 function collectTrainingScore(questions: TPOQuestion[]): TrainingScoreResult {
   const moduleAnswers = (typeof window !== 'undefined' && (window as any).__moduleAnswers) || {};
   const completeWordsAnswers = (typeof window !== 'undefined' && (window as any).__completeWordsAnswers) || {};
+  const sentenceAnswers = (typeof window !== 'undefined' && (window as any).__writingBsAnswers) || {};
 
   let correctCount = 0;
   let totalCount = 0;
@@ -146,11 +162,8 @@ function collectTrainingScore(questions: TPOQuestion[]): TrainingScoreResult {
   questions.forEach((q, index) => {
     if (isCompleteWordsType(q.questionType)) {
       // Complete Words — 빈칸 단위 채점
-      const key = String(q.id || q.questionNumber || `cw-${index}`);
-      const userBlanks = completeWordsAnswers[key] || {};
-      const blanks = q.blanks && q.blanks.length > 0
-        ? q.blanks
-        : Array.from({ length: getCompleteWordsBlankCount(q) }, (_, i) => ({ id: i, answer: '' }));
+      const userBlanks = completeWordsAnswers[completeWordsAnswerKey(q)] || {};
+      const { blanks } = normalizeCompleteWordsPassage(q.passageText || '', q.blanks);
       let groupCorrect = 0;
       let groupTotal = 0;
       blanks.forEach((blank: any, blankIdx: number) => {
@@ -168,6 +181,20 @@ function collectTrainingScore(questions: TPOQuestion[]): TrainingScoreResult {
         answers[index] = Object.values(userBlanks).join('|');
         if (groupCorrect === groupTotal) correctIndexes.push(index);
         else wrongIndexes.push(index);
+      }
+      return;
+    }
+
+    if (isScoredSentence(q)) {
+      // 화면은 학생이 놓은 단어만 모아 저장하므로 고정 단어([ ])를 뺀 순서와 견준다
+      const userAns = sentenceAnswers[q.questionNumber as any];
+      totalCount += 1;
+      if (userAns !== undefined) answers[index] = String(userAns);
+      if (userAns !== undefined && loose(userAns) === loose(slotWords(q).join(' '))) {
+        correctCount += 1;
+        correctIndexes.push(index);
+      } else {
+        wrongIndexes.push(index);
       }
       return;
     }
@@ -198,11 +225,13 @@ function countAnsweredQuestions(questions: TPOQuestion[]): Record<number, string
   const answers: Record<number, string> = {};
   questions.forEach((q, index) => {
     if (isCompleteWordsType(q.questionType)) {
-      const key = String(q.id || q.questionNumber || `cw-${index}`);
-      const userBlanks = completeWordsAnswers[key];
+      const userBlanks = completeWordsAnswers[completeWordsAnswerKey(q)];
       if (userBlanks && Object.values(userBlanks).some((v: any) => String(v || '').trim())) {
         answers[index] = Object.values(userBlanks).join('|');
       }
+    } else if (isScoredSentence(q)) {
+      const userAns = (window as any).__writingBsAnswers?.[q.questionNumber as any];
+      if (userAns !== undefined) answers[index] = String(userAns);
     } else if (q.options && q.options.length > 0) {
       const userAns = moduleAnswers[q.questionNumber as any];
       if (userAns !== undefined) answers[index] = String(userAns);
@@ -272,7 +301,7 @@ function TrainingWritingFlow({ questions, isReviewMode, onComplete, onHome, onCu
     const q = current.question;
     if (current.wtype === 'bs') {
       return (
-        <WritingBuildSentenceQ1
+        <WritingBuildSentenceBase
           key={q.id || String(q.questionNumber)}
           onBack={goBack}
           onNext={goNext}
@@ -280,7 +309,11 @@ function TrainingWritingFlow({ questions, isReviewMode, onComplete, onHome, onCu
           avatar1ImageUrl={(q as any).avatar1ImageUrl}
           avatar2ImageUrl={(q as any).avatar2ImageUrl}
           questionText={q.questionText}
+          questionNumber={Number(q.questionNumber) || 1}
+          totalQuestions={sorted.length}
+          slotCount={(q.words || []).length}
           words={q.words}
+          extraWords={(q as any).extraWords}
           sentenceEnding={(q as any).sentenceEnding}
           context={(q as any).context}
         />
@@ -353,6 +386,7 @@ function TrainingSpeakingFlow({ questions, isReviewMode, onComplete, onHome, onC
     const firstKind = sorted.length > 0 ? getSpeakingQuestionKind(sorted[0]) : null;
     let repeatIntroDone = false;
     let interviewIntroDone = false;
+    let scenario: string | null | undefined = null;
     sorted.forEach((q) => {
       const skind = getSpeakingQuestionKind(q);
       if (skind === 'repeat') {
@@ -366,6 +400,10 @@ function TrainingSpeakingFlow({ questions, isReviewMode, onComplete, onHome, onC
         if (!interviewIntroDone) {
           interviewIntroDone = true;
           segs.push({ kind: 'interview-intro' });
+        }
+        // 상황이 바뀌면 안내를 다시 들려준다 (여러 인터뷰에서 모은 문제)
+        if (q.context !== scenario) {
+          scenario = q.context;
           segs.push({ kind: 'interview-scenario', question: q });
         }
         segs.push({ kind: 'interview-prep', question: q });
@@ -446,6 +484,7 @@ function TrainingSpeakingFlow({ questions, isReviewMode, onComplete, onHome, onC
             isReviewMode={isReviewMode}
             imageUrl={q.introImageUrl || q.imageUrl}
             introAudioUrl={q.introAudioUrl}
+            introText={q.introText || q.context}
             questionText={q.questionText}
           />
         );
@@ -625,11 +664,7 @@ export function TrainingInterface({
 
   // 실전 엔진들이 기록하는 답안 전역 상태 초기화
   useEffect(() => {
-    if (typeof window !== 'undefined') {
-      (window as any).__moduleAnswers = {};
-      (window as any).__completeWordsAnswers = {};
-      (window as any).__fillBlanksAnswers = {};
-    }
+    clearAnswers();
     startTimeRef.current = Date.now();
   }, []);
 
@@ -730,11 +765,7 @@ export function TrainingInterface({
   };
 
   const handleRestart = () => {
-    if (typeof window !== 'undefined') {
-      (window as any).__moduleAnswers = {};
-      (window as any).__completeWordsAnswers = {};
-      (window as any).__fillBlanksAnswers = {};
-    }
+    clearAnswers();
     setResult(null);
     setReviewQuestion(null);
     setReviewKind(null);

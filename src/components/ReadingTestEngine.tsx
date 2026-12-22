@@ -211,7 +211,7 @@ export function ReadingTestEngine({
         handleTabChange={handleTabChange}
         isReviewMode={isReviewMode}
         testId={`${testBankType}-${currentTest?.tpoNumber ?? 'unknown'}-reading`}
-        passageKey={`reading-m${module}-q${current.question.questionNumber}`}
+        passageKey={current.question.highlightKey || `reading-m${module}-q${current.question.questionNumber}`}
       />
     );
   }
@@ -232,7 +232,7 @@ export function ReadingTestEngine({
         onNext={goNext}
         isReviewMode={isReviewMode}
         testId={`${testBankType}-${currentTest?.tpoNumber ?? 'unknown'}-reading`}
-        passageKey={`reading-m${module}-q${current.question.questionNumber}`}
+        passageKey={current.question.highlightKey || `reading-m${module}-q${current.question.questionNumber}`}
       />
     );
   }
@@ -261,7 +261,7 @@ export function ReadingTestEngine({
       handleTabChange={handleTabChange}
       isReviewMode={isReviewMode}
       testId={`${testBankType}-${currentTest?.tpoNumber ?? 'unknown'}-reading`}
-      passageKey={`reading-m${module}-q${current.question.questionNumber}`}
+      passageKey={current.question.highlightKey || `reading-m${module}-q${current.question.questionNumber}`}
     />
   );
 }

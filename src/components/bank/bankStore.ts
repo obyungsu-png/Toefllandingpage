@@ -97,6 +97,49 @@ export async function loadIndex(section: SectionName): Promise<BankMeta[]> {
   return out;
 }
 
+/** 잠깐 막힌 요청은 조금 쉬었다가 두 번까지 다시 한다 */
+async function rows(ask: () => PromiseLike<{ data: any; error: { message: string } | null }>): Promise<any[]> {
+  for (let n = 0; ; n++) {
+    const { data, error } = await ask();
+    if (!error) return data || [];
+    if (n >= 2) throw new Error(error.message);
+    await new Promise(r => setTimeout(r, 600 * (n + 1)));
+  }
+}
+
+/**
+ * 한 유형의 묶음 전체. 전문훈련에서 유형을 고를 때 읽는다. 최신순.
+ * 한 번에 다 받으면(수 MB) 서버 시간 제한에 걸리므로, 가벼운 목록을 먼저 받고 내용은 나눠 받는다.
+ * 받은 묶음은 이 기기에 두었다가, 다음에는 새로 생기거나 고친 묶음만 다시 받는다.
+ */
+export async function loadType(section: SectionName, type: string): Promise<BankSet[]> {
+  const cache = `qbank-sets-${section}-${type}`;
+  const list: { key: string; updatedAt: string }[] = [];
+  for (let from = 0; ; from += 1000) {
+    const page = await rows(() => {
+      const query = supabase.from(TABLE).select('key, updatedAt:value->meta->>updatedAt').like('key', `qbank:${section}:%:${slug(type)}:%`);
+      // 음원이 없는 듣기 묶음은 풀 수 없으므로 내려받지 않는다
+      return (section === 'Listening' ? query.or('value->questions->0->>audioUrl.not.is.null,value->>audioUrl.not.is.null') : query)
+        .order('key', { ascending: false }).range(from, from + 999);
+    });
+    list.push(...page);
+    if (page.length < 1000) break;
+  }
+  const found = new Map<string, BankSet>(Object.entries(await idbCacheGet<Record<string, BankSet>>(cache) || {}));
+  const keys = list.filter(x => !x.updatedAt || found.get(x.key)?.meta?.updatedAt !== x.updatedAt).map(x => x.key);
+  const size = 80, chunks = Array.from({ length: Math.ceil(keys.length / size) }, (_, i) => keys.slice(i * size, (i + 1) * size));
+  let next = 0;
+  await Promise.all([0, 1, 2, 3].map(async () => {
+    while (next < chunks.length) {
+      const chunk = chunks[next++];
+      for (const row of await rows(() => supabase.from(TABLE).select('key,value').in('key', chunk))) found.set(row.key, row.value);
+    }
+  }));
+  const sets = list.map(x => [x.key, found.get(x.key)] as const).filter((x): x is readonly [string, BankSet] => !!x[1]?.meta && !!x[1].questions?.length);
+  if (keys.length || sets.length !== found.size) void idbCacheSet(cache, Object.fromEntries(sets));
+  return sets.map(x => x[1]);
+}
+
 export async function loadSet(id: string): Promise<BankSet | null> {
   const { data, error } = await supabase.from(TABLE).select('value').eq('key', id).maybeSingle();
   if (error) throw new Error(error.message);

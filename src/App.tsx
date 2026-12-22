@@ -2427,11 +2427,11 @@ function AppContent() {
     invalidateUserProfileCache(); // 프로필 캐시도 함께 무효화
   };
 
-  // 문제은행(Test 탭)은 수강생만 풀 수 있다. TPO 와 같은 검사(로그인 + 수강 기간 + 기기)를 쓴다
+  // 문제은행(Test 탭 · 전문훈련)은 수강생만 풀 수 있다. TPO 와 같은 검사(로그인 + 수강 기간 + 기기)를 쓴다
   const [bankAccess, setBankAccess] = useState<BankAccess>('checking');
   const [bankAccessTry, setBankAccessTry] = useState(0);
   useEffect(() => {
-    if (activeTab !== 'Test') return;
+    if (activeTab !== 'Test' && activeTab !== 'Training') return;
     if (isPasswordCorrect) { setBankAccess('ok'); return; }
     let gone = false;
     setBankAccess('checking');
@@ -8368,6 +8368,8 @@ function AppContent() {
             savedConfig={trainingConfig}
             onSaveConfig={setTrainingConfig}
             practiceResults={trainingResults}
+            bankAccess={bankAccess}
+            onUnlockBank={unlockBank}
           />
         </Suspense>
       )}
