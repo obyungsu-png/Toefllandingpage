@@ -1,13 +1,18 @@
 /** 문제은행 묶음 하나를 푸는 화면 */
 import { useEffect, useRef, useState } from 'react';
-import { ArrowLeft, ArrowRight, Eye, EyeOff, Pause, Play, RotateCcw } from 'lucide-react';
+import { ArrowLeft, ArrowRight, BookOpen, Eye, EyeOff, Lightbulb, Pause, Play, RotateCcw, Search } from 'lucide-react';
+import { ReviewAssistantPanel } from '../ReviewAssistantPanel';
+import { ToeflAiWidget } from '../ToeflAiWidget';
+import { tutorQuestionsFor } from '../../utils/tutorQuestions';
 import { createCachedAudio, getGlobalAudioVolume } from '../../utils/mediaCache';
-import { Verdict } from '../review/TpoReview';
+import { Analysis, Explain, Modal, Verdict, Words } from '../review/TpoReview';
 import { Choices, Essay, Material, Player, Script, Sentence, Speak } from '../review/ReviewParts';
-import { isOpen, splitExplanation, type Progress, type Rec, type ReviewItem } from '../review/reviewModel';
+import { isOpen, rightCount, splitExplanation, vocabOf, type Progress, type Rec, type ReviewItem } from '../review/reviewModel';
 import { itemsOf, loadSet, type BankMeta, type BankSet } from './bankStore';
 
 const EMPTY: Rec = {};
+const TOOLS = [['exp', '해설', Lightbulb], ['ana', '분석', Search], ['voc', '단어', BookOpen]] as const;
+type Tool = (typeof TOOLS)[number][0];
 const readProgress = (key: string): Progress => { try { return JSON.parse(localStorage.getItem(key) || '{}'); } catch { return {}; } };
 const clock = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
 
@@ -21,6 +26,8 @@ export function BankPractice({ meta, startAt, before, total, onPrev, onNext, onD
   const [error, setError] = useState('');
   const [progress, setProgress] = useState<Progress>(() => readProgress(key));
   const [tries, setTries] = useState(0);
+  const [tool, setTool] = useState<Tool | null>(null), [tutor, setTutor] = useState(false), [ask, setAsk] = useState<string>();
+  useEffect(() => setTool(null), [at]);
 
   useEffect(() => {
     let gone = false;
@@ -47,7 +54,7 @@ export function BankPractice({ meta, startAt, before, total, onPrev, onNext, onD
   useEffect(() => {
     const press = (e: KeyboardEvent) => {
       const t = e.target as HTMLElement;
-      if (e.ctrlKey || e.metaKey || e.altKey || t.closest?.('input,textarea,select,[contenteditable],[role="dialog"]') || document.querySelector('.tr-shade')) return;
+      if (e.ctrlKey || e.metaKey || e.altKey || t.closest?.('input,textarea,select,[contenteditable],[role="dialog"]') || document.querySelector('.tr-shade,.review-panel-modal')) return;
       if (e.key === 'ArrowLeft') keys.current.prev?.();
       else if (e.key === 'ArrowRight') keys.current.next?.();
       else if (e.key === ' ' && !t.closest?.('button,a,audio,video')) {
@@ -71,6 +78,11 @@ export function BankPractice({ meta, startAt, before, total, onPrev, onNext, onD
   const { note } = splitExplanation(it.q);
   const explain = rec.done && note && !/^단어\s*은행|^word\s*bank/i.test(note) ? note : '';
 
+  /** 문항 id 는 묶음마다 q1, q2 로 같으므로 AI 분석을 묶음별로 따로 저장하게 한다 */
+  const unique = { ...it, key: `${meta.id}|${meta.updatedAt}|${it.key}` };
+  const askTutor = (text: string) => { setTool(null); setAsk(text); setTutor(true); };
+  const variant = it.section === 'Reading' ? 'reading' : it.section === 'Listening' ? 'listening' : it.section === 'Writing' ? 'writing-basic' : /repeat/i.test(it.type) ? 'speaking-repeat' : 'speaking-interview';
+
   const controls = (
     <div className="tr-row tr-nav">
       <button type="button" className="tr-btn" disabled={!prev} onClick={prev}><ArrowLeft size={15} />이전</button>
@@ -85,7 +97,10 @@ export function BankPractice({ meta, startAt, before, total, onPrev, onNext, onD
     <>
       <p className="qb-crumb"><b>{meta.type}</b> · {meta.date} · {meta.title} · Q{it.label}</p>
       {items.length > 1 && <div className="tr-chips" role="navigation" aria-label="문제 번호">
-        {items.map((x, i) => <button key={x.key} type="button" className={`tr-chip${progress[x.key]?.done ? ' seen' : ''}`} aria-current={i === at || undefined} aria-label={`${x.label}번${progress[x.key]?.done ? ', 풀었음' : ''}`} onClick={() => setAt(i)}>{x.label}</button>)}
+        {items.map((x, i) => { const r = progress[x.key] || EMPTY, n = rightCount(x, r); return (
+          <button key={x.key} type="button" className={`tr-chip${!r.done ? '' : n == null ? ' seen' : n === x.count ? ' ok' : ' bad'}`} aria-current={i === at || undefined}
+            aria-label={`${x.label}번${!r.done ? '' : n == null ? ', 풀었음' : n === x.count ? ', 맞힘' : ', 틀림'}`} onClick={() => setAt(i)}>{x.label}</button>
+        ); })}
       </div>}
       {it.kind === 'speak' ? (
         <div className="qb-card" key={it.key}>
@@ -109,6 +124,27 @@ export function BankPractice({ meta, startAt, before, total, onPrev, onNext, onD
             {controls}
           </section>
         </div>
+      )}
+      <div className="qb-tools">
+        <ReviewAssistantPanel section={it.section} variant={variant} contentKey={unique.key} questionType={it.type} onStartTraining={() => {}} hidePlay
+          onOpenAiTutor={() => { setAsk(undefined); setTutor(true); }} audioUrl={it.audioUrl || undefined} scriptText={it.scriptText || undefined}
+          sentenceTimestamps={it.q.sentenceTimestamps} translationNote={it.q.translationNote} vocabularyNote={it.q.vocabularyNote}
+          extraTools={TOOLS.map(([id, label, Icon]) => (
+            <button key={id} type="button" className="review-widget-card" data-active={tool === id || undefined} aria-pressed={tool === id}
+              style={{ ['--w-accent' as string]: 'var(--accent)', ['--w-soft' as string]: 'var(--soft)', ['--w-border' as string]: 'var(--accent)' }} onClick={() => setTool(tool === id ? null : id)}>
+              <Icon size={20} /><span className="review-widget-label">{label}</span>
+            </button>
+          ))} />
+      </div>
+      <ToeflAiWidget position="right" zIndex={86} showFab={false} open={tutor} onOpenChange={setTutor} pinnable initialQuestion={ask}
+        contextLabel={`${it.section} · ${it.type}`} suggestedQuestions={tutorQuestionsFor(it.section, it.type)}
+        questionData={{ ...it.q, passageText: it.passageText, scriptText: it.scriptText, userAnswer: rec.pick != null ? it.options[rec.pick] : rec.text }} />
+      {tool && (
+        <Modal title={`${it.label}번 ${TOOLS.find(t => t[0] === tool)![1]}`} onClose={() => setTool(null)}>
+          {tool === 'voc' ? <Words list={vocabOf(items.filter(x => x.group === it.group))} reading={it.section === 'Reading'} />
+            : !rec.done ? <div className="tr-block"><p>아직 풀지 않은 문제예요.</p><div className="tr-row tr-nav"><button type="button" className="tr-btn primary" onClick={() => setRec({ done: 1 })}>{isOpen(it) ? '바로 보기' : '정답 보고 열기'}</button></div></div>
+            : tool === 'exp' ? <Explain it={it} ask={askTutor} /> : <Analysis key={unique.key} it={unique} rec={rec} ask={askTutor} />}
+        </Modal>
       )}
       <p className="qb-tip">스페이스 키로 듣고, ← → 키로 문제를 넘길 수 있어요.</p>
     </>

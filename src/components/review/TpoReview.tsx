@@ -263,12 +263,12 @@ export function Modal({ title, onClose, children }: { title: string; onClose: ()
 
 const Block = ({ head, children }: { head: string; children: ReactNode }) => <section className="tr-block"><h3>{head}</h3>{children}</section>;
 
-function Words({ list, reading }: { list: [string, string][]; reading: boolean }) {
+export function Words({ list, reading }: { list: [string, string][]; reading: boolean }) {
   if (!list.length) return <p className="tr-note">등록된 단어가 없어요. {reading ? '지문에서 모르는 단어를 드래그하면 뜻을 볼 수 있어요.' : '모르는 단어는 AI 튜터에게 물어보세요.'}</p>;
   return <table className="tr-words"><tbody>{list.map(([w, m]) => <tr key={w}><td lang="en">{w}</td><td>{m}</td></tr>)}</tbody></table>;
 }
 
-function Explain({ it, ask }: { it: ReviewItem; ask: (t: string) => void }) {
+export function Explain({ it, ask }: { it: ReviewItem; ask: (t: string) => void }) {
   const { note, samples } = splitExplanation(it.q);
   const plain = it.kind === 'sentence' && /^단어\s*은행/.test(note) ? '' : note;
   return (
@@ -283,7 +283,7 @@ function Explain({ it, ask }: { it: ReviewItem; ask: (t: string) => void }) {
   );
 }
 
-function Analysis({ it, rec, ask }: { it: ReviewItem; rec: Rec; ask: (t: string) => void }) {
+export function Analysis({ it, rec, ask }: { it: ReviewItem; rec: Rec; ask: (t: string) => void }) {
   const cacheKey = `tpo-review-ai:${it.key}`;
   const [text, setText] = useState(() => localStorage.getItem(cacheKey) || ''), [busy, setBusy] = useState(false), [error, setError] = useState(false);
   const canAnalyse = it.kind === 'choice' && it.options.length > 0 && it.answer >= 0 || it.kind === 'sentence' && !!it.sentence;
