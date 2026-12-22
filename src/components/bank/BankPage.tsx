@@ -52,11 +52,14 @@ export default function BankPage({ isAdmin, onAdmin, access, accessReason, onUnl
     void refresh(section);
   }, [section, refresh]);
 
-  const shown = useMemo(() => {
+  const found = useMemo(() => {
     const words = query.toLowerCase().split(/\s+/).filter(Boolean);
-    const hit = (sets || []).filter(s => (!type || s.type === type) && words.every(w => `${s.title} ${s.date} ${s.type}`.toLowerCase().includes(w)));
+    return (sets || []).filter(s => words.every(w => `${s.title} ${s.date} ${s.type}`.toLowerCase().includes(w)));
+  }, [sets, query]);
+  const shown = useMemo(() => {
+    const hit = type ? found.filter(s => s.type === type) : found;
     return sort === 'date' ? hit : [...hit].sort((a, b) => shownTitle(a.title).localeCompare(shownTitle(b.title), 'en', { numeric: true }) || b.date.localeCompare(a.date));
-  }, [sets, type, query, sort]);
+  }, [found, type, sort]);
 
   /** 시험에 나온 횟수: 적어 둔 값이 없으면 같은 제목이 몇 번 있는지 센다 */
   const seen = useMemo(() => {
@@ -114,13 +117,17 @@ export default function BankPage({ isAdmin, onAdmin, access, accessReason, onUnl
       <div className="qb-body">
         <aside className="qb-list" aria-label="문제 목록">
           <div className="qb-filter">
-            <label className="qb-search"><Search size={16} /><input type="search" value={query} placeholder="제목이나 날짜 검색" aria-label="제목이나 날짜 검색" onChange={e => { setQuery(e.target.value); setToggled({}); }} /></label>
-            <select value={type} aria-label="문제 유형" onChange={e => { setType(e.target.value); setToggled({}); }}>
-              <option value="">모든 유형</option>{TYPES[section].map(t => <option key={t}>{t}</option>)}
-            </select>
+            <label className="qb-search"><Search size={16} /><input type="search" value={query} placeholder="제목 · 날짜 검색" aria-label="제목이나 날짜 검색" onChange={e => { setQuery(e.target.value); setToggled({}); }} /></label>
             <div className="qb-sort" role="group" aria-label="보는 순서">
               <button type="button" aria-pressed={sort === 'date'} onClick={() => setSort('date')}>날짜순</button>
               <button type="button" aria-pressed={sort === 'title'} onClick={() => setSort('title')}>제목순</button>
+            </div>
+            <div className="qb-types" role="group" aria-label="문제 유형">
+              {['', ...TYPES[section]].map(t => (
+                <button key={t} type="button" aria-pressed={type === t} onClick={() => { setType(t); setToggled({}); }}>
+                  {t || '전체'}{sets && <small>{t ? found.filter(s => s.type === t).length : found.length}</small>}
+                </button>
+              ))}
             </div>
           </div>
           <div className="qb-scroll" ref={list}>
