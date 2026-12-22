@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useRef, useState, ReactElement, ReactNode } from 'react';
-import { ClipboardList, Eye, EyeOff, FileText, Languages, Lightbulb, MessageSquareText, Mic, Pause, Play, Pin, PinOff, Repeat, Sparkles, Volume2, X, type LucideIcon } from 'lucide-react';
+import { ArrowRight, ClipboardList, Eye, EyeOff, FileText, Languages, Lightbulb, List, MessageSquareText, Mic, PanelRight, Pause, PictureInPicture2, Play, Repeat, Square, Trash2, Sparkles, Volume2, X, type LucideIcon } from 'lucide-react';
 import AiTutorRobot, { useDraggableFab } from './AiTutorRobot.single';
 import { createCachedAudioSync } from '../utils/mediaCache';
+import './dictation.css';
 
 export type ReviewSection = 'Reading' | 'Listening' | 'Writing' | 'Speaking';
 export type ReviewVariant = 'reading' | 'listening' | 'writing-basic' | 'writing-guided' | 'speaking-repeat' | 'speaking-interview';
@@ -55,18 +56,17 @@ const TAB_CONFIG: Record<ReviewVariant, string[]> = {
   'speaking-interview': [],
 };
 
-const PANEL_THEME: Record<ReviewSection, { accent: string; soft: string; border: string; gradient: string }> = {
-  Reading: { accent: '#1d6f73', soft: '#edf7f6', border: '#b9dedd', gradient: 'linear-gradient(120deg, #134e4a 0%, #1d6f73 45%, #2dd4bf 100%)' },
-  // Listening — 인디고 → 스카이 그라데이션 (모던 글래스 톤)
-  Listening: { accent: '#4f46e5', soft: '#eef2ff', border: '#c7d2fe', gradient: 'linear-gradient(120deg, #312e81 0%, #4f46e5 45%, #0ea5e9 100%)' },
-  Writing: { accent: '#d97706', soft: '#fff6e7', border: '#f5d7aa', gradient: 'linear-gradient(120deg, #9a3412 0%, #d97706 50%, #fbbf24 100%)' },
-  Speaking: { accent: '#7c3aed', soft: '#f4efff', border: '#d9c9ff', gradient: 'linear-gradient(120deg, #4c1d95 0%, #7c3aed 50%, #ec4899 100%)' },
+const PANEL_THEME: Record<ReviewSection, { accent: string; soft: string; border: string }> = {
+  Reading: { accent: '#1d6f73', soft: '#edf7f6', border: '#b9dedd' },
+  Listening: { accent: '#4f46e5', soft: '#eef2ff', border: '#c7d2fe' },
+  Writing: { accent: '#d97706', soft: '#fff6e7', border: '#f5d7aa' },
+  Speaking: { accent: '#7c3aed', soft: '#f4efff', border: '#d9c9ff' },
 };
 
 const TAB_META: Record<string, { icon: LucideIcon; title: string; description: string }> = {
   Dictation: {
     icon: Volume2,
-    title: 'Dictation Training',
+    title: '받아쓰기',
     description: 'Listen to the audio and fill in the blanks to review key expressions.',
   },
   Translation: {
@@ -279,7 +279,8 @@ export function ReviewAssistantPanel({ section, variant, contentKey, questionTyp
   // Dictation 전용 오디오 — Play Audio(audioRef)와 분리해 서로 덮어쓰지 않도록
   const dictationAudioRef = useRef<HTMLAudioElement | null>(null);
   const dictationInputRefs = useRef<Array<HTMLInputElement | null>>([]);
-  const theme = PANEL_THEME[section];
+  // 복습 화면·문제은행(extraTools 있음)에서는 그 화면의 색을 그대로 쓴다
+  const theme = extraTools ? { accent: 'var(--accent)', soft: 'var(--soft)', border: 'var(--accent)' } : PANEL_THEME[section];
 
   // ── 패널 고정(pinned) — 중앙 모달 팝업으로 띄워 리뷰 화면과 동시 사용 ──
   // 핀 클릭 시 화면 중앙에 트렌디한 모달창으로 팝업, 드래그 이동 + 우하단 핸들로 크기 조절 가능
@@ -400,7 +401,7 @@ export function ReviewAssistantPanel({ section, variant, contentKey, questionTyp
       return (
         <span
           key={i}
-          className="relative inline-block cursor-help border-b border-dotted border-[#94a3b8]"
+          className="dc-word"
           onMouseEnter={() => setWordTip({ idx: tipKey, word: core, meaning })}
           onMouseLeave={() => setWordTip(prev => (prev?.idx === tipKey ? null : prev))}
           onClick={(e) => {
@@ -410,9 +411,7 @@ export function ReviewAssistantPanel({ section, variant, contentKey, questionTyp
         >
           {token}
           {open && (
-            <span className="absolute bottom-full left-1/2 z-30 mb-1.5 -translate-x-1/2 whitespace-nowrap rounded-lg bg-[#0f172a] px-2.5 py-1.5 text-[11px] font-semibold text-white shadow-lg">
-              <span className="text-amber-300">{core}</span> {meaning}
-            </span>
+            <span className="dc-tip">{core} {meaning}</span>
           )}
         </span>
       );
@@ -860,191 +859,83 @@ export function ReviewAssistantPanel({ section, variant, contentKey, questionTyp
     : 1;
   const stepLabels = ['무자막 정취', '받아쓰기', '갭 분석', '쉐도잉'];
 
-  // ── Dictation 헤더 — 모드 토글(훈련/복습) + 전체 듣기 (공통) ──
+  // ── 위쪽 줄 — 훈련/복습 전환 + 전체 듣기 + 학습 단계 (공통) ──
   const renderDictationHeader = () => (
-    <div className="space-y-2">
-      <div className="flex items-center justify-between gap-2 rounded-2xl border px-4 py-3" style={{ backgroundColor: theme.soft, borderColor: theme.border }}>
-        {/* 모드 토글 — 훈련(빈칸 받아쓰기) / 복습(풀 스크립트 + 싱크) */}
-        <div className="flex items-center gap-1 rounded-full bg-white p-1 border border-gray-200 shadow-sm">
-          <button
-            type="button"
-            onClick={() => { setDictationMode('training'); }}
-            className={`rounded-full px-4 py-1.5 text-sm font-bold transition-colors ${dictationMode === 'training' ? 'text-white shadow-sm' : 'text-gray-500 hover:text-gray-700'}`}
-            style={dictationMode === 'training' ? { backgroundColor: theme.accent } : undefined}
-          >
-            훈련
-          </button>
-          <button
-            type="button"
-            onClick={() => { setDictationMode('review'); setShowSentences(false); }}
-            className={`rounded-full px-4 py-1.5 text-sm font-bold transition-colors ${dictationMode === 'review' ? 'text-white shadow-sm' : 'text-gray-500 hover:text-gray-700'}`}
-            style={dictationMode === 'review' ? { backgroundColor: theme.accent } : undefined}
-          >
-            복습
-          </button>
+    <>
+      <div className="dc-row apart">
+        <div className="dc-modes" role="group" aria-label="연습 방식">
+          <button type="button" aria-pressed={dictationMode === 'training'} onClick={() => { setDictationMode('training'); setShowSentences(false); }}>훈련</button>
+          <button type="button" aria-pressed={dictationMode === 'review'} onClick={() => { setDictationMode('review'); setShowSentences(false); }}>복습</button>
         </div>
-        <span className="text-sm text-slate-500 font-semibold hidden sm:block">
-          {dictationMode === 'training' ? '받아쓰기 — 빈칸 채우기' : '풀 스크립트 — 클릭·하이라이트 싱크'}
-        </span>
-        {/* 전체 듣기 — pause/resume 토글 (멈춘 지점부터 이어서) */}
-        <div className="flex items-center gap-1.5">
-          {/* 문장 자동 정지 모드 — TTS에서 한 문장씩 자동 정지 (CMS 오디오 없을 때) */}
+        <div className="dc-row">
+          {/* 한 문장씩 멈춤 — 등록된 음원이 없어 TTS 로 읽을 때만 */}
           {!audioUrl && dictationSentences.length > 1 && (
-            <button
-              type="button"
-              onClick={() => { setAutoStopMode(s => !s); setAutoStopIdx(null); }}
-              title={autoStopMode ? '자동 정지 모드 끄기' : '자동 정지 모드 — 한 문장씩 재생 후 정지'}
-              className={`flex h-8 items-center justify-center rounded-full px-2.5 text-[10px] font-bold shadow-sm transition-colors ${
-                autoStopMode ? 'text-white' : 'bg-white text-gray-500 border border-gray-200 hover:bg-gray-50'
-              }`}
-              style={autoStopMode ? { backgroundColor: '#7c3aed' } : undefined}
-            >
-              자동정지
-            </button>
+            <button type="button" className="dc-btn" aria-pressed={autoStopMode} onClick={() => { setAutoStopMode(s => !s); setAutoStopIdx(null); }}>한 문장씩 멈춤</button>
           )}
-          <button
-            type="button"
-            onClick={playDictation}
-            title={isDictationPlaying ? '일시정지 (다시 누르면 이어서 재생)' : '전체 오디오 듣기'}
-            className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-white transition-all hover:scale-105 active:opacity-70"
-            style={{ background: isDictationPlaying ? '#f97316' : theme.gradient, boxShadow: `0 6px 16px ${theme.accent}45` }}
-          >
-            {isDictationPlaying ? <Pause className="h-5 w-5" /> : <Volume2 className="h-5 w-5" />}
+          <button type="button" className="dc-btn primary" onClick={playDictation}>
+            {isDictationPlaying ? <Pause size={16} /> : <Play size={16} />}{isDictationPlaying ? '일시정지' : '전체 듣기'}
           </button>
         </div>
       </div>
-      {/* 자동 정지 모드 "다음 문장" 버튼 — 한 문장 재생 완료 후 표시 */}
       {autoStopMode && autoStopIdx !== null && !isDictationPlaying && (
-        <div className="flex items-center justify-between gap-2 rounded-xl bg-violet-50 border border-violet-200 px-3 py-2">
-          <span className="text-xs font-semibold text-violet-700">
-            문장 {autoStopIdx + 1}/{dictationSentences.length} 완료
-          </span>
-          <div className="flex items-center gap-1.5">
-            <button
-              type="button"
-              onClick={() => playAutoStop(autoStopIdx)}
-              className="flex items-center gap-1 rounded-full bg-white border border-violet-200 px-2.5 py-1 text-[11px] font-semibold text-violet-600 hover:bg-violet-50"
-            >
-              <Repeat className="h-3 w-3" /> 다시
-            </button>
+        <div className="dc-row apart">
+          <p className="dc-note"><b>{autoStopIdx + 1}</b> / {dictationSentences.length} 문장까지 들었어요</p>
+          <div className="dc-row">
+            <button type="button" className="dc-btn" onClick={() => playAutoStop(autoStopIdx)}><Repeat size={15} />다시</button>
             {autoStopIdx + 1 < dictationSentences.length && (
-              <button
-                type="button"
-                onClick={() => playAutoStop(autoStopIdx + 1)}
-                className="flex items-center gap-1 rounded-full px-3 py-1 text-xs font-bold text-white"
-                style={{ backgroundColor: '#7c3aed' }}
-              >
-                다음 문장 ▶
-              </button>
+              <button type="button" className="dc-btn" onClick={() => playAutoStop(autoStopIdx + 1)}>다음 문장<ArrowRight size={15} /></button>
             )}
           </div>
         </div>
       )}
-      {/* 4단계 학습 플로우 인디케이터 — 현재 단계 하이라이트 */}
-      <div className="flex items-center justify-between gap-1 px-1">
-        {stepLabels.map((label, i) => {
-          const stepNum = i + 1;
-          const isCurrent = currentStep === stepNum;
-          const isDone = currentStep > stepNum;
-          return (
-            <div key={i} className="flex items-center gap-1 flex-1">
-              <div className={`flex items-center gap-1 rounded-full px-2 py-0.5 transition-all ${
-                isCurrent ? 'text-white shadow-sm' : isDone ? 'text-white/90' : 'text-gray-400 bg-gray-100'
-              }`} style={isCurrent || isDone ? { backgroundColor: isCurrent ? theme.accent : '#9ca3af' } : undefined}>
-                <span className={`text-xs font-bold flex h-5 w-5 items-center justify-center rounded-full ${
-                  isCurrent ? 'bg-white' : isDone ? 'bg-white/30' : 'bg-gray-300'
-                }`} style={isCurrent ? { color: theme.accent } : undefined}>
-                  {isDone ? '✓' : stepNum}
-                </span>
-                <span className="text-sm md:text-base font-semibold whitespace-nowrap">{label}</span>
-              </div>
-              {i < stepLabels.length - 1 && (
-                <div className={`h-0.5 flex-1 rounded ${isDone ? 'bg-gray-400' : 'bg-gray-200'}`} />
-              )}
+      <ol className="dc-steps" aria-label="학습 단계">
+        {stepLabels.map((label, i) => (
+          <li key={label} aria-current={currentStep === i + 1 ? 'step' : undefined} className={currentStep > i + 1 ? 'done' : undefined}><span>{i + 1}</span>{label}</li>
+        ))}
+      </ol>
+    </>
+  );
+
+  /** 문장 목록 — 문장을 누르면 그 부분부터 듣고, 반복 버튼은 한 문장만 되풀이 */
+  const renderSentenceList = (keyPrefix: string, className: string, withTranslation: boolean) => (
+    <div ref={sentenceListRef} className={`dc-lines${className}`}>
+      {dictationSentences.length === 0 && <p className="dc-note">스크립트가 없어요.</p>}
+      {dictationSentences.map((sentence, idx) => {
+        const isLooping = loopSentenceIdx === idx;
+        const translation = withTranslation && showTranslation ? translationSentences[idx] : undefined;
+        return (
+          <div key={idx} data-sentence-idx={idx} className={`dc-line${activeSentenceIdx === idx ? ' on' : ''}`} onClick={() => handleSentenceClick(idx)}>
+            <i>{idx + 1}</i>
+            <div>
+              {renderSentenceWithMeanings(sentence, `${keyPrefix}-${idx}`)}
+              {translation && <small>{translation}</small>}
             </div>
-          );
-        })}
-      </div>
+            <button type="button" className="dc-loop" aria-pressed={isLooping} title={isLooping ? '반복 멈추기' : '이 문장 반복'} aria-label={`${idx + 1}번 문장 ${isLooping ? '반복 멈추기' : '반복'}`}
+              onClick={(e) => { e.stopPropagation(); playSentence(idx, true); }}><Repeat size={16} /></button>
+          </div>
+        );
+      })}
     </div>
   );
 
   // ── 훈련 모드 — 빈칸 받아쓰기 + 힌트 + 채점 (1·2·3단계) ──
-  const renderTrainingMode = () => (
-    <>
-      {/* 문장별 듣기 목록 토글 (훈련 모드에서만) */}
-      {dictationSentences.length > 1 && (
-        <button
-          type="button"
-          onClick={() => setShowSentences(s => !s)}
-          title={showSentences ? '문장 목록 닫기' : '문장별 듣기 열기 — 원하는 문장만 반복 청취'}
-          className={`flex h-8 items-center justify-center rounded-full px-3 text-xs font-semibold shadow-sm transition-colors self-start ${
-            showSentences ? 'text-white' : 'bg-white text-gray-600 border border-gray-200 hover:bg-gray-50'
-          }`}
-          style={showSentences ? { backgroundColor: theme.accent } : undefined}
-        >
-          {showSentences ? '문장별 닫기' : '문장별 듣기'}
-        </button>
-      )}
-
-      {/* 문장별 듣기 목록 — 클릭하면 해당 문장으로 이동(전체 재생 중 점프/seek), 반복 버튼으로 무한 루프.
-          단어에 마우스를 올리거나 탭하면 뜻 툴팁 표시. */}
-      {showSentences && dictationSentences.length > 1 && (
-        <div ref={sentenceListRef} className="rounded-xl border border-[#e5e7eb] bg-white px-3 py-3 space-y-1.5 max-h-56 overflow-y-auto">
-          <p className="text-[11px] font-bold text-gray-400 uppercase tracking-wide mb-1">스크립트 — 문장 클릭 시 해당 부분부터 재생</p>
-          {dictationSentences.map((sentence, idx) => {
-            const isActive = activeSentenceIdx === idx;
-            const isLooping = loopSentenceIdx === idx;
-            return (
-              <div
-                key={idx}
-                data-sentence-idx={idx}
-                className={`flex items-start gap-2 rounded-lg px-2 py-1.5 transition-colors ${
-                  isActive ? 'bg-[#eef4ff] border border-[#c7d8ff]' : 'hover:bg-gray-50 border border-transparent'
-                }`}
-              >
-                <button
-                  type="button"
-                  onClick={() => handleSentenceClick(idx)}
-                  title={isActive && !isLooping ? '정지 / 다시 듣기' : '이 문장부터 듣기'}
-                  className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-white"
-                  style={{ backgroundColor: isActive ? '#ef4444' : theme.accent }}
-                >
-                  {isActive ? <span className="text-[9px]">■</span> : <Play className="h-3 w-3" />}
-                </button>
-                <span
-                  className={`flex-1 text-sm md:text-base leading-6 cursor-pointer transition-colors ${isActive ? 'text-[#1d4ed8] font-semibold' : 'text-[#334155]'}`}
-                  onClick={() => handleSentenceClick(idx)}
-                >
-                  {renderSentenceWithMeanings(sentence, `list-${idx}`)}
-                </span>
-                <button
-                  type="button"
-                  onClick={() => playSentence(idx, true)}
-                  title={isLooping ? '반복 정지' : '이 문장 무한 반복'}
-                  className={`mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full transition-colors ${
-                    isLooping ? 'text-white' : 'text-gray-400 hover:text-gray-600 hover:bg-gray-100'
-                  }`}
-                  style={isLooping ? { backgroundColor: '#e67e22' } : undefined}
-                >
-                  <Repeat className="h-3 w-3" />
-                </button>
-              </div>
-            );
-          })}
-        </div>
-      )}
-
-      {/* 빈칸 받아쓰기 본문 — 2단계. 가독성을 위해 모바일/데스크탑 모두 크게. */}
-      <div className="rounded-2xl border border-[#e5e7eb] bg-white px-6 py-6 shadow-[0_1px_3px_rgba(15,23,42,0.05)]">
-        <div className="text-lg md:text-[22px] leading-[2.6rem] md:leading-[3rem] text-[#1f2937] whitespace-pre-wrap">
-          {dictationExercise.segments.map((segment, index) => (
+  const renderTrainingMode = () => {
+    const blanks = dictationExercise?.blanks ?? [];
+    const right = blanks.filter((_, i) => isDictationCorrect(i)).length;
+    return (
+      <>
+        {showSentences && dictationSentences.length > 1 && renderSentenceList('list', ' short', false)}
+        <div className="dc-script">
+          {dictationExercise?.segments.map((segment, index) => (
             <span key={index}>
               <span>{segment}</span>
-              {index < (dictationExercise?.blanks.length ?? 0) && (
-                <span key={index} className="inline-flex items-baseline gap-1 align-baseline whitespace-nowrap">
+              {index < blanks.length && (
+                <span className="dc-gap">
                   <input
                     ref={(element) => { dictationInputRefs.current[index] = element; }}
                     value={dictationInputs[index] || ''}
+                    aria-label={`${index + 1}번 빈칸`}
+                    autoComplete="off" autoCapitalize="off" spellCheck={false}
                     onChange={(event) => {
                       const next = [...dictationInputs];
                       next[index] = event.target.value;
@@ -1052,212 +943,70 @@ export function ReviewAssistantPanel({ section, variant, contentKey, questionTyp
                       setDictationChecked(false);
                     }}
                     onKeyDown={(event) => {
-                      if ((event.key === 'Tab' || event.key === 'Enter') && index < (dictationExercise?.blanks.length ?? 0) - 1) {
+                      if ((event.key === 'Tab' || event.key === 'Enter') && index < blanks.length - 1) {
                         event.preventDefault();
                         dictationInputRefs.current[index + 1]?.focus();
                         dictationInputRefs.current[index + 1]?.select();
                       }
                       if (event.key !== 'Backspace' && event.key !== 'Delete' && event.key.length === 1) {
                         const projected = (dictationInputs[index] || '') + event.key;
-                        const answerLen = normalizeDictationValue(dictationExercise.blanks[index]).length;
-                        if (index < (dictationExercise?.blanks.length ?? 0) - 1 && normalizeDictationValue(projected).length >= answerLen && answerLen >= 3) {
+                        const answerLen = normalizeDictationValue(blanks[index]).length;
+                        if (index < blanks.length - 1 && normalizeDictationValue(projected).length >= answerLen && answerLen >= 3) {
                           setTimeout(() => { dictationInputRefs.current[index + 1]?.focus(); dictationInputRefs.current[index + 1]?.select(); }, 50);
                         }
                       }
                     }}
-                    className={`inline-block h-9 md:h-10 border-b-2 bg-transparent px-1 py-0 text-center text-lg md:text-[22px] outline-none align-baseline transition-colors focus:!border-[var(--dict-accent)] ${
-                      dictationChecked
-                        ? isDictationCorrect(index) ? 'border-green-500 text-green-700' : 'border-red-500 text-red-600'
-                        : 'border-[#94a3b8] text-[#1f2937]'
-                    }`}
-                    style={{ width: `${Math.max(dictationExercise.blanks[index].length * 15, 96)}px`, ['--dict-accent' as string]: theme.accent } as React.CSSProperties}
+                    className={dictationChecked ? (isDictationCorrect(index) ? 'ok' : 'bad') : undefined}
+                    style={{ width: `${Math.max(blanks[index].length * 15, 96)}px` }}
                   />
-                  {/* 첫 글자 힌트 — 클릭 시 첫 글자 표시/숨김 */}
-                  <button
-                    type="button"
-                    onClick={() => toggleHint(index)}
-                    title={hintIndices.has(index) ? '힌트 숨기기' : '첫 글자 힌트'}
-                    className={`inline-flex h-6 min-w-[24px] shrink-0 items-center justify-center self-center rounded px-1 text-xs font-bold transition-colors ${
-                      hintIndices.has(index)
-                        ? 'bg-amber-100 text-amber-700 border border-amber-300'
-                        : 'text-gray-400 hover:text-amber-500 hover:bg-amber-50'
-                    }`}
-                  >
-                    {hintIndices.has(index) ? dictationExercise.blanks[index].charAt(0).toUpperCase() : <Lightbulb className="h-4 w-4" />}
+                  <button type="button" className="dc-hint" aria-pressed={hintIndices.has(index)} onClick={() => toggleHint(index)} title={hintIndices.has(index) ? '힌트 숨기기' : '첫 글자 힌트'} aria-label={`${index + 1}번 빈칸 첫 글자 힌트`}>
+                    {hintIndices.has(index) ? blanks[index].charAt(0).toUpperCase() : <Lightbulb size={16} />}
                   </button>
-                  {dictationChecked && !isDictationCorrect(index) && (
-                    <span className="self-center whitespace-nowrap text-sm font-semibold text-red-500">({dictationExercise.blanks[index]})</span>
-                  )}
+                  {dictationChecked && !isDictationCorrect(index) && <b>{blanks[index]}</b>}
                 </span>
               )}
             </span>
           ))}
         </div>
-
-        {/* 3단계 — 갭 분석: 정답 확인 */}
-        <div className="mt-5 flex items-center gap-3 flex-wrap">
-          <button
-            type="button"
-            onClick={handleCheckDictation}
-            className="rounded-full px-6 py-2.5 text-base font-bold text-white transition-transform hover:-translate-y-0.5"
-            style={{ background: theme.gradient, boxShadow: `0 6px 18px ${theme.accent}40` }}
-          >
-            정답 확인
-          </button>
-          {dictationChecked && (
-            <p className="text-sm font-semibold text-[#64748b]">
-              {dictationExercise.blanks.filter((_, i) => isDictationCorrect(i)).length}/{(dictationExercise?.blanks.length ?? 0)} 정답
-            </p>
+        <div className="dc-row">
+          <button type="button" className="dc-btn primary" onClick={handleCheckDictation}>정답 확인</button>
+          {dictationSentences.length > 1 && (
+            <button type="button" className="dc-btn" aria-pressed={showSentences} onClick={() => setShowSentences(s => !s)}><List size={16} />문장별 듣기</button>
           )}
-          {wrongAttempts >= 3 && dictationChecked && dictationExercise.blanks.some((_, i) => !isDictationCorrect(i)) && (
-            <p className="text-xs text-amber-600 font-medium">💡 어려우면 빈칸 옆 전구 아이콘으로 첫 글자 힌트를 확인하세요</p>
-          )}
+          {dictationChecked && <p className="dc-note" aria-live="polite">{blanks.length}개 가운데 <b>{right}</b>개 맞았어요</p>}
         </div>
-      </div>
-    </>
-  );
+        {wrongAttempts >= 3 && dictationChecked && right < blanks.length && (
+          <p className="dc-note">어려우면 빈칸 옆 전구를 눌러 첫 글자를 확인하세요.</p>
+        )}
+      </>
+    );
+  };
 
-  // ── 복습 모드 — 풀 스크립트 + 하이라이트 싱크 + 클릭 점프 + 구간 반복 (4단계) ──
+  // ── 복습 모드 — 전체 스크립트 + 재생 위치 표시 + 문장 반복 + 따라 말하기 녹음 (4단계) ──
   const renderReviewMode = () => (
     <>
-      {/* 풀 스크립트 컨트롤 — 블러 토글 + 번역 토글 + 단어장 사이드바 + 쉐도잉 녹음 + 구간 반복 해제 */}
-      <div className="flex items-center justify-between gap-2 flex-wrap">
-        <div className="flex items-center gap-1.5 flex-wrap">
-          {/* 블러 토글 — 4단계 프레임워크 1단계(무자막 정취) 지원.
-              스크립트를 블러 처리해 오디오에만 집중하게 함. 클릭/재생은 그대로 작동. */}
-          <button
-            type="button"
-            onClick={() => setScriptBlur(s => !s)}
-            className={`flex items-center gap-1 rounded-full px-3 py-1 text-xs font-semibold shadow-sm transition-colors ${
-              scriptBlur ? 'text-white' : 'bg-white text-gray-600 border border-gray-200 hover:bg-gray-50'
-            }`}
-            style={scriptBlur ? { backgroundColor: '#7c3aed' } : undefined}
-            title="스크립트 블러 — 1단계 무자막 정취용. 오디오에만 집중할 때 사용"
-          >
-            {scriptBlur ? (<><EyeOff className="h-3 w-3" /> 블러 중</>) : (<><Eye className="h-3 w-3" /> 블러</>)}
-          </button>
-          {translationSentences.length > 0 && (
-            <button
-              type="button"
-              onClick={() => setShowTranslation(s => !s)}
-              className={`flex items-center gap-1 rounded-full px-3 py-1 text-xs font-semibold shadow-sm transition-colors ${
-                showTranslation ? 'text-white' : 'bg-white text-gray-600 border border-gray-200 hover:bg-gray-50'
-              }`}
-              style={showTranslation ? { backgroundColor: '#2563eb' } : undefined}
-            >
-              <Languages className="h-3 w-3" /> 번역 {showTranslation ? '숨기기' : '보기'}
-            </button>
-          )}
-          {/* 쉐도잉 녹음 — 마이크로 내 음성 녹음 후 비교 */}
-          {!isRecording ? (
-            <button
-              type="button"
-              onClick={startRecording}
-              className="flex items-center gap-1 rounded-full bg-white border border-red-200 px-3 py-1 text-xs font-semibold text-red-500 hover:bg-red-50"
-              title="내 음성 녹음 (쉐도잉)"
-            >
-              <Mic className="h-3 w-3" /> 녹음
-            </button>
-          ) : (
-            <button
-              type="button"
-              onClick={stopRecording}
-              className="flex items-center gap-1 rounded-full bg-red-500 px-3 py-1 text-xs font-bold text-white animate-pulse"
-              title="녹음 중지"
-            >
-              <span className="h-2 w-2 rounded-full bg-white" /> 녹음 중... (탭하여 정지)
-            </button>
-          )}
-          {recordedUrl && !isRecording && (
-            <button
-              type="button"
-              onClick={() => { recordedAudioRef.current?.play(); }}
-              className="flex items-center gap-1 rounded-full bg-green-500 px-3 py-1 text-xs font-semibold text-white hover:bg-green-600"
-              title="녹음 재생"
-            >
-              <Play className="h-3 w-3" /> 내 녹음
-            </button>
-          )}
-          {recordedUrl && !isRecording && (
-            <button
-              type="button"
-              onClick={deleteRecording}
-              className="text-xs text-gray-400 hover:text-red-500"
-              title="녹음 삭제"
-            >
-              <X className="h-3.5 w-3.5" />
-            </button>
-          )}
-        </div>
+      <div className="dc-row">
+        <button type="button" className="dc-btn" aria-pressed={scriptBlur} onClick={() => setScriptBlur(s => !s)}>
+          {scriptBlur ? <EyeOff size={16} /> : <Eye size={16} />}글 가리기
+        </button>
+        {translationSentences.length > 0 && (
+          <button type="button" className="dc-btn" aria-pressed={showTranslation} onClick={() => setShowTranslation(s => !s)}><Languages size={16} />번역</button>
+        )}
+        {isRecording
+          ? <button type="button" className="dc-btn rec" onClick={stopRecording}><Square size={14} />녹음 끝내기</button>
+          : <button type="button" className="dc-btn" onClick={startRecording}><Mic size={16} />따라 말하기 녹음</button>}
+        {recordedUrl && !isRecording && (
+          <>
+            <button type="button" className="dc-btn" onClick={() => { recordedAudioRef.current?.play(); }}><Play size={16} />내 녹음 듣기</button>
+            <button type="button" className="dc-btn icon" onClick={deleteRecording} title="녹음 지우기" aria-label="녹음 지우기"><Trash2 size={16} /></button>
+          </>
+        )}
         {loopSentenceIdx !== null && (
-          <button
-            type="button"
-            onClick={() => updateLoopSentence(null)}
-            className="flex items-center gap-1 rounded-full bg-[#e67e22] px-3 py-1 text-xs font-bold text-white"
-          >
-            <Repeat className="h-3 w-3" /> 반복 중 (문장 {loopSentenceIdx + 1}) ✕
-          </button>
+          <button type="button" className="dc-btn" aria-pressed onClick={() => updateLoopSentence(null)}><Repeat size={16} />{loopSentenceIdx + 1}번 문장 반복 끄기</button>
         )}
       </div>
-      {/* 숨겨진 녹음 재생용 audio 요소 */}
       {recordedUrl && <audio ref={recordedAudioRef} src={recordedUrl} className="hidden" />}
-
-      {/* 풀 스크립트 — 문장별 클릭 가능, 재생 중 하이라이트 + 자동 스크롤.
-          scriptBlur 시 블러 처리 (1단계 무자막 정취). 클릭/재생은 그대로 작동.
-          단어에 마우스를 올리거나 탭하면 뜻 툴팁 표시. */}
-      <div className="flex flex-col md:flex-row gap-3">
-        <div
-          ref={sentenceListRef}
-          className={`rounded-xl border border-[#e5e7eb] bg-white px-4 py-3 space-y-1 max-h-[420px] overflow-y-auto flex-1 min-w-0 transition-all ${scriptBlur ? 'blur-sm' : ''}`}
-        >
-          <p className="text-[11px] font-bold text-gray-400 uppercase tracking-wide mb-2 sticky top-0 bg-white py-1">
-            풀 스크립트 — 문장 클릭 시 해당 부분부터 재생
-          </p>
-          {dictationSentences.length > 0 ? dictationSentences.map((sentence, idx) => {
-            const isActive = activeSentenceIdx === idx;
-            const isLooping = loopSentenceIdx === idx;
-            const translation = showTranslation ? translationSentences[idx] : undefined;
-            return (
-              <div
-                key={idx}
-                data-sentence-idx={idx}
-                className={`flex items-start gap-2 rounded-lg px-3 py-2 transition-colors cursor-pointer ${
-                  isActive
-                    ? 'bg-[#eef4ff] border-l-4 border-[#2563eb]'
-                    : 'hover:bg-gray-50 border-l-4 border-transparent'
-                }`}
-                onClick={() => handleSentenceClick(idx)}
-              >
-                <span className="text-xs font-bold text-gray-400 mt-1 shrink-0 w-5 tabular-nums">{idx + 1}</span>
-                <div className="flex-1 min-w-0">
-                  <span className={`text-base leading-7 transition-colors block ${isActive ? 'text-[#1d4ed8] font-semibold' : 'text-[#1f2937]'}`}>
-                    {renderSentenceWithMeanings(sentence, `full-${idx}`)}
-                  </span>
-                  {translation && (
-                    <span className="text-sm leading-6 text-gray-500 mt-1 block border-l-2 border-blue-100 pl-2">
-                      {translation}
-                    </span>
-                  )}
-                </div>
-                <button
-                  type="button"
-                  onClick={(e) => { e.stopPropagation(); playSentence(idx, true); }}
-                  title={isLooping ? '반복 정지' : '이 문장 무한 반복'}
-                  className={`mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full transition-colors ${
-                    isLooping ? 'text-white' : 'text-gray-300 hover:text-[#e67e22] hover:bg-orange-50'
-                  }`}
-                  style={isLooping ? { backgroundColor: '#e67e22' } : undefined}
-                >
-                  <Repeat className="h-3 w-3" />
-                </button>
-              </div>
-            );
-          }) : (
-            <p className="text-sm text-gray-400 text-center py-8">스크립트가 없습니다.</p>
-          )}
-        </div>
-
-      </div>
+      {renderSentenceList('full', scriptBlur ? ' blur' : '', true)}
     </>
   );
 
@@ -1266,19 +1015,10 @@ export function ReviewAssistantPanel({ section, variant, contentKey, questionTyp
     // "orientation session..." 문장이 노출되어 음성과 다르다는 오해를 유발했음.
     // 이제는 안내 배너만 표시하고 훈련 UI 자체를 렌더하지 않는다.
     if (!dictationExercise) {
-      return (
-        <div className="space-y-3">
-          {renderDictationHeader()}
-          <div className="rounded-xl border border-amber-200 bg-amber-50 px-4 py-4 text-sm text-amber-800">
-            이 문제에는 <b>받아쓰기 스크립트(scriptText)</b>가 등록되어 있지 않아 훈련을 진행할 수 없습니다.
-            <br />
-            CMS에서 해당 리스닝 문제의 스크립트를 입력한 뒤 다시 시도해 주세요.
-          </div>
-        </div>
-      );
+      return <p className="dc-note">이 문제에는 스크립트가 없어서 받아쓰기를 할 수 없어요.</p>;
     }
     return (
-      <div className="space-y-3">
+      <div className="dc-stack">
         {renderDictationHeader()}
         {dictationMode === 'training' ? renderTrainingMode() : renderReviewMode()}
       </div>
@@ -1503,119 +1243,56 @@ export function ReviewAssistantPanel({ section, variant, contentKey, questionTyp
           • 고정(pinned): 화면 중앙 트렌디 모달 팝업 — 헤더 드래그로 이동 + 우하단 핸들로 크기 조절 ── */}
       {activeTab && activeTabMeta && (
         <>
-          {!panelPinned && (
-            <div
-              className="fixed inset-0 z-[84]"
-              style={{ background: 'rgba(15, 23, 42, 0.35)', animation: 'reviewPanelFadeIn 0.2s ease' }}
-              onClick={() => setActiveTab(null)}
-            />
-          )}
+          {!panelPinned && <div className="dc-shade" onClick={() => setActiveTab(null)} />}
           <div
-            className={`fixed bg-white flex flex-col z-[85] ${panelPinned ? 'review-panel-modal' : ''}`}
+            className={`dc-panel ${panelPinned ? 'modal' : 'side'}`}
+            role="dialog"
+            aria-label={activeTabMeta.title}
             style={panelPinned ? {
               top: '50%',
               left: '50%',
               width: panelSize.width,
-              maxWidth: '92vw',
+              maxWidth: '94vw',
               height: panelSize.height,
               maxHeight: '92vh',
-              borderRadius: 24,
-              border: `1px solid ${theme.border}40`,
-              boxShadow: '0 24px 70px rgba(15, 23, 42, 0.28), 0 8px 24px rgba(15, 23, 42, 0.12)',
               transform: `translate(-50%, -50%) translate(${panelPos.x}px, ${panelPos.y}px)`,
-              animation: 'reviewModalPop 0.28s cubic-bezier(0.34, 1.56, 0.64, 1)',
-              overflow: 'hidden',
-            } : {
-              top: 0,
-              right: 0,
-              height: '100%',
-              width: 420,
-              maxWidth: '100vw',
-              boxShadow: '-8px 0 30px rgba(0,0,0,0.15)',
-              animation: 'reviewPanelSlideIn 0.25s ease',
-            }}
+            } : undefined}
           >
-            {/* ── 트렌디 그라데이션 헤더 (고정 모드) — 드래그 핸들 역할 ── */}
-            <div
-              className={`relative flex items-center justify-between px-6 py-4 shrink-0 ${panelPinned ? 'cursor-grab active:cursor-grabbing select-none' : ''}`}
-              onMouseDown={onPanelDragStart}
-              style={panelPinned ? {
-                background: `radial-gradient(120% 140% at 100% 0%, rgba(255,255,255,0.18) 0%, rgba(255,255,255,0) 55%), ${theme.gradient}`,
-                borderBottom: 'none',
-              } : {
-                borderBottom: '1px solid #f1f5f9',
-              }}
-            >
-              <div className="flex items-center gap-1.5 md:gap-3">
-                <div
-                  className={`flex shrink-0 items-center justify-center rounded-2xl text-white shadow-sm ${panelPinned ? 'h-11 w-11' : 'h-9 w-9'}`}
-                  style={panelPinned
-                    ? { background: 'rgba(255,255,255,0.2)', backdropFilter: 'blur(8px)', border: '1px solid rgba(255,255,255,0.3)' }
-                    : { background: theme.gradient }
-                  }
-                >
-                  <activeTabMeta.icon className={panelPinned ? 'h-5 w-5' : 'h-4 w-4'} />
-                </div>
-                <div className="flex flex-col">
-                  <h3
-                    className={`font-bold tracking-tight ${panelPinned ? 'text-xl' : 'text-base'}`}
-                    style={{ color: panelPinned ? '#ffffff' : '#0f172a' }}
-                  >
-                    {activeTabMeta.title}
-                  </h3>
-                  {panelPinned && (
-                    <span className="text-xs font-medium text-white/75 leading-tight mt-0.5">
-                      헤더를 드래그해 이동 · 우하단 핸들로 크기 조절
-                    </span>
-                  )}
-                </div>
-              </div>
-              <div className="flex items-center gap-1.5">
-                {/* 고정 토글 — 핀 클릭 시 중앙 모달 팝업으로 전환 */}
+            {/* 머리줄 — 끌어서 창 이동 (가운데 창일 때) */}
+            <div className="dc-head" onMouseDown={onPanelDragStart}>
+              <h2>{activeTabMeta.title}</h2>
+              <div className="dc-row">
                 <button
                   type="button"
+                  className="dc-btn icon"
                   onClick={() => {
                     setPanelPinned(p => !p);
                     setPanelPos({ x: 0, y: 0 });
                     setPanelSize(getDefaultPanelSize());
                   }}
-                  title={panelPinned ? '고정 해제' : '패널 고정 — 중앙 모달로 띄워 리뷰와 동시에 사용'}
-                  className={`flex items-center gap-1 rounded-full px-3 py-1.5 text-xs font-semibold transition-all ${
-                    panelPinned
-                      ? 'bg-white/20 text-white hover:bg-white/30 backdrop-blur-sm'
-                      : 'border border-gray-200 bg-white text-gray-500 hover:bg-gray-50'
-                  }`}
+                  title={panelPinned ? '오른쪽에 붙이기' : '가운데 창으로 띄우기'}
+                  aria-label={panelPinned ? '오른쪽에 붙이기' : '가운데 창으로 띄우기'}
                 >
-                  {panelPinned ? <PinOff className="h-3.5 w-3.5" /> : <Pin className="h-3.5 w-3.5" />}
-                  {panelPinned ? '고정됨' : '고정'}
+                  {panelPinned ? <PanelRight size={18} /> : <PictureInPicture2 size={18} />}
                 </button>
-                <button
-                  type="button"
-                  onClick={() => { setActiveTab(null); setPanelPinned(false); setPanelPos({ x: 0, y: 0 }); setPanelSize(getDefaultPanelSize()); }}
-                  className={`flex items-center gap-1 rounded-full px-3 py-1.5 text-xs font-semibold transition-all ${
-                    panelPinned
-                      ? 'bg-white/20 text-white hover:bg-white/30 backdrop-blur-sm'
-                      : 'border border-gray-200 bg-white text-gray-500 hover:bg-gray-50'
-                  }`}
-                >
-                  <X className="h-3.5 w-3.5" />
-                  닫기
+                <button type="button" className="dc-btn icon" aria-label="닫기" title="닫기"
+                  onClick={() => { setActiveTab(null); setPanelPinned(false); setPanelPos({ x: 0, y: 0 }); setPanelSize(getDefaultPanelSize()); }}>
+                  <X size={18} />
                 </button>
               </div>
             </div>
-            <div className="flex-1 overflow-y-auto p-6 md:p-7" style={panelPinned ? { background: `linear-gradient(180deg, ${theme.soft}66 0%, #ffffff 220px)` } : undefined}>
+            <div className="dc-body">
               {renderActiveTab()}
             </div>
             {/* ── 리사이즈 핸들 (우하단) — 고정 모드에서만 노출 ── */}
             {panelPinned && (
               <div
                 onMouseDown={onPanelResizeStart}
-                className="absolute bottom-1.5 right-1.5 w-5 h-5 cursor-nwse-resize z-[86] group"
+                className="dc-grip"
                 title="드래그해서 크기 조절"
               >
                 <svg
                   width="20" height="20" viewBox="0 0 20 20" fill="none"
-                  className="text-gray-300 group-hover:text-gray-400 transition-colors"
                 >
                   <circle cx="16" cy="4" r="1.3" fill="currentColor" />
                   <circle cx="16" cy="10" r="1.3" fill="currentColor" />
@@ -1627,24 +1304,6 @@ export function ReviewAssistantPanel({ section, variant, contentKey, questionTyp
               </div>
             )}
           </div>
-          <style>{`
-            @keyframes reviewPanelSlideIn {
-              from { transform: translateX(100%); }
-              to { transform: translateX(0); }
-            }
-            @keyframes reviewPanelFadeIn {
-              from { opacity: 0; }
-              to { opacity: 1; }
-            }
-            @keyframes reviewModalPop {
-              0% { opacity: 0; transform: translate(-50%, -50%) scale(0.92); }
-              100% { opacity: 1; transform: translate(-50%, -50%) scale(1); }
-            }
-            .review-panel-modal {
-              backdrop-filter: blur(20px);
-              -webkit-backdrop-filter: blur(20px);
-            }
-          `}</style>
         </>
       )}
     </div>
