@@ -70,8 +70,15 @@ function buildQuestionContext(questionData: any, contextLabel?: string): string 
   push('선택지', q.options || q.choices || q.answers || q.answerOptions);
   push('정답', q.correctAnswer || q.answer || q.correctAnswers || q.correct_answer);
   push('빈칸 정답', q.blanks);
-  push('해설', q.explanation || q.analysisNote);
-  push('번역 노트', q.translationNote);
+  push('학생이 고른 답', q.userAnswer);
+  push('해설', q.explanation);
+  // 복습 화면에 미리 채워 둔 해설 · 분석 (review-notes) — 튜터도 같은 내용을 바탕으로 답한다
+  push('정답 이유', q.aiReason);
+  push('선택지별 판단', q.aiChoices);
+  push('근거 문장 구조', q.aiStructure);
+  push('근거·분석 메모', q.analysisNote);
+  push('강의 구조', q.organization);
+  push('전문해석', q.translationNote);
   push('어휘 노트', q.vocabularyNote);
   push('오디오 스크립트', q.audioText || q.transcript || q.scriptText || q.audio_text);
   push('지문 제목', q.passageTitle || q.interstitialTitle);

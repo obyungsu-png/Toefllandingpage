@@ -205,7 +205,7 @@ export function TpoReview({ test, title, bank, initialSection, onExit }: TpoRevi
         </>} />
       <ToeflAiWidget position="right" zIndex={86} showFab={false} open={tutorOpen} onOpenChange={setTutorOpen} pinnable initialQuestion={ask}
         contextLabel={`${it.section} · ${it.type}`} suggestedQuestions={tutorQuestionsFor(it.section, it.type)}
-        questionData={{ ...it.q, passageText: it.passageText, scriptText: it.scriptText, userAnswer: rec.pick != null ? it.options[rec.pick] : rec.text }} />
+        questionData={{ ...applyNotes(it, notes).q, passageText: it.passageText, scriptText: it.scriptText, userAnswer: rec.pick != null ? it.options[rec.pick] : rec.text }} />
 
       {tab && (
         <Modal title={{ exp: `${it.label}번 해설`, ana: `${it.label}번 분석`, voc: `${it.label}번 단어`, book: `${sec.name} 단어장`, reset: `${sec.name} 다시 풀기` }[tab]} onClose={() => setTab(null)}>

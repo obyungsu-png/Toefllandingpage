@@ -151,7 +151,7 @@ export function BankPractice({ meta, startAt, before, total, onPrev, onNext, onD
       </div>
       <ToeflAiWidget position="right" zIndex={86} showFab={false} open={tutor} onOpenChange={setTutor} pinnable initialQuestion={ask}
         contextLabel={`${it.section} · ${it.type}`} suggestedQuestions={tutorQuestionsFor(it.section, it.type)}
-        questionData={{ ...it.q, passageText: it.passageText, scriptText: it.scriptText, userAnswer: rec.pick != null ? it.options[rec.pick] : rec.text }} />
+        questionData={{ ...applyNotes(it, notes).q, passageText: it.passageText, scriptText: it.scriptText, userAnswer: rec.pick != null ? it.options[rec.pick] : rec.text }} />
       {tool && (
         <Modal title={`${it.label}번 ${TOOLS.find(t => t[0] === tool)![1]}`} onClose={() => setTool(null)}>
           {tool === 'voc' ? <Words list={vocabOf(items.filter(x => x.group === it.group).map(x => applyNotes(x, notes)))} reading={it.section === 'Reading'} />
