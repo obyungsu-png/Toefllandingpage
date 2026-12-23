@@ -178,10 +178,11 @@ function AvatarGallery({ selectedUrl, onSelect, sizeClass = 'w-9 h-9' }: {
 // — 사용자가 이미지를 업로드하지 않으면 이 기본 이미지가 자동 적용됨
 const DEFAULT_INTERVIEW_IMAGE = '/listening-images/interview-default.png';
 
-/** 인터뷰 문제에서 고를 수 있는 사진. 앞의 두 장은 사이트에 함께 들어 있고, 관리자가 + 로 더 넣을 수 있다 */
+/** 인터뷰 문제에서 고를 수 있는 사진. 아래 사진은 사이트에 함께 들어 있고, 관리자가 + 로 더 넣을 수 있다 */
 const BUILTIN_INTERVIEW_PHOTOS = [
   { url: DEFAULT_INTERVIEW_IMAGE, label: '기본 사진' },
   { url: '/interview-photos/dining-researcher.webp', label: '연구원 (흰 셔츠)' },
+  { url: '/interview-photos/music-researcher.webp', label: '연구원 (회색 셔츠)' },
 ];
 const INTERVIEW_PHOTO_LOCAL_KEY = 'interview_photo_gallery';
 const INTERVIEW_PHOTO_KV_KEY = 'interview-photo-gallery';

@@ -13,6 +13,7 @@ import { useTestProgress } from '../hooks/useTestProgress';
 import { TestProgressRestoreModal } from './TestProgressRestoreModal';
 import { TPOQuestion, TPOTest } from './ContentManagement';
 import { hideMobileBrowserChrome, isMobileViewport } from '../utils/fullscreen';
+import { withBuiltinPictures } from './bank/builtinPictures';
 
 // ============================================================================
 // Speaking Section - All Screens Wrapper (dynamic question counts)
@@ -70,7 +71,7 @@ export function SpeakingSectionWrapper({
 
   // Group questions by type (canonical order: Repeat → Interview).
   const repeatQuestions = useMemo(() => {
-    return questions
+    const list = questions
       .filter((q) => {
         const t = (q.questionType || '').toLowerCase();
         return (
@@ -82,15 +83,18 @@ export function SpeakingSectionWrapper({
         );
       })
       .sort(byNum);
+    // 사진이 저장되지 않은 문제는 사이트에 함께 넣어 둔 사진을 붙인다
+    return withBuiltinPictures(list);
   }, [questions]);
 
   const interviewQuestions = useMemo(() => {
-    return questions
+    const list = questions
       .filter((q) => {
         const t = (q.questionType || '').toLowerCase();
         return t.includes('take an interview') || t.includes('interview') || t.includes('integrated');
       })
       .sort(byNum);
+    return withBuiltinPictures(list);
   }, [questions]);
 
   // Dynamic screen list — each question gets its own key (actual questionNumber).

@@ -7,7 +7,7 @@ import { supabase } from '../../utils/supabase/client';
 import { idbCacheGet, idbCacheSet } from '../../utils/listCache';
 import type { TPOTest } from '../ContentManagement';
 import { buildReview, type ReviewItem, type SectionName } from '../review/reviewModel';
-import { builtinPicture } from './builtinPictures';
+import { withBuiltinPictures } from './builtinPictures';
 
 const TABLE = 'kv_store_e46cd33a';
 
@@ -64,10 +64,12 @@ export const makeId = (m: Pick<BankMeta, 'section' | 'type' | 'date' | 'title'>)
 export function itemsOf(set: Omit<BankSet, 'meta'> & { meta: Pick<BankMeta, 'section' | 'id'> }): ReviewItem[] {
   // 상황 문장은 보통 첫 문제에만 적는다
   const context = set.meta.section === 'Speaking' ? set.context || set.questions.find(q => q.context)?.context : undefined;
-  const questions = set.questions.map(q => ({
+  // 사진이 저장되지 않은 스피킹 묶음은 사이트에 함께 넣어 둔 사진을 붙인다
+  const stored = set.meta.section === 'Speaking' && !set.imageUrl ? withBuiltinPictures(set.questions, context) : set.questions;
+  const questions = stored.map(q => ({
     ...q,
     audioUrl: q.audioUrl || q.passageAudioUrl || (set.meta.section === 'Listening' ? set.audioUrl : undefined),
-    imageUrl: q.imageUrl || q.passageImageUrl || set.imageUrl || builtinPicture(q, q.context || context),
+    imageUrl: q.imageUrl || q.passageImageUrl || set.imageUrl,
     context: q.context || context,
   }));
   const test = { sections: [{ sectionType: set.meta.section, questions }] } as unknown as TPOTest;
