@@ -1,4 +1,5 @@
-import React, { useState, useEffect, useRef, lazy, Suspense } from 'react';
+import React, { useState, useEffect, useRef, Suspense } from 'react';
+import { lazy } from '../utils/loadChunk';
 import { BookOpen, Headphones, MessageSquare, FileText, Mic, Target, BarChart3, X, Volume2, Pause, Play, Check, ChevronRight, Loader2, Lock as LockIcon } from 'lucide-react';
 import { Button } from './ui/button';
 import { Card } from './ui/card';

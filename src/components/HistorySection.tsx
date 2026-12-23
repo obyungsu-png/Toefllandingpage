@@ -1,4 +1,5 @@
-import { lazy, Suspense, useState, useEffect, useMemo } from 'react';
+import { lazy } from '../utils/loadChunk';
+import { Suspense, useState, useEffect, useMemo } from 'react';
 import { BarChart3, Clock, CheckCircle, XCircle, RotateCcw, ChevronRight, Calendar, Share2, Settings, TrendingUp, ChevronDown, BookOpen, Star, ChevronLeft, CheckCircle2, Flame, Eye, MessageCircle, PanelRightOpen, PanelRightClose, User, Trash2 } from 'lucide-react';
 import { Button } from './ui/button';
 import { ShareSettings, ShareConfig } from './ShareSettings';

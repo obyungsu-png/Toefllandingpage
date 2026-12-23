@@ -1,4 +1,5 @@
-import { lazy, Suspense, useState } from 'react';
+import { lazy } from '../utils/loadChunk';
+import { Suspense, useState } from 'react';
 import { Button } from './ui/button';
 import { Upload, FileText, Music, Image as ImageIcon, FileCheck, Trash2, Settings, BookOpen, Book, Users, ChevronDown, ChevronRight, Edit, Megaphone, Film, FolderOpen } from 'lucide-react';
 // motion removed - using CSS animations

@@ -1,5 +1,6 @@
-import React, { lazy, Suspense, startTransition, useState, useEffect, useRef } from 'react';
+import React, { Suspense, startTransition, useState, useEffect, useRef } from 'react';
 import { HashRouter, useLocation, useNavigate } from 'react-router';
+import { lazy } from './utils/loadChunk';
 import imgLogoPng from "figma:asset/8789442c63cae6ce8bee2e41980635b315e3d0a1.png";
 import imgImage from "figma:asset/b015191727695c9e8bd91edeb4f1203bfd9cbbf0.png";
 import newBannerImage from 'figma:asset/db57c3312386f02546e87bd69c52bd7c8ccf17e0.png';
@@ -45,10 +46,12 @@ const importToeflTest = () => import('./components/ToeflTestScreen');
 
 /** 시험 흐름에서 마운트되는 lazy 청크를 모두 미리 로드 (Suspense 조기 발동 방지) */
 function preloadTestFlowChunks() {
-  importListeningM1(); importListeningM2();
-  importWritingWrapper(); importSpeakingWrapper();
-  importEndListening(); importEndWriting(); importEndSpeaking();
-  importFinalResult(); importReadingSection(); importToeflTest();
+  // 미리 받기는 실패해도 조용히 넘어간다. 실제로 열 때 lazy 가 다시 시도한다.
+  for (const load of [
+    importListeningM1, importListeningM2, importWritingWrapper, importSpeakingWrapper,
+    importEndListening, importEndWriting, importEndSpeaking,
+    importFinalResult, importReadingSection, importToeflTest,
+  ]) load().catch(() => {});
 }
 
 const ListeningM1Wrapper = lazy(() => importListeningM1().then(m => ({ default: m.ListeningM1Wrapper })));

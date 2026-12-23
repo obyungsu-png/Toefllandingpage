@@ -4,6 +4,7 @@
  * 배치는 HSK2 사이트의 [복습용] 화면을 따랐다. 푼 기록과 필기는 이 브라우저에 저장된다.
  */
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import { loadChunk } from '../../utils/loadChunk';
 import { ArrowLeft, ArrowRight, BookOpen, ChevronDown, FileText, Lightbulb, Moon, Pen, RotateCcw, Sun, X } from 'lucide-react';
 import type { TPOTest } from '../ContentManagement';
 import { ReviewAssistantPanel } from '../ReviewAssistantPanel';
@@ -115,7 +116,7 @@ export function TpoReview({ test, title, bank, initialSection, onExit, training 
 
   const savePdf = async (mode: 'standard' | 'annotated', section?: SectionName) => {
     setPdfOpen(false);
-    const { generateTestPdf } = await import('../../utils/generateTestPdf');
+    const { generateTestPdf } = await loadChunk(() => import('../../utils/generateTestPdf'));
     const tidy = { ...test, sections: test.sections.map(s => ({ ...s, sectionType: sections.find(x => x.name.toLowerCase() === s.sectionType.toLowerCase())?.name || s.sectionType })) };
     generateTestPdf(tidy, mode, section).catch(() => { /* 안내는 generateTestPdf 가 띄운다 */ });
   };

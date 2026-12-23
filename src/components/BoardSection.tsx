@@ -7,7 +7,8 @@
  *
  * 관리자(isAdmin=true) 는 답변 작성/수정/삭제, 글 숨김/노출 토글이 가능.
  */
-import { useEffect, useMemo, useState, lazy, Suspense } from 'react';
+import { useEffect, useMemo, useState, Suspense } from 'react';
+import { lazy } from '../utils/loadChunk';
 import {
   MessageSquare, FolderOpen, Loader2, Plus, Pencil, Trash2, X, Save,
   CheckCircle2, Clock, ExternalLink, EyeOff, RefreshCw, Search,
