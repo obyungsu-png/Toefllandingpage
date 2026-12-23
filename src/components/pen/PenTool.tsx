@@ -5,10 +5,8 @@
  * 필기는 바로 옆 글에 붙어 있어 스크롤하거나 화면 폭이 바뀌어도 같은 글을 따라간다.
  * 필기와 형광펜은 이 컴퓨터(localStorage)에만 저장된다.
  */
-import { useCallback, useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore, type ReactNode, type RefObject } from 'react';
-import { createPortal } from 'react-dom';
+import { useCallback, useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore, type ReactNode } from 'react';
 import { hlSupported, type TextMark } from './textHighlight';
-import { TextHighlighter } from './TextHighlighter';
 import './penTool.css';
 
 /** 필기가 붙어 있는 글: f 글 앞부분, n 같은 글 가운데 몇 번째, x·y·w·h 쓸 때의 자리(캔버스 기준) */
@@ -63,28 +61,6 @@ export function useInkHistory(strokes: PenStroke[], save: (next: PenStroke[], wi
   }, [strokes, save]);
   return { commit, undo: () => step(past, future), redo: () => step(future, past), canUndo: past.current.length > 0, canRedo: future.current.length > 0 };
 }
-
-/** 화면 확대/축소와 상관없이 같은 크기로 오른쪽 아래에 붙인다 (보조자료와 같은 방식) */
-function usePinnedFab(ref: RefObject<HTMLElement | null>) {
-  useLayoutEffect(() => {
-    const fab = ref.current; if (!fab) return;
-    const vv = window.visualViewport, dpr0 = window.devicePixelRatio || 1, M = 14;
-    const place = () => {
-      const z = (vv ? vv.scale : 1) * ((window.devicePixelRatio || 1) / dpr0), k = 1 / z;
-      fab.style.transform = `scale(${k})`;
-      if (!vv) return;
-      const w = fab.offsetWidth, h = fab.offsetHeight;
-      fab.style.right = 'auto'; fab.style.bottom = 'auto';
-      fab.style.left = `${vv.offsetLeft + vv.width - M * k - w}px`;
-      fab.style.top = `${vv.offsetTop + vv.height - M * k - h}px`;
-    };
-    vv?.addEventListener('resize', place); vv?.addEventListener('scroll', place);
-    window.addEventListener('resize', place);
-    place();
-    return () => { vv?.removeEventListener('resize', place); vv?.removeEventListener('scroll', place); window.removeEventListener('resize', place); };
-  }, [ref]);
-}
-
 
 /* ===== 도구막대 ===== */
 const Svg = ({ children }: { children: ReactNode }) => <svg viewBox="0 0 24 24" aria-hidden="true">{children}</svg>;
@@ -455,53 +431,3 @@ export function PenCanvas({ strokes, onCommit, getRoot, fill = false, base }: {
   return <canvas ref={cv} className={`pt-ink${fill ? ' pt-fill' : ''}${on ? ` pt-on${tool === 'eraser' ? ' pt-erase' : ''}` : ''}`} aria-hidden="true"
     onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up} />;
 }
-
-/* ===== 이 컴퓨터에 저장 (localStorage) ===== */
-export const loadInk = (key: string): Record<string, PenPage> => { try { return JSON.parse(localStorage.getItem(key) || '') || {}; } catch { return {}; } };
-export const saveInk = (key: string, all: Record<string, PenPage>) => {
-  try { if (Object.keys(all).length) localStorage.setItem(key, JSON.stringify(all)); else localStorage.removeItem(key); }
-  catch { /* 저장 공간이 가득 차면 이번 화면에서만 유지 */ }
-};
-
-const appRoot = () => document.getElementById('root');
-
-/**
- * 시험 화면용 펜: 화면 전체 캔버스 + 오른쪽 아래 버튼 + 도구막대.
- * 필기는 storageKey(시험 하나) 안에 pageKey(화면 하나)별로 이 컴퓨터에 저장되고, 그 화면으로 돌아오면 다시 보인다.
- */
-export function PenTool({ storageKey, pageKey }: { storageKey: string; pageKey: string }) {
-  const [open, setOpen] = useState(false);
-  const { tool } = usePenStyle();
-  usePenHost(open);
-  const nav = useRef<HTMLElement>(null);
-  usePinnedFab(nav);
-  const [all, setAll] = useState<Record<string, PenPage>>(() => loadInk(storageKey));
-  const loaded = useRef(storageKey);
-  useEffect(() => { if (loaded.current !== storageKey) { loaded.current = storageKey; setAll(loadInk(storageKey)); } }, [storageKey]);
-  useEffect(() => { if (loaded.current === storageKey) saveInk(storageKey, all); }, [storageKey, all]);
-
-  const page = all[pageKey];
-  const strokes = page?.strokes || NONE;
-  const patch = useCallback((p: Partial<PenPage>, width?: number) => setAll(a => {
-    const n = { ...a }, next = { width: a[pageKey]?.width || width || window.innerWidth, strokes: a[pageKey]?.strokes || [], hl: a[pageKey]?.hl, ...p };
-    if (next.strokes.length || next.hl?.length) n[pageKey] = next; else delete n[pageKey];
-    return n;
-  }), [pageKey]);
-  const save = useCallback((next: PenStroke[], width?: number) => patch({ strokes: next }, width), [patch]);
-  const { commit, ...history } = useInkHistory(strokes, save, `${storageKey}|${pageKey}`);
-  const live = !open && tool !== 'none';
-
-  return createPortal(
-    <>
-      <PenCanvas strokes={strokes} base={page?.width} getRoot={appRoot} onCommit={commit} />
-      <TextHighlighter marks={page?.hl} getRoot={appRoot} onChange={hl => patch({ hl })} />
-      <nav ref={nav} className="pt-fab pt-scope" aria-label="학습 도구">
-        <button type="button" className={`pt-tab${live ? ' pt-live' : ''}`} aria-pressed={open} title={live ? '필기 기능 켜짐 · 누르면 도구막대 열기' : '펜으로 필기'} onClick={() => setOpen(o => !o)}><span className="pt-ic">✏️</span>펜</button>
-        {open && <PenBar canUndo={history.canUndo} canRedo={history.canRedo} onUndo={history.undo} onRedo={history.redo} onClose={() => setOpen(false)}
-          onClear={() => { if (strokes.length) commit([]); }} onClearHl={() => patch({ hl: undefined })} />}
-      </nav>
-    </>,
-    document.body,
-  );
-}
-const NONE: PenStroke[] = [];
