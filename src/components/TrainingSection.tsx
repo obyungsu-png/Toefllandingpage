@@ -13,6 +13,7 @@ import { loadTrainingLog, saveTrainingLog, type TrainingLog } from '../utils/tra
 import type { BankAccess } from './bank/BankPage';
 import type { SectionName } from './review/reviewModel';
 import { loadType } from './bank/bankStore';
+import { withBuiltinPictures } from './bank/builtinPictures';
 import { bankTypeOf, dropRepeats, renumber, sample, sampleFirst, shareAudio, solvedKey, toTraining, type TrainingQuestion } from './bank/bankTraining';
 
 // ============================================================================
@@ -313,7 +314,8 @@ export function TrainingSection({
     const from = new Map<TPOQuestion, string>();
     const fromTests = getFilteredTests().flatMap(test => {
       const questions = (test.sections.find(s => s.sectionType === selectedSubject)?.questions || []).filter(q => matchesTrainingQuestionType(q, typeName));
-      const ready = selectedSubject === 'Listening' ? shareAudio(questions) : questions;
+      // 여러 시험의 문제를 섞기 전에 시험별로 사진을 붙여야 목소리와 맞는다
+      const ready = selectedSubject === 'Listening' ? shareAudio(questions) : selectedSubject === 'Speaking' ? withBuiltinPictures(questions) : questions;
       for (const q of ready) from.set(q, `tpo:${test.testNumber}`);
       return ready;
     });

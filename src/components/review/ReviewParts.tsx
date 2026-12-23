@@ -187,8 +187,9 @@ export function Material({ it, rec, set, testId, passageKey }: { it: ReviewItem;
   if (it.kind === 'speak') return (
     <>
       {q.context && <p className="tr-context">{q.context}</p>}
-      {q.videoUrl ? <video key={q.videoUrl} className="tr-video" src={q.videoUrl} controls playsInline preload="metadata" /> : it.imageUrl && <img className="tr-photo" src={it.imageUrl} alt="" />}
-      {!q.videoUrl && (it.audioUrl ? <Player key={it.audioUrl} url={it.audioUrl} label="문제 듣기" /> : <p className="tr-note">이 문제에는 음원이 없어요.</p>)}
+      {/* 진행자 영상이 있어도 사진이 있으면 다른 시험과 똑같이 사진과 [문제 듣기]로 보이고, 소리는 영상에서 낸다 */}
+      {it.imageUrl ? <img className="tr-photo" src={it.imageUrl} alt="" /> : q.videoUrl && <video key={q.videoUrl} className="tr-video" src={q.videoUrl} controls playsInline preload="metadata" />}
+      {(it.imageUrl || !q.videoUrl) && (it.audioUrl || q.videoUrl ? <Player key={it.audioUrl || q.videoUrl} url={it.audioUrl || q.videoUrl} label="문제 듣기" /> : <p className="tr-note">이 문제에는 음원이 없어요.</p>)}
       {rec.done ? said && <Script text={said} /> : <p className="tr-note">[예시 답안 보기]를 누르면 문장이 나와요.</p>}
     </>
   );
