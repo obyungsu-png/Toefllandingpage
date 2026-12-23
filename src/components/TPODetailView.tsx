@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, type ReactNode } from 'react';
 import { Button } from './ui/button';
 import { ArrowLeft, Plus, Eye, Edit, Trash2, FileText, BookOpen, Book, Filter, AlertCircle, Headphones, Mic, PenTool } from 'lucide-react';
 import type { TPOQuestion, TPOSection } from './ContentManagement';
@@ -11,6 +11,8 @@ interface TPODetailViewProps {
   displayNumber?: number;
   sections: TPOSection[];
   onBack: () => void;
+  /** Speaking 탭의 문제 목록 위에 보여 줄 것 (인터뷰 사진 모음) */
+  speakingPanel?: ReactNode;
   onAddQuestion: (section: 'Reading' | 'Listening' | 'Speaking' | 'Writing') => void;
   onEditQuestion: (question: TPOQuestion) => void;
   onDeleteQuestion: (questionId: string) => void;
@@ -23,6 +25,7 @@ export function TPODetailView({
   displayNumber,
   sections,
   onBack,
+  speakingPanel,
   onAddQuestion,
   onEditQuestion,
   onDeleteQuestion,
@@ -235,6 +238,8 @@ export function TPODetailView({
           </div>
         </div>
       )}
+
+      {selectedSection === 'Speaking' && speakingPanel}
 
       {/* Questions List */}
       {filteredQuestions.length === 0 && (

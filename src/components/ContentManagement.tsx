@@ -479,7 +479,6 @@ export function ContentManagement({ tests: testsProp, tpoTests, onAddTest, onUpd
   const [showUploadForm, setShowUploadForm] = useState(false);
   const [showBulkUploadForm, setShowBulkUploadForm] = useState(false);
   const [showAudioSplitter, setShowAudioSplitter] = useState(false);
-  const [showInterviewPhotos, setShowInterviewPhotos] = useState(false);
   const [showMediaMatcher, setShowMediaMatcher] = useState(false);
   const [showVocabExtractor, setShowVocabExtractor] = useState(false);
   const [editingTest, setEditingTest] = useState<TPOTest | null>(null);
@@ -790,22 +789,25 @@ export function ContentManagement({ tests: testsProp, tpoTests, onAddTest, onUpd
     return stats;
   };
 
+  /** 스피킹 Take an Interview 사진 모음 — TPO 상세의 Speaking 탭과 Classic 의 Speaking 화면에 나온다 */
+  const interviewPhotos = (
+    <div className="p-4 bg-rose-50 border border-rose-200 rounded-xl">
+      <h3 className="text-base font-bold text-gray-900">Take an Interview 사진</h3>
+      <p className="text-sm text-gray-600 mb-3">여기에 올린 사진은 모든 TPO의 인터뷰 문제에서 고를 수 있어요.</p>
+      <InterviewPhotoGallery upload={uploadInterviewPhoto} />
+    </div>
+  );
+
   return (
     <div className="space-y-4 md:space-y-6">
       {/* Header with View Toggle */}
       <div className="bg-gradient-to-r from-[#2d7a7c] to-[#1e6b73] rounded-lg p-4 md:p-6 text-white">
-        <div className="flex flex-wrap items-center justify-between gap-3 mb-2">
+        <div className="flex items-center justify-between mb-2">
           <div>
             <h2 className="text-xl md:text-2xl mb-1">Content Management System</h2>
             <p className="text-white/90 text-sm md:text-base">Upload and manage TPO and Test content</p>
           </div>
           
-          <div className="flex flex-wrap items-center gap-2">
-          <button type="button" aria-expanded={showInterviewPhotos} onClick={() => setShowInterviewPhotos(!showInterviewPhotos)}
-            className={`px-3 md:px-4 py-3 rounded-lg text-sm font-medium flex items-center gap-2 ${showInterviewPhotos ? 'bg-white text-[#2d7a7c]' : 'bg-white/10 text-white hover:bg-white/20'}`}>
-            <ImageIcon className="w-4 h-4" />
-            인터뷰 사진
-          </button>
           {/* View Mode Toggle */}
           <div className="flex gap-2 bg-white/10 rounded-lg p-1">
             <button
@@ -831,18 +833,8 @@ export function ContentManagement({ tests: testsProp, tpoTests, onAddTest, onUpd
               <span className="hidden md:inline">Classic</span>
             </button>
           </div>
-          </div>
         </div>
       </div>
-
-      {/* 스피킹 Take an Interview 사진 모음 */}
-      {showInterviewPhotos && (
-        <div className="p-4 bg-rose-50 border border-rose-200 rounded-xl">
-          <h3 className="text-base font-bold text-gray-900">스피킹 Take an Interview 사진</h3>
-          <p className="text-sm text-gray-600 mb-3">여기에 올린 사진은 모든 TPO의 인터뷰 문제에서 고를 수 있어요.</p>
-          <InterviewPhotoGallery upload={uploadInterviewPhoto} />
-        </div>
-      )}
 
       {/* Overview Mode */}
       {viewMode === 'overview' && (
@@ -867,6 +859,7 @@ export function ContentManagement({ tests: testsProp, tpoTests, onAddTest, onUpd
           displayNumber={selectedDisplayNumber}
           sections={tests.find(t => t.testType === activeTestType && t.testNumber === selectedTestNumber)?.sections || []}
           onBack={() => setViewMode('overview')}
+          speakingPanel={interviewPhotos}
           onAddQuestion={(section) => {
             setSelectedSection(section);
             setViewMode('edit');
@@ -1327,6 +1320,8 @@ export function ContentManagement({ tests: testsProp, tpoTests, onAddTest, onUpd
           </div>
         )}
       </>
+
+      {selectedSection === 'Speaking' && !showUploadForm && !editingQuestion && interviewPhotos}
 
       {/* Upload Form */}
       <>
