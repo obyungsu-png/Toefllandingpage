@@ -2661,7 +2661,6 @@ function QuestionUploadForm({ testType, testNumber, displayNumber, section, ques
                   {
                     category: '🎙 Listen and Response (1인)',
                     images: [
-                      { url: '/listening-images/woman-navy-cardigan.png', label: '여성 네이비' },
                       { url: '/listening-images/man-green-polo.png', label: '남성 그린' },
                       { url: '/listening-images/woman-green-polo.png', label: '여성 그린' },
                       { url: '/listening-images/man-burgundy-turtleneck.png', label: '남성 버건디' },
@@ -2681,7 +2680,6 @@ function QuestionUploadForm({ testType, testNumber, displayNumber, section, ques
                     images: [
                       { url: '/listening-images/man-pink-shirt-2.png', label: '남성 핑크2' },
                       { url: '/listening-images/woman-purple-scarf.png', label: '여성 보라' },
-                      { url: '/listening-images/woman-navy-cardigan.png', label: '여성 네이비' },
                       { url: '/listening-images/man-green-polo.png', label: '남성 그린' },
                       { url: '/listening-images/woman-green-polo.png', label: '여성 그린' },
                       { url: '/listening-images/man-burgundy-turtleneck.png', label: '남성 버건디' },
@@ -4413,7 +4411,6 @@ function QuestionEditForm({ testType, testNumber, displayNumber, section, questi
               {(() => {
                 const baseGallery = [
                   { category: '🎙 Listen and Response (1인)', images: [
-                    { url: '/listening-images/woman-navy-cardigan.png', label: '여성 네이비' },
                     { url: '/listening-images/man-green-polo.png', label: '남성 그린' },
                     { url: '/listening-images/woman-green-polo.png', label: '여성 그린' },
                     { url: '/listening-images/man-burgundy-turtleneck.png', label: '남성 버건디' },
@@ -4427,7 +4424,6 @@ function QuestionEditForm({ testType, testNumber, displayNumber, section, questi
                   { category: '📢 Announcement', images: [
                     { url: '/listening-images/man-pink-shirt-2.png', label: '남성 핑크2' },
                     { url: '/listening-images/woman-purple-scarf.png', label: '여성 보라' },
-                    { url: '/listening-images/woman-navy-cardigan.png', label: '여성 네이비' },
                     { url: '/listening-images/man-green-polo.png', label: '남성 그린' },
                     { url: '/listening-images/woman-green-polo.png', label: '여성 그린' },
                     { url: '/listening-images/man-burgundy-turtleneck.png', label: '남성 버건디' },

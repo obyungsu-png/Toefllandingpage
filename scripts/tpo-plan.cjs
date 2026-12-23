@@ -12,7 +12,7 @@ const SPEAKERS = require('./conversation-speakers.json');
 const STORE = 'https://rpxmiyieukfuyhldqdto.supabase.co/storage/v1/object/public/listening-images/';
 const urlOf = (f) => (f.startsWith(MIRROR) || /^\d/.test(f) ? STORE + f : `/listening-images/${f}`);
 const POOL = {
-  woman: ['woman-navy-cardigan.png', '1785799045483-2hye3ahh0i3.jpg', '1785661823247-nep33geiyb7.jpg', 'woman-green-polo.png', '1785799673530-ngxvf0q0ajj.jpg', 'woman-purple-scarf.png', '1785799062825-zr74s16z3gb.jpg', '1785661807833-fwiwlfl2dd.jpg'],
+  woman: ['woman-navy-cardigan-2.png', '1785799045483-2hye3ahh0i3.jpg', '1785661823247-nep33geiyb7.jpg', 'woman-green-polo.png', '1785799673530-ngxvf0q0ajj.jpg', 'woman-purple-scarf.png', '1785799062825-zr74s16z3gb.jpg', '1785661807833-fwiwlfl2dd.jpg'],
   man: ['man-pink-shirt.png', '1785799181291-ggo3gvrzu0a.jpg', 'man-burgundy-turtleneck.png', '1785799032346-3vfwztwbdmh.jpg', 'man-green-polo.png', '1785799077705-x1ks8u6dq2.jpg'],
   pair: ['two-people-conversation-1.png', 'two-people-conversation-2.png', '1785799133944-v127liflac.jpg', '1785799114052-0ew3ggotoolv.jpg', '1785799101536-na7xju6tadn.jpg'],
 };
