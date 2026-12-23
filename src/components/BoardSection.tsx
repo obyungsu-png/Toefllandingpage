@@ -1,16 +1,17 @@
 /**
  * BoardSection.tsx — Board 탭 (History 옆)
  * -----------------------------------------------------------------------------
- * 두 가지 서브 섹션:
+ * 세 가지 서브 섹션:
  *   1) Q&A      : 학생이 질문을 올리고 선생님(관리자)이 답변하는 게시판
- *   2) Materials: 학원 공식 학습 자료방 (기존 StudyMaterialsRoom 재사용)
+ *   2) PDF      : TPO 시험지 · 단어 시험지 내려받기
+ *   3) Materials: 학원 공식 학습 자료방 (기존 StudyMaterialsRoom 재사용)
  *
  * 관리자(isAdmin=true) 는 답변 작성/수정/삭제, 글 숨김/노출 토글이 가능.
  */
 import { useEffect, useMemo, useState, Suspense } from 'react';
 import { lazy } from '../utils/loadChunk';
 import {
-  MessageSquare, FolderOpen, Loader2, Plus, Pencil, Trash2, X, Save,
+  MessageSquare, FolderOpen, FileText, Loader2, Plus, Pencil, Trash2, X, Save,
   CheckCircle2, Clock, ExternalLink, EyeOff, RefreshCw, Search,
 } from 'lucide-react';
 import {
@@ -21,9 +22,14 @@ import {
   buildQuestionKey, parseQuestionKey, formatQuestionLabel,
   type QuestionFamily, type QuestionSection,
 } from '../utils/questionKey';
+import type { TpoPdfRoomProps } from './TpoPdfRoom';
 
 const StudyMaterialsRoom = lazy(() =>
   import('./StudyMaterialsRoom').then(m => ({ default: m.StudyMaterialsRoom }))
+);
+
+const TpoPdfRoom = lazy(() =>
+  import('./TpoPdfRoom').then(m => ({ default: m.TpoPdfRoom }))
 );
 
 interface BoardSectionProps {
@@ -34,9 +40,11 @@ interface BoardSectionProps {
   onRequestLogin?: () => void;
   /** 관리자 비밀번호 창 열기 (자료방) */
   onAdmin?: () => void;
+  /** PDF 탭에 쓰는 TPO 목록과 이용 권한 검사 */
+  pdf: Omit<TpoPdfRoomProps, 'themeColor'>;
 }
 
-type SubTab = 'qa' | 'materials';
+type SubTab = 'qa' | 'pdf' | 'materials';
 
 /** 카테고리 색상 — StudyMaterialsRoom 과 동일 톤 */
 function categoryColor(cat: string | null): string {
@@ -71,6 +79,7 @@ export function BoardSection({
   studentName,
   onRequestLogin,
   onAdmin,
+  pdf,
 }: BoardSectionProps) {
   const [sub, setSub] = useState<SubTab>('qa');
 
@@ -88,7 +97,7 @@ export function BoardSection({
           </h2>
           <p className="text-xs md:text-sm text-white/90">
             궁금한 점을 <b>질문</b>으로 올리면 선생님이 답변해 드립니다.
-            수업과 관련된 <b>학습 자료</b>도 여기서 내려받을 수 있어요.
+            수업과 관련된 <b>학습 자료</b>와 <b>TPO 시험지 PDF</b>도 여기서 내려받을 수 있어요.
           </p>
         </div>
       </div>
@@ -96,6 +105,7 @@ export function BoardSection({
       {/* 서브 탭 */}
       <div className="flex items-center gap-1 mb-4 border-b border-gray-200">
         <SubTabButton active={sub === 'qa'}        label="Q&A"       icon={MessageSquare} onClick={() => setSub('qa')}        themeColor={themeColor} />
+        <SubTabButton active={sub === 'pdf'}       label="PDF"       icon={FileText}      onClick={() => setSub('pdf')}       themeColor={themeColor} />
         <SubTabButton active={sub === 'materials'} label="Materials" icon={FolderOpen}    onClick={() => setSub('materials')} themeColor={themeColor} />
       </div>
 
@@ -107,6 +117,10 @@ export function BoardSection({
           studentName={studentName}
           onRequestLogin={onRequestLogin}
         />
+      ) : sub === 'pdf' ? (
+        <Suspense fallback={<div className="p-10 text-center text-gray-500"><Loader2 className="w-6 h-6 mx-auto animate-spin mb-2" />PDF 불러오는 중…</div>}>
+          <TpoPdfRoom themeColor={themeColor} {...pdf} />
+        </Suspense>
       ) : (
         <Suspense fallback={<div className="p-10 text-center text-gray-500"><Loader2 className="w-6 h-6 mx-auto animate-spin mb-2" />Materials 불러오는 중…</div>}>
           <StudyMaterialsRoom themeColor={themeColor} isAdmin={isAdmin} onAdmin={onAdmin} />

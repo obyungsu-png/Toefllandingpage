@@ -9,8 +9,6 @@
 .tr-btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:38px;padding:6px 14px;border:1px solid var(--line);border-radius:9px;background:var(--surface);color:var(--ink);font-size:14px;font-weight:600;white-space:nowrap}
 .tr-btn:hover:not(:disabled){border-color:var(--accent)}.tr-btn[aria-pressed='true']{background:var(--soft);border-color:var(--accent);color:var(--accent)}.tr-btn.primary{background:var(--accent);border-color:var(--accent);color:var(--on)}.tr-btn:disabled{opacity:.45}.tr-btn.icon{padding:6px;width:38px}
 .tr-score{font-size:14px;color:var(--muted);margin-right:6px;font-variant-numeric:tabular-nums}.tr-score b{font-size:17px;color:var(--ink)}
-.tr-pdf{position:relative}.tr-menu{position:absolute;right:0;top:calc(100% + 7px);z-index:45;width:250px;padding:6px;border:1px solid var(--line);border-radius:12px;background:var(--surface);box-shadow:0 12px 32px #0a1c1e33}
-.tr-menu button{display:block;width:100%;padding:9px 12px;border-radius:8px;text-align:left}.tr-menu button:hover{background:var(--soft);color:var(--accent)}.tr-menu b,.tr-menu small{display:block;font-size:14px;line-height:1.45}.tr-menu small{font-size:12.5px;color:var(--muted)}
 .tr-sets{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.tr-set{display:grid;grid-template-columns:auto auto;justify-content:space-between;align-items:baseline;gap:10px;padding:7px 14px;border:1px solid var(--line);border-radius:10px;background:var(--surface);text-align:left;white-space:nowrap;min-width:0}.tr-set:hover{border-color:var(--accent)}
 .tr-set b{font-size:16px}.tr-set b small{margin-left:7px;font-size:13px;font-weight:500;color:var(--muted)}.tr-set i{font-style:normal}.tr-set>span{font-size:12.5px;color:var(--muted);font-variant-numeric:tabular-nums}.tr-set[aria-current]{background:var(--soft);border-color:var(--accent)}.tr-set[aria-current] b{color:var(--accent)}
 .tr-mods{display:flex;gap:2px;padding:3px;margin-right:4px;border-radius:9px;background:var(--line)}.tr-mod{padding:3px 12px;border-radius:7px;font-size:14px;font-weight:700;color:var(--muted)}.tr-mod[aria-pressed='true']{background:var(--accent);color:var(--on)}
@@ -64,7 +62,7 @@
  .tr-wrap{padding:12px 12px 104px;gap:10px}.tr-head{gap:10px}.tr-head h1{font-size:16.5px}.tr-score{width:100%}
  .tr-sets,.tr-parts,.tr-chips{display:flex;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:3px;margin:-3px}.tr-set,.tr-part,.tr-chip,.tr-mods{flex:none}.tr-set i,.tr-set b small{display:none}.tr-chip{height:36px;min-width:36px}
  .tr-board{grid-template-columns:minmax(0,1fr);min-height:0}.tr-pane{padding:18px 16px}.tr-left{border-right:0;border-bottom:1px solid var(--line)}.tr-right{position:static}.tr-cloze{font-size:17px}.tr-nav .tr-btn{flex:1 1 auto}
- .tr-penbar{right:12px;left:12px;bottom:112px;flex-wrap:wrap;gap:4px 10px;justify-content:center}.tr-penbar>div+div{padding-left:0;border-left:0}.tr-photo{max-height:190px}.tr-menu{right:auto;left:0}.tr-modalbody{padding:16px}.tr-modal>header{padding-left:16px}
+ .tr-penbar{right:12px;left:12px;bottom:112px;flex-wrap:wrap;gap:4px 10px;justify-content:center}.tr-penbar>div+div{padding-left:0;border-left:0}.tr-photo{max-height:190px}.tr-modalbody{padding:16px}.tr-modal>header{padding-left:16px}
 }
 /* 해설 창 — SAT 사이트 해설 창과 같은 틀 (정답 띠 · 선택지별 판단 · 접히는 칸) */
 .tr-modalnav{display:flex;align-items:center;gap:6px}

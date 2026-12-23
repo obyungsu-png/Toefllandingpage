@@ -4,8 +4,7 @@
  * 배치는 HSK2 사이트의 [복습용] 화면을 따랐다. 푼 기록과 필기는 이 브라우저에 저장된다.
  */
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
-import { loadChunk } from '../../utils/loadChunk';
-import { ArrowLeft, ArrowRight, BookOpen, ChevronDown, FileText, Lightbulb, Moon, Pen, RotateCcw, Sun, X } from 'lucide-react';
+import { ArrowLeft, ArrowRight, BookOpen, ChevronDown, Lightbulb, Moon, Pen, RotateCcw, Sun, X } from 'lucide-react';
 import type { TPOTest } from '../ContentManagement';
 import { ReviewAssistantPanel } from '../ReviewAssistantPanel';
 import { ToeflAiWidget } from '../ToeflAiWidget';
@@ -53,7 +52,6 @@ export function TpoReview({ test, title, bank, initialSection, onExit, training 
   const [pen, setPen] = useState(false);
   const penLive = usePenLive();
   const [tab, setTab] = useState<Tab | null>(null);
-  const [pdfOpen, setPdfOpen] = useState(false);
   const [tutorOpen, setTutorOpen] = useState(false);
   const [ask, setAsk] = useState<string>();
   const root = useRef<HTMLDivElement>(null);
@@ -114,13 +112,6 @@ export function TpoReview({ test, title, bank, initialSection, onExit, training 
   const retry = () => setProgress(p => { const n = { ...p }; delete n[it.key]; return n; });
   const partRange = (items: ReviewItem[]) => { const a = items[0].start, z = items[items.length - 1]; const e = z.start + z.count - 1; return a === e ? `${a}` : `${a}–${e}`; };
 
-  const savePdf = async (mode: 'standard' | 'annotated', section?: SectionName) => {
-    setPdfOpen(false);
-    const { generateTestPdf } = await loadChunk(() => import('../../utils/generateTestPdf'));
-    const tidy = { ...test, sections: test.sections.map(s => ({ ...s, sectionType: sections.find(x => x.name.toLowerCase() === s.sectionType.toLowerCase())?.name || s.sectionType })) };
-    generateTestPdf(tidy, mode, section).catch(() => { /* 안내는 generateTestPdf 가 띄운다 */ });
-  };
-
   const toolBtn = (t: Tab, label: string, Icon: typeof Pen) => (
     <button type="button" className="review-widget-card" data-active={tab === t || undefined} aria-pressed={tab === t} style={{ ['--w-accent' as string]: 'var(--accent)', ['--w-soft' as string]: 'var(--soft)', ['--w-border' as string]: 'var(--accent)' }} onClick={() => setTab(tab === t ? null : t)}>
       <Icon size={20} /><span className="review-widget-label">{label}</span>
@@ -135,16 +126,6 @@ export function TpoReview({ test, title, bank, initialSection, onExit, training 
           <div className="tr-head"><button type="button" className="tr-btn" onClick={onExit}><ArrowLeft size={16} />나가기</button><h1>{title}</h1></div>
           <div className="tr-actions">
             <span className="tr-score">{KO[sec.name]} · 맞힌 문제 <b>{count.ok}</b> / {count.total} (푼 문제 {count.done})</span>
-            {!training && <div className="tr-pdf">
-              <button type="button" className="tr-btn" aria-expanded={pdfOpen} onClick={() => setPdfOpen(!pdfOpen)}><FileText size={16} />PDF<ChevronDown size={14} /></button>
-              {pdfOpen && (
-                <div className="tr-menu">
-                  <button type="button" onClick={() => savePdf('standard', sec.name)}><b>{sec.name} 문제지</b><small>정답 없이 문제만</small></button>
-                  <button type="button" onClick={() => savePdf('annotated', sec.name)}><b>{sec.name} 해설지</b><small>정답과 해설 포함</small></button>
-                  <button type="button" onClick={() => savePdf('standard')}><b>전체 문제지</b><small>모든 영역</small></button>
-                </div>
-              )}
-            </div>}
             <button type="button" className="tr-btn icon" title={dark ? '밝은 화면' : '어두운 화면'} aria-label={dark ? '밝은 화면' : '어두운 화면'} onClick={() => setDark(!dark)}>{dark ? <Sun size={17} /> : <Moon size={17} />}</button>
             <button type="button" className="tr-btn icon" title="이 영역 다시 풀기" aria-label="이 영역 다시 풀기" disabled={!sec.items.some(x => progress[x.key])} onClick={() => setTab('reset')}><RotateCcw size={17} /></button>
             <button type="button" className="tr-btn" onClick={() => setTab('book')}><BookOpen size={16} />단어장</button>
