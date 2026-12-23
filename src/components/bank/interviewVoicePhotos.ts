@@ -115,10 +115,10 @@ const BY_AUDIO: Record<string, keyof typeof PHOTOS> = {
 const REPLACE_SAVED = new Set(['ask-c4b095240aa95ab3.mp3', 'tts-tpo5-speaking-08-mxyllnnn.mp3']);
 const WRONG_SAVED = '/interview-photos/dining-researcher.webp';
 
-/** 문항에 음성 파일이 없는 인터뷰는 문항 문장으로 알아본다 */
-const BY_TEXT: [RegExp, keyof typeof PHOTOS][] = [
-  [/how do you handle difficulties or obstacles/i, 'w1'], // TPO 27
-];
+/** 음성 대신 진행자 영상이 있는 인터뷰: 인트로에도 영상 속 사람이 나오게 영상의 한 장면을 쓴다 */
+const BY_VIDEO: Record<string, string> = {
+  '1794542054073-c62ek5rfgcn.mp4': '/interview-photos/goals-interviewer.webp', // TPO 27
+};
 
 const fileOf = (url: unknown) => String(url || '').split('?')[0].split('/').pop() || '';
 
@@ -128,9 +128,7 @@ export function interviewPhotoByVoice(questions: Record<string, any>[]): string 
     const file = fileOf(q.audioUrl);
     if (Object.prototype.hasOwnProperty.call(BY_AUDIO, file)) return BASE + PHOTOS[BY_AUDIO[file]];
   }
-  if (questions.some(q => q.audioUrl)) return undefined;
-  const hit = BY_TEXT.find(([re]) => questions.some(q => re.test(String(q.scriptText || ''))));
-  return hit && BASE + PHOTOS[hit[1]];
+  return questions.map(q => BY_VIDEO[fileOf(q.videoUrl)]).find(Boolean);
 }
 
 /** 목소리와 맞지 않게 저장된 기본 사진을 비운다. 다른 사진으로 바꿔 저장하면 그 사진을 그대로 쓴다 */
