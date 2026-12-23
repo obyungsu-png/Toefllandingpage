@@ -36,6 +36,15 @@ const PACKS: Pack[] = [
     [/sailing ships/i, /steam/i, /ship models/i, /satellites|navigate/i, /trade routes/i, /ask questions/i, /gift shop/i]),
   repeatPack(/university art gallery/i, '/speaking-images/university-art-gallery',
     [/sculpture/i, /paintings/i, /touch ?screen/i, /brochure/i, /entrance desk/i, /wall labels?/i, /audio device/i]),
+  repeatPack(/basics of birdwatching/i, '/speaking-images/birdwatching-basics',
+    [/treetops/i, /note details/i, /keep a record/i, /footwear/i, /head covered/i, /pack essentials/i, /spot a bird/i]),
+  repeatPack(/how to make a salad/i, '/speaking-images/salad-preparation',
+    [/(washing|rinse) the vegetables/i, /chop the (salad|vegetables)/i, /chopped vegetables/i, /dressing/i, /\btoss\b/i, /leftover/i, /clean/i]),
+  repeatPack(/baking a loaf of bread/i, '/speaking-images/baking-bread',
+    [/measure carefully/i, /warm water/i, /soft dough/i, /press and fold/i, /dough rest/i, /loaf rises/i, /bread is done/i]),
+  // 도서관은 상황 문장이 비슷한 다른 문제가 많아, 상황 문장 대신 문항 문장으로만 알아본다
+  repeatPack(/(?!)/, '/speaking-images/university-library',
+    [/library books are located here/i, /study rooms can be reserved for group work\./i, /computer lab has workstations/i, /reference desk for any research/i, /basement caf/i, /map with a list/i, /general or specific questions/i]),
   interviewPack((ctx, texts) => /dining preferences/i.test(`${ctx} ${texts.join(' ')}`),
     '/interview-photos/dining-researcher.webp'),
   interviewPack((ctx, texts) => /musical experiences/i.test(`${ctx} ${texts.join(' ')}`)
