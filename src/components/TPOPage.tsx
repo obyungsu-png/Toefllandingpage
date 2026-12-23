@@ -112,14 +112,11 @@ export function TPOPage({
   // Year → Month → Day 순으로 정렬하고, 날짜가 전혀 설정되지 않은 세트는
   // 정렬 방향과 무관하게 항상 맨 앞에 표시. 같은 날짜(또는 둘 다 미설정)면 번호순.
   const allTestNumbers = useMemo(() => {
-    const maxTestNumber = tpoTests.reduce((max, test) => {
-      if (test.testType === 'TPO' && test.testNumber > max) return test.testNumber;
-      return max;
-    }, 0);
-    const numbers = Array.from({ length: maxTestNumber }, (_, i) => i + 1);
+    // 실제로 있는 시험만 — 지운 번호의 빈 카드가 생기지 않게 한다
+    const numbers = Array.from(new Set(tpoTests.filter(t => t.testType === 'TPO' && t.testNumber > 0).map(t => t.testNumber)));
     const getMeta = (num: number) => tpoTests.find(t => t.testType === 'TPO' && t.testNumber === num);
 
-    return numbers.slice().sort((numA, numB) => {
+    return numbers.sort((numA, numB) => {
       const a = getMeta(numA);
       const b = getMeta(numB);
 
