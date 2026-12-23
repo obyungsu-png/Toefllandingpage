@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from 'react';
 import { VolumeControl, useVolumeControl } from './VolumeControl';
-import { ImageWithFallback } from './figma/ImageWithFallback';
+import { SpeakingPhoto } from './SpeakingPhoto';
 import { SpeakingStopOverlay } from './SpeakingStopOverlay';
 import { SpeakingResponseTimer } from './SpeakingResponseTimer';
 import { useAudioRecorder } from './useAudioRecorder';
@@ -216,13 +216,7 @@ export function SpeakingQ1Record({ onNext, onHome, imageUrl, audioUrl, questionT
           <h1 className="text-lg md:text-2xl font-bold text-gray-900 text-center">Listen and repeat only once.</h1>
         </div>
         <div className="flex justify-center mb-4 md:mb-8 flex-shrink-0">
-          <div className="w-80 h-80 md:w-[460px] md:h-[460px] rounded-lg overflow-hidden border border-gray-300 bg-gray-50">
-            <ImageWithFallback
-              src={imageUrl}
-              alt="Speaking scene"
-              className="w-full h-full object-cover"
-            />
-          </div>
+          <SpeakingPhoto src={imageUrl} alt="Speaking scene" />
         </div>
         
         {/* 질문 오디오 재생 중엔 RESPONSE TIME 카드 숨김 — 재생이 끝나면 등장. */}

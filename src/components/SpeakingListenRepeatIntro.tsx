@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { VolumeControl } from './VolumeControl';
 import { MobileSectionHeader } from './MobileSectionHeader';
-import { ImageWithFallback } from './figma/ImageWithFallback';
+import { SpeakingPhoto } from './SpeakingPhoto';
 import { speakWithBritishFemaleVoice } from '../utils/tts';
 
 interface SpeakingListenRepeatIntroProps {
@@ -166,9 +166,7 @@ export function SpeakingListenRepeatIntro({ onNext, onVolumeClick, isVolumeOpen,
                   )}
                 </div>
               ) : (
-                <div className="w-80 h-80 md:w-[460px] md:h-[460px] rounded-lg overflow-hidden border border-gray-300 bg-gray-50">
-                  <ImageWithFallback src={introImageUrl} alt="Listen and Repeat" className="w-full h-full object-cover" />
-                </div>
+                <SpeakingPhoto src={introImageUrl} alt="Listen and Repeat" />
               )}
             </div>
           )}

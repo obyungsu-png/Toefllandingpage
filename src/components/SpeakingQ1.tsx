@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { VolumeControl, useVolumeControl } from './VolumeControl';
-import { ImageWithFallback } from './figma/ImageWithFallback';
+import { SpeakingPhoto } from './SpeakingPhoto';
 import { MobileSectionHeader } from './MobileSectionHeader';
 import { speakWithBritishFemaleVoice } from '../utils/tts';
 import { createCachedAudioSync } from '../utils/mediaCache';
@@ -159,13 +159,7 @@ export function SpeakingQ1({ onNext, onHome, imageUrl, introAudioUrl, introText,
           </h1>
 
           <div className="flex justify-center my-6 md:my-8">
-            <div className="w-80 h-80 md:w-[460px] md:h-[460px] rounded-lg overflow-hidden border border-gray-300 bg-gray-50 flex-shrink-0">
-              <ImageWithFallback
-                src={imageUrl}
-                alt="Zoo Map"
-                className="w-full h-full object-cover"
-              />
-            </div>
+            <SpeakingPhoto src={imageUrl} alt="Speaking scene" />
           </div>
         </div>
       </div>
