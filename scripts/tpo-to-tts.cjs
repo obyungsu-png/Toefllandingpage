@@ -6,6 +6,7 @@
  *   node scripts/tpo-to-tts.cjs 27 --check    # 음성 인식으로 대본과 비교
  *   node scripts/tpo-to-tts.cjs 27 --apply    # 백업 → 업로드 → 음원·사진 교체 (만든 파일 그대로)
  *   … --section listening                     # 한 섹션만 (listening | speaking)
+ *   … --new-voice                             # 이미 산 음원이 있어도 새로 만들기 (돈이 다시 든다)
  *   … --missing                               # 아직 음원이 없는 문항만
  *   node scripts/tpo-to-tts.cjs 27 --delete-old <replaced.json>   # 교체 후 옛 오디오 파일 삭제
  *
@@ -19,6 +20,7 @@ const { execFileSync } = require('child_process');
 const { synth, ROLES } = require('./volc-tts.cjs');
 const { MIRROR } = require('./listening-casting.cjs');
 const { planTpo, urlOf } = require('./tpo-plan.cjs');
+const { loadPaid, isPaid } = require('./paid-audio.cjs');
 
 const ROOT = path.resolve(__dirname, '..');
 const info = fs.readFileSync(path.join(ROOT, 'src/utils/supabase/info.tsx'), 'utf8');
@@ -154,11 +156,23 @@ const samplesDir = (n) => path.join(ROOT, 'tts_samples', `tpo${n}`);
 const stampOf = (g) => crypto.createHash('sha1').update(JSON.stringify(piecesOf(g))).digest('hex');
 const isReady = (n, g) => { const f = path.join(samplesDir(n), g.name); return fs.existsSync(`${f}.mp3`) && fs.existsSync(`${f}.sha`) && fs.readFileSync(`${f}.sha`, 'utf8') === stampOf(g); };
 
+/** 문제은행에 이미 산 음원이 있으면 g.url 에 넣는다. 그런 것은 새로 만들지도, 다시 올리지도 않는다 */
+async function markPaid(groups) {
+  const have = await loadPaid(), blocks = new Map();
+  for (const g of groups) {
+    const cur = g.targets.map((t) => t.q.audioUrl).find(isPaid);
+    if (cur) g.url = cur;
+    else if (g.section === 'listening') g.url = have.listening(g.targets[0].q.scriptText);
+    else { const k = `${g.targets[0].sec.sectionType}|${g.block}`; blocks.set(k, [...(blocks.get(k) || []), g]); }
+  }
+  for (const list of blocks.values()) { const urls = have.speaking(list.map((g) => g.turns[0][1])); if (urls) list.forEach((g, i) => { g.url = urls[i]; }); }
+}
+
 /** 음성 만들기. 목소리·대본이 그대로인 파일은 건너뛰므로 멈춰도 이어서 할 수 있다 */
 async function generate(n, groups) {
   const dir = samplesDir(n), tmp = path.join(dir, '_parts');
   fs.mkdirSync(tmp, { recursive: true });
-  const todo = groups.filter((g) => !isReady(n, g));
+  const todo = groups.filter((g) => !g.url && !isReady(n, g));
   const failed = [];
   let next = 0;
   await Promise.all(Array.from({ length: 5 }, async () => {
@@ -223,8 +237,10 @@ async function ensureMirror(file) {
 async function pool(items, size, fn) { const q = [...items]; await Promise.all(Array.from({ length: size }, async () => { while (q.length) await fn(q.shift()); })); }
 
 /** 백업 → 업로드 → 연결 교체 */
-async function applyAll(n, tpo, groups) {
-  const missing = groups.filter((g) => !isReady(n, g));
+async function applyAll(n, tpo, planned) {
+  const groups = planned.filter((g) => !g.url || !g.targets.some((t) => t.q.audioUrl === g.url)); // 이미 연결된 것은 건드리지 않음
+  if (!groups.length) { console.log(`TPO ${n}: 바꿀 음원이 없음`); return; }
+  const missing = groups.filter((g) => !g.url && !isReady(n, g));
   if (missing.length) throw new Error(`아직 만들지 않은 음성 ${missing.length}개 — 먼저 만들기`);
   const bdir = path.join(ROOT, 'backups', `tpo${n}-${new Date().toISOString().replace(/[:.]/g, '-')}`);
   fs.mkdirSync(path.join(bdir, 'audio'), { recursive: true });
@@ -235,9 +251,10 @@ async function applyAll(n, tpo, groups) {
     if (!r.ok) throw new Error(`백업 실패 ${u}: ${r.status} — 중단 (아무것도 바뀌지 않음)`);
     fs.writeFileSync(path.join(bdir, 'audio', decodeURIComponent(u.split('/').pop())), Buffer.from(await r.arrayBuffer()));
   });
-  for (const f of new Set(groups.filter((g) => g.newPhoto).map((g) => g.photoFile))) await ensureMirror(f);
+  for (const f of new Set(groups.filter((g) => g.newPhoto && !g.url).map((g) => g.photoFile))) await ensureMirror(f);
   const tag = Date.now().toString(36);
-  await pool(groups, 5, async (g) => { g.url = await uploadMp3(path.join(samplesDir(n), `${g.name}.mp3`), `tts-${g.name}-${tag}.mp3`); });
+  const reused = new Set(groups.filter((g) => g.url));
+  await pool(groups.filter((g) => !g.url), 5, async (g) => { g.url = await uploadMp3(path.join(samplesDir(n), `${g.name}.mp3`), `tts-${g.name}-${tag}.mp3`); });
 
   // 저장 직전에 다시 받아서, 그 사이 다른 곳에서 고친 내용을 덮어쓰지 않는다
   const fresh = await fetchTpo(n);
@@ -247,7 +264,7 @@ async function applyAll(n, tpo, groups) {
     if (!q || q.id !== t.q.id || (q.audioUrl || '') !== (t.q.audioUrl || '') || (q.scriptText || '') !== (t.q.scriptText || '')) throw new Error(`${g.name}: 그 사이 문항이 바뀜 — 저장하지 않음`);
     const rec = { section: t.sec.sectionType, idx: t.idx + 1, old: q.audioUrl, new: g.url };
     if (q.audioUrl || g.section === 'speaking') q.audioUrl = g.url; // 리스닝은 원래 음원이 있던 문항만
-    if (g.newPhoto) { rec.oldImage = q.imageUrl; rec.newImage = g.photo; q.imageUrl = g.photo; if (q.introImageUrl) q.introImageUrl = g.photo; }
+    if (g.newPhoto && !reused.has(g)) { rec.oldImage = q.imageUrl; rec.newImage = g.photo; q.imageUrl = g.photo; if (q.introImageUrl) q.introImageUrl = g.photo; }
     replaced.push(rec);
   }
   fresh.updatedAt = new Date().toISOString();
@@ -266,7 +283,12 @@ async function main() {
   const tpo = await fetchTpo(n);
   const { set, groups: all } = planTpo(n, tpo);
   const groups = all.filter((g) => (!only || g.section === only) && (!rest.includes('--missing') || !g.targets.some((t) => t.q.audioUrl)));
-  if (rest.includes('--check')) return check(n, groups);
+  if (!rest.includes('--new-voice')) {
+    await markPaid(all);
+    const reused = groups.filter((g) => g.url).length;
+    if (reused) console.log(`TPO ${n}: 이미 산 음원 ${reused}개는 그대로 씀 (다시 결제하지 않음)`);
+  }
+  if (rest.includes('--check')) return check(n, groups.filter((g) => !g.url));
   if (rest.includes('--apply')) return applyAll(n, tpo, groups);
   console.log(`TPO ${n} 목소리: 안내 ${set.intro}, Repeat ${set.repeat}, Interview ${set.interview}`);
   if (!(await generate(n, groups))) process.exitCode = 1;
@@ -284,7 +306,7 @@ async function deleteOld(n, replacedJson) {
   const blob = all.join('\n');
   const paths = [];
   for (const u of olds) {
-    if (blob.includes(u)) { console.log(`  건너뜀 (아직 사용 중): ${u}`); continue; }
+    if (isPaid(u) || blob.includes(u)) { console.log(`  건너뜀 (아직 사용 중): ${u}`); continue; }
     paths.push(decodeURIComponent(u.split(`/public/${BUCKET}/`)[1]));
   }
   if (!paths.length) { console.log('삭제할 파일 없음'); return; }

@@ -116,7 +116,7 @@ function planTpo(n, tpo) {
       const text = squash(q.scriptText || (part === 'repeat' && q.correctAnswer) || '');
       if ((!q.audioUrl && sec.sectionType !== 'Speaking') || q.videoUrl || !text) return;
       const v = block === 0 ? set : voicesForSet(n + block, q.context || '');
-      groups.push({ section: 'speaking', type: `${sec.sectionType} ${q.questionType}`, turns: [[v[part], text]], intro: null, targets: [{ sec, idx, q }], name: `tpo${n}-speaking-${String(idx + 1).padStart(2, '0')}` });
+      groups.push({ section: 'speaking', type: `${sec.sectionType} ${q.questionType}`, turns: [[v[part], text]], intro: null, block: `${part}-${block}`, targets: [{ sec, idx, q }], name: `tpo${n}-speaking-${String(idx + 1).padStart(2, '0')}` });
     });
   }
   return { set, groups };

@@ -7,12 +7,15 @@
  *        --type response|announcement|conversation|lecture  ·  --limit 3
  *   node scripts/listening-tts.cjs link  2026-10                  # 올리고 문제에 연결 (백업 후)
  *
+ *   node scripts/listening-tts.cjs tpo 64 65 [--apply]           # TPO 의 빈 음원을 이미 산 음원으로 채우기 (무료, 새로 만들지 않음)
+ *
  * 대화의 화자는 listening-speakers.json (문장 번호로 바뀌는 곳을 적은 표). 표에 없는 대화는 만들지 않는다.
  * 같은 대본은 날짜가 달라도 한 번만 만들고, 문제은행이나 TPO 에 이미 있는 음원은 그대로 쓴다 (link 는 무료). 날짜 없는 세트는 none. 만든 파일: tts_samples/listening/
  */
 const fs = require('fs'), path = require('path'), crypto = require('crypto');
 const { synth } = require('./volc-tts.cjs');
 const { styleFor, joinWithPauses } = require('./tpo-to-tts.cjs');
+const { loadPaid, textKey } = require('./paid-audio.cjs');
 const ROOT = path.resolve(__dirname, '..'), OUT = path.join(ROOT, 'tts_samples', 'listening');
 const info = fs.readFileSync(path.join(ROOT, 'src/utils/supabase/info.tsx'), 'utf8');
 const URL_ = `https://${info.match(/projectId\s*=\s*"([^"]+)"/)[1]}.supabase.co`, ANON = info.match(/publicAnonKey\s*=\s*"([^"]+)"/)[1];
@@ -22,7 +25,6 @@ const SPEAKERS = path.join(__dirname, 'listening-speakers.json');
 
 const clean = s => String(s || '').replace(/\s+/g, ' ').replace(/(\.m\.) ,/g, '$1,').trim();
 const sha = s => crypto.createHash('sha1').update(s).digest('hex');
-const textKey = t => sha(clean(t).toLowerCase().replace(/[^a-z0-9]/g, '')).slice(0, 16);
 
 /** 문장으로 자른다. Dr. / p.m. / 3.5 / 이름 머리글자에서는 자르지 않는다 */
 function sentences(t) {
@@ -73,15 +75,7 @@ function jobsOf(rows, all) {
   return by;
 }
 /** 이미 돈을 내고 만든 음원: 문제은행 전체와 TPO 에 연결된 주소를 대본으로 찾는다 */
-const paid = new Map();
-async function loadPaid() {
-  const add = q => { if (clean(q?.scriptText) && /\/qbank\/tts\/lis-/.test(q.audioUrl || '')) { const k = textKey(q.scriptText); if (!paid.has(k)) paid.set(k, q.audioUrl); } };
-  for (const like of ['qbank:Listening:*', 'tpo:*']) for (let o = 0; ; o += 100) {
-    const rows = await getJson(`?select=value&key=like.${like}&order=key&limit=${like[0] === 't' ? 10 : 100}&offset=${like[0] === 't' ? o / 10 : o}`);
-    for (const { value: v } of rows) (v.questions || (v.sections || []).flatMap(x => x.questions || [])).forEach(add);
-    if (rows.length < (like[0] === 't' ? 10 : 100)) break;
-  }
-}
+let paid = new Map();
 const done = j => paid.has(j.k) || onDisk(j);
 const onDisk = j => !j.missing && fs.existsSync(path.join(OUT, j.file));
 async function pool(list, n, fn) { let i = 0; await Promise.all(Array.from({ length: n }, async () => { while (i < list.length) await fn(list[i++]); })); }
@@ -133,12 +127,44 @@ async function link(rows, jobs) {
   });
   console.log(`연결한 세트 ${n} · 아직 음원을 기다리는 세트 ${wait}`);
 }
+/** TPO 의 빈 음원을 이미 산 음원으로 채운다. 새 음성은 절대 만들지 않는다 */
+async function fillTpo(numbers, apply) {
+  const { API } = require('./tpo-to-tts.cjs'), have = await loadPaid();
+  for (const n of numbers) {
+    const r = await fetch(`${API}/tpo-tests/${n}`, { headers: H }); if (!r.ok) { console.log(`TPO ${n}: 읽지 못함 (${r.status})`); continue; }
+    const tpo = await r.json(), before = JSON.stringify(tpo, null, 2); let hit = 0; const none = [];
+    for (const sec of tpo.sections || []) {
+      const qs = sec.questions || [];
+      if (sec.sectionType === 'Listening') {
+        // 같은 대본을 쓰는 문항들은 첫 문항에만 음원이 있다
+        const by = new Map(); qs.forEach((q, i) => { const s = clean(q.scriptText); if (s) by.set(s, [...(by.get(s) || []), { q, i }]); });
+        for (const [s, list] of by) { if (list.some(x => x.q.audioUrl)) continue; const u = have.listening(list[0].q.scriptText); if (u) { list[0].q.audioUrl = u; hit++; } else none.push(`Listening ${list[0].i + 1}번`); }
+      } else if (sec.sectionType === 'Speaking') {
+        for (const [part, size] of [[/repeat/i, 7], [/interview/i, 4]]) {
+          const list = qs.filter(q => part.test(q.questionType || ''));
+          for (let i = 0; i < list.length; i += size) {
+            const block = list.slice(i, i + size); if (block.some(q => q.audioUrl || q.videoUrl)) { block.filter(q => !q.audioUrl && !q.videoUrl).forEach(q => none.push(`Speaking ${qs.indexOf(q) + 1}번`)); continue; }
+            const urls = have.speaking(block.map(q => q.scriptText || q.correctAnswer));
+            if (urls) block.forEach((q, k) => { q.audioUrl = urls[k]; hit++; }); else none.push(...block.map(q => `Speaking ${qs.indexOf(q) + 1}번`));
+          }
+        }
+      }
+    }
+    console.log(`TPO ${n}: 이미 산 음원으로 채울 것 ${hit}개 · 은행에 없는 것 ${none.length}개${none.length ? ` (${none.join(', ')})` : ''}`);
+    if (!apply || !hit) continue;
+    fs.mkdirSync(path.join(ROOT, 'backups'), { recursive: true }); fs.writeFileSync(path.join(ROOT, 'backups', `tpo${n}-before-fill-${Date.now()}.json`), before);
+    tpo.updatedAt = new Date().toISOString();
+    const w = await fetch(`${API}/tpo-tests`, { method: 'POST', headers: { ...H, 'Content-Type': 'application/json' }, body: JSON.stringify(tpo) });
+    if (!w.ok) throw new Error(`TPO ${n} 저장 실패: ${w.status}`); console.log(`TPO ${n}: 연결 완료`);
+  }
+}
 module.exports = { sentences, textKey, build };
 if (require.main === module) (async () => {
   const [cmd, ...a] = process.argv.slice(2), opt = n => { const i = a.indexOf(n); return i < 0 ? null : a[i + 1]; };
   const months = a.filter(x => /^\d{4}-\d\d$|^none$/.test(x)).map(x => (x === 'none' ? '(날짜 없음)' : x)), type = opt('--type');
-  if (!['check', 'make', 'link'].includes(cmd) || !months.length || (cmd === 'make' && !Number(opt('--max')))) { console.log('check|make|link <2026-10 …> [--type …] [--limit n]  · make 는 --max <글자 수> 필수'); process.exit(1); }
-  await loadPaid();
+  if (!['check', 'make', 'link', 'tpo'].includes(cmd) || (cmd === 'tpo' ? !a.some(x => /^\d+$/.test(x)) : !months.length) || (cmd === 'make' && !Number(opt('--max')))) { console.log('check|make|link <2026-10 …> [--type …] [--limit n]  · make 는 --max <글자 수> 필수\ntpo <번호 …> [--apply]  TPO 에 이미 산 음원 연결 (무료)'); process.exit(1); }
+  if (cmd === 'tpo') return fillTpo(a.filter(x => /^\d+$/.test(x)), a.includes('--apply'));
+  paid = (await loadPaid()).text;
   const rows = (await load(months)).filter(r => !type || r.value.meta.type.toLowerCase().includes(type));
   const jobs = [...jobsOf(rows).values()];
   if (cmd === 'make') await make(jobs, Number(opt('--max')), Number(opt('--limit')) || 0);
