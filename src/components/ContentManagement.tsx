@@ -183,6 +183,7 @@ const BUILTIN_INTERVIEW_PHOTOS = [
   { url: DEFAULT_INTERVIEW_IMAGE, label: '기본 사진' },
   { url: '/interview-photos/dining-researcher.webp', label: '연구원 (흰 셔츠)' },
   { url: '/interview-photos/music-researcher.webp', label: '연구원 (회색 셔츠)' },
+  { url: '/interview-photos/fashion-researcher.webp', label: '연구원 (주황 셔츠)' },
 ];
 const INTERVIEW_PHOTO_LOCAL_KEY = 'interview_photo_gallery';
 const INTERVIEW_PHOTO_KV_KEY = 'interview-photo-gallery';

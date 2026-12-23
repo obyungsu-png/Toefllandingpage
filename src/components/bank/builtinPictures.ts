@@ -41,6 +41,8 @@ const PACKS: Pack[] = [
   interviewPack((ctx, texts) => /musical experiences/i.test(`${ctx} ${texts.join(' ')}`)
     || (texts.filter(t => /music/i.test(t)).length >= 3 && texts.some(t => /music education/i.test(t))),
     '/interview-photos/music-researcher.webp'),
+  interviewPack((ctx, texts) => /fashion and clothing/i.test(`${ctx} ${texts.join(' ')}`),
+    '/interview-photos/fashion-researcher.webp'),
 ];
 
 /**
