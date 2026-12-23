@@ -185,13 +185,31 @@ export function saveMaterialState(id: string, state: unknown) {
   } catch { /* 저장 공간 부족 — 무시 */ }
 }
 
+/** 자료 안에 들어 있는 펜 막대를 사이트의 펜과 같은 크기로 줄이고, 맨 위에 마우스(필기 끄기) 버튼을 넣는다 */
+const PEN_CURSOR = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M2 22l2.4-4.4L18.1 3.9l2 2L6.4 19.6z' fill='none' stroke-linejoin='round' stroke='%23fff' stroke-width='2.4'/%3E%3Cpath d='M4.4 17.6L18.1 3.9l2 2L6.4 19.6z' fill='%2312A594' stroke='%230B4F49' stroke-width='.8'/%3E%3Cpath d='M2 22l2.2-4.6 2.4 2.4z' fill='%230B4F49'/%3E%3C/svg%3E";
+const PEN_STYLE = `<style>
+.fab .tab{width:44px;height:44px;gap:0;border-radius:12px;font-size:11px;line-height:1.2}.fab .tab svg{width:18px;height:18px}
+.pbar2{right:calc(100% + 8px);gap:1px;padding:3px;border-radius:10px}.pbar2 .pt{width:30px;height:30px;border-radius:7px}.pbar2 .pt svg{width:16px;height:16px}
+.psep{margin:2px 3px}.pdot{width:14px;height:14px;box-sizing:border-box}
+#ink[style*="crosshair"]{cursor:url("${PEN_CURSOR}") 2 22,crosshair!important}
+</style>`;
+const MOUSE_BUTTON = '<button class="pt" type="button" data-tool="none" title="마우스 (필기 끄기)" aria-label="마우스"><svg viewBox="0 0 24 24"><path d="M6 3l13 7.5-6 1.5-2.5 6z"/></svg></button>\n ';
+function tidyPenBar(html: string): string {
+  if (!html.includes('class="pbar2"') || html.includes('data-tool="none"')) return html;
+  return html
+    .replace('<button class="pt" type="button" data-tool="draw"', (m) => MOUSE_BUTTON + m)
+    .replace('if(tool===t && t!=="eraser")', 'if(tool===t && t!=="eraser" && t!=="none")') // 마우스를 두 번 눌러도 색 창이 뜨지 않게
+    .replace(/<\/head>/i, (m) => PEN_STYLE + m);
+}
+
 /**
  * HTML 자료는 로그인 정보에 접근하지 못하도록 격리된 창에서 실행한다.
  * 격리된 창에서는 localStorage 가 막히므로, 대신 쓸 저장소를 넣고
  * 내용은 바깥 창이 자료별로 보관한다 (작성한 답이 닫아도 남음).
  * 문서 안 이동 링크(#lesson2)도 그냥 두면 바깥 사이트 주소로 넘어가 빈 화면이 되므로 직접 처리한다.
  */
-export function withStorageShim(html: string, id: string): string {
+export function withStorageShim(source: string, id: string): string {
+  const html = tidyPenBar(source);
   let saved = '{}';
   try { saved = localStorage.getItem(storeKey(id)) || '{}'; } catch { /* 무시 */ }
   const shim = `<script>(function(){var d=${saved.replace(/</g, '\\u003c')};function mk(d,s){var send=function(){if(s)parent.postMessage({type:'${STORAGE_MESSAGE}',state:d},'*')};return{getItem:function(k){return Object.prototype.hasOwnProperty.call(d,k)?d[k]:null},setItem:function(k,v){d[k]=String(v);send()},removeItem:function(k){delete d[k];send()},clear:function(){for(var k in d)delete d[k];send()},key:function(i){return Object.keys(d)[i]||null},get length(){return Object.keys(d).length}}}
