@@ -165,7 +165,7 @@ export function SpeakingTakeInterviewIntro({ onNext, onHome, isReviewMode = fals
                     )}
                   </div>
                 ) : (
-                  <div className="w-80 h-80 md:w-[460px] md:h-[460px] rounded-lg overflow-hidden border border-gray-300 bg-gray-50">
+                  <div className="w-[260px] h-[260px] md:w-[300px] md:h-[300px] lg:w-[380px] lg:h-[380px] rounded-lg overflow-hidden border border-gray-300 bg-gray-50">
                     <ImageWithFallback src={introImageUrl} alt="Take an Interview" className="w-full h-full object-cover" />
                   </div>
                 )}
