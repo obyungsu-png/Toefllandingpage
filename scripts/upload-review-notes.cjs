@@ -9,7 +9,7 @@
  * 이미 저장된 메모와 합쳐서 저장하므로(새로 쓴 칸만 바뀜) 여러 번 돌려도 안전하다.
  *
  * 저장 권한 (위에서부터 먼저 있는 것을 쓴다. 값은 화면에 찍지 않는다):
- *   1) SUPABASE_SERVICE_ROLE_KEY            — 서비스 키
+ *   1) SUPABASE_SERVICE_ROLE_KEY            — 서비스 키 (예전 service_role 키나 새 sb_secret_ 키)
  *   2) ADMIN_EMAIL + ADMIN_PASSWORD         — 사이트 관리자 계정으로 로그인
  *   3) 없으면 공개 키 (지금은 DB가 로그인하지 않은 저장을 막아 실패한다)
  * 환경 변수나 저장소의 .env.local 에서 읽는다.
@@ -37,7 +37,8 @@ const TABLE = 'kv_store_e46cd33a';
 
 async function credentials() {
   const service = process.env.SUPABASE_SERVICE_ROLE_KEY;
-  if (service) return { how: '서비스 키', headers: { apikey: service, Authorization: `Bearer ${service}` } };
+  // 예전 service_role 키(eyJ…)는 두 머리글에, 새 비밀 키(sb_secret_…)는 apikey 에만 넣는다
+  if (service) return { how: '서비스 키', headers: service.startsWith('eyJ') ? { apikey: service, Authorization: `Bearer ${service}` } : { apikey: service } };
   const email = process.env.ADMIN_EMAIL, password = process.env.ADMIN_PASSWORD;
   if (email && password) {
     const r = await fetch(`${URL_BASE}/auth/v1/token?grant_type=password`, {
