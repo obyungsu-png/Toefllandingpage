@@ -1,5 +1,5 @@
 /**
- * TPO 인터뷰(Take an Interview) 진행자 사진 — 문항 음성의 목소리(남·여)에 맞춰 고른 표.
+ * TPO·Test 인터뷰(Take an Interview) 진행자 사진 — 문항 음성의 목소리(남·여)에 맞춰 고른 표.
  *
  * CMS 에 올린 사진(listening_images 표, 남자 8장·여자 8장)을 쓴다. 인터뷰 첫 문항의 음성 파일 이름으로
  * 어느 인터뷰인지 알아보고, 그 인터뷰의 인트로와 모든 문항에 같은 사람을 보여 준다.
@@ -19,6 +19,8 @@ const PHOTOS = {
   w7: 'interview-woman-7-1798025250890.jpg', // 여자 땋은 머리 초록 옷
   w8: 'interview-woman-8-1798025250891.jpg', // 여자 단발 남색 가디건
 };
+
+const WOMEN = [PHOTOS.w1, PHOTOS.w2, PHOTOS.w3, PHOTOS.w4, PHOTOS.w5, PHOTOS.w6, PHOTOS.w7, PHOTOS.w8];
 
 /** 첫 문항 음성 파일 → 사진 */
 const BY_AUDIO: Record<string, keyof typeof PHOTOS> = {
@@ -128,7 +130,11 @@ export function interviewPhotoByVoice(questions: Record<string, any>[]): string 
     const file = fileOf(q.audioUrl);
     if (Object.prototype.hasOwnProperty.call(BY_AUDIO, file)) return BASE + PHOTOS[BY_AUDIO[file]];
   }
-  return questions.map(q => BY_VIDEO[fileOf(q.videoUrl)]).find(Boolean);
+  const video = questions.map(q => BY_VIDEO[fileOf(q.videoUrl)]).find(Boolean);
+  if (video) return video;
+  // 문제은행(Test) 인터뷰 음성(ask-….mp3)은 1,867개를 모두 재어 보니 여자 목소리다. 파일마다 여자 사진 한 장을 고정해 고른다
+  const code = questions.map(q => /^ask-[0-9a-f]+([0-9a-f])\.mp3$/.exec(fileOf(q.audioUrl))?.[1]).find(Boolean);
+  return code && BASE + WOMEN[parseInt(code, 16) % WOMEN.length];
 }
 
 /** 목소리와 맞지 않게 저장된 기본 사진을 비운다. 다른 사진으로 바꿔 저장하면 그 사진을 그대로 쓴다 */

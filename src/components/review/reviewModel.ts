@@ -1,4 +1,5 @@
 /** 복습 화면(TpoReview)용 데이터 정리 — CMS 문항을 영역 · 파트 · 문항으로 묶고 채점 기준을 만든다. */
+import { withBuiltinPictures } from '../bank/builtinPictures';
 import type { TPOTest } from '../ContentManagement';
 import {
   isCompleteWordsType,
@@ -118,6 +119,16 @@ function buildSentence(q: any, key: string): ReviewItem['sentence'] {
   return { parts, bank: mixed };
 }
 
+/** 스피킹 사진을 시험(Start) 화면과 똑같이 붙인다. 문항 → 사진 주소. 훈련은 여러 시험의 문제가 섞여 있고 사진도 미리 붙어 있어 하지 않는다 */
+function speakingPictures(questions: any[]): Map<any, string> {
+  const out = new Map<any, string>();
+  for (const type of [/repeat/i, /interview/i]) {
+    const list = questions.filter(q => type.test(String(q.questionType || '')));
+    withBuiltinPictures(list).forEach((q, i) => { if (q.imageUrl) out.set(list[i], q.imageUrl); });
+  }
+  return out;
+}
+
 export function buildReview(test: TPOTest): ReviewSectionData[] {
   return SECTIONS.map(name => {
     // 예전 데이터에는 'reading' 과 'Reading' 이 함께 있는 시험이 있다 — 시험 화면과 똑같이 'Reading' 을 먼저 쓴다
@@ -126,6 +137,7 @@ export function buildReview(test: TPOTest): ReviewSectionData[] {
     const used = new Set<string>();
     const ordered = raw.map((q: any, i) => ({ q, i, module: (isModule2Question(q) ? 2 : 1) as 1 | 2, start: parseQuestionRange(q.questionNumber)?.start ?? i + 1 }))
       .sort((a, b) => a.module - b.module || a.start - b.start || a.i - b.i);
+    const pictures = name === 'Speaking' && test.testType !== 'Training' ? speakingPictures(ordered.map(o => o.q)) : undefined;
     const items: ReviewItem[] = [];
     let group = 0;
     for (const { q, i, module, start } of ordered) {
@@ -157,7 +169,7 @@ export function buildReview(test: TPOTest): ReviewSectionData[] {
         passageTitle: q.passageTitle || from?.passageTitle || '',
         audioUrl: audio || from?.audioUrl || '',
         scriptText: q.scriptText || from?.scriptText || '',
-        imageUrl: q.imageUrl || q.passageImageUrl || from?.imageUrl || '',
+        imageUrl: pictures?.get(q) || q.imageUrl || q.passageImageUrl || from?.imageUrl || '',
       });
     }
     const parts: ReviewPart[] = [];

@@ -73,7 +73,7 @@ export function withBuiltinPictures<Q extends Question>(questions: Q[], context 
   return questions.map((q, i) => {
     const hit = pack.pictures.find(([re]) => re.test(texts[i]));
     const imageUrl = q.imageUrl || hit?.[1];
-    const introImageUrl = i === 0 ? q.introImageUrl || pack.intro : q.introImageUrl;
+    const introImageUrl = i === 0 ? q.introImageUrl || (voicePhoto && q.imageUrl) || pack.intro : q.introImageUrl;
     return imageUrl === q.imageUrl && introImageUrl === q.introImageUrl ? q : { ...q, imageUrl, introImageUrl };
   });
 }
