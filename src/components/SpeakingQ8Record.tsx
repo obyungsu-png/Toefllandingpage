@@ -168,7 +168,7 @@ export function SpeakingQ8Record({ onNext, onHome, onVolumeClick, isVolumeOpen, 
         <div className="flex justify-center mb-4 md:mb-8 flex-shrink-0">
           {/* 녹음 중 사각 프레임 — 영상이 있으면 영상의 "첫 프레임(poster)"만
               정지 화면처럼 보여주고(=소리 X, 재생 X), 영상이 없으면 imageUrl 노출. */}
-          <div className="w-80 h-80 md:w-[460px] md:h-[460px] rounded-lg overflow-hidden border border-gray-300 bg-black flex-shrink-0">
+          <div className="w-[260px] h-[260px] md:w-[300px] md:h-[300px] lg:w-[380px] lg:h-[380px] rounded-lg overflow-hidden border border-gray-300 bg-black flex-shrink-0">
             {videoUrl ? (
               <video
                 src={videoUrl}

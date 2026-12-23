@@ -146,7 +146,7 @@ export function SpeakingQ10Record({ onNext, onHome, onVolumeClick, isVolumeOpen,
           <h1 className="text-[15px] md:text-lg font-bold text-gray-900 text-center">{questionText || "Please answer the interviewer's questions."}</h1>
         </div>
         <div className="flex justify-center mb-4 md:mb-8 flex-shrink-0">
-          <div className="w-80 h-80 md:w-[460px] md:h-[460px] rounded-lg overflow-hidden border border-gray-300 bg-gray-50 flex-shrink-0">
+          <div className="w-[260px] h-[260px] md:w-[300px] md:h-[300px] lg:w-[380px] lg:h-[380px] rounded-lg overflow-hidden border border-gray-300 bg-gray-50 flex-shrink-0">
             <ImageWithFallback
               src={imageUrl}
               alt="Interviewer"

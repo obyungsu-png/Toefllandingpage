@@ -145,7 +145,7 @@ export function SpeakingListenRepeatIntro({ onNext, onVolumeClick, isVolumeOpen,
           {(introVideoUrl || introImageUrl) && (
             <div className="flex justify-center mb-8">
               {introVideoUrl ? (
-                <div className="w-full max-w-[460px] aspect-video overflow-hidden rounded-lg border border-gray-300 bg-black">
+                <div className="w-full max-w-[380px] aspect-video overflow-hidden rounded-lg border border-gray-300 bg-black">
                   {introVideoEmbedUrl ? (
                     <iframe
                       src={introVideoEmbedUrl}

@@ -132,7 +132,7 @@ export function SpeakingInterviewIntro({
           </p>
 
           <div className="flex justify-center">
-            <div className="w-80 h-80 md:w-[460px] md:h-[460px] rounded-lg overflow-hidden border border-gray-300 bg-gray-50 flex items-center justify-center flex-shrink-0">
+            <div className="w-[260px] h-[260px] md:w-[300px] md:h-[300px] lg:w-[380px] lg:h-[380px] rounded-lg overflow-hidden border border-gray-300 bg-gray-50 flex items-center justify-center flex-shrink-0">
               {imageUrl ? (
                 <img src={imageUrl} alt="Interviewer" className="w-full h-full object-cover"
                   onError={(e) => { (e.currentTarget as HTMLImageElement).style.display='none'; }} />
