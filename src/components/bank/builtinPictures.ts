@@ -5,7 +5,7 @@
  * 상황 안내 문장이나 문제 문장으로 어떤 문제인지 알아본 뒤 맞는 사진을 붙인다.
  * 문제은행 연습 화면과 TPO 스피킹 화면이 함께 쓴다. 이미 사진이 저장된 문항은 그 사진을 쓴다.
  */
-import { interviewPhotoByVoice } from './interviewVoicePhotos';
+import { dropMismatchedPhoto, interviewPhotoByVoice } from './interviewVoicePhotos';
 
 type Question = Record<string, any>;
 
@@ -65,11 +65,10 @@ export function withBuiltinPictures<Q extends Question>(questions: Q[], context 
   const texts = questions.map(q => String(q.scriptText || q.questionText || ''));
   const ctx = context || String(questions.find(q => q.context)?.context || '');
   const type = String(questions[0].questionType || '');
-  let pack = PACKS.find(p => p.type.test(type) && p.is(ctx, texts));
-  if (!pack && /interview/i.test(type)) {
-    const photo = interviewPhotoByVoice(questions);
-    if (photo) pack = interviewPack(() => true, photo);
-  }
+  // 인터뷰는 음성의 목소리(남·여)에 맞춘 사진이 있으면 그것을 먼저 쓴다
+  const voicePhoto = /interview/i.test(type) ? interviewPhotoByVoice(questions) : undefined;
+  if (voicePhoto) questions = dropMismatchedPhoto(questions);
+  const pack = voicePhoto ? interviewPack(() => true, voicePhoto) : PACKS.find(p => p.type.test(type) && p.is(ctx, texts));
   if (!pack) return questions;
   return questions.map((q, i) => {
     const hit = pack.pictures.find(([re]) => re.test(texts[i]));

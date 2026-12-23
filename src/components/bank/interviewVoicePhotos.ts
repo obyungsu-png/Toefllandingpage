@@ -3,7 +3,7 @@
  *
  * CMS 에 올린 사진(listening_images 표, 남자 8장·여자 8장)을 쓴다. 인터뷰 첫 문항의 음성 파일 이름으로
  * 어느 인터뷰인지 알아보고, 그 인터뷰의 인트로와 모든 문항에 같은 사람을 보여 준다.
- * 문항에 사진이 저장되어 있으면 그 사진이 먼저다.
+ * 문항에 사진이 저장되어 있으면 그 사진이 먼저다. 단, 여자 목소리에 남자 기본 사진이 저장된 시험(REPLACE_SAVED)은 표를 따른다.
  */
 const BASE = 'https://rpxmiyieukfuyhldqdto.supabase.co/storage/v1/object/public/listening-images/';
 
@@ -42,7 +42,7 @@ const BY_AUDIO: Record<string, keyof typeof PHOTOS> = {
   'ask-cccb0ae265f98c8c.mp3': 'w7', // TPO 30
   'ask-ec1884d05e01c6dd.mp3': 'w8', // TPO 32
   'ask-efdc7924706e22e7.mp3': 'w2', // TPO 33
-  'ask-6e2e07e2c08654f7.mp3': 'w3', // TPO 34, 93
+  'ask-6e2e07e2c08654f7.mp3': 'w7', // TPO 34, 93
   'ask-2b20aef08d4ae423.mp3': 'w4', // TPO 36, 41
   'ask-0993d92e76057890.mp3': 'w7', // TPO 37
   'ask-7f4ec85173f9fde8.mp3': 'w8', // TPO 38
@@ -106,7 +106,14 @@ const BY_AUDIO: Record<string, keyof typeof PHOTOS> = {
   'ask-3f3de84b12bfaa6c.mp3': 'w1', // TPO 110
   'ask-0466632d5726d119.mp3': 'w2', // TPO 111
   'ask-027715f9c862ff47.mp3': 'w3', // TPO 112
+  'tts-tpo14-speaking-08-mxylqv4f.mp3': 'w7', // TPO 14
+  'ask-860e3df43f7d4d2d.mp3': 'w5', // TPO 46
+  'ask-4974e949c8da89f8.mp3': 'w6', // TPO 77
 };
+
+/** 저장된 남자 기본 사진이 목소리와 맞지 않는 시험의 첫 음성 (TPO 87, 92) */
+const REPLACE_SAVED = new Set(['ask-c4b095240aa95ab3.mp3', 'tts-tpo5-speaking-08-mxyllnnn.mp3']);
+const WRONG_SAVED = '/interview-photos/dining-researcher.webp';
 
 const fileOf = (url: unknown) => String(url || '').split('?')[0].split('/').pop() || '';
 
@@ -117,4 +124,11 @@ export function interviewPhotoByVoice(questions: Record<string, any>[]): string 
     if (Object.prototype.hasOwnProperty.call(BY_AUDIO, file)) return BASE + PHOTOS[BY_AUDIO[file]];
   }
   return undefined;
+}
+
+/** 목소리와 맞지 않게 저장된 기본 사진을 비운다. 다른 사진으로 바꿔 저장하면 그 사진을 그대로 쓴다 */
+export function dropMismatchedPhoto<Q extends Record<string, any>>(questions: Q[]): Q[] {
+  if (!questions.some(q => REPLACE_SAVED.has(fileOf(q.audioUrl)))) return questions;
+  const clean = (url: unknown) => (url === WRONG_SAVED ? undefined : url);
+  return questions.map(q => ({ ...q, imageUrl: clean(q.imageUrl), introImageUrl: clean(q.introImageUrl) }));
 }
