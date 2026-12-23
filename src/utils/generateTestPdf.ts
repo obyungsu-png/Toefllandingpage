@@ -132,7 +132,9 @@ function readingLines(question: TPOQuestion, mode: PdfMode, skipPassage: boolean
   const blankCount = Math.max(countFillBlanks(question.questionText), countFillBlanks(question.passageText));
   const isCompleteWords = /complete\s*words|fill\s*in\s*the\s*blank|cloze/i.test(question.questionType || '');
   const isFillBlankSet = isCompleteWords || blankCount >= 10;
-  const blankSetLabel = `Q${question.questionNumber}-Q${Number(question.questionNumber) + 9}`;
+  // 번호가 "1-10" 처럼 이미 범위로 저장된 것은 그대로 쓴다
+  const firstBlank = Number(question.questionNumber);
+  const blankSetLabel = `Q${question.questionNumber}${Number.isNaN(firstBlank) ? '' : `-Q${firstBlank + 9}`}`;
   lines.push({ text: isFillBlankSet ? `${blankSetLabel}  [${question.questionType}]` : `Q${question.questionNumber}  [${question.questionType}]`, heading: true });
 
   if (!skipPassage && question.passageText) {
@@ -461,6 +463,27 @@ function buildHtml(testData: TPOTest, mode: PdfMode, sectionType: TPOSection['se
   </body></html>`;
 }
 
+// ── 쪽 나누기 ────────────────────────────────────────────────────────────────
+
+/** 쪽 위아래 여백(px)과 한 번에 그리는 쪽 수 */
+const PAGE_MARGIN = 28;
+const PAGES_PER_DRAW = 4;
+
+/** 글줄이 반으로 잘리지 않게, 그려진 그림에서 limit 바로 위의 빈 줄을 찾는다 (없으면 limit 그대로) */
+function blankRowAbove(canvas: HTMLCanvasElement, limit: number): number {
+  const reach = Math.min(160, limit);
+  const { data } = canvas.getContext('2d')!.getImageData(0, limit - reach, canvas.width, reach);
+  const rowLength = canvas.width * 4;
+  let blank = 0;
+  for (let row = reach - 1; row >= 0; row--) {
+    let white = true;
+    for (let i = row * rowLength; i < (row + 1) * rowLength; i += 4) if (data[i] < 245) { white = false; break; }
+    blank = white ? blank + 1 : 0;
+    if (blank === 6) return limit - reach + row + 3;
+  }
+  return limit;
+}
+
 // ── Public entry point ───────────────────────────────────────────────────────
 
 /**
@@ -519,35 +542,48 @@ export async function generateTestPdf(
     // iframe 높이를 실제 콘텐츠 높이에 맞춰 — html2canvas가 windowHeight 기준으로 클리핑하는 것 방지
     iframe.style.height = renderHeight + 'px';
 
-    const canvas = await html2canvas(target, {
-      scale: 2,
-      backgroundColor: '#ffffff',
-      useCORS: true,
-      logging: false,
-      width: renderWidth,
-      height: renderHeight,
-      windowWidth: renderWidth,
-      windowHeight: renderHeight,
-    });
-
+    // 브라우저 캔버스는 세로 65,535px(휴대폰은 더 작다)를 넘으면 빈 그림이 되므로 몇 쪽씩 끊어서 그린다.
+    const pageHeight = Math.floor((renderWidth * 297) / 210);
+    const scale = 2;
+    const room = (pageHeight - PAGE_MARGIN * 2) * scale;
     const pdf = new jsPDF({ orientation: 'portrait', unit: 'mm', format: 'a4' });
-    const pageWidthMm = 210;
-    const pageHeightMm = 297;
-    const imgWidthMm = pageWidthMm;
-    const imgHeightMm = (canvas.height * imgWidthMm) / canvas.width;
+    const page = document.createElement('canvas');
+    page.width = renderWidth * scale;
+    page.height = pageHeight * scale;
+    const pen = page.getContext('2d');
+    if (!pen) throw new Error('캔버스를 만들 수 없습니다');
 
-    const imgData = canvas.toDataURL('image/jpeg', 0.92);
-
-    if (imgHeightMm <= pageHeightMm) {
-      pdf.addImage(imgData, 'JPEG', 0, 0, imgWidthMm, imgHeightMm);
-    } else {
-      // 한 캔버스를 여러 페이지에 걸쳐 얹기 — offset을 음수로 이동
-      let position = 0;
-      while (position < imgHeightMm) {
-        pdf.addImage(imgData, 'JPEG', 0, -position, imgWidthMm, imgHeightMm);
-        position += pageHeightMm;
-        if (position < imgHeightMm) pdf.addPage();
+    let first = true;
+    for (let from = 0; from < renderHeight;) {
+      const height = Math.min((room / scale) * PAGES_PER_DRAW, renderHeight - from);
+      const canvas = await html2canvas(target, {
+        scale,
+        backgroundColor: '#ffffff',
+        useCORS: true,
+        logging: false,
+        y: from,
+        width: renderWidth,
+        height,
+        windowWidth: renderWidth,
+        windowHeight: renderHeight,
+      });
+      const isLast = from + height >= renderHeight;
+      let top = 0;
+      for (let n = 0; n < PAGES_PER_DRAW && top < canvas.height; n++) {
+        const rest = isLast && canvas.height - top <= room;
+        // 마지막 묶음이 아니면 남은 조각은 다음 묶음에서 이어 그린다
+        if (!isLast && canvas.height - top < room / 2) break;
+        const end = rest ? canvas.height : blankRowAbove(canvas, Math.min(top + room, canvas.height));
+        pen.fillStyle = '#ffffff';
+        pen.fillRect(0, 0, page.width, page.height);
+        pen.drawImage(canvas, 0, top, page.width, end - top, 0, PAGE_MARGIN * scale, page.width, end - top);
+        if (!first) pdf.addPage();
+        first = false;
+        pdf.addImage(page.toDataURL('image/jpeg', 0.92), 'JPEG', 0, 0, 210, 297);
+        top = end;
       }
+      canvas.width = canvas.height = 0; // 휴대폰 메모리를 바로 돌려준다
+      from += Math.floor(top / scale);
     }
 
     const suffix = mode === 'annotated' ? 'annotated' : 'standard';

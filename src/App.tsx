@@ -2381,6 +2381,23 @@ function AppContent() {
     else setBankAccessTry(n => n + 1);
   };
 
+  // Board > PDF: TPO 시작 버튼과 같은 이용 권한을 확인한다. 막히면 로그인 · 코드 창을 띄운다
+  const requestPdfAccess = async (testNumber: number): Promise<boolean> => {
+    if (isPasswordCorrect || isFreeContent('tpo', testNumber)) return true;
+    setPendingPaidTest(null);
+    if (!isLoggedIn) {
+      setShowLoginForm(true);
+      setLoginFormKey(prev => prev + 1);
+      return false;
+    }
+    const cached = accessCacheRef.current;
+    const access = cached && Date.now() - cached.at < ACCESS_CACHE_TTL ? cached.result : await runAccessCheck();
+    if (access.allowed) return true;
+    setActivationReason(access.reason || '등록된 활성화 코드가 필요합니다. 코드를 입력해주세요.');
+    setShowActivationModal(true);
+    return false;
+  };
+
   // 지금 연 영역의 음성·이미지만 미리 받아 둔다 (아직 못 받은 파일은 재생할 때 원래 주소로 바로 재생된다)
   const openedSection = currentTest
     ? (testBankType === 'tpo' ? tpoTests : testTests)
@@ -7374,7 +7391,6 @@ function AppContent() {
           setActiveTab={setActiveTab}
           setActiveWritingScreen={setActiveWritingScreen}
           listeningScore={sectionScores.listening}
-          testData={getCurrentTestData()}
         />
         </Suspense>
       )}
@@ -8425,6 +8441,7 @@ function AppContent() {
               setLoginFormKey(prev => prev + 1);
             }}
             onAdmin={() => { stayAfterPasswordRef.current = true; setShowPasswordModal(true); }}
+            pdf={{ tests: tpoTests, loading: isLoadingData, requestAccess: requestPdfAccess }}
           />
         </Suspense>
       )}
