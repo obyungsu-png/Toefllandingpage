@@ -7,6 +7,7 @@ import { supabase } from '../../utils/supabase/client';
 import { idbCacheGet, idbCacheSet } from '../../utils/listCache';
 import type { TPOTest } from '../ContentManagement';
 import { buildReview, type ReviewItem, type SectionName } from '../review/reviewModel';
+import { builtinPicture } from './builtinPictures';
 
 const TABLE = 'kv_store_e46cd33a';
 
@@ -66,7 +67,7 @@ export function itemsOf(set: Omit<BankSet, 'meta'> & { meta: Pick<BankMeta, 'sec
   const questions = set.questions.map(q => ({
     ...q,
     audioUrl: q.audioUrl || q.passageAudioUrl || (set.meta.section === 'Listening' ? set.audioUrl : undefined),
-    imageUrl: q.imageUrl || q.passageImageUrl || set.imageUrl,
+    imageUrl: q.imageUrl || q.passageImageUrl || set.imageUrl || builtinPicture(q, q.context || context),
     context: q.context || context,
   }));
   const test = { sections: [{ sectionType: set.meta.section, questions }] } as unknown as TPOTest;

@@ -178,6 +178,111 @@ function AvatarGallery({ selectedUrl, onSelect, sizeClass = 'w-9 h-9' }: {
 // — 사용자가 이미지를 업로드하지 않으면 이 기본 이미지가 자동 적용됨
 const DEFAULT_INTERVIEW_IMAGE = '/listening-images/interview-default.png';
 
+/** 인터뷰 문제에서 고를 수 있는 사진. 앞의 두 장은 사이트에 함께 들어 있고, 관리자가 + 로 더 넣을 수 있다 */
+const BUILTIN_INTERVIEW_PHOTOS = [
+  { url: DEFAULT_INTERVIEW_IMAGE, label: '기본 사진' },
+  { url: '/interview-photos/dining-researcher.webp', label: '연구원 (흰 셔츠)' },
+];
+const INTERVIEW_PHOTO_LOCAL_KEY = 'interview_photo_gallery';
+const INTERVIEW_PHOTO_KV_KEY = 'interview-photo-gallery';
+type GalleryPhoto = { url: string; label: string };
+
+function loadInterviewPhotos(): GalleryPhoto[] {
+  try {
+    const cached = localStorage.getItem(INTERVIEW_PHOTO_LOCAL_KEY);
+    if (cached) return JSON.parse(cached);
+  } catch { /* ignore */ }
+  return [];
+}
+
+/** 관리자가 넣은 사진 목록을 이 기기와 서버에 저장. 서버 저장에 실패하면 false */
+async function saveInterviewPhotos(list: GalleryPhoto[]): Promise<boolean> {
+  try { localStorage.setItem(INTERVIEW_PHOTO_LOCAL_KEY, JSON.stringify(list)); } catch { /* ignore */ }
+  const { error } = await supabaseClient.from('kv_store_e46cd33a').upsert({ key: INTERVIEW_PHOTO_KV_KEY, value: list }, { onConflict: 'key' });
+  if (error) console.warn('[interview-photos] 서버 저장 실패:', error.message);
+  return !error;
+}
+
+/** Take an Interview 사진 고르기 — 사진을 누르면 그 문제의 사진이 된다 */
+function InterviewPhotoPicker({ selectedUrl, onSelect }: { selectedUrl: string; onSelect: (url: string) => void }) {
+  const [saved, setSaved] = useState<GalleryPhoto[]>(() => loadInterviewPhotos());
+  const [busy, setBusy] = useState(false);
+  const [note, setNote] = useState('');
+  const fileRef = useRef<HTMLInputElement>(null);
+
+  // 다른 기기에서 넣은 사진도 보이게 서버 목록을 받아 이 기기 목록과 합친다
+  useEffect(() => {
+    let cancelled = false;
+    void supabaseClient.from('kv_store_e46cd33a').select('value').eq('key', INTERVIEW_PHOTO_KV_KEY).maybeSingle().then(({ data }) => {
+      if (cancelled || !Array.isArray(data?.value)) return;
+      const merged = [...(data.value as GalleryPhoto[])];
+      for (const p of loadInterviewPhotos()) if (!merged.some(m => m.url === p.url)) merged.push(p);
+      try { localStorage.setItem(INTERVIEW_PHOTO_LOCAL_KEY, JSON.stringify(merged)); } catch { /* ignore */ }
+      setSaved(merged);
+    });
+    return () => { cancelled = true; };
+  }, []);
+
+  const update = async (list: GalleryPhoto[]) => {
+    setSaved(list);
+    setNote(await saveInterviewPhotos(list) ? '' : '사진 목록을 서버에 저장하지 못해 이 기기에만 남겨 두었어요. 관리자로 로그인했는지 확인해 주세요.');
+  };
+
+  const add = async (file: File) => {
+    setBusy(true);
+    try {
+      const url = await uploadToStorage(await compressImage(file), 'listening-images');
+      await update([...saved, { url, label: file.name.replace(/\.[^.]+$/, '') || '추가한 사진' }]);
+      onSelect(url);
+    } catch (e) {
+      console.error('[InterviewPhotoPicker] 사진 올리기 실패:', e);
+      setNote('사진을 올리지 못했어요. 다시 시도해 주세요.');
+    } finally {
+      setBusy(false);
+      if (fileRef.current) fileRef.current.value = '';
+    }
+  };
+
+  const tile = (on: boolean) => `w-16 h-16 rounded-lg overflow-hidden border-2 transition-all ${on ? 'border-rose-500 ring-2 ring-rose-300' : 'border-gray-200 hover:border-rose-400'}`;
+  const chosen = selectedUrl || DEFAULT_INTERVIEW_IMAGE;
+  return (
+    <div className="mt-2 p-2 bg-rose-50 border border-rose-200 rounded-lg">
+      <div className="text-xs font-semibold text-rose-700 mb-1.5">
+        인터뷰 사진 고르기 <span className="font-normal text-rose-600">— 고르지 않으면 기본 사진이 들어가요</span>
+      </div>
+      <div className="flex flex-wrap gap-2">
+        {BUILTIN_INTERVIEW_PHOTOS.map(p => (
+          <button key={p.url} type="button" title={p.label} aria-label={p.label} aria-pressed={chosen === p.url}
+            onClick={() => onSelect(p.url)} className={tile(chosen === p.url)}>
+            <img src={p.url} alt="" className="w-full h-full object-cover" />
+          </button>
+        ))}
+        {saved.map(p => (
+          <div key={p.url} className="relative group">
+            <button type="button" title={p.label} aria-label={p.label} aria-pressed={chosen === p.url}
+              onClick={() => onSelect(p.url)} className={tile(chosen === p.url)}>
+              <img src={p.url} alt="" className="w-full h-full object-cover" />
+            </button>
+            <button type="button" title="목록에서 빼기" aria-label={`${p.label} 목록에서 빼기`}
+              onClick={() => void update(saved.filter(x => x.url !== p.url))}
+              className="absolute -top-1.5 -right-1.5 w-5 h-5 rounded-full bg-red-500 text-white text-xs leading-none hidden group-hover:flex group-focus-within:flex items-center justify-center shadow">
+              ×
+            </button>
+          </div>
+        ))}
+        <button type="button" title="사진 추가 (다른 인터뷰 문제에서도 고를 수 있어요)" aria-label="사진 추가" disabled={busy}
+          onClick={() => fileRef.current?.click()}
+          className="w-16 h-16 rounded-lg border-2 border-dashed border-rose-300 text-rose-400 hover:border-rose-500 hover:text-rose-600 flex items-center justify-center text-xl font-bold disabled:opacity-50">
+          {busy ? '…' : '+'}
+        </button>
+        <input ref={fileRef} type="file" accept="image/*" className="hidden"
+          onChange={(e) => { const f = e.target.files?.[0]; if (f) void add(f); }} />
+      </div>
+      {note && <p className="mt-1.5 text-[11px] text-rose-700" role="status">{note}</p>}
+    </div>
+  );
+}
+
 
 
 
@@ -2328,17 +2433,10 @@ function QuestionUploadForm({ testType, testNumber, displayNumber, section, ques
               <input type="file" accept="image/*" className="text-sm w-full"
                 onChange={(e) => { const f = e.target.files?.[0]; if (f) setFormData({ ...formData, imageFile: f, imageUrl: URL.createObjectURL(f) }); }}
               />
-              {/* Take an Interview 기본 이미지 미리보기 (업로드된 이미지가 없을 때만 표시) */}
-              {formData.questionType === 'Take an Interview' && !formData.imageUrl && (
-                <div className="mt-2 p-2 bg-rose-50 border border-rose-200 rounded-lg flex items-center gap-1.5 md:gap-3">
-                  <img src={DEFAULT_INTERVIEW_IMAGE} alt="기본 인터뷰 이미지" className="w-16 h-16 object-cover rounded border border-rose-200" />
-                  <div className="flex-1 text-xs text-rose-700">
-                    <strong>기본 인터뷰 이미지</strong>가 자동 적용됩니다.
-                    <button type="button"
-                      onClick={() => setFormData({ ...formData, imageFile: null, imageUrl: DEFAULT_INTERVIEW_IMAGE })}
-                      className="ml-2 text-rose-600 hover:underline font-medium">이 이미지 선택</button>
-                  </div>
-                </div>
+              {/* Take an Interview: 사진 고르기 (기본 사진 · 함께 들어 있는 사진 · 관리자가 넣은 사진) */}
+              {formData.questionType === 'Take an Interview' && (
+                <InterviewPhotoPicker selectedUrl={formData.imageUrl}
+                  onSelect={(url) => setFormData({ ...formData, imageFile: null, imageUrl: url })} />
               )}
             </div>
             <div className="text-xs text-gray-500 bg-white rounded-lg p-2.5 border border-rose-100">
@@ -4119,17 +4217,10 @@ function QuestionEditForm({ testType, testNumber, displayNumber, section, questi
               <input type="file" accept="image/*" className="text-sm w-full"
                 onChange={(e) => { const f = e.target.files?.[0]; if (f) setFormData({ ...formData, imageFile: f, imageUrl: URL.createObjectURL(f) } as any); }}
               />
-              {/* Take an Interview 기본 이미지 미리보기 (업로드된 이미지가 없을 때만 표시) */}
-              {formData.questionType === 'Take an Interview' && !(formData as any).imageUrl && (
-                <div className="mt-2 p-2 bg-rose-50 border border-rose-200 rounded-lg flex items-center gap-1.5 md:gap-3">
-                  <img src={DEFAULT_INTERVIEW_IMAGE} alt="기본 인터뷰 이미지" className="w-14 h-14 object-cover rounded border border-rose-200" />
-                  <div className="flex-1 text-xs text-rose-700">
-                    <strong>기본 인터뷰 이미지</strong>가 자동 적용됩니다.
-                    <button type="button"
-                      onClick={() => setFormData({ ...formData, imageFile: null, imageUrl: DEFAULT_INTERVIEW_IMAGE } as any)}
-                      className="ml-2 text-rose-600 hover:underline font-medium">이 이미지 선택</button>
-                  </div>
-                </div>
+              {/* Take an Interview: 사진 고르기 (기본 사진 · 함께 들어 있는 사진 · 관리자가 넣은 사진) */}
+              {formData.questionType === 'Take an Interview' && (
+                <InterviewPhotoPicker selectedUrl={(formData as any).imageUrl || ''}
+                  onSelect={(url) => setFormData({ ...formData, imageFile: null, imageUrl: url } as any)} />
               )}
             </div>
             <div className="text-xs text-gray-500 bg-white rounded-lg p-2.5 border border-rose-100">
