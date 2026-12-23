@@ -59,7 +59,8 @@ export function TPOPage({
   testResults,
 }: TPOPageProps) {
 
-  const [yearFilter, setYearFilter] = useState<number | 'all'>('all');
+  // null = 아직 고르지 않음 (아래에서 기본값을 정한다)
+  const [yearChoice, setYearFilter] = useState<number | 'all' | null>(null);
   const [sortOrder, setSortOrder] = useState<'asc' | 'desc'>('asc');
   const [monthFilter, setMonthFilter] = useState<number | 'all'>('all');
   const [currentPage, setCurrentPage] = useState(1);
@@ -68,7 +69,7 @@ export function TPOPage({
   // Reset page when filters change
   React.useEffect(() => {
     setCurrentPage(1);
-  }, [yearFilter, monthFilter]);
+  }, [yearChoice, monthFilter]);
 
   // --- Dynamically derive year & month options from actual CMS data ---
   const { availableYears, availableMonths } = useMemo(() => {
@@ -83,6 +84,16 @@ export function TPOPage({
 
     return { availableYears: years, availableMonths: months };
   }, [tpoTests]);
+
+  // 모든 시험이 같은 해면 그 해를, 여러 해가 섞여 있거나 날짜 없는 시험이 있으면 전체를 먼저 보여준다
+  const yearFilter: number | 'all' = yearChoice
+    ?? (availableYears.length === 1 && tpoTests.every(t => t.testType !== 'TPO' || t.year) ? availableYears[0] : 'all');
+
+  // 고를 수 있는 연도 — 시험이 있는 해 + 작년·올해·내년
+  const yearOptions = useMemo(() => {
+    const now = new Date().getFullYear();
+    return Array.from(new Set([...availableYears, now - 1, now, now + 1])).sort((a, b) => b - a);
+  }, [availableYears]);
 
   // Only show month options relevant to the selected year (or all months if no year selected)
   const filteredMonthOptions = useMemo(() => {
@@ -191,14 +202,6 @@ export function TPOPage({
   );
 
   // Count tests per year / month for badges
-  const countByYear = useMemo(() => {
-    const map: Record<number, number> = {};
-    tpoTests.filter(t => t.testType === 'TPO' && t.year).forEach(t => {
-      map[t.year!] = (map[t.year!] || 0) + 1;
-    });
-    return map;
-  }, [tpoTests]);
-
   const countByMonth = useMemo(() => {
     const map: Record<number, number> = {};
     tpoTests
@@ -432,21 +435,20 @@ export function TPOPage({
                 <ArrowUpDown className="w-3 h-3" />
                 {sortOrder === 'asc' ? '과거↑' : '최신↓'}
               </button>
+              <select
+                aria-label="연도"
+                value={yearFilter}
+                onChange={e => { setYearFilter(e.target.value === 'all' ? 'all' : Number(e.target.value)); setMonthFilter('all'); }}
+                className="shrink-0 h-8 px-2 rounded-full border border-gray-200 bg-white text-xs font-bold text-gray-700"
+              >
+                <option value="all">전체 연도</option>
+                {yearOptions.map(y => <option key={y} value={y}>{y}년</option>)}
+              </select>
               <MobileChip
-                active={yearFilter === 'all' && monthFilter === 'all'}
+                active={monthFilter === 'all'}
                 label="전체"
-                onClick={() => { setYearFilter('all'); setMonthFilter('all'); }}
+                onClick={() => setMonthFilter('all')}
               />
-              {/* 연도가 하나뿐이면 고를 것이 없으므로 숨긴다 */}
-              {availableYears.length > 1 && availableYears.map(y => (
-                <MobileChip
-                  key={`y-${y}`}
-                  active={yearFilter === y && monthFilter === 'all'}
-                  label={String(y)}
-                  count={countByYear[y]}
-                  onClick={() => { setYearFilter(y); setMonthFilter('all'); }}
-                />
-              ))}
               {filteredMonthOptions.map(m => (
                 <MobileChip
                   key={`m-${m}`}
@@ -463,19 +465,15 @@ export function TPOPage({
         <div className="border-b border-gray-200">
           {/* 한 줄 필터 — 연도 · 월 · 정렬 */}
           <div className="w-full max-w-7xl mx-auto px-8 py-4 flex items-center gap-4">
-            {availableYears.length > 1 ? (
-              <select
-                aria-label="연도"
-                value={yearFilter}
-                onChange={e => { setYearFilter(e.target.value === 'all' ? 'all' : Number(e.target.value)); setMonthFilter('all'); }}
-                className="shrink-0 h-12 px-3 rounded-xl border border-gray-200 bg-white text-sm font-bold text-gray-700"
-              >
-                <option value="all">전체 연도</option>
-                {availableYears.map(y => <option key={y} value={y}>{y}년 ({countByYear[y]})</option>)}
-              </select>
-            ) : availableYears.length === 1 && (
-              <span className="shrink-0 text-base font-bold text-gray-700">{availableYears[0]}년</span>
-            )}
+            <select
+              aria-label="연도"
+              value={yearFilter}
+              onChange={e => { setYearFilter(e.target.value === 'all' ? 'all' : Number(e.target.value)); setMonthFilter('all'); }}
+              className="shrink-0 h-12 px-3 rounded-xl border border-gray-200 bg-white text-base font-bold text-gray-700 cursor-pointer hover:bg-gray-50"
+            >
+              <option value="all">전체 연도</option>
+              {yearOptions.map(y => <option key={y} value={y}>{y}년</option>)}
+            </select>
 
             <div role="group" aria-label="월" className="flex-1 min-w-0 flex gap-1 p-1 rounded-2xl bg-gray-100">
               {(['all', ...filteredMonthOptions] as const).map(m => {
@@ -526,8 +524,8 @@ export function TPOPage({
                 </>
               ) : (
                 <>
-                  <p className="text-lg font-medium">No tests found</p>
-                  <p className="text-sm mt-1">Try adjusting your filters or search query.</p>
+                  <p className="text-lg font-medium">{yearFilter === 'all' ? '시험이 없어요' : `${yearFilter}년 시험은 아직 없어요`}</p>
+                  <p className="text-sm mt-1">다른 연도를 골라 보세요.</p>
                 </>
               )}
             </div>
