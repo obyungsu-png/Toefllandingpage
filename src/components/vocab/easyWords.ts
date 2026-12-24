@@ -71,7 +71,7 @@ const EASY = new Set([...WORDS, ...PHRASES]);
 // 어미를 떼면 쉬운 단어와 겹치지만 따로 외워야 하는 단어
 const KEEP = new Set('finding findings setting settings lasting shared landed called banking mixed forked picked leading housing timing grading spacing mapping covering cutting striking gathering programming positioning promising reasoning screening seasoned fasts models networking states holds limiting guided conditions towering goods powered experienced researched'.split(' '));
 
-const bases = (w: string) => {
+export const bases = (w: string) => {
   const out = [w];
   if (/ies$/.test(w)) out.push(w.slice(0, -3) + 'y');
   if (/s$/.test(w) && !/ss$/.test(w)) out.push(w.slice(0, -1));

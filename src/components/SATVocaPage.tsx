@@ -3,12 +3,13 @@
  * 플래시카드 · 단어 시험 · 시험지(PDF/Word)는 지금 고른 DAY 의 단어로 만든다.
  * 색과 버튼은 복습 화면(tpoReview.css)과 Test 탭(bank.css)의 것을 같이 쓴다.
  */
-import { useEffect, useMemo, useRef, useState } from 'react';
-import { ArrowLeft, Check, Download, Layers, Loader2, Minus, PencilLine, Plus, Volume2, X } from 'lucide-react';
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+import { ArrowLeft, Check, Download, Layers, Loader2, Minus, PencilLine, Plus, Star, Volume2, X } from 'lucide-react';
 import { shuffleArray, type SATWord } from './vocaWordSets';
 import { SATVocaTest } from './SATVocaTest';
 import type { TPOTest } from './ContentManagement';
 import { buildTpoVocab, indexDefinitions, withDefinitions, type DefinitionIndex } from './vocab/tpoVocab';
+import { isCore } from './vocab/coreWords';
 import { cachedBook, definitionSources, fetchBook, type Book, type BookId } from './vocab/vocabBooks';
 import { createPaper, formatDayFileTag, formatDayLabel, type PaperDirection, type PaperMode } from './vocab/vocabPaper';
 import './review/tpoReview.css';
@@ -63,6 +64,7 @@ export function SATVocaPage({ tpoTests, onBack, onSaveResult }: SATVocaPageProps
   const [picked, setPicked] = useState<number[]>([1]);
   const [range, setRange] = useState('');
   const [hide, setHide] = useState(false);
+  const [coreOnly, setCoreOnly] = useState(false);
   const [open, setOpen] = useState<Set<string>>(new Set());
   const [limit, setLimit] = useState(PAGE);
   const [reading, setReading] = useState(false);
@@ -101,16 +103,19 @@ export function SATVocaPage({ tpoTests, onBack, onSaveResult }: SATVocaPageProps
     return m;
   }, [book]);
 
-  const words = useMemo(() => {
+  const allWords = useMemo(() => {
     const all = picked.flatMap(id => byDay.get(id) ?? []);
     if (tab !== 'exam' || picked.length < 2) return all;
     // 여러 시험에 나온 단어는 한 번만
     const seen = new Set<string>();
     return all.filter(w => { const k = w.english.toLowerCase(); return !seen.has(k) && !!seen.add(k); });
   }, [picked, byDay, tab]);
+  // '핵심' 은 기출단어에만 있다
+  const core = useMemo(() => (tab === 'exam' ? allWords.filter(w => isCore(w.english)) : []), [allWords, tab]);
+  const words = coreOnly && core.length ? core : allWords;
   const hasNotes = words.some(w => w.definition || w.synonyms);
 
-  useEffect(() => { setLimit(PAGE); setOpen(new Set()); main.current?.scrollTo?.({ top: 0 }); }, [picked, tab]);
+  useEffect(() => { setLimit(PAGE); setOpen(new Set()); main.current?.scrollTo?.({ top: 0 }); }, [picked, tab, coreOnly]);
 
   const one = picked.length === 1 ? days.find(d => d.id === picked[0]) : undefined;
   const title = one ? one.name : picked.length ? formatDayLabel(picked) : 'DAY를 골라 주세요';
@@ -128,7 +133,7 @@ export function SATVocaPage({ tpoTests, onBack, onSaveResult }: SATVocaPageProps
         testInfo={{
           type: 'sat_vocabulary', testType: run.type, words: run.words, totalQuestions: run.words.length, themeColor: THEME,
           questionFormat: run.format, subjectiveFormat: run.format === 'definition_to_eng' ? 'definition_to_eng' : 'kor_to_eng',
-          optionPool: words, dayLabel: paperLabel,
+          optionPool: allWords, dayLabel: paperLabel,
         }}
         onExit={() => setRun(null)}
         onSaveResult={onSaveResult}
@@ -209,6 +214,7 @@ export function SATVocaPage({ tpoTests, onBack, onSaveResult }: SATVocaPageProps
               {!!words.length && <span className="vp-n">{words.length.toLocaleString()}단어</span>}
             </div>
             <div className="tr-row">
+              {core.length > 0 && <button type="button" className="tr-btn" aria-pressed={coreOnly} title="중상위 토플 단어만 보기" onClick={() => setCoreOnly(!coreOnly)}><Star size={15} />핵심 {core.length.toLocaleString()}</button>}
               <button type="button" className="tr-btn" aria-pressed={hide} disabled={!words.length} onClick={() => { setHide(!hide); setOpen(new Set()); }}>뜻 가리기</button>
               <button type="button" className="tr-btn" disabled={!words.length} onClick={() => setRun({ type: 'flashcard', format: 'eng_to_kor', words })}><Layers size={16} />플래시카드</button>
               <button type="button" className="tr-btn" disabled={!words.length} onClick={() => setDialog('paper')}><Download size={16} />시험지</button>
@@ -234,7 +240,7 @@ export function SATVocaPage({ tpoTests, onBack, onSaveResult }: SATVocaPageProps
       </div>
 
       {dialog && (
-        <SetupDialog kind={dialog} words={words} title={title} onClose={() => setDialog(null)}
+        <SetupDialog kind={dialog} words={allWords} core={core} coreFirst={coreOnly} title={title} onClose={() => setDialog(null)}
           onTest={(type, format, list) => { setDialog(null); setRun({ type, format, words: list }); }}
           onPaper={async (list, direction, file, mode) => {
             const paper = createPaper(list, paperLabel, formatDayFileTag(picked));
@@ -249,11 +255,13 @@ const FORMATS: [Format, string][] = [['eng_to_kor', '영어 → 한글'], ['kor_
 const PAPERS: [PaperDirection, string][] = [['eng_to_kor', '영어 → 한글'], ['kor_to_eng', '한글 → 영어'], ['eng_only', '영어 → 영영풀이']];
 const TYPES: [TestType, string][] = [['multiple', '객관식'], ['subjective', '주관식'], ['mixed', '섞어서']];
 
-function SetupDialog({ kind, words, title, onClose, onTest, onPaper }: {
-  kind: 'test' | 'paper'; words: SATWord[]; title: string; onClose: () => void;
+function SetupDialog({ kind, words: all, core, coreFirst, title, onClose, onTest, onPaper }: {
+  kind: 'test' | 'paper'; words: SATWord[]; core: SATWord[]; coreFirst: boolean; title: string; onClose: () => void;
   onTest: (type: TestType, format: Format, list: SATWord[]) => void;
   onPaper: (list: SATWord[], direction: PaperDirection, file: 'pdf' | 'word', mode: PaperMode) => Promise<void>;
 }) {
+  const [coreOnly, setCoreOnly] = useState(coreFirst && core.length > 0);
+  const words = coreOnly ? core : all;
   const [type, setType] = useState<TestType>('multiple');
   const [format, setFormat] = useState<Format>('eng_to_kor');
   const [direction, setDirection] = useState<PaperDirection>('eng_to_kor');
@@ -296,7 +304,7 @@ function SetupDialog({ kind, words, title, onClose, onTest, onPaper }: {
       {opts.map(([v, name, off]) => <button key={String(v)} type="button" aria-pressed={value === v} disabled={off} onClick={() => set(v)}>{name}</button>)}
     </div></div>
   );
-  const amount = (label: string, value: number, max: number, set: (v: number) => void, quick: number[]) => (
+  const amount = (label: string, value: number, max: number, set: (v: number) => void, quick: number[], extra?: { on: boolean; el: ReactNode; whole: number; setWhole: () => void }) => (
     <div className="vp-row"><span>{label}</span><div className="vp-amount">
       <div className="vp-step">
         <button type="button" aria-label={`${label} 줄이기`} disabled={value <= 0} onClick={() => set(Math.max(0, value - 1))}><Minus size={15} /></button>
@@ -304,7 +312,8 @@ function SetupDialog({ kind, words, title, onClose, onTest, onPaper }: {
         <button type="button" aria-label={`${label} 늘리기`} disabled={value >= max} onClick={() => set(Math.min(max, value + 1))}><Plus size={15} /></button>
       </div>
       {quick.filter(q => q < max).map(q => <button key={q} type="button" className="vp-quick" aria-pressed={value === q} onClick={() => set(q)}>{q || '없음'}</button>)}
-      <button type="button" className="vp-quick" aria-pressed={value === max} onClick={() => set(max)}>전체 {max.toLocaleString()}</button>
+      {extra?.el}
+      <button type="button" className="vp-quick" aria-pressed={!extra?.on && value === max} onClick={extra?.setWhole ?? (() => set(max))}>전체 {(extra?.whole ?? max).toLocaleString()}</button>
     </div></div>
   );
 
@@ -322,7 +331,13 @@ function SetupDialog({ kind, words, title, onClose, onTest, onPaper }: {
             {pills('시험 방향', direction, setDirection, PAPERS.map(([d, name]) => [d, name, d === 'eng_only' && !defined.length]))}
             {pills('파일', file, setFile, [['pdf', 'PDF'], ['word', 'Word']])}
           </>}
-          {amount('표제어', n, pool.length, setCount, [20, 30, 60])}
+          {amount('표제어', n, pool.length, setCount, [20, 30, 60], core.length ? {
+            on: coreOnly,
+            // 누르면 핵심 단어 전부, 이어서 20 · 30 을 누르면 핵심 안에서 그만큼만, 다시 누르면 해제
+            el: <button type="button" className="vp-quick" aria-pressed={coreOnly} title="중상위 토플 단어만" onClick={() => { setCoreOnly(!coreOnly); setCount(coreOnly ? Math.min(20, all.length) : core.length); }}><Star size={13} />핵심 {core.length.toLocaleString()}</button>,
+            whole: all.length, setWhole: () => { setCoreOnly(false); setCount(all.length); },
+          } : undefined)}
+          {coreOnly && <p className="vp-help">쉬운 단어를 빼고 중상위 토플 단어에서만 나와요.</p>}
           {synonymPool.length > 0 && amount('동의어', m, synonymPool.length, setSynonyms, [0, 10, 20])}
           {pills('순서', random, setRandom, [[false, '나온 순서'], [true, '무작위']])}
           {byDefinition && defined.length < words.length && <p className="vp-help">영영풀이가 있는 {defined.length.toLocaleString()}단어에서 나와요.</p>}
