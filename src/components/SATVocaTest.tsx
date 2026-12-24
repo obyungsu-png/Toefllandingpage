@@ -3,12 +3,13 @@ import { X, Check, ChevronRight, BookOpen, BarChart3, RotateCcw, Eye, EyeOff } f
 import { Button } from './ui/button';
 import { WordFlashcard } from './WordFlashcard';
 import { SATWord, shuffleArray } from './vocaWordSets';
+import { sameSense } from './vocab/similar';
 
 interface SATVocaTestProps {
   testInfo: {
     type: 'sat_vocabulary';
     testType: 'multiple' | 'subjective' | 'mixed' | 'flashcard';
-    questionFormat?: 'eng_to_kor' | 'kor_to_eng' | 'definition_to_eng';
+    questionFormat?: 'eng_to_kor' | 'kor_to_eng' | 'definition_to_eng' | 'eng_to_definition';
     subjectiveFormat?: 'kor_to_eng' | 'definition_to_eng';
     words: SATWord[];
     totalQuestions: number;
@@ -16,21 +17,24 @@ interface SATVocaTestProps {
     /** 객관식 오답 보기를 뽑을 단어 (없으면 words) */
     optionPool?: SATWord[];
     dayLabel?: string;
+    /** 이어 풀기를 저장할 이름 (없으면 어휘 학습의 것) */
+    progressKey?: string;
   };
   onExit: () => void;
   onSaveResult?: (result: any) => void;
+  onAnswer?: (word: SATWord, correct: boolean) => void;
 }
 
 interface Question {
   id: number;
   word: SATWord;
   type: 'multiple' | 'subjective';
-  questionFormat: 'eng_to_kor' | 'kor_to_eng' | 'definition_to_eng';
+  questionFormat: 'eng_to_kor' | 'kor_to_eng' | 'definition_to_eng' | 'eng_to_definition';
   options?: string[]; // For multiple choice
   correctAnswer: string;
 }
 
-export function SATVocaTest({ testInfo, onExit, onSaveResult }: SATVocaTestProps) {
+export function SATVocaTest({ testInfo, onExit, onSaveResult, onAnswer }: SATVocaTestProps) {
   const themeColor = testInfo.themeColor || '#1e6b73';
   const [showFlashcard, setShowFlashcard] = useState(testInfo.testType === 'flashcard');
   const [currentQuestionIndex, setCurrentQuestionIndex] = useState(0);
@@ -56,7 +60,7 @@ export function SATVocaTest({ testInfo, onExit, onSaveResult }: SATVocaTestProps
   const [progressLoaded, setProgressLoaded] = useState(false);
   
   // Auto-save configuration
-  const PROGRESS_KEY = 'sat_voca_test_progress';
+  const PROGRESS_KEY = testInfo.progressKey || 'sat_voca_test_progress';
   const PROGRESS_TTL_MS = 7 * 24 * 60 * 60 * 1000; // 7 days
   
   // Helper: Save progress to localStorage
@@ -68,7 +72,6 @@ export function SATVocaTest({ testInfo, onExit, onSaveResult }: SATVocaTestProps
         currentQuestionIndex,
         userAnswers,
         questions,
-        testInfo,
         showHint,
         savedAt: Date.now()
       };
@@ -87,7 +90,8 @@ export function SATVocaTest({ testInfo, onExit, onSaveResult }: SATVocaTestProps
       const data = JSON.parse(saved);
       const isExpired = Date.now() - data.savedAt > PROGRESS_TTL_MS;
       
-      if (isExpired) {
+      // 한 문제도 풀지 않은 시험은 이어 풀지 묻지 않는다
+      if (isExpired || !Object.keys(data.userAnswers || {}).length) {
         localStorage.removeItem(PROGRESS_KEY);
         return null;
       }
@@ -257,7 +261,7 @@ export function SATVocaTest({ testInfo, onExit, onSaveResult }: SATVocaTestProps
       testInfo.words.forEach((word, index) => {
         let type: 'multiple' | 'subjective' = testInfo.testType as 'multiple' | 'subjective';
         
-        let randomFormat: 'eng_to_kor' | 'kor_to_eng' | 'definition_to_eng';
+        let randomFormat: 'eng_to_kor' | 'kor_to_eng' | 'definition_to_eng' | 'eng_to_definition';
         
         if (type === 'subjective') {
           // Subjective: only Korean to English or Definition to English
@@ -281,6 +285,8 @@ export function SATVocaTest({ testInfo, onExit, onSaveResult }: SATVocaTestProps
 
         if (randomFormat === 'eng_to_kor') {
           correctAnswer = word.korean;
+        } else if (randomFormat === 'eng_to_definition') {
+          correctAnswer = word.definition;
         } else if (randomFormat === 'kor_to_eng') {
           correctAnswer = word.english;
         } else {
@@ -324,15 +330,18 @@ export function SATVocaTest({ testInfo, onExit, onSaveResult }: SATVocaTestProps
   // Generate options for multiple choice questions
   const generateOptions = (
     correctWord: SATWord,
-    format: 'eng_to_kor' | 'kor_to_eng' | 'definition_to_eng',
+    format: 'eng_to_kor' | 'kor_to_eng' | 'definition_to_eng' | 'eng_to_definition',
     allWords: SATWord[]
   ): string[] => {
-    const textOf = (w: SATWord) => (format === 'eng_to_kor' ? w.korean : w.english);
+    const textOf = (w: SATWord) => (format === 'eng_to_kor' ? w.korean : format === 'eng_to_definition' ? w.definition : w.english);
     const options = [textOf(correctWord)];
     // 뜻이 같은 단어는 답이 둘이 되므로 보기로 쓰지 않는다
-    for (const w of shuffleArray(allWords)) {
+    // 비슷한 뜻도 먼저 빼고, 보기가 모자랄 때만 다시 넣는다
+    const pool = shuffleArray(allWords);
+    for (const strict of [true, false]) for (const w of pool) {
       if (options.length === 4) break;
-      if (w.korean === correctWord.korean || w.english === correctWord.parentWord || options.includes(textOf(w))) continue;
+      if (!textOf(w) || w.korean === correctWord.korean || w.english === correctWord.parentWord || options.includes(textOf(w))) continue;
+      if (strict && sameSense(w, correctWord)) continue;
       options.push(textOf(w));
     }
 
@@ -352,6 +361,7 @@ export function SATVocaTest({ testInfo, onExit, onSaveResult }: SATVocaTestProps
     const isCorrect = answer.toLowerCase() === questions[currentQuestionIndex].correctAnswer.toLowerCase();
     setAnswerFeedback(isCorrect ? 'correct' : 'incorrect');
     playSound(isCorrect);
+    onAnswer?.(questions[currentQuestionIndex].word, isCorrect);
   };
 
   const handleSubjectiveSubmit = () => {
@@ -369,6 +379,7 @@ export function SATVocaTest({ testInfo, onExit, onSaveResult }: SATVocaTestProps
       const isCorrect = subjectiveInput.trim().toLowerCase() === questions[currentQuestionIndex].correctAnswer.toLowerCase();
       setAnswerFeedback(isCorrect ? 'correct' : 'incorrect');
       playSound(isCorrect);
+    onAnswer?.(questions[currentQuestionIndex].word, isCorrect);
     }
   };
 
@@ -614,6 +625,7 @@ export function SATVocaTest({ testInfo, onExit, onSaveResult }: SATVocaTestProps
                       <p className="text-gray-700">
                         <span className="font-medium">문제:</span>{' '}
                         {question.questionFormat === 'eng_to_kor' && `"${question.word.english}"의 한글 뜻은?`}
+                        {question.questionFormat === 'eng_to_definition' && `"${question.word.english}"의 영영풀이는?`}
                         {question.questionFormat === 'kor_to_eng' && `"${question.word.korean}"의 영어 단어는?`}
                         {question.questionFormat === 'definition_to_eng' && `"${question.word.definition}"에 해당하는 영어 단어는?`}
                       </p>
@@ -817,6 +829,9 @@ export function SATVocaTest({ testInfo, onExit, onSaveResult }: SATVocaTestProps
             {currentQuestion.questionFormat === 'eng_to_kor' && (
               <>다음 영어 단어의 한글 뜻을 고르세요:</>
             )}
+            {currentQuestion.questionFormat === 'eng_to_definition' && (
+              <>다음 영어 단어의 영영풀이를 고르세요:</>
+            )}
             {currentQuestion.questionFormat === 'kor_to_eng' && (
               <>다음 한글 뜻에 해당하는 영어 단어를 {currentQuestion.type === 'subjective' ? '쓰세요' : '고르세요'}:</>
             )}
@@ -832,7 +847,7 @@ export function SATVocaTest({ testInfo, onExit, onSaveResult }: SATVocaTestProps
               </p>
             ) : (
               <p className="text-2xl sm:text-3xl font-bold text-center" style={{ color: themeColor }}>
-                {currentQuestion.questionFormat === 'eng_to_kor' && currentQuestion.word.english}
+                {(currentQuestion.questionFormat === 'eng_to_kor' || currentQuestion.questionFormat === 'eng_to_definition') && currentQuestion.word.english}
                 {currentQuestion.questionFormat === 'kor_to_eng' && currentQuestion.word.korean}
               </p>
             )}
