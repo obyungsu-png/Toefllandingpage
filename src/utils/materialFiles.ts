@@ -175,6 +175,13 @@ export async function fetchHtmlText(url: string): Promise<string> {
   catch { return new TextDecoder('euc-kr').decode(buf); }
 }
 
+/** 내려받을 파일. HTML 자료는 사이트에서 열 때처럼 펜을 줄여서 준다 */
+export async function fetchDownload(url: string): Promise<Blob> {
+  if (!isHtmlUrl(url)) return fetchFile(url);
+  // 맨 앞의 BOM 은 원본이 EUC-KR 로 적혀 있어도 UTF-8 로 읽히게 한다
+  return new Blob(['\ufeff', tidyPenBar(await fetchHtmlText(url))], { type: 'text/html' });
+}
+
 const storeKey = (id: string) => `amx_material_${id}`;
 export const STORAGE_MESSAGE = 'amx-material-storage';
 

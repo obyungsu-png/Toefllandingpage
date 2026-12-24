@@ -16,7 +16,7 @@ import {
 } from '../utils/studyMaterials';
 import {
   ACCEPT_FILES, MATERIAL_SECTIONS, MATERIAL_SKILLS, MAX_FILE_MB, STORAGE_MESSAGE,
-  fetchFile, fetchHtmlText, formatPlace, guessMaterial, hasSkills, typesOf, isHtmlUrl, isStoredFile,
+  fetchDownload, fetchHtmlText, formatPlace, guessMaterial, hasSkills, typesOf, isHtmlUrl, isStoredFile,
   parsePlace, safeHref, saveMaterialState, unitLabel, uploadMaterialFile, withStorageShim,
   splitMaterialDate, joinMaterialDate, formatMaterialDate, todayIso,
   type MaterialPlace, type MaterialSection, type MaterialSkill,
@@ -126,7 +126,7 @@ export function StudyMaterialsRoom({ themeColor = '#005f61', isAdmin = false, on
 
   const handleDownload = async (m: StudyMaterial) => {
     try {
-      const blob = await fetchFile(m.download_url);
+      const blob = await fetchDownload(m.download_url);
       const ext = (m.download_url.split(/[?#]/)[0].match(/\.[a-z0-9]+$/i) || [''])[0];
       const a = document.createElement('a');
       a.href = URL.createObjectURL(blob);
