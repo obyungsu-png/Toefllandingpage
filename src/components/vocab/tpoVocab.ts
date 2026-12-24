@@ -1,16 +1,15 @@
 /**
  * 기출단어 — TPO 문제에 등록된 단어(vocabularyNote)를 시험별 DAY 로 묶는다.
+ * 중학교 수준의 쉬운 단어는 뺀다 (easyWords.ts).
  * DAY 번호는 화면의 TPO 번호(시행 순서)와 같다. 시험이 늘거나 단어가 바뀌면 그대로 따라간다.
  */
 import type { TPOTest } from '../ContentManagement';
 import type { SATWord } from '../vocaWordSets';
+import { isEasy } from './easyWords';
 import { computeChronoDisplayNumbers, effectiveDay } from '../../utils/testLabel';
 
 export type DayWord = SATWord & { dayNumber: number };
 export interface VocabDay { id: number; name: string; note?: string; date?: string; month?: string }
-
-// 문장 만들기 문항의 단어 조각으로 들어온 기능어 — 외울 단어가 아니다
-const SKIP = new Set('a an the it to of in on at by for from and or but as is are was were be i you he she we they this that'.split(' '));
 
 const dateOf = (t: TPOTest) => {
   const memo = (t.dateMemo || '').trim(), day = effectiveDay(t);
@@ -33,7 +32,7 @@ export function buildTpoVocab(tests: TPOTest[]): { days: VocabDay[]; words: DayW
       const m = /^(.+?)\s*[=:：]\s*(.+)$/.exec(line.trim());
       if (!m) continue;
       const english = m[1].trim(), key = english.toLowerCase();
-      if (seen.has(key) || SKIP.has(key)) continue;
+      if (seen.has(key) || isEasy(english)) continue;
       seen.add(key);
       if (english === key) lower.add(key);
       words.push({ english, korean: m[2].trim(), definition: '', synonyms: '', dayNumber: id });
