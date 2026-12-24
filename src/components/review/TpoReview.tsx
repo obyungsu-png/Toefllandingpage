@@ -13,6 +13,7 @@ import { Choices, Essay, LETTERS, Material, Script, Sentence, Speak } from './Re
 import { InkLayer, usePenLive, type InkPage } from './InkLayer';
 import { buildReview, hashOf, isOpen, notesOf, rightCount, splitExplanation, tally, vocabOf, type Progress, type Rec, type ReviewItem, type SectionName } from './reviewModel';
 import { strategyOf } from './strategy';
+import { WordBook } from './WordBook';
 import { applyNotes, useReviewNotes } from './reviewNotes';
 import './tpoReview.css';
 
@@ -55,6 +56,7 @@ export function TpoReview({ test, title, bank, initialSection, onExit, training 
   const [tutorOpen, setTutorOpen] = useState(false);
   const [ask, setAsk] = useState<string>();
   const root = useRef<HTMLDivElement>(null);
+  const wordSets = useMemo(() => sections.map(s => ({ name: s.name, list: vocabOf(s.items.map(x => applyNotes(x, notes))) })), [sections, notes]);
 
   const onItemDone = training?.onItemDone;
   useEffect(() => {
@@ -196,14 +198,14 @@ export function TpoReview({ test, title, bank, initialSection, onExit, training 
         contextLabel={`${it.section} · ${it.type}`} suggestedQuestions={tutorQuestionsFor(it.section, it.type)}
         questionData={{ ...applyNotes(it, notes).q, passageText: it.passageText, scriptText: it.scriptText, userAnswer: rec.pick != null ? it.options[rec.pick] : rec.text }} />
 
-      {tab && (
-        <Modal title={{ exp: `해설 · ${it.label}번`, voc: `단어 · ${it.label}번`, book: `${sec.name} 단어장`, reset: `${sec.name} 다시 풀기` }[tab]} onClose={() => setTab(null)}
+      {tab === 'book' && <WordBook title={`${title} 단어장`} sets={wordSets} section={sec.name} storageKey={`tpo-review-words:${bank}:${test.testNumber ?? 'training'}`} onClose={() => setTab(null)} />}
+      {tab && tab !== 'book' && (
+        <Modal title={{ exp: `해설 · ${it.label}번`, voc: `단어 · ${it.label}번`, reset: `${sec.name} 다시 풀기` }[tab]} onClose={() => setTab(null)}
           nav={tab === 'exp' || tab === 'voc' ? { prev: at ? () => peek(sec.items[at - 1].key) : undefined, next: last ? undefined : () => peek(sec.items[at + 1].key) } : undefined}>
           {tab === 'reset' ? (
             <div className="tr-block"><p>{sec.name} 영역에서 푼 기록을 지우고 처음부터 다시 풀까요? 지운 기록은 되돌릴 수 없어요. 필기는 남아요.</p>
               <div className="tr-row tr-nav"><button type="button" className="tr-btn primary" onClick={() => { setProgress(p => { const n = { ...p }; sec.items.forEach(x => delete n[x.key]); return n; }); open(sec.name, sec.items[0].key); }}>기록 지우고 다시 풀기</button><button type="button" className="tr-btn" onClick={() => setTab(null)}>취소</button></div></div>
-          ) : tab === 'book' ? <Words list={vocabOf(sec.items.map(x => applyNotes(x, notes)))} reading={sec.name === 'Reading'} />
-            : tab === 'voc' ? <Words list={vocabOf(groupItems.map(x => applyNotes(x, notes)))} reading={sec.name === 'Reading'} />
+          ) : tab === 'voc' ? <Words list={vocabOf(groupItems.map(x => applyNotes(x, notes)))} reading={sec.name === 'Reading'} />
             : !rec.done ? <div className="tr-block"><p>아직 풀지 않은 문제예요.</p><div className="tr-row tr-nav"><button type="button" className="tr-btn primary" onClick={() => setRec({ done: 1 })}>정답 보고 열기</button></div></div>
             : <Explain key={it.key} it={applyNotes(it, notes)} rec={rec} />}
         </Modal>
