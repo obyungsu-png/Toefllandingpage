@@ -8,6 +8,7 @@ import { AdModal } from './AdModal';
 // motion removed - using CSS animations
 import { DayTrainingInterface } from "./DayTrainingInterface";
 import { LMSContent } from "./LMSSection";
+import type { TPOTest } from "./ContentManagement";
 // ⚡ 성능 최적화: SATVocaPage를 lazy로 로드 — jspdf/html2canvas/docx (약 1MB)가
 // SAT 단어 학습 화면 진입 시에만 로드되도록 분리
 const SATVocaPage = lazy(() => import('./SATVocaPage').then(m => ({ default: m.SATVocaPage })));
@@ -175,7 +176,8 @@ export function QuestionTypesSection({
   onSaveResult,
   savedConfig,
   onSaveConfig,
-  practiceResults = []
+  practiceResults = [],
+  tpoTests
 }: { 
   activeSkill: 'Listening' | 'Reading' | 'Writing' | 'Speaking' | 'Vocabulary';
   setActiveSkill: (skill: 'Listening' | 'Reading' | 'Writing' | 'Speaking' | 'Vocabulary') => void;
@@ -186,6 +188,7 @@ export function QuestionTypesSection({
   savedConfig?: any;
   onSaveConfig?: (config: any) => void;
   practiceResults?: any[];
+  tpoTests?: TPOTest[];
 }) {
   const skills: ('Listening' | 'Reading' | 'Writing' | 'Speaking' | 'Vocabulary')[] = ['Reading', 'Listening', 'Writing', 'Speaking', 'Vocabulary'];
   const currentQuestionTypes = questionTypesBySkill[activeSkill];
@@ -253,7 +256,7 @@ export function QuestionTypesSection({
   if (activeSkill === 'Vocabulary') {
     return (
       <Suspense fallback={<div className="flex items-center justify-center min-h-screen"><Loader2 className="w-6 h-6 animate-spin text-gray-400" /></div>}>
-        <SATVocaPage testType="SAT" onBack={() => setActiveSkill('Reading')} onSaveResult={onSaveResult} />
+        <SATVocaPage tpoTests={tpoTests} onBack={() => setActiveSkill('Reading')} onSaveResult={onSaveResult} />
       </Suspense>
     );
   }

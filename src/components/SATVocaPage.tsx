@@ -1,1768 +1,345 @@
-import { useState, useMemo, useEffect } from 'react';
-// motion replaced with CSS animations
-import { BookOpen, Download, FileText, Play, ChevronRight, Check, ArrowLeft, X, ArrowRightLeft, Loader2, Languages } from 'lucide-react';
-import { Button } from './ui/button';
-import { SATWord } from './vocaWordSets';
+/**
+ * 어휘 학습 — 왼쪽에서 DAY 를 고르면 오른쪽에 단어가 바로 나온다.
+ * 플래시카드 · 단어 시험 · 시험지(PDF/Word)는 지금 고른 DAY 의 단어로 만든다.
+ * 색과 버튼은 복습 화면(tpoReview.css)과 Test 탭(bank.css)의 것을 같이 쓴다.
+ */
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { ArrowLeft, Check, Download, Layers, Loader2, Minus, PencilLine, Plus, Volume2, X } from 'lucide-react';
+import { shuffleArray, type SATWord } from './vocaWordSets';
 import { SATVocaTest } from './SATVocaTest';
-import { SERVER_BASE_URL, getServerHeaders } from '../utils/apiConfig';
-import { Document, Packer, Paragraph, Table, TableRow, TableCell, TextRun, WidthType, AlignmentType, BorderStyle, HeadingLevel, PageBreak } from 'docx';
-import fileSaver from 'file-saver';
-const saveAs = fileSaver.saveAs || fileSaver;
-import jsPDF from 'jspdf';
-import html2canvas from 'html2canvas';
+import type { TPOTest } from './ContentManagement';
+import { buildTpoVocab, indexDefinitions, withDefinitions, type DefinitionIndex } from './vocab/tpoVocab';
+import { cachedBook, definitionSources, fetchBook, type Book, type BookId } from './vocab/vocabBooks';
+import { createPaper, formatDayFileTag, formatDayLabel, type PaperDirection, type PaperMode } from './vocab/vocabPaper';
+import './review/tpoReview.css';
+import './bank/bank.css';
+import './vocab/vocab.css';
 
-interface VocabularyDay {
-  id: number;
-  name: string;
+const THEME = '#1e6b73';
+type Tab = BookId | 'exam';
+const TABS: { key: Tab; label: string; short: string; tip: string }[] = [
+  { key: 'toefl-easy', label: 'TOEFL 어휘 vol.1', short: 'vol.1', tip: 'TOEFL 필수 어휘' },
+  { key: 'toefl-hard', label: 'TOEFL 어휘 vol.2', short: 'vol.2', tip: 'TOEFL 고급 어휘' },
+  { key: 'exam', label: '기출단어', short: '기출', tip: 'TPO에 나온 단어를 시험별로 모았어요' },
+  { key: 'custom', label: '참고서 영단어', short: '참고서', tip: '참고서에 나온 단어' },
+  { key: 'junior', label: '중3+고1 영단어', short: '중고등', tip: '중3+고1 기초 어휘 (vol.5)' },
+];
+type Format = 'eng_to_kor' | 'kor_to_eng' | 'definition_to_eng';
+type TestType = 'multiple' | 'subjective' | 'mixed';
+const PAGE = 300;
+
+const synonymsOf = (w: SATWord) => (w.synonyms || '').split(',').map(s => s.trim()).filter(Boolean);
+
+/** "1-3, 7" → [1,2,3,7] */
+function parseRange(text: string, ids: number[]): number[] {
+  const want = new Set<number>();
+  for (const part of text.split(/[,\s]+/)) {
+    const m = /^(\d+)(?:[-~](\d+))?$/.exec(part);
+    if (!m) continue;
+    const a = +m[1], b = +(m[2] || m[1]);
+    for (const id of ids) if (id >= Math.min(a, b) && id <= Math.max(a, b)) want.add(id);
+  }
+  return ids.filter(id => want.has(id));
 }
 
-// ── DAY 라벨 헬퍼 — 어휘 PDF/Word 출력물에 선택된 DAY 표시용 ──────────────────
-// [1,2,3,5] → "DAY 1-3, DAY 5"  /  [4] → "DAY 4"
-export function formatDayLabel(days: number[]): string {
-  const valid = (days || []).filter(d => Number.isFinite(d)).sort((a, b) => a - b);
-  if (valid.length === 0) return '';
-  const parts: string[] = [];
-  let rangeStart = valid[0];
-  let prev = valid[0];
-  for (let i = 1; i <= valid.length; i++) {
-    const cur = valid[i];
-    if (cur !== prev + 1) {
-      parts.push(rangeStart === prev ? `DAY ${rangeStart}` : `DAY ${rangeStart}-${prev}`);
-      rangeStart = cur;
-    }
-    if (cur !== undefined) prev = cur;
-  }
-  return parts.join(', ');
-}
-
-// 파일명용 — [1,2,3,5] → "DAY1-3,5" (공백 없음)
-export function formatDayFileTag(days: number[]): string {
-  const valid = (days || []).filter(d => Number.isFinite(d)).sort((a, b) => a - b);
-  if (valid.length === 0) return '';
-  const parts: string[] = [];
-  let rangeStart = valid[0];
-  let prev = valid[0];
-  for (let i = 1; i <= valid.length; i++) {
-    const cur = valid[i];
-    if (cur !== prev + 1) {
-      parts.push(rangeStart === prev ? `${rangeStart}` : `${rangeStart}-${prev}`);
-      rangeStart = cur;
-    }
-    if (cur !== undefined) prev = cur;
-  }
-  return `DAY${parts.join(',')}`;
+function say(word: string) {
+  if (!('speechSynthesis' in window)) return;
+  const u = new SpeechSynthesisUtterance(word);
+  u.lang = 'en-US'; u.rate = 0.9;
+  speechSynthesis.cancel(); speechSynthesis.speak(u);
 }
 
 interface SATVocaPageProps {
-  testType?: 'SAT' | 'ACT';
+  tpoTests?: TPOTest[];
   onBack?: () => void;
   onSaveResult?: (result: any) => void;
 }
 
-export function SATVocaPage({ testType = 'SAT', onBack, onSaveResult }: SATVocaPageProps) {
-  // Vocabulary 는 학원생 등록 없이도 누구나 사용 가능 — 게이트 제거됨.
-  const themeColor = testType === 'ACT' ? '#10B981' : '#3D5AA1';
-  const serverUrl = SERVER_BASE_URL;
+export function SATVocaPage({ tpoTests, onBack, onSaveResult }: SATVocaPageProps) {
+  const [tab, setTab] = useState<Tab>('toefl-easy');
+  const [books, setBooks] = useState<Partial<Record<BookId, Book>>>({});
+  const [failed, setFailed] = useState(false);
+  const [index, setIndex] = useState<DefinitionIndex>(new Map());
+  const [picked, setPicked] = useState<number[]>([1]);
+  const [range, setRange] = useState('');
+  const [hide, setHide] = useState(false);
+  const [open, setOpen] = useState<Set<string>>(new Set());
+  const [limit, setLimit] = useState(PAGE);
+  const [reading, setReading] = useState(false);
+  const [dialog, setDialog] = useState<'test' | 'paper' | null>(null);
+  const [run, setRun] = useState<{ type: TestType | 'flashcard'; format: Format; words: SATWord[] } | null>(null);
+  const main = useRef<HTMLElement>(null);
+  const asked = useRef(false);
 
-  // Cache configuration
-  const CACHE_VERSION = 'v1';
-  const CACHE_TTL_MS = 60 * 60 * 1000; // 1 hour
-
-  // Cache helper functions
-  const getCacheKey = (type: string) => `vocab_cache_${CACHE_VERSION}_${type}`;
-  
-  const loadFromCache = (type: string) => {
-    try {
-      const cached = localStorage.getItem(getCacheKey(type));
-      if (!cached) return null;
-      
-      const data = JSON.parse(cached);
-      const isExpired = Date.now() - data.timestamp > CACHE_TTL_MS;
-      
-      if (isExpired) {
-        localStorage.removeItem(getCacheKey(type));
-        return null;
-      }
-      
-      return data;
-    } catch (err) {
-      console.warn('[SATVocaPage] Cache load failed:', err);
-      return null;
-    }
-  };
-  
-  const saveToCache = (type: string, words: SATWord[], days: VocabularyDay[]) => {
-    try {
-      const data = {
-        words,
-        days,
-        timestamp: Date.now()
-      };
-      const jsonStr = JSON.stringify(data);
-      // Skip cache if data is too large (> 4MB to avoid quota errors)
-      if (jsonStr.length > 4 * 1024 * 1024) {
-        console.warn(`[SATVocaPage] Cache skipped for ${type}: data too large (${(jsonStr.length / 1024 / 1024).toFixed(1)}MB)`);
-        return;
-      }
-      localStorage.setItem(getCacheKey(type), jsonStr);
-    } catch (err) {
-      console.warn('[SATVocaPage] Cache save failed:', err);
-    }
-  };
-
-  // Retry helper for transient network errors (cold start, etc.)
-  const fetchWithRetry = async (url: string, options: RequestInit, retries = 5, delayMs = 2000): Promise<Response> => {
-    for (let attempt = 1; attempt <= retries; attempt++) {
-      try {
-        const controller = new AbortController();
-        const timeoutId = setTimeout(() => controller.abort(), 30000);
-        const response = await fetch(url, { ...options, signal: controller.signal });
-        clearTimeout(timeoutId);
-        return response;
-      } catch (err: any) {
-        if (err.name === 'AbortError') {
-          console.warn(`[SATVocaPage] Fetch attempt ${attempt}/${retries} timed out, retrying in ${delayMs * attempt}ms...`);
-        } else {
-          console.warn(`[SATVocaPage] Fetch attempt ${attempt}/${retries} failed (${err.message}), retrying in ${delayMs * attempt}ms...`);
-        }
-        if (attempt === retries) throw err;
-        await new Promise(r => setTimeout(r, delayMs * attempt));
-      }
-    }
-    throw new Error('fetchWithRetry: unreachable');
-  };
-  
-  const [activeTab, setActiveTab] = useState<'toefl-easy' | 'toefl-hard' | 'custom' | 'etymology' | 'junior'>('toefl-easy');
-  const [step, setStep] = useState(1);
-  const [selectedDays, setSelectedDays] = useState<number[]>([]);
-  const [selectedWords, setSelectedWords] = useState<SATWord[]>([]);
-  
-  // Words and days from Supabase
-  const [wordsFromDB, setWordsFromDB] = useState<SATWord[]>([]);
-  const [daysFromDB, setDaysFromDB] = useState<VocabularyDay[]>([]);
-  const [loadingWords, setLoadingWords] = useState(false);
-  const [loadingDays, setLoadingDays] = useState(false);
-  
-  // Question counts for different types
-  const [engToKorTableCount, setEngToKorTableCount] = useState(0);
-  const [engToKorSynonymCount, setEngToKorSynonymCount] = useState(0);
-  const [korToEngTableCount, setKorToEngTableCount] = useState(0);
-  const [korToEngSynonymCount, setKorToEngSynonymCount] = useState(0);
-  const [toeflDefinitionCount, setToeflDefinitionCount] = useState(0);
-  
-  const [showTest, setShowTest] = useState(false);
-  const [testTypeSelection, setTestTypeSelection] = useState<'multiple' | 'subjective' | 'mixed' | 'flashcard'>('multiple');
-  const [showTestTypeModal, setShowTestTypeModal] = useState(false);
-  const [showWordDownloadModal, setShowWordDownloadModal] = useState(false);
-  const [showPdfDownloadModal, setShowPdfDownloadModal] = useState(false);
-  const [showUnifiedDownloadModal, setShowUnifiedDownloadModal] = useState(false);
-  const [downloadDirection, setDownloadDirection] = useState<'eng_to_kor' | 'kor_to_eng' | 'eng_only'>('eng_to_kor');
-  const [downloadFormat, setDownloadFormat] = useState<'pdf' | 'word'>('pdf');
-  const [isGenerating, setIsGenerating] = useState(false);
-  const [questionFormat, setQuestionFormat] = useState<'eng_to_kor' | 'kor_to_eng' | 'definition_to_eng'>('eng_to_kor');
-  const [subjectiveFormat, setSubjectiveFormat] = useState<'kor_to_eng' | 'definition_to_eng'>('kor_to_eng');
-
-  // Health check on mount
   useEffect(() => {
-    const checkServerHealth = async () => {
-      try {
-        const response = await fetch(`${serverUrl}/health`, {
-          method: 'GET',
-          headers: getServerHeaders()
-        });
-        const data = await response.json();
-      } catch (error) {
-        console.error('[Health Check] Server not responding:', error);
-      }
-    };
-    
-    checkServerHealth();
-  }, []);
+    if (tab === 'exam') return;
+    let live = true;
+    setFailed(false);
+    const c = cachedBook(tab);
+    if (c) setBooks(b => ({ ...b, [tab]: c }));
+    fetchBook(tab).then(b => { if (live) setBooks(x => ({ ...x, [tab]: b })); })
+      .catch(e => { console.error('단어장을 읽지 못했습니다:', e); if (live && !c) setFailed(true); });
+    return () => { live = false; };
+  }, [tab]);
 
-  // Fetch days and words from Supabase when activeTab changes (with caching)
+  // 기출단어는 먼저 보여 주고, 영영풀이는 읽히는 대로 채운다
   useEffect(() => {
-    const fetchData = async () => {
-      // Step 1: Try to load from cache first for instant display
-      const cachedData = loadFromCache(activeTab);
-      if (cachedData) {
-        setWordsFromDB(cachedData.words || []);
-        setDaysFromDB(cachedData.days || []);
-        setLoadingWords(false);
-        setLoadingDays(false);
-      } else {
-        setLoadingWords(true);
-        setLoadingDays(true);
-      }
+    if (tab !== 'exam' || asked.current) return;
+    asked.current = true;
+    void definitionSources().then(s => setIndex(indexDefinitions(s)));
+  }, [tab]);
 
-      // Step 2: Fetch fresh data from server in background
-      try {
-        
-        const headers = {
-          ...getServerHeaders(),
-          'Content-Type': 'application/json'
-        };
+  const exam = useMemo(() => (tab === 'exam' && tpoTests?.length ? buildTpoVocab(tpoTests) : null), [tab, tpoTests]);
+  const book: Book | undefined = useMemo(
+    () => (tab === 'exam' ? (exam ? { days: exam.days, words: withDefinitions(exam.words, index) } : undefined) : books[tab]),
+    [tab, exam, index, books],
+  );
+  const days = book?.days ?? [];
+  const byDay = useMemo(() => {
+    const m = new Map<number, SATWord[]>();
+    for (const w of book?.words ?? []) { const l = m.get(w.dayNumber); if (l) l.push(w); else m.set(w.dayNumber, [w]); }
+    return m;
+  }, [book]);
 
-        const [wordsResponse, daysResponse] = await Promise.all([
-          fetchWithRetry(`${serverUrl}/vocabulary/${activeTab}`, { method: 'GET', headers }),
-          fetchWithRetry(`${serverUrl}/vocabulary-days/${activeTab}`, { method: 'GET', headers })
-        ]);
+  const words = useMemo(() => {
+    const all = picked.flatMap(id => byDay.get(id) ?? []);
+    if (tab !== 'exam' || picked.length < 2) return all;
+    // 여러 시험에 나온 단어는 한 번만
+    const seen = new Set<string>();
+    return all.filter(w => { const k = w.english.toLowerCase(); return !seen.has(k) && !!seen.add(k); });
+  }, [picked, byDay, tab]);
+  const hasNotes = words.some(w => w.definition || w.synonyms);
 
-        if (!wordsResponse.ok) {
-          const errorText = await wordsResponse.text();
-          console.error(`[SATVocaPage] Failed to fetch words. Status: ${wordsResponse.status}, Response: ${errorText}`);
-          throw new Error(`Failed to fetch words: ${wordsResponse.status} ${errorText}`);
-        }
+  useEffect(() => { setLimit(PAGE); setOpen(new Set()); main.current?.scrollTo?.({ top: 0 }); }, [picked, tab]);
 
-        if (!daysResponse.ok) {
-          const errorText = await daysResponse.text();
-          console.error(`[SATVocaPage] Failed to fetch days. Status: ${daysResponse.status}, Response: ${errorText}`);
-          throw new Error(`Failed to fetch days: ${daysResponse.status} ${errorText}`);
-        }
+  const one = picked.length === 1 ? days.find(d => d.id === picked[0]) : undefined;
+  const title = one ? one.name : picked.length ? formatDayLabel(picked) : 'DAY를 골라 주세요';
+  const paperLabel = one?.note ? `${one.name} · ${one.note}${one.date ? ` · ${one.date}` : ''}` : formatDayLabel(picked);
 
-        const wordsData = await wordsResponse.json();
-        const daysData = await daysResponse.json();
-        
-        const freshWords = wordsData.words || [];
-        const freshDays = daysData.days || [];
-        
-        
-        // Step 3: Update UI with fresh data
-        setWordsFromDB(freshWords);
-        setDaysFromDB(freshDays);
-        
-        // Step 4: Save to cache for next time
-        saveToCache(activeTab, freshWords, freshDays);
-      } catch (error) {
-        console.error('[SATVocaPage] Error fetching data:', error);
-        console.error('[SATVocaPage] Error details:', error instanceof Error ? error.message : String(error));
-        
-        // If cache exists, keep using it; otherwise fallback to defaults
-        if (!cachedData) {
-          setWordsFromDB([]);
-          setDaysFromDB(Array.from({ length: 50 }, (_, i) => ({
-            id: i + 1,
-            name: `DAY ${i + 1}`
-          })));
-        }
-      } finally {
-        setLoadingWords(false);
-        setLoadingDays(false);
-      }
-    };
-
-    fetchData();
-  }, [activeTab]);
-
-  // Calculate available words based on selected days
-  // 모든 탭에서 dayNumber 기반으로 단어 필터링
-  // 단어 셔플은 데이터베이스 수준에서 이미 처리됨 (unit 간 알파벳 편중 방지)
-  const availableWords = useMemo(() => {
-    const words: SATWord[] = [];
-
-    // 모든 탭(custom, etymology, toefl-easy, toefl-hard)에서 dayNumber 필드 기반 필터링
-    selectedDays.forEach(dayId => {
-      const dayWords = wordsFromDB.filter((word: any) => word.dayNumber === dayId);
-      words.push(...dayWords);
-    });
-
-    return words;
-  }, [selectedDays, wordsFromDB, activeTab]);
-  
-  // Calculate word count for each day
-  // 모든 탭에서 dayNumber 필드 기반으로 단어 수 계산
-  const getWordCountForDay = useMemo(() => {
-    const wordCountMap: { [dayId: number]: number } = {};
-
-    daysFromDB.forEach(day => {
-      const dayWords = wordsFromDB.filter((word: any) => word.dayNumber === day.id);
-      wordCountMap[day.id] = dayWords.length;
-    });
-
-    return wordCountMap;
-  }, [wordsFromDB, daysFromDB, activeTab]);
-
-  // Calculate max counts for headwords and synonyms
-  const maxCounts = useMemo(() => {
-    // All words are headwords (표제어)
-    const totalHeadwords = availableWords.length;
-    
-    // Count total number of individual synonyms (not words with synonyms, but actual synonym count)
-    let totalSynonyms = 0;
-    availableWords.forEach(word => {
-      if (word.synonyms && word.synonyms.trim().length > 0) {
-        // Split by comma and count
-        const synonymList = word.synonyms.split(',').map(s => s.trim()).filter(s => s.length > 0);
-        totalSynonyms += synonymList.length;
-      }
-    });
-    
-    return {
-      headwords: totalHeadwords,
-      synonyms: totalSynonyms
-    };
-  }, [availableWords]);
-
-  // Calculate total questions
-  const totalQuestions = useMemo(() => {
-    return engToKorTableCount + engToKorSynonymCount + 
-           korToEngTableCount + korToEngSynonymCount + toeflDefinitionCount;
-  }, [engToKorTableCount, engToKorSynonymCount, korToEngTableCount, korToEngSynonymCount, toeflDefinitionCount]);
-
-  // Calculate maximum total questions available
-  const maxTotalQuestions = maxCounts.headwords + maxCounts.synonyms;
-
-  // Calculate headword and synonym question counts separately
-  const headwordQuestions = useMemo(() => {
-    return engToKorTableCount + korToEngTableCount + toeflDefinitionCount;
-  }, [engToKorTableCount, korToEngTableCount, toeflDefinitionCount]);
-
-  const synonymQuestions = useMemo(() => {
-    return engToKorSynonymCount + korToEngSynonymCount;
-  }, [engToKorSynonymCount, korToEngSynonymCount]);
-
-  // Toggle day selection
-  const toggleDay = (dayId: number) => {
-    setSelectedDays(prev => {
-      const newDays = prev.includes(dayId) 
-        ? prev.filter(d => d !== dayId)
-        : [...prev, dayId].sort((a, b) => a - b);
-      
-      // Reset all counts when selection changes
-      if (newDays.length === 0) {
-        setEngToKorTableCount(0);
-        setKorToEngTableCount(0);
-        setEngToKorSynonymCount(0);
-        setKorToEngSynonymCount(0);
-        setToeflDefinitionCount(0);
-      }
-      
-      return newDays;
-    });
+  const toggle = (id: number) => setPicked(p => (p.includes(id) ? p.filter(x => x !== id) : [...p, id].sort((a, b) => a - b)));
+  const applyRange = () => {
+    const got = parseRange(range, days.map(d => d.id));
+    if (got.length) { setPicked(got); setReading(true); }
   };
 
-  // Proceed to Step 2
-  const proceedToStep2 = () => {
-    if (selectedDays.length === 0) {
-      alert('최소 1개 이상의 DAY를 선택해주세요.');
-      return;
-    }
-    if (totalQuestions === 0) {
-      alert('최소 1개 이상의 문제를 출제해주세요.');
-      return;
-    }
-    
-    // Check if headword questions exceed available headwords
-    if (headwordQuestions > maxCounts.headwords) {
-      alert(`표제어 문제는 최대 ${maxCounts.headwords}개까지만 출제할 수 있습니다.`);
-      return;
-    }
-    
-    // Check if synonym questions exceed available synonyms
-    if (synonymQuestions > maxCounts.synonyms) {
-      alert(`동의어 문제는 최대 ${maxCounts.synonyms}개까지만 출제할 수 있습니다.`);
-      return;
-    }
-
-    // Build question pool
-    const headwordPool: SATWord[] = [];
-    const synonymPool: SATWord[] = [];
-    
-    // Keep original order (no shuffle)
-    const orderedWords = [...availableWords];
-    
-    // Extract headwords up to headwordQuestions
-    for (let i = 0; i < orderedWords.length && headwordPool.length < headwordQuestions; i++) {
-      headwordPool.push(orderedWords[i]);
-    }
-    
-    // Extract synonyms up to synonymQuestions
-    for (let i = 0; i < orderedWords.length && synonymPool.length < synonymQuestions; i++) {
-      const word = orderedWords[i];
-      if (word.synonyms && word.synonyms.trim().length > 0) {
-        const synonymList = word.synonyms.split(',').map(s => s.trim()).filter(s => s.length > 0);
-        for (const synonym of synonymList) {
-          if (synonymPool.length >= synonymQuestions) break;
-          // Create a synonym question object
-          synonymPool.push({
-            english: synonym,
-            korean: word.korean,
-            definition: word.definition,
-            synonyms: word.synonyms,
-            isSynonym: true,
-            parentWord: word.english
-          });
-        }
-      }
-    }
-    
-    // Combine in order (headwords first, then synonyms)
-    const allQuestions = [...headwordPool, ...synonymPool];
-    setSelectedWords(allQuestions);
-    setStep(2);
-  };
-
-  // Proceed to Step 3
-  const proceedToStep3 = () => {
-    setStep(3);
-  };
-
-  // Start test
-  const handleStartTest = () => {
-    setShowTestTypeModal(true);
-  };
-
-  const confirmTestType = () => {
-    setShowTestTypeModal(false);
-    setShowTest(true);
-  };
-
-  // Download PDF - show modal (legacy, kept for backward compatibility)
-  const handleDownloadPDF = () => {
-    setShowPdfDownloadModal(true);
-  };
-
-  // Download Word - show modal (legacy, kept for backward compatibility)
-  const handleDownloadWord = () => {
-    setShowWordDownloadModal(true);
-  };
-
-  // Helper: build Word document sections for a given render mode
-  const buildWordSections = (
-    renderMode: 'test' | 'answer',
-    dateStr: string,
-    totalWords: number,
-    direction: 'eng_to_kor' | 'kor_to_eng' | 'eng_only' = 'eng_to_kor'
-  ) => {
-    const ROWS_PER_COL = 30;
-    const WORDS_PER_PAGE = ROWS_PER_COL * 2;
-    const totalPages = Math.ceil(totalWords / WORDS_PER_PAGE);
-    const WORD_TABLE_FONT_SIZE = 22;
-
-    const numColW = 500;
-    const engColW = 2100;
-    const korColW = 2100;
-    const totalTableW = 2 * (numColW + engColW + korColW);
-    const cellBorders = {
-      top: { style: BorderStyle.SINGLE, size: 1, color: 'DDDDDD' },
-      bottom: { style: BorderStyle.SINGLE, size: 1, color: 'DDDDDD' },
-      left: { style: BorderStyle.NONE, size: 0, color: 'FFFFFF' },
-      right: { style: BorderStyle.NONE, size: 0, color: 'FFFFFF' },
-    };
-    const cellMargin = { top: 85, bottom: 85, left: 60, right: 60 };
-
-    const isTest = renderMode === 'test';
-    const instructionColor = isTest ? '0D9488' : 'EA580C';
-    const sections: any[] = [];
-
-    for (let pageIdx = 0; pageIdx < totalPages; pageIdx++) {
-      const pageStart = pageIdx * WORDS_PER_PAGE;
-      const pageWords = selectedWords.slice(pageStart, pageStart + WORDS_PER_PAGE);
-      const leftWords = pageWords.slice(0, ROWS_PER_COL);
-      const rightWords = pageWords.slice(ROWS_PER_COL);
-      const maxRows = ROWS_PER_COL;
-
-      const rangeStart = pageStart + 1;
-      const rangeEnd = Math.min(pageStart + WORDS_PER_PAGE, totalWords);
-      const pageLabel = totalPages > 1 ? ` [${pageIdx + 1}/${totalPages} 페이지]` : '';
-
-      const headerParagraphs: Paragraph[] = [
-        new Paragraph({
-          alignment: AlignmentType.CENTER,
-          spacing: { after: 80 },
-          children: [new TextRun({ text: dateStr, size: 18, color: '666666' })]
-        }),
-        // 선택된 DAY 라벨 — 출력물 헤더에 표시 (예: "DAY 1-3, DAY 5")
-        ...(formatDayLabel(selectedDays) ? [new Paragraph({
-          alignment: AlignmentType.CENTER,
-          spacing: { after: 60 },
-          children: [new TextRun({ text: formatDayLabel(selectedDays), size: 22, color: instructionColor, bold: true })]
-        })] : []),
-      ];
-
-      const nameScoreTable = new Table({
-        width: { size: 3000, type: WidthType.DXA },
-        rows: [
-          new TableRow({ children: [
-            new TableCell({ width: { size: 3000, type: WidthType.DXA }, margins: { top: 30, bottom: 30, left: 60, right: 60 },
-              children: [new Paragraph({ children: [new TextRun({ text: '이름', size: 18 })] })],
-              borders: { top: { style: BorderStyle.SINGLE, size: 1, color: '999999' }, bottom: { style: BorderStyle.SINGLE, size: 1, color: '999999' }, left: { style: BorderStyle.SINGLE, size: 1, color: '999999' }, right: { style: BorderStyle.SINGLE, size: 1, color: '999999' } }
-            })
-          ] }),
-          new TableRow({ children: [
-            new TableCell({ width: { size: 3000, type: WidthType.DXA }, margins: { top: 30, bottom: 30, left: 60, right: 60 },
-              children: [new Paragraph({ children: [ new TextRun({ text: '맞은 개수       ', size: 18 }), new TextRun({ text: `/ ${totalWords}`, size: 18 }) ] })],
-              borders: { top: { style: BorderStyle.SINGLE, size: 1, color: '999999' }, bottom: { style: BorderStyle.SINGLE, size: 1, color: '999999' }, left: { style: BorderStyle.SINGLE, size: 1, color: '999999' }, right: { style: BorderStyle.SINGLE, size: 1, color: '999999' } }
-            })
-          ] })
-        ]
-      });
-
-      const directionInstructions: Record<string, string> = {
-        eng_to_kor: '왼쪽 영어 단어에 어울리는 한글 뜻을 작성해보세요.',
-        kor_to_eng: '왼쪽 한글 뜻에 해당하는 영어 단어를 작성해보세요.',
-        eng_only: '왼쪽 영어 단어의 영어 정의(Definition)를 작성해보세요.',
-      };
-      const instructionText = isTest
-        ? `(${rangeStart}~${rangeEnd}) ※ ${directionInstructions[direction]}${pageLabel}`
-        : `(${rangeStart}~${rangeEnd}) ※ 답안지 — 정답 확인용${pageLabel}`;
-
-      const instructionParagraph = new Paragraph({
-        alignment: AlignmentType.CENTER,
-        spacing: { before: 120, after: 120 },
-        children: [new TextRun({ text: instructionText, size: 16, color: instructionColor, bold: true })]
-      });
-
-      const tableRows: TableRow[] = [];
-      for (let i = 0; i < maxRows; i++) {
-        const leftWord = leftWords[i] || null;
-        const rightWord = rightWords[i] || null;
-        const leftNum = leftWord ? String(pageStart + i + 1) : '';
-        const rightNum = rightWord ? String(pageStart + ROWS_PER_COL + i + 1) : '';
-
-        // Determine column content based on direction
-        const getCol1 = (w: SATWord | null) => {
-          if (!w) return '';
-          if (direction === 'kor_to_eng') return w.korean;
-          return w.english; // eng_to_kor, eng_only
-        };
-        const getCol2Test = (w: SATWord | null) => '';
-        const getCol2Answer = (w: SATWord | null) => {
-          if (!w) return '';
-          if (direction === 'eng_to_kor') return w.korean;
-          if (direction === 'kor_to_eng') return w.english;
-          return w.definition || w.korean; // eng_only
-        };
-
-        const cells: TableCell[] = [
-          new TableCell({ width: { size: numColW, type: WidthType.DXA }, margins: cellMargin, verticalAlign: 'center' as any, children: [new Paragraph({ children: [new TextRun({ text: leftNum, size: WORD_TABLE_FONT_SIZE, color: '888888', bold: true })] })], borders: cellBorders }),
-          new TableCell({ width: { size: engColW, type: WidthType.DXA }, margins: cellMargin, verticalAlign: 'center' as any, children: [new Paragraph({ children: [new TextRun({ text: getCol1(leftWord), size: WORD_TABLE_FONT_SIZE, bold: true })] })], borders: cellBorders }),
-          new TableCell({ width: { size: korColW, type: WidthType.DXA }, margins: cellMargin, verticalAlign: 'center' as any, children: [new Paragraph({ children: isTest ? [new TextRun({ text: getCol2Test(leftWord), size: WORD_TABLE_FONT_SIZE, bold: true })] : [new TextRun({ text: getCol2Answer(leftWord), size: WORD_TABLE_FONT_SIZE, color: 'EA580C', bold: true })] })], borders: cellBorders }),
-          new TableCell({ width: { size: numColW, type: WidthType.DXA }, margins: cellMargin, verticalAlign: 'center' as any, children: [new Paragraph({ children: [new TextRun({ text: rightNum, size: WORD_TABLE_FONT_SIZE, color: '888888', bold: true })] })], borders: cellBorders }),
-          new TableCell({ width: { size: engColW, type: WidthType.DXA }, margins: cellMargin, verticalAlign: 'center' as any, children: [new Paragraph({ children: [new TextRun({ text: getCol1(rightWord), size: WORD_TABLE_FONT_SIZE, bold: true })] })], borders: cellBorders }),
-          new TableCell({ width: { size: korColW, type: WidthType.DXA }, margins: cellMargin, verticalAlign: 'center' as any, children: [new Paragraph({ children: isTest ? [new TextRun({ text: getCol2Test(rightWord), size: WORD_TABLE_FONT_SIZE, bold: true })] : [new TextRun({ text: getCol2Answer(rightWord), size: WORD_TABLE_FONT_SIZE, color: 'EA580C', bold: true })] })], borders: cellBorders }),
-        ];
-        tableRows.push(new TableRow({ children: cells }));
-      }
-
-      const vocabTable = new Table({ width: { size: totalTableW, type: WidthType.DXA }, rows: tableRows });
-
-      const sectionChildren: any[] = [];
-      if (isTest && pageIdx === 0) {
-        sectionChildren.push(...headerParagraphs, nameScoreTable, instructionParagraph, vocabTable);
-      } else {
-        sectionChildren.push(...headerParagraphs, instructionParagraph, vocabTable);
-      }
-
-      sections.push({
-        properties: { page: { margin: { top: 720, bottom: 720, left: 720, right: 720 } } },
-        children: sectionChildren
-      });
-    }
-
-    return sections;
-  };
-
-  // Generate Word document (paginated: 60 words per page, 'both' = test sections + answer sections)
-  const generateWordDocument = async (mode: 'test' | 'answer' | 'both', direction: 'eng_to_kor' | 'kor_to_eng' | 'eng_only' = 'eng_to_kor') => {
-    const today = new Date();
-    const dateStr = `${today.getFullYear()}.${String(today.getMonth() + 1).padStart(2, '0')}.${String(today.getDate()).padStart(2, '0')}`;
-    const totalWords = selectedWords.length;
-
-    let sections: any[];
-    if (mode === 'both') {
-      const testSections = buildWordSections('test', dateStr, totalWords, direction);
-      const answerSections = buildWordSections('answer', dateStr, totalWords, direction);
-      sections = [...testSections, ...answerSections];
-    } else {
-      sections = buildWordSections(mode, dateStr, totalWords, direction);
-    }
-
-    const dirLabel = direction === 'eng_to_kor' ? '영한' : direction === 'kor_to_eng' ? '한영' : '영영';
-    const doc = new Document({ sections });
-    const blob = await Packer.toBlob(doc);
-    const fileName = mode === 'test' ? '시험지' : mode === 'answer' ? '답안지' : '시험지_답안지';
-    const dayFileTag = formatDayFileTag(selectedDays);
-    saveAs(blob, `TOEFL_어휘_${dirLabel}_${fileName}${dayFileTag ? `_${dayFileTag}` : ''}_${dateStr}.docx`);
-    setShowWordDownloadModal(false);
-    setShowUnifiedDownloadModal(false);
-  };
-
-  // Helper: render one set of paginated PDF pages for a given render mode
-  const renderPdfPages = async (
-    pdfDoc: any,
-    renderMode: 'test' | 'answer',
-    dateStr: string,
-    totalWords: number,
-    isFirstSection: boolean,
-    direction: 'eng_to_kor' | 'kor_to_eng' | 'eng_only' = 'eng_to_kor'
-  ) => {
-    const PDF_ROWS_PER_COL = 30;
-    const WORDS_PER_PAGE = PDF_ROWS_PER_COL * 2;
-    const totalPages = Math.ceil(totalWords / WORDS_PER_PAGE);
-
-    const cfgMap = {
-      test: {
-        headerColor: '#0D9488', headerBg: '#F0FDFA',
-        badgeText: 'TEST', badgeBg: '#0D9488',
-        showNameBox: true, showScoreBox: true,
-        answerBg: '#FAFAFA', korColor: '#000', borderColor: '#ddd',
-      },
-      answer: {
-        headerColor: '#EA580C', headerBg: '#FFF7ED',
-        badgeText: 'ANSWER KEY', badgeBg: '#EA580C',
-        showNameBox: false, showScoreBox: false,
-        answerBg: '#FFF7ED', korColor: '#EA580C', borderColor: '#FDBA74',
-      },
-    };
-    const cfg = cfgMap[renderMode];
-
-    for (let pageIdx = 0; pageIdx < totalPages; pageIdx++) {
-      if (!(isFirstSection && pageIdx === 0)) pdfDoc.addPage();
-
-      const pageStart = pageIdx * WORDS_PER_PAGE;
-      const pageWords = selectedWords.slice(pageStart, pageStart + WORDS_PER_PAGE);
-      const leftWords = pageWords.slice(0, PDF_ROWS_PER_COL);
-      const rightWords = pageWords.slice(PDF_ROWS_PER_COL);
-      const maxRows = PDF_ROWS_PER_COL;
-
-      const rangeStart = pageStart + 1;
-      const rangeEnd = Math.min(pageStart + WORDS_PER_PAGE, totalWords);
-      const pageLabel = totalPages > 1 ? ` [${pageIdx + 1}/${totalPages}]` : '';
-      const pdfDirInstructions: Record<string, string> = {
-        eng_to_kor: '왼쪽 영어 단어에 어울리는 한글 뜻을 작성해보세요.',
-        kor_to_eng: '왼쪽 한글 뜻에 해당하는 영어 단어를 작성해보세요.',
-        eng_only: '왼쪽 영어 단어의 영어 정의(Definition)를 작성해보세요.',
-      };
-      const instructionText = renderMode === 'answer'
-        ? `(${rangeStart}~${rangeEnd}) ※ 답안지 — 정답 확인용${pageLabel}`
-        : `(${rangeStart}~${rangeEnd}) ※ ${pdfDirInstructions[direction]}${pageLabel}`;
-
-      // Direction-aware column helpers
-      const pdfCol1 = (w: SATWord | null) => {
-        if (!w) return '';
-        if (direction === 'kor_to_eng') return w.korean;
-        return w.english;
-      };
-      const pdfCol2 = (w: SATWord | null, isTest: boolean) => {
-        if (!w) return '';
-        if (isTest) return '';
-        if (direction === 'eng_to_kor') return w.korean;
-        if (direction === 'kor_to_eng') return w.english;
-        return w.definition || w.korean;
-      };
-      const isTestMode = renderMode === 'test';
-
-      let tableRows = '';
-      for (let i = 0; i < maxRows; i++) {
-        const lw = leftWords[i] || null;
-        const rw = rightWords[i] || null;
-        const leftNum = lw ? pageStart + i + 1 : '';
-        const rightNum = rw ? pageStart + PDF_ROWS_PER_COL + i + 1 : '';
-        const leftCol1 = pdfCol1(lw);
-        const leftCol2 = pdfCol2(lw, isTestMode);
-        const rightCol1 = pdfCol1(rw);
-        const rightCol2 = pdfCol2(rw, isTestMode);
-        const korBg = isTestMode ? '#FAFAFA' : cfg.answerBg;
-        const rowBorder = `border-bottom:1px solid ${cfg.borderColor}`;
-
-        tableRows += `<tr>
-          <td style="width:5%;text-align:center;padding:9px 4px;${rowBorder};font-size:13px;color:#888">${leftNum}</td>
-          <td style="width:22%;padding:9px 10px;${rowBorder};font-size:13px;font-weight:bold">${leftCol1}</td>
-          <td style="width:23%;padding:9px 10px;${rowBorder};font-size:13px;color:${cfg.korColor};background:${korBg}">${leftCol2}</td>
-          <td style="width:5%;text-align:center;padding:9px 4px;${rowBorder};font-size:13px;color:#888">${rightNum}</td>
-          <td style="width:22%;padding:9px 10px;${rowBorder};font-size:13px;font-weight:bold">${rightCol1}</td>
-          <td style="width:23%;padding:9px 10px;${rowBorder};font-size:13px;color:${cfg.korColor};background:${korBg}">${rightCol2}</td>
-        </tr>`;
-      }
-
-      const nameScoreHtml = (cfg.showNameBox && pageIdx === 0) ? `
-        <table style="border:1px solid #999;border-collapse:collapse;margin-bottom:10px">
-          <tr><td style="border:1px solid #999;padding:5px 12px;font-size:12px;width:200px">이름</td></tr>
-          ${cfg.showScoreBox ? `<tr><td style="border:1px solid #999;padding:5px 12px;font-size:12px">맞은 개수&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;/ ${totalWords}</td></tr>` : ''}
-        </table>
-      ` : '';
-
-      const htmlContent = `
-        <div style="width:760px;padding:20px 17px;font-family:'Malgun Gothic','맑은 고딕','Apple SD Gothic Neo','Noto Sans KR',sans-serif;background:#fff">
-          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:10px">
-            <div style="text-align:left;color:#666;font-size:11px">${dateStr}</div>
-            <div style="display:flex;align-items:center;gap:6px">
-              ${formatDayLabel(selectedDays) ? `<div style="display:inline-block;padding:3px 10px;border-radius:4px;border:1px solid ${cfg.headerColor};color:${cfg.headerColor};font-size:10px;font-weight:bold">${formatDayLabel(selectedDays)}</div>` : ''}
-              <div style="display:inline-block;padding:3px 12px;border-radius:4px;background:${cfg.badgeBg};color:#fff;font-size:10px;font-weight:bold;letter-spacing:1px">${cfg.badgeText}</div>
-            </div>
-          </div>
-          ${nameScoreHtml}
-          <div style="text-align:center;padding:6px 0;margin-bottom:8px;background:${cfg.headerBg};border-radius:4px;border-left:4px solid ${cfg.headerColor}">
-            <span style="color:${cfg.headerColor};font-size:12px;font-weight:bold">
-              ${instructionText}
-            </span>
-          </div>
-          <table style="width:100%;border-collapse:collapse;border-top:2px solid ${cfg.headerColor}">
-            <tbody>${tableRows}</tbody>
-          </table>
-        </div>
-      `;
-
-      const iframe = document.createElement('iframe');
-      iframe.style.cssText = 'position:fixed;left:-9999px;top:0;width:800px;height:1200px;border:none;visibility:hidden;';
-      document.body.appendChild(iframe);
-      const iframeDoc = iframe.contentDocument || iframe.contentWindow!.document;
-      iframeDoc.open();
-      iframeDoc.write(`<!DOCTYPE html><html><head><style>*{margin:0;padding:0;box-sizing:border-box;}</style></head><body>${htmlContent}</body></html>`);
-      iframeDoc.close();
-
-      try {
-        const targetEl = iframeDoc.body.firstElementChild as HTMLElement;
-        const canvas = await html2canvas(targetEl, {
-          scale: 2, useCORS: true, backgroundColor: '#ffffff',
-          windowWidth: 800, windowHeight: targetEl.scrollHeight + 100,
-        });
-        const imgData = canvas.toDataURL('image/png');
-        const marginX = 5, marginY = 5;
-        const maxW = 210 - marginX * 2, maxH = 297 - marginY * 2;
-        const aspectRatio = canvas.width / canvas.height;
-        let imgWidth = maxW, imgHeight = imgWidth / aspectRatio;
-        if (imgHeight > maxH) { imgHeight = maxH; imgWidth = imgHeight * aspectRatio; }
-        const offsetX = (210 - imgWidth) / 2;
-        pdfDoc.addImage(imgData, 'PNG', offsetX, marginY, imgWidth, imgHeight);
-      } finally {
-        document.body.removeChild(iframe);
-      }
-    }
-  };
-
-  // Generate PDF document (paginated: 60 words per page, 'both' = test pages + answer pages)
-  const generatePdfDocument = async (mode: 'test' | 'answer' | 'both', direction: 'eng_to_kor' | 'kor_to_eng' | 'eng_only' = 'eng_to_kor') => {
-    const today = new Date();
-    const dateStr = `${today.getFullYear()}.${String(today.getMonth() + 1).padStart(2, '0')}.${String(today.getDate()).padStart(2, '0')}`;
-    const totalWords = selectedWords.length;
-    const pdfDoc = new jsPDF({ orientation: 'portrait', unit: 'mm', format: 'a4' });
-
-    if (mode === 'both') {
-      await renderPdfPages(pdfDoc, 'test', dateStr, totalWords, true, direction);
-      await renderPdfPages(pdfDoc, 'answer', dateStr, totalWords, false, direction);
-    } else {
-      await renderPdfPages(pdfDoc, mode, dateStr, totalWords, true, direction);
-    }
-
-    const dirLabel = direction === 'eng_to_kor' ? '영한' : direction === 'kor_to_eng' ? '한영' : '영영';
-    const fileName = mode === 'test' ? '시험지' : mode === 'answer' ? '답안지' : '시험지_답안지';
-    const dayFileTag = formatDayFileTag(selectedDays);
-    pdfDoc.save(`TOEFL_어휘_${dirLabel}_${fileName}${dayFileTag ? `_${dayFileTag}` : ''}_${dateStr}.pdf`);
-    setShowPdfDownloadModal(false);
-    setShowUnifiedDownloadModal(false);
-  };
-
-  if (showTest) {
-    const selectedDayNames = daysFromDB
-      .filter(d => selectedDays.includes(d.id))
-      .map(d => d.name);
-    let dayLabel: string | undefined;
-    if (selectedDayNames.length === 1) {
-      dayLabel = selectedDayNames[0];
-    } else if (selectedDayNames.length > 1 && selectedDayNames.length <= 3) {
-      dayLabel = selectedDayNames.join(', ');
-    } else if (selectedDayNames.length > 3) {
-      dayLabel = `${selectedDayNames[0]} 외 ${selectedDayNames.length - 1}일`;
-    }
-
+  if (run) {
     return (
       <SATVocaTest
         testInfo={{
-          type: 'sat_vocabulary',
-          testType: testTypeSelection,
-          questionFormat: testTypeSelection === 'multiple' ? questionFormat : undefined,
-          subjectiveFormat: testTypeSelection === 'subjective' ? subjectiveFormat : undefined,
-          words: selectedWords,
-          totalQuestions: selectedWords.length,
-          themeColor,
-          selectedDays: testTypeSelection === 'mixed' ? selectedDays : undefined,
-          wordsFromDB: testTypeSelection === 'mixed' ? wordsFromDB : undefined,
-          dayLabel
+          type: 'sat_vocabulary', testType: run.type, words: run.words, totalQuestions: run.words.length, themeColor: THEME,
+          questionFormat: run.format, subjectiveFormat: run.format === 'definition_to_eng' ? 'definition_to_eng' : 'kor_to_eng',
+          optionPool: words, dayLabel: paperLabel,
         }}
-        onExit={() => setShowTest(false)}
+        onExit={() => setRun(null)}
         onSaveResult={onSaveResult}
       />
     );
   }
 
+  const cell = (key: string, text: string, lang?: string) => {
+    if (!text) return null;
+    if (!hide) return <span lang={lang}>{text}</span>;
+    const masked = !open.has(key);
+    return (
+      <button type="button" lang={lang} className={masked ? 'vp-mask' : 'vp-open'} aria-label={masked ? '뜻 보기' : undefined}
+        onClick={() => setOpen(s => { const n = new Set(s); if (!n.delete(key)) n.add(key); return n; })}>{text}</button>
+    );
+  };
+
+  let month = '';
   return (
-    <div className="min-h-screen bg-white p-8 pb-24 md:pb-8">
-      <style>{`
-        @keyframes fadeSlideUp {
-          from { opacity: 0; transform: translateY(20px); }
-          to { opacity: 1; transform: translateY(0); }
-        }
-        @keyframes fadeScaleIn {
-          from { opacity: 0; transform: scale(0.95); }
-          to { opacity: 1; transform: scale(1); }
-        }
-      `}</style>
-      <div className="max-w-6xl mx-auto">
-        {/* Header */}
-        <div className="mb-8">
-          <div className="flex items-center gap-4 mb-4">
-            {onBack && (
-              <button
-                onClick={onBack}
-                className="flex items-center gap-2 px-4 py-2 rounded-lg border-2 hover:bg-gray-50 transition-all"
-                style={{ borderColor: themeColor, color: themeColor }}
-              >
-                <ArrowLeft className="w-5 h-5" />
-                <span className="font-bold">돌아가기</span>
-              </button>
-            )}
-          </div>
-          <h1 className="text-2xl md:text-4xl font-bold mb-2" style={{ color: themeColor }}>
-            어휘 학습
-          </h1>
-          <p className="text-sm md:text-base text-gray-600 mb-6">
-            체계적인 어휘 학습 시스템
-          </p>
-          
-          {/* Tabs */}
-          <div className="flex border-b-2 border-gray-200">
-            {([
-              { key: 'toefl-easy' as const, label: 'TOEFL 어휘 학습 vol.1', short: '어휘 vol.1' },
-              { key: 'toefl-hard' as const, label: 'TOEFL 어휘 학습 vol.2', short: '어휘 vol.2' },
-              { key: 'etymology' as const, label: '기출단어', short: '기출' },
-              { key: 'custom' as const, label: '참고서 영단어', short: '참고서' },
-              { key: 'junior' as const, label: '중3+고1 영단어 vol.5', short: 'vol.5' },
-            ]).map(tab => (
-              <button
-                key={tab.key}
-                onClick={() => {
-                  setActiveTab(tab.key);
-                  setStep(1);
-                  setSelectedDays([]);
-                  setSelectedWords([]);
-                }}
-                className={`flex-1 sm:flex-none px-2 sm:px-6 py-3 font-bold transition-all whitespace-nowrap text-xs sm:text-base text-center ${
-                  activeTab === tab.key
-                    ? 'border-b-4 -mb-0.5'
-                    : 'text-gray-500 hover:text-gray-700'
-                }`}
-                style={{
-                  borderColor: activeTab === tab.key ? themeColor : 'transparent',
-                  color: activeTab === tab.key ? themeColor : undefined
-                }}
-              >
-                <span className="hidden sm:inline">{tab.label}</span>
-                <span className="sm:hidden">{tab.short}</span>
-              </button>
-            ))}
-          </div>
+    <div className={`tr-root qb vp${reading ? ' reading' : ''}`}>
+      <div className="qb-top">
+        <div className="qb-title">
+          {onBack && <button type="button" className="tr-btn" onClick={onBack}><ArrowLeft size={16} />유형</button>}
+          <h1>어휘 학습</h1>
         </div>
-
-        {/* Tab Description */}
-        <div className="mb-4 sm:mb-6 p-3 sm:p-4 bg-blue-50 rounded-lg border border-blue-200">
-          <p className="text-sm text-blue-800">
-            {activeTab === 'toefl-easy'
-              ? '50일, 1,500개 TOEFL 필수 어휘를 마스터하세요. (vol.1)'
-              : activeTab === 'toefl-hard'
-              ? '50일, 1,500개 TOEFL 고급 어휘를 마스터하요. (vol.2)'
-              : activeTab === 'custom'
-              ? 'CMS에서 추가한 참고서 영단어로 학습하세요.'
-              : activeTab === 'junior'
-              ? '중3+고1 초급 어휘 30일 과정을 학습하세요. (vol.5, 영/한/중)'
-              : 'CMS에서 추가한 기출 단어로 학습하세요.'}
-          </p>
-        </div>
-
-        {/* Step Indicator */}
-        <div className="flex items-center justify-center mb-6 sm:mb-12">
-          {[1, 2, 3].map((stepNum) => (
-            <div key={stepNum} className="flex items-center">
-              <div className={`flex items-center justify-center w-12 h-12 rounded-full font-bold transition-all ${
-                step >= stepNum 
-                  ? 'text-white' 
-                  : 'bg-gray-200 text-gray-400'
-              }`}
-              style={step >= stepNum ? { backgroundColor: themeColor } : {}}
-              >
-                {step > stepNum ? <Check className="w-6 h-6" /> : stepNum}
-              </div>
-              {stepNum < 3 && (
-                <div className={`w-24 h-1 mx-2 ${
-                  step > stepNum ? 'bg-opacity-100' : 'bg-gray-200'
-                }`}
-                style={step > stepNum ? { backgroundColor: themeColor } : {}}
-                />
-              )}
-            </div>
+        <div className="qb-sections" role="group" aria-label="단어장">
+          {TABS.map(t => (
+            <button key={t.key} type="button" aria-pressed={tab === t.key} aria-label={t.label}
+              onClick={() => { if (t.key === tab) return; setTab(t.key); setPicked([1]); setRange(''); setReading(false); }}>
+              <span className="vp-long">{t.label}</span><span className="vp-short">{t.short}</span>
+            </button>
           ))}
         </div>
+      </div>
 
-        {/* Step 1: DAY Selection and Question Count */}
-        {step === 1 && (
-          <div
-            className="bg-white rounded-2xl shadow-lg p-4 md:p-8"
-            style={{ animation: 'fadeSlideUp 0.3s ease-out' }}
-          >
-            <h2 className="text-xl md:text-2xl font-bold mb-4 md:mb-6" style={{ color: themeColor }}>
-              1단계: DAY 선택
-            </h2>
-            
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-              {/* Left Panel - DAY Selection */}
-              <div>
-                {/* Range input - Hidden on mobile */}
-                <div className="mb-4 hidden md:block">
-                  <label className="text-sm text-gray-600 mb-2 block">
-                    출제범위 (예시 : 1-2)
-                  </label>
-                  <div className="flex gap-2">
-                    <input
-                      type="text"
-                      placeholder="예시) 1-2"
-                      className="flex-1 px-4 py-2 border-2 rounded-lg focus:outline-none"
-                      style={{ borderColor: '#e5e7eb' }}
-                    />
-                    <button
-                      className="px-6 py-2 rounded-lg text-white font-bold"
-                      style={{ backgroundColor: '#10B981' }}
-                    >
-                      선택
-                    </button>
-                    <button
-                      className="px-6 py-2 rounded-lg border-2 font-bold"
-                      style={{ borderColor: '#e5e7eb', color: '#6b7280' }}
-                      onClick={() => setSelectedDays([])}
-                    >
-                      전체선택
+      <div className="qb-body">
+        <aside className="qb-list" aria-label="DAY 목록">
+          <div className="qb-filter">
+            <p className="vp-tip">{TABS.find(t => t.key === tab)!.tip}</p>
+            <form className="qb-search vp-range" onSubmit={e => { e.preventDefault(); applyRange(); }}>
+              <input value={range} onChange={e => setRange(e.target.value)} placeholder="DAY 범위  예) 1-5, 8" aria-label="DAY 범위" />
+              <button type="submit" disabled={!parseRange(range, days.map(d => d.id)).length}>선택</button>
+            </form>
+          </div>
+          <div className="qb-scroll">
+            {!book && <p className="qb-empty">{failed ? '단어를 불러오지 못했어요. 새로고침해 주세요.' : '단어를 불러오는 중이에요.'}</p>}
+            {days.map(d => {
+              const head = d.month && d.month !== month ? (month = d.month) : '';
+              const on = picked.includes(d.id), n = byDay.get(d.id)?.length ?? 0;
+              return (
+                <div key={d.id}>
+                  {head && <h3 className="vp-month">{head}</h3>}
+                  <div className={`vp-day${on ? ' on' : ''}`}>
+                    <button type="button" role="checkbox" aria-checked={on} aria-label={`${d.name} 함께 고르기`} title="여러 DAY 함께 고르기" className="vp-check" onClick={() => toggle(d.id)}><i>{on && <Check size={13} strokeWidth={3} />}</i></button>
+                    <button type="button" className="vp-open-day" aria-current={on || undefined} onClick={() => { setPicked([d.id]); setReading(true); }}>
+                      <b>{d.name}</b>{d.note && <span>{d.note}{d.date && ` · ${d.date}`}</span>}<em>{n}</em>
                     </button>
                   </div>
                 </div>
+              );
+            })}
+          </div>
+          <div className="qb-foot">
+            <span>{picked.length}개 DAY 선택</span>
+            <span className="vp-foot">
+              <button type="button" className="qb-admin" disabled={!days.length} onClick={() => setPicked(picked.length === days.length ? [] : days.map(d => d.id))}>{picked.length === days.length && days.length ? '선택 해제' : '전체 선택'}</button>
+              <button type="button" className="tr-btn primary vp-go" disabled={!picked.length} onClick={() => setReading(true)}>단어 보기</button>
+            </span>
+          </div>
+        </aside>
 
-                {/* Mobile: Horizontal scroll DAY selection */}
-                <div className="md:hidden mb-4">
-                  <div className="flex gap-2 overflow-x-auto pb-2 scrollbar-hide" style={{ 
-                    WebkitOverflowScrolling: 'touch',
-                    scrollBehavior: 'smooth'
-                  }}>
-                    {daysFromDB.map(day => (
-                      <button
-                        key={day.id}
-                        onClick={() => toggleDay(day.id)}
-                        className="px-4 py-2 rounded-lg font-bold whitespace-nowrap flex-shrink-0 transition-all shadow-sm touch-manipulation"
-                        style={{
-                          backgroundColor: selectedDays.includes(day.id) ? '#10B981' : 'white',
-                          color: selectedDays.includes(day.id) ? 'white' : '#374151',
-                          border: `2px solid ${selectedDays.includes(day.id) ? '#10B981' : '#e5e7eb'}`
-                        }}
-                      >
-                        {day.name}
-                      </button>
-                    ))}
-                  </div>
-                </div>
-
-                {/* Desktop: Scrollable DAY List */}
-                <div className="border-2 rounded-lg overflow-hidden hidden md:block" style={{ borderColor: '#e5e7eb' }}>
-                  <div className="max-h-[600px] overflow-y-auto">
-                    {daysFromDB.map((day, dayListIndex) => (
-                      <button
-                        key={day.id}
-                        onClick={() => toggleDay(day.id)}
-                        className="w-full px-6 py-4 text-left border-b transition-all flex items-center gap-4 hover:bg-teal-50 hover:border-teal-200 hover:shadow-sm group"
-                        style={{
-                          backgroundColor: selectedDays.includes(day.id) ? '#f0fdf4' : 'white',
-                          borderColor: selectedDays.includes(day.id) ? '#10B981' : '#e5e7eb'
-                        }}
-                      >
-                        <span className="text-gray-400 text-lg w-6 group-hover:text-teal-600 transition-colors">{dayListIndex + 1}</span>
-                        <span className="font-bold text-lg group-hover:text-teal-700 transition-colors">{day.name}</span>
-                        <span className="text-gray-400 group-hover:text-teal-500 transition-colors">
-                          ({getWordCountForDay[day.id] || 0}개)
-                        </span>
-                        <div className="ml-auto flex items-center gap-2">
-                          <div 
-                            className={`w-6 h-6 rounded-full border-2 transition-all ${
-                              selectedDays.includes(day.id) 
-                                ? 'bg-green-500 border-green-500' 
-                                : 'bg-white border-gray-300'
-                            }`}
-                          >
-                            {selectedDays.includes(day.id) && (
-                              <Check className="w-4 h-4 text-white m-auto mt-0.5" />
-                            )}
-                          </div>
-                        </div>
-                      </button>
-                    ))}
-                  </div>
-                </div>
-              </div>
-
-              {/* Right Panel - Question Count Settings */}
-              <div>
-                {/* Total Count Display */}
-                <div className="rounded-xl p-4 sm:p-6 mb-4 sm:mb-6 text-center border-2 shadow-lg" style={{ backgroundColor: '#3B4A8C', borderColor: '#2d3a6e' }}>
-                  <p className="text-sm font-bold mb-2 text-blue-100">출제 가능 문제수</p>
-                  <p className="text-4xl sm:text-5xl font-bold mb-1 text-white">
-                    {maxCounts.headwords + maxCounts.synonyms}
-                  </p>
-                  <p className="text-lg font-bold text-blue-100">
-                    문제
-                  </p>
-                  <div className="mt-3 pt-3 border-t border-blue-300">
-                    <p className="text-sm font-bold text-white">
-                      표제어 <span className="text-lg">{maxCounts.headwords}</span> / 동의어 <span className="text-lg">{maxCounts.synonyms}</span>
-                    </p>
-                  </div>
-                </div>
-
-                {/* Question Types */}
-                <div className="space-y-4 sm:space-y-6">
-                  <h3 className="font-bold text-gray-800">출제 문제수</h3>
-
-                  {/* 영어 → 한글 쓰기 Section */}
-                  <div className="space-y-2 sm:space-y-3">
-                    <div className="flex items-center gap-2">
-                      <span className="text-gray-800">영어 →</span>
-                      <span className="px-4 py-1 rounded-lg text-white font-bold" style={{ backgroundColor: '#10B981' }}>
-                        한글 쓰기
-                      </span>
-                    </div>
-
-                    {/* 표제 */}
-                    <div className="flex items-center justify-between pl-4">
-                      <span className="text-gray-600">↳ 표제어</span>
-                      <div className="flex items-center gap-2">
-                        <button
-                          onClick={() => setEngToKorTableCount(Math.max(0, engToKorTableCount - 1))}
-                          className="w-10 h-10 rounded border flex items-center justify-center hover:bg-gray-50 text-xl"
-                          style={{ borderColor: '#d1d5db' }}
-                        >
-                          −
-                        </button>
-                        <input
-                          type="text"
-                          value={engToKorTableCount || ''}
-                          placeholder="0"
-                          onChange={(e) => {
-                            const newValue = parseInt(e.target.value) || 0;
-                            // Check against headword limit
-                            const currentHeadwordUsage = korToEngTableCount + toeflDefinitionCount;
-                            const maxHeadwordAllowed = maxCounts.headwords - currentHeadwordUsage;
-                            setEngToKorTableCount(Math.min(newValue, Math.max(0, maxHeadwordAllowed)));
-                          }}
-                          onFocus={(e) => e.target.select()}
-                          className="w-20 px-3 py-2 border rounded text-center focus:outline-none"
-                          style={{ borderColor: '#d1d5db' }}
-                        />
-                        <button
-                          onClick={() => {
-                            if (headwordQuestions + 1 > maxCounts.headwords) {
-                              alert(`표제어 문제수는 최대 ${maxCounts.headwords}개까지만 선택할 수 있습니다.`);
-                            } else {
-                              setEngToKorTableCount(engToKorTableCount + 1);
-                            }
-                          }}
-                          className="w-10 h-10 rounded border flex items-center justify-center hover:bg-gray-50 text-xl"
-                          style={{ borderColor: '#d1d5db' }}
-                        >
-                          +
-                        </button>
-                      </div>
-                    </div>
-
-                    {/* 동의어 */}
-                    <div className="flex items-center justify-between pl-4">
-                      <span className="text-gray-600">↳ 동의어</span>
-                      <div className="flex items-center gap-2">
-                        <button
-                          onClick={() => setEngToKorSynonymCount(Math.max(0, engToKorSynonymCount - 1))}
-                          className="w-10 h-10 rounded border flex items-center justify-center hover:bg-gray-50 text-xl"
-                          style={{ borderColor: '#d1d5db' }}
-                        >
-                          −
-                        </button>
-                        <input
-                          type="text"
-                          value={engToKorSynonymCount || ''}
-                          placeholder="0"
-                          onChange={(e) => {
-                            const newValue = parseInt(e.target.value) || 0;
-                            // Check against synonym limit
-                            const currentSynonymUsage = korToEngSynonymCount;
-                            const maxSynonymAllowed = maxCounts.synonyms - currentSynonymUsage;
-                            setEngToKorSynonymCount(Math.min(newValue, Math.max(0, maxSynonymAllowed)));
-                          }}
-                          onFocus={(e) => e.target.select()}
-                          className="w-20 px-3 py-2 border rounded text-center focus:outline-none"
-                          style={{ borderColor: '#d1d5db' }}
-                        />
-                        <button
-                          onClick={() => {
-                            if (synonymQuestions + 1 > maxCounts.synonyms) {
-                              alert(`동의어 문제수는 최대 ${maxCounts.synonyms}개까지만 선택할 수 있습니다.`);
-                            } else {
-                              setEngToKorSynonymCount(engToKorSynonymCount + 1);
-                            }
-                          }}
-                          className="w-10 h-10 rounded border flex items-center justify-center hover:bg-gray-50 text-xl"
-                          style={{ borderColor: '#d1d5db' }}
-                        >
-                          +
-                        </button>
-                      </div>
-                    </div>
-                  </div>
-
-                  {/* 한글 뜻 → 영어 쓰기 Section */}
-                  <div className="space-y-2 sm:space-y-3">
-                    <div className="flex items-center gap-2">
-                      <span className="text-gray-800">한글 뜻 →</span>
-                      <span className="px-4 py-1 rounded-lg text-white font-bold" style={{ backgroundColor: '#3B82F6' }}>
-                        영어 쓰기
-                      </span>
-                    </div>
-
-                    {/* 표제어 */}
-                    <div className="flex items-center justify-between pl-4">
-                      <span className="text-gray-600">↳ 표제어</span>
-                      <div className="flex items-center gap-2">
-                        <button
-                          onClick={() => setKorToEngTableCount(Math.max(0, korToEngTableCount - 1))}
-                          className="w-10 h-10 rounded border flex items-center justify-center hover:bg-gray-50 text-xl"
-                          style={{ borderColor: '#d1d5db' }}
-                        >
-                          −
-                        </button>
-                        <input
-                          type="text"
-                          value={korToEngTableCount || ''}
-                          placeholder="0"
-                          onChange={(e) => {
-                            const newValue = parseInt(e.target.value) || 0;
-                            // Check against headword limit
-                            const currentHeadwordUsage = engToKorTableCount + toeflDefinitionCount;
-                            const maxHeadwordAllowed = maxCounts.headwords - currentHeadwordUsage;
-                            setKorToEngTableCount(Math.min(newValue, Math.max(0, maxHeadwordAllowed)));
-                          }}
-                          onFocus={(e) => e.target.select()}
-                          className="w-20 px-3 py-2 border rounded text-center focus:outline-none"
-                          style={{ borderColor: '#d1d5db' }}
-                        />
-                        <button
-                          onClick={() => {
-                            if (headwordQuestions + 1 > maxCounts.headwords) {
-                              alert(`표제어 문제수는 최대 ${maxCounts.headwords}개까지만 선택할 수 있습니다.`);
-                            } else {
-                              setKorToEngTableCount(korToEngTableCount + 1);
-                            }
-                          }}
-                          className="w-10 h-10 rounded border flex items-center justify-center hover:bg-gray-50 text-xl"
-                          style={{ borderColor: '#d1d5db' }}
-                        >
-                          +
-                        </button>
-                      </div>
-                    </div>
-
-                    {/* 동의어 */}
-                    <div className="flex items-center justify-between pl-4">
-                      <span className="text-gray-600">↳ 동의어</span>
-                      <div className="flex items-center gap-2">
-                        <button
-                          onClick={() => setKorToEngSynonymCount(Math.max(0, korToEngSynonymCount - 1))}
-                          className="w-10 h-10 rounded border flex items-center justify-center hover:bg-gray-50 text-xl"
-                          style={{ borderColor: '#d1d5db' }}
-                        >
-                          −
-                        </button>
-                        <input
-                          type="text"
-                          value={korToEngSynonymCount || ''}
-                          placeholder="0"
-                          onChange={(e) => {
-                            const newValue = parseInt(e.target.value) || 0;
-                            // Check against synonym limit
-                            const currentSynonymUsage = engToKorSynonymCount;
-                            const maxSynonymAllowed = maxCounts.synonyms - currentSynonymUsage;
-                            setKorToEngSynonymCount(Math.min(newValue, Math.max(0, maxSynonymAllowed)));
-                          }}
-                          onFocus={(e) => e.target.select()}
-                          className="w-20 px-3 py-2 border rounded text-center focus:outline-none"
-                          style={{ borderColor: '#d1d5db' }}
-                        />
-                        <button
-                          onClick={() => {
-                            if (synonymQuestions + 1 > maxCounts.synonyms) {
-                              alert(`동의어 문제수는 최대 ${maxCounts.synonyms}개까지만 선택할 수 있습니다.`);
-                            } else {
-                              setKorToEngSynonymCount(korToEngSynonymCount + 1);
-                            }
-                          }}
-                          className="w-10 h-10 rounded border flex items-center justify-center hover:bg-gray-50 text-xl"
-                          style={{ borderColor: '#d1d5db' }}
-                        >
-                          +
-                        </button>
-                      </div>
-                    </div>
-                  </div>
-
-                  {/* TOEFL 정의 Section */}
-                  <div className="space-y-2 sm:space-y-3">
-                    <div className="flex items-center gap-2">
-                      <span className="text-gray-800">영영풀이 →</span>
-                      <span className="px-4 py-1 rounded-lg text-white font-bold" style={{ backgroundColor: '#A855F7' }}>
-                        영어 쓰기
-                      </span>
-                    </div>
-
-                    {/* 문제수 Label */}
-                    <div className="pl-4">
-                      <span className="text-gray-800 font-bold">문제수</span>
-                    </div>
-
-                    {/* 표제어 Counter */}
-                    <div className="flex items-center justify-between pl-8 gap-2">
-                      <div className="flex-1 hidden md:block">
-                        <p className="text-sm text-gray-400 mb-1">
-                          예: "to leave hurriedly and secretly" → abscond
-                        </p>
-                      </div>
-                      <div className="flex items-center gap-2">
-                        <button
-                          onClick={() => setToeflDefinitionCount(Math.max(0, toeflDefinitionCount - 1))}
-                          className="w-10 h-10 rounded border flex items-center justify-center hover:bg-gray-50 text-xl"
-                          style={{ borderColor: '#d1d5db' }}
-                        >
-                          −
-                        </button>
-                        <input
-                          type="text"
-                          value={toeflDefinitionCount || ''}
-                          placeholder="0"
-                          onChange={(e) => {
-                            const newValue = parseInt(e.target.value) || 0;
-                            // Check against headword limit
-                            const currentHeadwordUsage = engToKorTableCount + korToEngTableCount;
-                            const maxHeadwordAllowed = maxCounts.headwords - currentHeadwordUsage;
-                            setToeflDefinitionCount(Math.min(newValue, Math.max(0, maxHeadwordAllowed)));
-                          }}
-                          onFocus={(e) => e.target.select()}
-                          className="w-20 px-3 py-2 border rounded text-center focus:outline-none"
-                          style={{ borderColor: '#d1d5db' }}
-                        />
-                        <button
-                          onClick={() => {
-                            if (headwordQuestions + 1 > maxCounts.headwords) {
-                              alert(`표제어 제수는 최대 ${maxCounts.headwords}개까지만 선택할 수 있습니다.`);
-                            } else {
-                              setToeflDefinitionCount(toeflDefinitionCount + 1);
-                            }
-                          }}
-                          className="w-10 h-10 rounded border flex items-center justify-center hover:bg-gray-50 text-xl"
-                          style={{ borderColor: '#d1d5db' }}
-                        >
-                          +
-                        </button>
-                      </div>
-                    </div>
-                  </div>
-
-                  {/* Total Summary at Bottom */}
-                  <div className="text-right">
-                    <p className="text-2xl font-bold" style={{ color: '#10B981' }}>
-                      총 {totalQuestions} 문제
-                    </p>
-                  </div>
-                </div>
-              </div>
+        <main className="qb-main" ref={main}>
+          <button type="button" className="tr-btn qb-back" onClick={() => setReading(false)}><ArrowLeft size={16} />DAY 목록</button>
+          <div className="vp-head">
+            <div className="vp-name">
+              <h2>{title}</h2>
+              {one?.note && <span className="tr-tag">{one.note}{one.date && ` · ${one.date}`}</span>}
+              {!!words.length && <span className="vp-n">{words.length.toLocaleString()}단어</span>}
             </div>
-
-            {/* Next Button */}
-            <div className="flex justify-center mt-8">
-              <button
-                onClick={proceedToStep2}
-                disabled={selectedDays.length === 0 || totalQuestions === 0}
-                className="px-12 sm:px-24 py-3 sm:py-4 rounded-full text-white text-base sm:text-lg font-bold transition-all hover:opacity-90 hover:shadow-xl disabled:opacity-50 disabled:cursor-not-allowed shadow-lg w-full sm:w-auto"
-                style={{ backgroundColor: '#3B4A8C' }}
-              >
-                어휘 시험 출제하기
-              </button>
+            <div className="tr-row">
+              <button type="button" className="tr-btn" aria-pressed={hide} disabled={!words.length} onClick={() => { setHide(!hide); setOpen(new Set()); }}>뜻 가리기</button>
+              <button type="button" className="tr-btn" disabled={!words.length} onClick={() => setRun({ type: 'flashcard', format: 'eng_to_kor', words })}><Layers size={16} />플래시카드</button>
+              <button type="button" className="tr-btn" disabled={!words.length} onClick={() => setDialog('paper')}><Download size={16} />시험지</button>
+              <button type="button" className="tr-btn primary" disabled={!words.length} onClick={() => setDialog('test')}><PencilLine size={16} />단어 시험</button>
             </div>
           </div>
-        )}
-
-        {/* Step 2: Word Review */}
-        {step === 2 && (
-          <div
-            style={{ animation: 'fadeSlideUp 0.3s ease-out' }}
-            className="space-y-8"
-          >
-            <div className="bg-white rounded-2xl shadow-lg p-4 md:p-8">
-              <h2 className="text-xl md:text-2xl font-bold mb-4 md:mb-6" style={{ color: themeColor }}>
-                2단계: 단어 확인
-              </h2>
-              <p className="text-sm md:text-base text-gray-600 mb-4 md:mb-6">
-                {selectedWords.length}개 단어 선택됨
-              </p>
-
-              {/* Word List - Card Format */}
-              <div className="max-h-[500px] overflow-y-auto space-y-3">
-                {selectedWords.map((word, index) => (
-                  <div 
-                    key={index} 
-                    className="border rounded-lg p-4 hover:shadow-md transition-all bg-white hover:bg-gray-50"
-                  >
-                    <div className="flex items-start gap-3">
-                      {/* Number Badge */}
-                      <div 
-                        className="flex-shrink-0 w-8 h-8 rounded-full flex items-center justify-center text-white font-bold text-sm"
-                        style={{ backgroundColor: themeColor }}
-                      >
-                        {index + 1}
-                      </div>
-                      
-                      {/* Word Content */}
-                      <div className="flex-1 min-w-0">
-                        <div className="flex flex-col md:flex-row md:items-center gap-2 md:gap-4 mb-2">
-                          <h3 className="font-bold text-lg" style={{ color: themeColor }}>
-                            {word.english}
-                          </h3>
-                          <span className="text-gray-700">
-                            {word.korean}
-                          </span>
-                          {word.chinese && (
-                            <span className="text-gray-500">
-                              {word.chinese}
-                            </span>
-                          )}
-                        </div>
-                        <p className="text-sm text-gray-600 leading-relaxed">
-                          {word.definition}
-                        </p>
-                      </div>
-                    </div>
+          {!words.length ? <p className="qb-empty vp-blank">{!book ? '단어를 불러오는 중이에요.' : picked.length ? '이 DAY에는 아직 단어가 없어요.' : '왼쪽에서 DAY를 고르면 단어가 나와요.'}</p> : (
+            <>
+              <div className={`vp-words${hasNotes ? '' : ' plain'}`}>
+                {words.slice(0, limit).map((w, i) => (
+                  <div className="vp-word" key={`${(w as any).dayNumber}|${w.english}|${i}`}>
+                    <span className="vp-i">{i + 1}</span>
+                    <div className="vp-en"><b lang="en">{w.english}</b><button type="button" title="발음 듣기" aria-label={`${w.english} 발음 듣기`} onClick={() => say(w.english)}><Volume2 size={15} /></button></div>
+                    <div className="vp-ko">{cell(`k${i}`, w.korean)}{w.chinese && <small>{cell(`c${i}`, w.chinese, 'zh')}</small>}</div>
+                    {hasNotes && <div className="vp-note">{cell(`d${i}`, w.definition, 'en')}{w.synonyms && <small>{cell(`s${i}`, `= ${synonymsOf(w).join(', ')}`, 'en')}</small>}</div>}
                   </div>
                 ))}
               </div>
-            </div>
-
-            {/* Navigation Buttons */}
-            <div className="flex justify-between">
-              <button
-                onClick={() => setStep(1)}
-                className="px-8 py-3 rounded-full border-2 font-bold transition-all hover:opacity-80"
-                style={{ borderColor: themeColor, color: themeColor }}
-              >
-                이전 단계
-              </button>
-              <button
-                onClick={proceedToStep3}
-                className="flex items-center gap-2 text-white font-bold px-8 py-3 rounded-full transition-all hover:opacity-90"
-                style={{ backgroundColor: themeColor }}
-              >
-                다음 단계
-                <ChevronRight className="w-5 h-5" />
-              </button>
-            </div>
-          </div>
-        )}
-
-        {/* Step 3: Save and Download */}
-        {step === 3 && (
-          <div
-            className="space-y-8"
-            style={{ animation: 'fadeSlideUp 0.3s ease-out' }}
-          >
-            <div className="bg-white rounded-2xl shadow-lg p-8">
-              <h2 className="text-2xl font-bold mb-6" style={{ color: themeColor }}>
-                3단계: 저장 및 다운로드
-              </h2>
-
-              <div className="grid grid-cols-3 gap-3 md:gap-4">
-                {/* Start Test */}
-                <button
-                  onClick={handleStartTest}
-                  className="p-4 md:p-6 rounded-xl border-2 hover:shadow-lg transition-all group"
-                  style={{ borderColor: themeColor }}
-                >
-                  <Play className="w-8 md:w-10 h-8 md:h-10 mx-auto mb-2 md:mb-3" style={{ color: themeColor }} />
-                  <h3 className="text-xs md:text-lg font-bold" style={{ color: themeColor }}>
-                    테스트 시작
-                  </h3>
-                </button>
-
-                {/* Download (Unified) */}
-                <button
-                  onClick={() => setShowUnifiedDownloadModal(true)}
-                  className="p-4 md:p-6 rounded-xl border-2 hover:shadow-lg transition-all"
-                  style={{ borderColor: themeColor }}
-                >
-                  <Download className="w-8 md:w-10 h-8 md:h-10 mx-auto mb-2 md:mb-3" style={{ color: themeColor }} />
-                  <h3 className="text-xs md:text-lg font-bold" style={{ color: themeColor }}>
-                    시험지 다운로드
-                  </h3>
-                </button>
-
-                {/* Flashcard Mode */}
-                <button
-                  onClick={() => {
-                    setTestTypeSelection('flashcard');
-                    setShowTest(true);
-                  }}
-                  className="p-4 md:p-6 rounded-xl border-2 hover:shadow-lg transition-all"
-                  style={{ borderColor: themeColor }}
-                >
-                  <BookOpen className="w-8 md:w-10 h-8 md:h-10 mx-auto mb-2 md:mb-3" style={{ color: themeColor }} />
-                  <h3 className="text-xs md:text-lg font-bold" style={{ color: themeColor }}>
-                    플래시카드
-                  </h3>
-                </button>
-              </div>
-            </div>
-
-            {/* Back Button */}
-            <div className="flex justify-start">
-              <button
-                onClick={() => setStep(2)}
-                className="px-8 py-3 rounded-full border-2 font-bold transition-all hover:opacity-80"
-                style={{ borderColor: themeColor, color: themeColor }}
-              >
-                이전 단계
-              </button>
-            </div>
-          </div>
-        )}
+              {words.length > limit && <button type="button" className="tr-btn vp-more" onClick={() => setLimit(limit + PAGE)}>더 보기 ({(words.length - limit).toLocaleString()}개 남음)</button>}
+            </>
+          )}
+        </main>
       </div>
 
-      {/* Unified Download Modal */}
-      {showUnifiedDownloadModal && (
-        <div className="fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4" onClick={() => !isGenerating && setShowUnifiedDownloadModal(false)}>
-          <div
-            className="bg-white rounded-2xl shadow-2xl max-w-lg w-full overflow-hidden"
-            style={{ animation: 'fadeScaleIn 0.2s ease-out' }}
-            onClick={(e: React.MouseEvent) => e.stopPropagation()}
-          >
-            {/* Header */}
-            <div className="px-6 pt-5 pb-4 border-b border-gray-100">
-              <div className="flex items-center justify-between">
-                <div className="flex items-center gap-2.5">
-                  <div className="w-9 h-9 rounded-lg flex items-center justify-center" style={{ backgroundColor: `${themeColor}15` }}>
-                    <Download className="w-5 h-5" style={{ color: themeColor }} />
-                  </div>
-                  <div>
-                    <h2 className="text-lg font-bold text-gray-900">시험지 다운로드</h2>
-                    <p className="text-xs text-gray-500">{selectedWords.length}개 단어 선택됨</p>
-                  </div>
-                </div>
-                <button
-                  onClick={() => !isGenerating && setShowUnifiedDownloadModal(false)}
-                  className="text-gray-400 hover:text-gray-600 transition-colors p-1 rounded-lg hover:bg-gray-100"
-                  disabled={isGenerating}
-                >
-                  <X className="w-5 h-5" />
-                </button>
-              </div>
-            </div>
-
-            <div className="px-6 py-5 space-y-5">
-              {/* Step 1: Language Direction */}
-              <div>
-                <div className="flex items-center gap-2 mb-3">
-                  <Languages className="w-4 h-4 text-gray-500" />
-                  <span className="text-sm font-semibold text-gray-700">시험 방향</span>
-                </div>
-                <div className="grid grid-cols-3 gap-2">
-                  {([
-                    { key: 'eng_to_kor' as const, label: 'English', sublabel: '한글', desc: '영어 보고 한글 쓰기', icon: 'E\u2192\uD55C' },
-                    { key: 'kor_to_eng' as const, label: '한글', sublabel: 'English', desc: '한글 보고 영어 쓰기', icon: '\uD55C\u2192E' },
-                    { key: 'eng_only' as const, label: 'Word', sublabel: 'Definition', desc: '영어 정의 쓰기', icon: 'E\u2192Def' },
-                  ]).map((dir) => {
-                    const isSelected = downloadDirection === dir.key;
-                    return (
-                      <button
-                        key={dir.key}
-                        onClick={() => setDownloadDirection(dir.key)}
-                        className={`relative flex flex-col items-center gap-1 px-3 py-3 rounded-xl border-2 transition-all duration-200 ${
-                          isSelected
-                            ? 'shadow-md scale-[1.02]'
-                            : 'border-gray-200 hover:border-gray-300 hover:bg-gray-50'
-                        }`}
-                        style={isSelected ? {
-                          borderColor: themeColor,
-                          backgroundColor: `${themeColor}08`,
-                        } : undefined}
-                      >
-                        {isSelected && (
-                          <div className="absolute -top-1.5 -right-1.5 w-5 h-5 rounded-full flex items-center justify-center" style={{ backgroundColor: themeColor }}>
-                            <Check className="w-3 h-3 text-white" />
-                          </div>
-                        )}
-                        <span className={`text-base font-bold ${isSelected ? '' : 'text-gray-600'}`} style={isSelected ? { color: themeColor } : undefined}>
-                          {dir.icon}
-                        </span>
-                        <span className={`text-[11px] leading-tight text-center ${isSelected ? 'text-gray-700' : 'text-gray-500'}`}>
-                          {dir.desc}
-                        </span>
-                      </button>
-                    );
-                  })}
-                </div>
-                {/* Preview hint */}
-                <div className="mt-2.5 px-3 py-2 rounded-lg bg-gray-50 border border-gray-100">
-                  <div className="flex items-center gap-3 text-xs">
-                    <span className="text-gray-400 shrink-0">미리보기:</span>
-                    <div className="flex items-center gap-2 flex-1 min-w-0">
-                      <span className="font-semibold text-gray-700 truncate">
-                        {downloadDirection === 'kor_to_eng' ? '포기하다' : 'abandon'}
-                      </span>
-                      <ArrowRightLeft className="w-3.5 h-3.5 text-gray-300 shrink-0" />
-                      <span className="text-gray-400 italic truncate">
-                        {downloadDirection === 'eng_to_kor'
-                          ? '( 한글 뜻 작성 )'
-                          : downloadDirection === 'kor_to_eng'
-                          ? '( 영어 단어 작성 )'
-                          : '( 영어 정의 작성 )'}
-                      </span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              {/* Step 2: File Format */}
-              <div>
-                <div className="flex items-center gap-2 mb-3">
-                  <FileText className="w-4 h-4 text-gray-500" />
-                  <span className="text-sm font-semibold text-gray-700">파일 형식</span>
-                </div>
-                <div className="flex gap-2">
-                  {([
-                    { key: 'pdf' as const, label: 'PDF', desc: '바로 인쇄 가능' },
-                    { key: 'word' as const, label: 'Word', desc: '편집 가능 (.docx)' },
-                  ]).map((fmt) => {
-                    const isSelected = downloadFormat === fmt.key;
-                    return (
-                      <button
-                        key={fmt.key}
-                        onClick={() => setDownloadFormat(fmt.key)}
-                        className={`flex-1 flex items-center gap-3 px-4 py-3 rounded-xl border-2 transition-all duration-200 ${
-                          isSelected
-                            ? 'shadow-sm'
-                            : 'border-gray-200 hover:border-gray-300 hover:bg-gray-50'
-                        }`}
-                        style={isSelected ? {
-                          borderColor: themeColor,
-                          backgroundColor: `${themeColor}08`,
-                        } : undefined}
-                      >
-                        <div className={`w-5 h-5 rounded-full border-2 flex items-center justify-center transition-all ${
-                          isSelected ? '' : 'border-gray-300'
-                        }`} style={isSelected ? { borderColor: themeColor, backgroundColor: themeColor } : undefined}>
-                          {isSelected && <Check className="w-3 h-3 text-white" />}
-                        </div>
-                        <div className="text-left">
-                          <span className={`text-sm font-semibold ${isSelected ? '' : 'text-gray-700'}`} style={isSelected ? { color: themeColor } : undefined}>
-                            {fmt.label}
-                          </span>
-                          <span className="text-[11px] text-gray-400 ml-1.5">{fmt.desc}</span>
-                        </div>
-                      </button>
-                    );
-                  })}
-                </div>
-              </div>
-
-              {/* Step 3: Download Type */}
-              <div>
-                <div className="flex items-center gap-2 mb-3">
-                  <Download className="w-4 h-4 text-gray-500" />
-                  <span className="text-sm font-semibold text-gray-700">다운로드 종류</span>
-                </div>
-                <div className="grid grid-cols-3 gap-2">
-                  {([
-                    { key: 'test' as const, label: '시험지', desc: '빈칸 시험용', hoverBorder: 'hover:border-teal-400', hoverBg: 'hover:bg-teal-50', color: '#0D9488', iconColor: 'group-hover:text-teal-500', labelColor: 'group-hover:text-teal-700', descColor: 'group-hover:text-teal-400' },
-                    { key: 'answer' as const, label: '답안지', desc: '정답 표시', hoverBorder: 'hover:border-orange-400', hoverBg: 'hover:bg-orange-50', color: '#EA580C', iconColor: 'group-hover:text-orange-500', labelColor: 'group-hover:text-orange-700', descColor: 'group-hover:text-orange-400' },
-                    { key: 'both' as const, label: '전체', desc: '시험지+답안지', hoverBorder: 'hover:border-blue-400', hoverBg: 'hover:bg-blue-50', color: '#3B82F6', iconColor: 'group-hover:text-blue-500', labelColor: 'group-hover:text-blue-700', descColor: 'group-hover:text-blue-400' },
-                  ]).map((type) => (
-                    <button
-                      key={type.key}
-                      disabled={isGenerating}
-                      onClick={async () => {
-                        setIsGenerating(true);
-                        try {
-                          if (downloadFormat === 'pdf') {
-                            await generatePdfDocument(type.key, downloadDirection);
-                          } else {
-                            await generateWordDocument(type.key, downloadDirection);
-                          }
-                        } catch (err) {
-                          console.error('Download generation failed:', err);
-                        } finally {
-                          setIsGenerating(false);
-                        }
-                      }}
-                      className={`group flex flex-col items-center justify-center gap-1.5 px-3 py-4 bg-white rounded-xl border-2 border-gray-200 cursor-pointer ${type.hoverBorder} ${type.hoverBg} hover:shadow-lg hover:scale-[1.03] active:scale-[0.98] transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed disabled:hover:scale-100 disabled:hover:shadow-none`}
-                    >
-                      {isGenerating ? (
-                        <Loader2 className="w-6 h-6 text-gray-400 animate-spin" />
-                      ) : (
-                        <FileText className={`w-6 h-6 text-gray-400 ${type.iconColor} transition-colors`} />
-                      )}
-                      <span className={`text-sm font-semibold text-gray-700 ${type.labelColor} transition-colors`}>{type.label}</span>
-                      <span className={`flex items-center gap-1 text-xs text-gray-400 ${type.descColor} transition-colors`}>
-                        <Download className="w-3 h-3" /> {downloadFormat === 'pdf' ? 'PDF' : 'Word'}
-                      </span>
-                      <span className={`text-[10px] text-gray-400 ${type.descColor} mt-0.5 transition-colors`}>{type.desc}</span>
-                    </button>
-                  ))}
-                </div>
-              </div>
-            </div>
-
-            {/* Footer */}
-            <div className="px-6 py-3 bg-gray-50 border-t border-gray-100">
-              <p className="text-[11px] text-gray-400 text-center">
-                시험 방향과 파일 형식을 선택한 후 다운로드 버튼을 클릭하세요
-              </p>
-            </div>
-          </div>
-        </div>
+      {dialog && (
+        <SetupDialog kind={dialog} words={words} title={title} onClose={() => setDialog(null)}
+          onTest={(type, format, list) => { setDialog(null); setRun({ type, format, words: list }); }}
+          onPaper={async (list, direction, file, mode) => {
+            const paper = createPaper(list, paperLabel, formatDayFileTag(picked));
+            await (file === 'pdf' ? paper.generatePdfDocument : paper.generateWordDocument)(mode, direction);
+          }} />
       )}
+    </div>
+  );
+}
 
-      {showTestTypeModal && (
-        <div className="fixed inset-0 z-50 bg-black/50 flex items-center justify-center p-4">
-          <div className="bg-white rounded-2xl shadow-2xl max-w-md w-full p-8">
-            <h2 className="text-2xl font-bold mb-6" style={{ color: themeColor }}>
-              시험 유형 선택
-            </h2>
-            
-            <div className="space-y-3 mb-6">
-              <button
-                onClick={() => setTestTypeSelection('multiple')}
-                className="w-full p-4 rounded-lg border-2 text-left transition-all"
-                style={{
-                  borderColor: testTypeSelection === 'multiple' ? themeColor : '#e5e7eb',
-                  backgroundColor: testTypeSelection === 'multiple' ? `${themeColor}10` : 'white'
-                }}
-              >
-                <h3 className="font-bold mb-1">객관식</h3>
-                <p className="text-sm text-gray-600">4지선다 형식</p>
-                
-                {/* Question Format Selection for Multiple Choice */}
-                {testTypeSelection === 'multiple' && (
-                  <div className="mt-3 space-y-2" onClick={(e) => e.stopPropagation()}>
-                    <p className="text-xs font-bold text-gray-700 mb-2">문제 형식:</p>
-                    <div className="space-y-1">
-                      <label className="flex items-center gap-2 cursor-pointer">
-                        <input
-                          type="radio"
-                          name="questionFormat"
-                          checked={questionFormat === 'eng_to_kor'}
-                          onChange={() => setQuestionFormat('eng_to_kor')}
-                          className="w-4 h-4"
-                          style={{ accentColor: themeColor }}
-                        />
-                        <span className="text-sm">영어 → 한글</span>
-                      </label>
-                      <label className="flex items-center gap-2 cursor-pointer">
-                        <input
-                          type="radio"
-                          name="questionFormat"
-                          checked={questionFormat === 'kor_to_eng'}
-                          onChange={() => setQuestionFormat('kor_to_eng')}
-                          className="w-4 h-4"
-                          style={{ accentColor: themeColor }}
-                        />
-                        <span className="text-sm">한글 → 영어</span>
-                      </label>
-                      <label className="flex items-center gap-2 cursor-pointer">
-                        <input
-                          type="radio"
-                          name="questionFormat"
-                          checked={questionFormat === 'definition_to_eng'}
-                          onChange={() => setQuestionFormat('definition_to_eng')}
-                          className="w-4 h-4"
-                          style={{ accentColor: themeColor }}
-                        />
-                        <span className="text-sm">영영풀이 → 영어</span>
-                      </label>
-                    </div>
-                  </div>
-                )}
-              </button>
+const FORMATS: [Format, string][] = [['eng_to_kor', '영어 → 한글'], ['kor_to_eng', '한글 → 영어'], ['definition_to_eng', '영영풀이 → 영어']];
+const PAPERS: [PaperDirection, string][] = [['eng_to_kor', '영어 → 한글'], ['kor_to_eng', '한글 → 영어'], ['eng_only', '영어 → 영영풀이']];
+const TYPES: [TestType, string][] = [['multiple', '객관식'], ['subjective', '주관식'], ['mixed', '섞어서']];
 
-              <button
-                onClick={() => setTestTypeSelection('subjective')}
-                className="w-full p-4 rounded-lg border-2 text-left transition-all"
-                style={{
-                  borderColor: testTypeSelection === 'subjective' ? themeColor : '#e5e7eb',
-                  backgroundColor: testTypeSelection === 'subjective' ? `${themeColor}10` : 'white'
-                }}
-              >
-                <h3 className="font-bold mb-1">주관식</h3>
-                <p className="text-sm text-gray-600">직접 답을 입력</p>
-                
-                {/* Question Format Selection for Subjective */}
-                {testTypeSelection === 'subjective' && (
-                  <div className="mt-3 space-y-2" onClick={(e) => e.stopPropagation()}>
-                    <p className="text-xs font-bold text-gray-700 mb-2">문제 형식:</p>
-                    <div className="space-y-1">
-                      <label className="flex items-center gap-2 cursor-pointer">
-                        <input
-                          type="radio"
-                          name="subjectiveFormat"
-                          checked={subjectiveFormat === 'kor_to_eng'}
-                          onChange={() => setSubjectiveFormat('kor_to_eng')}
-                          className="w-4 h-4"
-                          style={{ accentColor: themeColor }}
-                        />
-                        <span className="text-sm">한글 → 영어</span>
-                      </label>
-                      <label className="flex items-center gap-2 cursor-pointer">
-                        <input
-                          type="radio"
-                          name="subjectiveFormat"
-                          checked={subjectiveFormat === 'definition_to_eng'}
-                          onChange={() => setSubjectiveFormat('definition_to_eng')}
-                          className="w-4 h-4"
-                          style={{ accentColor: themeColor }}
-                        />
-                        <span className="text-sm">영영풀이 → 영어</span>
-                      </label>
-                    </div>
-                  </div>
-                )}
-              </button>
+function SetupDialog({ kind, words, title, onClose, onTest, onPaper }: {
+  kind: 'test' | 'paper'; words: SATWord[]; title: string; onClose: () => void;
+  onTest: (type: TestType, format: Format, list: SATWord[]) => void;
+  onPaper: (list: SATWord[], direction: PaperDirection, file: 'pdf' | 'word', mode: PaperMode) => Promise<void>;
+}) {
+  const [type, setType] = useState<TestType>('multiple');
+  const [format, setFormat] = useState<Format>('eng_to_kor');
+  const [direction, setDirection] = useState<PaperDirection>('eng_to_kor');
+  const [file, setFile] = useState<'pdf' | 'word'>('pdf');
+  const [count, setCount] = useState(Math.min(kind === 'test' ? 20 : 60, words.length));
+  const [synonyms, setSynonyms] = useState(0);
+  const [random, setRandom] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState('');
+  const box = useRef<HTMLDivElement>(null);
 
-              <button
-                onClick={() => setTestTypeSelection('mixed')}
-                className="w-full p-4 rounded-lg border-2 text-left transition-all"
-                style={{
-                  borderColor: testTypeSelection === 'mixed' ? themeColor : '#e5e7eb',
-                  backgroundColor: testTypeSelection === 'mixed' ? `${themeColor}10` : 'white'
-                }}
-              >
-                <h3 className="font-bold mb-1">혼합형</h3>
-                <p className="text-sm text-gray-600">객관식과 주관식 혼합</p>
-              </button>
-            </div>
+  useEffect(() => {
+    const before = document.activeElement as HTMLElement | null;
+    box.current?.focus();
+    const f = (e: KeyboardEvent) => { if (e.key === 'Escape') onClose(); };
+    window.addEventListener('keydown', f);
+    return () => { window.removeEventListener('keydown', f); before?.focus?.(); };
+  }, []);
 
-            <div className="flex gap-3">
-              <Button
-                onClick={() => setShowTestTypeModal(false)}
-                variant="outline"
-                className="flex-1"
-              >
-                취소
-              </Button>
-              <Button
-                onClick={confirmTestType}
-                className="flex-1 text-white"
-                style={{ backgroundColor: themeColor }}
-              >
-                시작하기
-              </Button>
-            </div>
-          </div>
+  const defined = useMemo(() => words.filter(w => w.definition), [words]);
+  const byDefinition = kind === 'test' ? type !== 'mixed' && format === 'definition_to_eng' : direction === 'eng_only';
+  const pool = byDefinition ? defined : words;
+  const synonymPool = useMemo<SATWord[]>(() => {
+    const seen = new Set(pool.map(w => w.english.toLowerCase()));
+    return pool.flatMap(w => synonymsOf(w).filter(s => !seen.has(s.toLowerCase()) && !!seen.add(s.toLowerCase()))
+      .map(s => ({ english: s, korean: w.korean, definition: w.definition, synonyms: w.synonyms, isSynonym: true, parentWord: w.english })));
+  }, [pool]);
+  const n = Math.min(count, pool.length), m = Math.min(synonyms, synonymPool.length), total = n + m;
+
+  const take = (list: SATWord[], size: number) => (random ? shuffleArray(list) : list).slice(0, size);
+  const list = () => [...take(pool, n), ...take(synonymPool, m)];
+  const chooseType = (t: TestType) => { setType(t); if (t === 'subjective' && format === 'eng_to_kor') setFormat('kor_to_eng'); };
+  const print = async (mode: PaperMode) => {
+    setBusy(true); setError('');
+    try { await onPaper(list(), direction, file, mode); } catch (e) { console.error('시험지 만들기 실패:', e); setError('시험지를 만들지 못했어요. 다시 눌러 주세요.'); } finally { setBusy(false); }
+  };
+
+  const pills = <T extends string | boolean>(label: string, value: T, set: (v: T & {}) => void, opts: [T & {}, string, boolean?][]) => (
+    <div className="vp-row"><span>{label}</span><div className="qb-types" role="group" aria-label={label}>
+      {opts.map(([v, name, off]) => <button key={String(v)} type="button" aria-pressed={value === v} disabled={off} onClick={() => set(v)}>{name}</button>)}
+    </div></div>
+  );
+  const amount = (label: string, value: number, max: number, set: (v: number) => void, quick: number[]) => (
+    <div className="vp-row"><span>{label}</span><div className="vp-amount">
+      <div className="vp-step">
+        <button type="button" aria-label={`${label} 줄이기`} disabled={value <= 0} onClick={() => set(Math.max(0, value - 1))}><Minus size={15} /></button>
+        <input inputMode="numeric" value={value} aria-label={`${label} 문제 수`} onFocus={e => e.target.select()} onChange={e => set(Math.min(max, parseInt(e.target.value.replace(/\D/g, '')) || 0))} />
+        <button type="button" aria-label={`${label} 늘리기`} disabled={value >= max} onClick={() => set(Math.min(max, value + 1))}><Plus size={15} /></button>
+      </div>
+      {quick.filter(q => q < max).map(q => <button key={q} type="button" className="vp-quick" aria-pressed={value === q} onClick={() => set(q)}>{q || '없음'}</button>)}
+      <button type="button" className="vp-quick" aria-pressed={value === max} onClick={() => set(max)}>전체 {max.toLocaleString()}</button>
+    </div></div>
+  );
+
+  return (
+    <div className="vp-shade" onMouseDown={e => { if (e.target === e.currentTarget && !busy) onClose(); }}>
+      <div className="vp-box" role="dialog" aria-modal="true" aria-label={kind === 'test' ? '단어 시험' : '시험지'} tabIndex={-1} ref={box}>
+        <header><div><h2>{kind === 'test' ? '단어 시험' : '시험지 만들기'}</h2><p>{title} · {words.length.toLocaleString()}단어</p></div>
+          <button type="button" className="tr-btn icon" aria-label="닫기" onClick={onClose}><X size={18} /></button></header>
+        <div className="vp-form">
+          {kind === 'test' ? <>
+            {pills('시험 유형', type, chooseType, TYPES)}
+            {type === 'mixed' ? <p className="vp-help">한글 뜻을 보고 영어를 맞혀요. 앞 절반은 고르기, 뒤 절반은 직접 쓰기예요.</p>
+              : pills('문제 형식', format, setFormat, FORMATS.filter(([f]) => type === 'multiple' || f !== 'eng_to_kor').map(([f, name]) => [f, name, f === 'definition_to_eng' && defined.length < 4]))}
+          </> : <>
+            {pills('시험 방향', direction, setDirection, PAPERS.map(([d, name]) => [d, name, d === 'eng_only' && !defined.length]))}
+            {pills('파일', file, setFile, [['pdf', 'PDF'], ['word', 'Word']])}
+          </>}
+          {amount('표제어', n, pool.length, setCount, [20, 30, 60])}
+          {synonymPool.length > 0 && amount('동의어', m, synonymPool.length, setSynonyms, [0, 10, 20])}
+          {pills('순서', random, setRandom, [[false, '나온 순서'], [true, '무작위']])}
+          {byDefinition && defined.length < words.length && <p className="vp-help">영영풀이가 있는 {defined.length.toLocaleString()}단어에서 나와요.</p>}
+          {error && <p className="vp-help bad" role="alert">{error}</p>}
         </div>
-      )}
+        <footer>
+          <b>총 {total.toLocaleString()}문제</b>
+          {kind === 'test'
+            ? <button type="button" className="tr-btn primary" disabled={!total} onClick={() => onTest(type, format, list())}>시험 시작</button>
+            : <div className="tr-row">
+              {busy && <Loader2 size={18} className="vp-spin" aria-label="만드는 중" />}
+              <button type="button" className="tr-btn" disabled={!total || busy} onClick={() => print('answer')}>답안지</button>
+              <button type="button" className="tr-btn" disabled={!total || busy} onClick={() => print('both')}>둘 다</button>
+              <button type="button" className="tr-btn primary" disabled={!total || busy} onClick={() => print('test')}>시험지 받기</button>
+            </div>}
+        </footer>
+      </div>
     </div>
   );
 }

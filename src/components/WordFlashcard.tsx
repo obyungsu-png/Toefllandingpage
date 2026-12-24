@@ -21,7 +21,7 @@ export function WordFlashcard({
   words,
   onFinish,
   autoPlay = false,
-  themeColor = '#3D5AA1',
+  themeColor = '#1e6b73',
   dayLabel
 }: WordFlashcardProps) {
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -106,12 +106,12 @@ export function WordFlashcard({
             onClick={handlePrev}
             className={`absolute left-0 md:left-4 top-[55%] md:top-1/2 -translate-y-1/2 z-10 rounded-full p-3 md:p-3 transition-all hover:scale-110 backdrop-blur-sm shadow-lg ${
               isFlipped 
-                ? 'bg-[#3D5AA1]/30 hover:bg-[#3D5AA1]/40' 
+                ? 'bg-[#1e6b73]/30 hover:bg-[#1e6b73]/40' 
                 : 'bg-white/30 hover:bg-white/40'
             }`}
           >
             <ChevronLeft className={`w-6 h-6 md:w-6 md:h-6 drop-shadow-md ${
-              isFlipped ? 'text-[#3D5AA1]' : 'text-white'
+              isFlipped ? 'text-[#1e6b73]' : 'text-white'
             }`} />
           </button>
         )}
@@ -121,17 +121,17 @@ export function WordFlashcard({
           onClick={handleNext}
           className={`absolute right-0 md:right-4 top-[55%] md:top-1/2 -translate-y-1/2 z-10 rounded-full p-3 md:p-3 transition-all hover:scale-110 backdrop-blur-sm shadow-lg ${
             isFlipped 
-              ? 'bg-[#3D5AA1]/30 hover:bg-[#3D5AA1]/40' 
+              ? 'bg-[#1e6b73]/30 hover:bg-[#1e6b73]/40' 
               : 'bg-white/30 hover:bg-white/40'
           }`}
         >
           {currentIndex === words.length - 1 ? (
             <X className={`w-6 h-6 md:w-6 md:h-6 drop-shadow-md ${
-              isFlipped ? 'text-[#3D5AA1]' : 'text-white'
+              isFlipped ? 'text-[#1e6b73]' : 'text-white'
             }`} />
           ) : (
             <ChevronRight className={`w-6 h-6 md:w-6 md:h-6 drop-shadow-md ${
-              isFlipped ? 'text-[#3D5AA1]' : 'text-white'
+              isFlipped ? 'text-[#1e6b73]' : 'text-white'
             }`} />
           )}
         </button>
@@ -239,19 +239,19 @@ export function WordFlashcard({
               </h2>
               
               <div className="w-full max-w-2xl space-y-3 md:space-y-6">
-                <div className="bg-gray-50 rounded-lg p-3 md:p-4">
+                {currentWord.definition && <div className="bg-gray-50 rounded-lg p-3 md:p-4">
                   <p className="text-xs md:text-sm font-bold text-gray-700 mb-2">영영 정의</p>
                   <p className="text-sm md:text-base text-gray-800 leading-relaxed font-medium break-words">
                     {currentWord.definition}
                   </p>
-                </div>
+                </div>}
                 
-                <div className="bg-gray-50 rounded-lg p-3 md:p-4">
+                {currentWord.synonyms && <div className="bg-gray-50 rounded-lg p-3 md:p-4">
                   <p className="text-xs md:text-sm font-bold text-gray-700 mb-2">동의어</p>
                   <p className="text-sm md:text-base text-gray-800 font-medium break-words">
                     {currentWord.synonyms}
                   </p>
-                </div>
+                </div>}
               </div>
               
               <p className="text-gray-400 text-xs md:text-sm mt-4 md:mt-6 font-medium">클릭하여 뒤집기</p>
@@ -262,7 +262,8 @@ export function WordFlashcard({
         {/* Navigation */}
         <div className="flex items-center justify-center flex-shrink-0">
           <div className="flex gap-2">
-            {words.map((_, index) => (
+            {/* 단어가 많으면 점이 줄을 넘쳐 숨긴다 — 위의 진행 막대로 충분하다 */}
+            {words.length <= 30 && words.map((_, index) => (
               <button
                 key={index}
                 onClick={() => {

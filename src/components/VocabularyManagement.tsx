@@ -1111,6 +1111,12 @@ export function VocabularyManagement({
         </div>
       )}
 
+      {activeTab === 'etymology' && (
+        <p className="rounded-lg border border-[#d5e1e2] bg-[#e5f2f3] px-4 py-3 text-sm text-[#1e6b73]">
+          학생 화면의 기출단어는 TPO 문제에 등록된 단어로 자동 정리됩니다 (DAY 1 = TPO 1). 여기 단어는 영영풀이·동의어를 붙일 때만 쓰입니다.
+        </p>
+      )}
+
       {/* Day Selection */}
       <div className="bg-white rounded-lg shadow-md border border-gray-200 p-6">
         <div className="flex items-center justify-between mb-4">

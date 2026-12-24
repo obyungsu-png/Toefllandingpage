@@ -7970,6 +7970,7 @@ function AppContent() {
           savedConfig={questionTypesConfig}
           onSaveConfig={setQuestionTypesConfig}
           practiceResults={questionTypesResults}
+          tpoTests={tpoTests}
         />
       )}
 
