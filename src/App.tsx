@@ -103,7 +103,7 @@ import { preloadAllMedia, getCacheStats } from './utils/mediaCache';
 import { ActivationModal } from './components/ActivationModal';
 import { isFreeContent, checkUserAccess, invalidateUserProfileCache } from './utils/licenseUtils';
 import { useSecureMode } from './hooks/useSecureMode';
-import { supabase } from './utils/supabase/client';
+import { signOutNow, supabase } from './utils/supabase/client';
 import {
   buildGlobalSlots,
   getModuleSlots,
@@ -215,6 +215,8 @@ function AppContent() {
   const [isLoggedIn, setIsLoggedIn] = useState(() => {
     try { return localStorage.getItem('amx_isLoggedIn') === 'true'; } catch { return false; }
   });
+  /** 로그아웃할 때마다 늘어난다. 진행 중이던 훈련을 닫는 데 쓴다 */
+  const [logoutCount, setLogoutCount] = useState(0);
   const [loggedInUserName, setLoggedInUserName] = useState<string>(() => {
     try { return localStorage.getItem('amx_userName') || ''; } catch { return ''; }
   });
@@ -2310,8 +2312,10 @@ function AppContent() {
   /** 접근 검사를 실행하고 결과를 캐시한다. 이미 진행 중이면 그 Promise를 공유한다. */
   const runAccessCheck = (): Promise<Awaited<ReturnType<typeof checkUserAccess>>> => {
     if (accessInflightRef.current) return accessInflightRef.current;
-    const p = checkUserAccess(true)
+    const p: Promise<Awaited<ReturnType<typeof checkUserAccess>>> = checkUserAccess(true)
       .then((result) => {
+        // 확인에 실패했거나, 그사이 로그아웃 등으로 버려진 검사면 남기지 않는다
+        if (result.failed || accessInflightRef.current !== p) return result;
         const entry = { result, at: Date.now() };
         accessCacheRef.current = entry;
         // localStorage에 영구 저장 (새로고침 후에도 즉시 사용)
@@ -2319,7 +2323,7 @@ function AppContent() {
         return result;
       })
       .finally(() => {
-        accessInflightRef.current = null;
+        if (accessInflightRef.current === p) accessInflightRef.current = null;
       });
     accessInflightRef.current = p;
     return p;
@@ -2368,6 +2372,7 @@ function AppContent() {
     // 로그인 전 결과가 캐시에 남으면 로그인 직후 TPO 가 막히므로, 로그인한 뒤에만 캐시하는 검사를 쓴다
     (isLoggedIn ? runAccessCheck() : checkUserAccess(true)).then(r => {
       if (gone) return;
+      if (r.failed && !r.allowed) { setBankAccess('error'); return; }
       if (!r.allowed) setActivationReason(r.reason || '등록된 활성화 코드가 필요합니다. 코드를 입력해주세요.');
       setBankAccess(r.allowed ? 'ok' : isLoggedIn ? 'code' : 'login');
     }).catch(() => { if (!gone) setBankAccess('error'); });
@@ -2393,6 +2398,7 @@ function AppContent() {
     const cached = accessCacheRef.current;
     const access = cached && Date.now() - cached.at < ACCESS_CACHE_TTL ? cached.result : await runAccessCheck();
     if (access.allowed) return true;
+    if (access.failed) { alert(access.reason); return false; }
     setActivationReason(access.reason || '등록된 활성화 코드가 필요합니다. 코드를 입력해주세요.');
     setShowActivationModal(true);
     return false;
@@ -2440,6 +2446,8 @@ function AppContent() {
         return;
       }
 
+      if (access.failed) { alert(access.reason); return; }
+
       // 3단계: 활성화가 없거나 만료/기기 제한이면 그때만 모달 표시
       setPendingPaidTest({ testNumber, section, bankType, mode });
       setActivationReason(access.reason || '등록된 활성화 코드가 필요합니다. 코드를 입력해주세요.');
@@ -2448,6 +2456,15 @@ function AppContent() {
     }
     proceedLaunch(testNumber, section, bankType, mode);
   };
+
+  // 로그인 전에 누른 유료 시험은 로그인한 뒤 이어서 연다. 로그인 창에서 바로 부르면 로그인 전 상태로 판단해 창이 다시 뜬다
+  useEffect(() => {
+    if (!isLoggedIn || !pendingPaidTest) return;
+    const { testNumber, section, bankType, mode } = pendingPaidTest;
+    setPendingPaidTest(null);
+    void launchSection(testNumber, section, bankType, mode);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [isLoggedIn]);
 
   /** 실제 테스트 진입 로직 (접근 권한 통과 후) */
   const proceedLaunch = (
@@ -7843,11 +7860,18 @@ function AppContent() {
                   {loggedInUserName}
                 </span>
                 <button
-                  onClick={async () => {
-                    await supabase.auth.signOut();
+                  onClick={() => {
+                    signOutNow();
+                    invalidateAccessCache();
                     setIsLoggedIn(false);
                     setLoggedInUserName('');
-                    setShowLoginForm(false);
+                    // 관리자 상태와 열어 둔 유료 화면도 함께 닫는다
+                    setIsPasswordCorrect(false);
+                    setPendingPaidTest(null);
+                    setShowActivationModal(false);
+                    setTpoReviewSection(null);
+                    setLogoutCount(n => n + 1);
+                    if (activeTab === 'TOEFL Prep') handleTabChange('TPO');
                     try {
                       localStorage.removeItem('amx_isLoggedIn');
                       localStorage.removeItem('amx_userName');
@@ -7883,16 +7907,6 @@ function AppContent() {
                   localStorage.setItem('amx_isLoggedIn', 'true');
                   localStorage.setItem('amx_userName', username);
                 } catch {}
-                // 로그인 전에 유료 테스트(TPO 3+, Test 3+) 클릭이 대기 중이었다면
-                // 로그인 완료 직후 자동으로 수강증(활성화 코드) 모달로 진행
-                const pending = pendingPaidTest;
-                if (pending) {
-                  setPendingPaidTest(null);
-                  // 다음 틱에서 launchSection 재호출 — isLoggedIn 상태가 true로 확정된 후
-                  setTimeout(() => {
-                    launchSection(pending.testNumber, pending.section, pending.bankType, pending.mode);
-                  }, 0);
-                }
               }}
             />
           </div>
@@ -8294,6 +8308,7 @@ function AppContent() {
       {activeTab === 'Training' && (
         <Suspense fallback={<div className="p-6 text-center text-gray-500">Loading training...</div>}>
           <TrainingSection
+            key={logoutCount}
             uploadedFiles={[]}
             onStartTest={(testInfo) => {
               testStartTimeRef.current = Date.now(); // 트레이닝 시작 시간 기록

@@ -24,6 +24,8 @@ export interface AccessCheckResult {
   allowed: boolean;
   reason?: string;
   profile?: UserProfile;
+  /** 수강권이 없는 것이 아니라 확인에 실패했다. 코드를 묻지 말고 다시 시도하게 한다 */
+  failed?: boolean;
 }
 
 // ───────────────────── 헬퍼 ─────────────────────
@@ -116,9 +118,9 @@ function getRegisteredDeviceIds(profile: UserProfile): string[] {
     .filter((id): id is string => !!id);
 }
 
-/** 만료일 계산 (오늘 + N개월) */
-export function calcExpireDate(months: number): string {
-  const d = new Date();
+/** 만료일 계산 (오늘 + N개월). 아직 남은 수강권이 있으면 그 만료일에 더한다 */
+export function calcExpireDate(months: number, current?: string | null): string {
+  const d = current && current > todayStr() ? new Date(current) : new Date();
   d.setMonth(d.getMonth() + months);
   return d.toISOString().split('T')[0];
 }
@@ -130,6 +132,11 @@ const _profileCache = new Map<string, { profile: UserProfile; at: number }>();
 const PROFILE_CACHE_TTL = 5 * 60 * 1000; // 5분
 
 export async function getUserProfile(userId?: string): Promise<UserProfile | null> {
+  return loadUserProfile(userId).catch(() => null);
+}
+
+/** 프로필이 없으면 null, 조회에 실패하면 오류를 던진다 */
+async function loadUserProfile(userId?: string): Promise<UserProfile | null> {
   let currentUserId = userId;
 
   if (!currentUserId) {
@@ -152,7 +159,8 @@ export async function getUserProfile(userId?: string): Promise<UserProfile | nul
     .eq('user_id', currentUserId)
     .maybeSingle();
 
-  if (error || !data) return null;
+  if (error) throw error;
+  if (!data) return null;
   const profile = data as UserProfile;
   _profileCache.set(currentUserId, { profile, at: Date.now() });
   return profile;
@@ -233,8 +241,10 @@ export async function activateLicenseKey(inputKeyCode: string): Promise<Activate
       return { success: false, message: '올바르지 않거나 이미 사용된 활성화 코드입니다.' };
     }
 
-    // 3. 만료일 계산
-    const expireDate = calcExpireDate(keyData.duration_months);
+    // 3. 만료일 계산 — 남은 기간이 사라지지 않게 지금 만료일을 새로 읽어 더한다. 못 읽으면 오류로 끝나 코드는 쓰이지 않는다
+    invalidateUserProfileCache(authData.user.id);
+    const current = await loadUserProfile(authData.user.id);
+    const expireDate = calcExpireDate(keyData.duration_months, current?.expire_date);
 
     // 4. 모든 권한은 최초 활성화한 기기 1대에 묶음
     const deviceType = getDeviceType();
@@ -287,7 +297,7 @@ export async function activateLicenseKey(inputKeyCode: string): Promise<Activate
     const userTypeLabel = keyData.user_type === '내학생' ? '내 학생' : '외부 구매자';
     return {
       success: true,
-      message: `활성화 성공! ${userTypeLabel} 권한으로 ${keyData.duration_months}개월 동안 이용 가능합니다.`,
+      message: `활성화 성공! ${userTypeLabel} 권한으로 ${expireDate}까지 이용 가능합니다.`,
     };
   } catch (err) {
     console.error('[license] activateLicenseKey 오류:', err);
@@ -296,6 +306,8 @@ export async function activateLicenseKey(inputKeyCode: string): Promise<Activate
 }
 
 // ───────────────────── 권한 검증 ─────────────────────
+
+const CHECK_FAILED = '수강 정보를 확인하지 못했어요. 인터넷 연결을 확인하고 다시 시도해 주세요.';
 
 /**
  * 현재 사용자의 콘텐츠 접근 권한을 검증합니다.
@@ -317,11 +329,11 @@ export async function checkUserAccess(checkPaidOnly = false): Promise<AccessChec
     // 2. 프로필 조회 + 기기 ID를 병렬로 실행 (네트워크 호출 1회 + 로컬)
     const currentDevice = getDeviceType();
     const [profile, currentDeviceId] = await Promise.all([
-      getUserProfile(session.user.id),
+      loadUserProfile(session.user.id).catch(() => 'failed' as const),
       getDeviceUniqueId(),
     ]);
 
-    if (!profile) {
+    if (!profile || profile === 'failed') {
       // 서버 프로필 조회 실패/부재 — 이 기기에 남아 있는 활성화 스냅샷으로 fallback.
       // 같은 계정(user_id) + 같은 기기(device_id) + 미만료면 통과시켜
       // 로그아웃 후 재로그인 시 재입력을 요구하지 않는다.
@@ -335,6 +347,7 @@ export async function checkUserAccess(checkPaidOnly = false): Promise<AccessChec
       ) {
         return { allowed: true };
       }
+      if (profile === 'failed') return { allowed: !checkPaidOnly, failed: true, reason: checkPaidOnly ? CHECK_FAILED : undefined };
       return {
         allowed: checkPaidOnly ? false : true,
         reason: checkPaidOnly ? '등록된 프로필이 없습니다. 활성화 코드를 입력해주세요.' : undefined,
@@ -452,7 +465,7 @@ export async function checkUserAccess(checkPaidOnly = false): Promise<AccessChec
     return { allowed: true, profile };
   } catch (err) {
     console.error('[license] checkUserAccess 오류:', err);
-    return { allowed: false, reason: '서버 연결에 실패했습니다. 잠시 후 다시 시도해주세요.' };
+    return { allowed: false, failed: true, reason: CHECK_FAILED };
   }
 }
 
