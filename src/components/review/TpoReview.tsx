@@ -4,7 +4,7 @@
  * 배치는 HSK2 사이트의 [복습용] 화면을 따랐다. 푼 기록과 필기는 이 브라우저에 저장된다.
  */
 import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
-import { ArrowLeft, ArrowRight, BookOpen, ChevronDown, Lightbulb, Moon, Pen, RotateCcw, Sun, X } from 'lucide-react';
+import { ArrowLeft, ArrowRight, BookOpen, ChevronDown, Lightbulb, Moon, Pen, RotateCcw, Search, Sun, X } from 'lucide-react';
 import type { TPOTest } from '../ContentManagement';
 import { ReviewAssistantPanel } from '../ReviewAssistantPanel';
 import { ToeflAiWidget } from '../ToeflAiWidget';
@@ -26,7 +26,7 @@ export const GUIDE: Record<ReviewItem['kind'], string> = {
   speak: '듣고 나서 녹음하세요. 예시 답안과 비교하거나 AI 채점을 받을 수 있어요.',
 };
 const EMPTY: Rec = {};
-type Tab = 'exp' | 'voc' | 'book' | 'reset';
+type Tab = 'exp' | 'ana' | 'voc' | 'book' | 'reset';
 
 const load = <T,>(key: string, d: T): T => { try { return JSON.parse(localStorage.getItem(key) || '') as T; } catch { return d; } };
 const store = (key: string, v: unknown) => { try { localStorage.setItem(key, JSON.stringify(v)); } catch { /* 저장 공간이 가득 차면 이번 화면에서만 유지 */ } };
@@ -192,7 +192,7 @@ export function TpoReview({ test, title, bank, initialSection, onExit, training 
         sentenceTimestamps={it.q.sentenceTimestamps} translationNote={it.q.translationNote} hidePlay
         extraTools={<>
           <button type="button" className="review-widget-card" data-active={pen || undefined} data-pen-live={(penLive && !pen) || undefined} aria-pressed={pen} style={{ ['--w-accent' as string]: 'var(--accent)', ['--w-soft' as string]: 'var(--soft)', ['--w-border' as string]: 'var(--accent)' }} onClick={() => setPen(!pen)}><Pen size={20} /><span className="review-widget-label">펜</span></button>
-          {toolBtn('exp', '해설', Lightbulb)}{toolBtn('voc', '단어', BookOpen)}
+          {toolBtn('exp', '해설', Lightbulb)}{toolBtn('ana', '분석', Search)}{toolBtn('voc', '단어', BookOpen)}
         </>} />
       <ToeflAiWidget position="right" zIndex={86} showFab={false} open={tutorOpen} onOpenChange={setTutorOpen} pinnable initialQuestion={ask}
         contextLabel={`${it.section} · ${it.type}`} suggestedQuestions={tutorQuestionsFor(it.section, it.type)}
@@ -200,14 +200,15 @@ export function TpoReview({ test, title, bank, initialSection, onExit, training 
 
       {tab === 'book' && <WordBook title={`${title} 단어장`} sets={wordSets} section={sec.name} storageKey={`tpo-review-words:${bank}:${test.testNumber ?? 'training'}`} onClose={() => setTab(null)} />}
       {tab && tab !== 'book' && (
-        <Modal title={{ exp: `해설 · ${it.label}번`, voc: `단어 · ${it.label}번`, reset: `${sec.name} 다시 풀기` }[tab]} onClose={() => setTab(null)}
-          nav={tab === 'exp' || tab === 'voc' ? { prev: at ? () => peek(sec.items[at - 1].key) : undefined, next: last ? undefined : () => peek(sec.items[at + 1].key) } : undefined}>
+        <Modal title={{ exp: `해설 · ${it.label}번`, ana: `분석 · ${it.label}번`, voc: `단어 · ${it.label}번`, reset: `${sec.name} 다시 풀기` }[tab]} onClose={() => setTab(null)}
+          nav={tab === 'exp' || tab === 'ana' || tab === 'voc' ? { prev: at ? () => peek(sec.items[at - 1].key) : undefined, next: last ? undefined : () => peek(sec.items[at + 1].key) } : undefined}>
           {tab === 'reset' ? (
             <div className="tr-block"><p>{sec.name} 영역에서 푼 기록을 지우고 처음부터 다시 풀까요? 지운 기록은 되돌릴 수 없어요. 필기는 남아요.</p>
               <div className="tr-row tr-nav"><button type="button" className="tr-btn primary" onClick={() => { setProgress(p => { const n = { ...p }; sec.items.forEach(x => delete n[x.key]); return n; }); open(sec.name, sec.items[0].key); }}>기록 지우고 다시 풀기</button><button type="button" className="tr-btn" onClick={() => setTab(null)}>취소</button></div></div>
           ) : tab === 'voc' ? <Words list={vocabOf(groupItems.map(x => applyNotes(x, notes)))} reading={sec.name === 'Reading'} />
             : !rec.done ? <div className="tr-block"><p>아직 풀지 않은 문제예요.</p><div className="tr-row tr-nav"><button type="button" className="tr-btn primary" onClick={() => setRec({ done: 1 })}>정답 보고 열기</button></div></div>
-            : <Explain key={it.key} it={applyNotes(it, notes)} rec={rec} />}
+            : tab === 'ana' ? <Analysis key={it.key} it={applyNotes(it, notes)} rec={rec} loading={notes === undefined} />
+            : <Explain key={it.key} it={applyNotes(it, notes)} rec={rec} loading={notes === undefined} />}
         </Modal>
       )}
     </div>
@@ -282,13 +283,15 @@ const More = ({ head, children }: { head: string; children: ReactNode }) => (
   <details className="tr-more"><summary><ChevronDown size={16} />{head}</summary><div className="tr-morebody">{children}</div></details>
 );
 
+/** 미리 써 둔 해설을 아직 받는 중 — 없는 문제로 오해하지 않게 알린다 */
+const Waiting = ({ what }: { what: string }) => <p className="tr-note" role="status">{what}을 불러오는 중이에요.</p>;
+
 /**
- * 해설 창 — SAT 사이트 해설 창과 같은 틀:
- * 정답 띠 → 풀이 → 선택지별 판단 → 풀이 전략 → (눌러서 펼침) 문장 구조와 근거 · 전문해석 · 원문.
- * 미리 써 둔 내용만 보여 주고, 없는 칸은 숨긴다 (AI 버튼 없음).
+ * 해설 창 — 정답 띠 → 풀이 → 선택지별 판단 → (눌러서 펼침) 전문해석 · 원문.
+ * 근거와 전략은 분석 창에 둔다. 미리 써 둔 내용만 보여 주고, 없는 칸은 숨긴다 (AI 버튼 없음).
  */
-export function Explain({ it, rec }: { it: ReviewItem; rec: Rec }) {
-  const { reason, samples, grammar, tips, memo: bankMemo } = notesOf(it);
+export function Explain({ it, rec, loading }: { it: ReviewItem; rec: Rec; loading?: boolean }) {
+  const { reason, samples } = notesOf(it);
   const plain = reason || String(it.q.aiReason || '');
   const choices = it.kind === 'choice' && it.options.length > 0;
   // 보기별 이유: 미리 써 둔 aiChoices("A: …" 줄) → choiceReasons 배열 → whyA~whyD
@@ -297,16 +300,10 @@ export function Explain({ it, rec }: { it: ReviewItem; rec: Rec }) {
   const parsed = choices && why ? reasonsOf(why, it.options.length) : [];
   const reasons = it.options.map((_, i) => String(parsed[i] ?? saved[i] ?? '').trim());
   const hasReasons = choices && reasons.some(Boolean);
-  const plan = strategyOf(it);
-  const advice = [...tips, ...(plan?.tips || []).filter(t => !tips.includes(t))];
-  const strategy = String(it.q.rule || it.q.strategy || '').trim();
-  // 문장 구조와 근거: 강의 · 대화 흐름(organization) + 핵심 문법 + 미리 써 둔 구조 분석 + 근거 메모
-  const structure = [it.section === 'Listening' ? it.q.organization : '', grammar, it.q.aiStructure, it.q.analysisNote, bankMemo]
-    .map(x => String(x || '').trim()).filter(Boolean);
   // 따라 말하기는 따라 할 문장이 곧 정답이다
   const repeat = it.kind === 'speak' && /repeat/i.test(it.type) ? String(it.scriptText || it.q.correctAnswer || it.q.questionText || '').trim() : '';
   const head = it.answer >= 0 && choices ? `정답 (${LETTERS[it.answer]}) · ${it.options[it.answer]}` : !isOpen(it) && it.answerText ? `정답 · ${it.answerText}` : repeat ? `따라 말할 문장 · ${repeat}` : '';
-  const empty = !head && !plain && !samples.length && !hasReasons && !strategy && !advice.length && !structure.length && !it.q.translationNote && !it.scriptText;
+  const empty = !head && !plain && !samples.length && !hasReasons && !it.q.translationNote && !it.scriptText;
   return (
     <div className="tr-exp">
       {head && <div className="tr-ansbar">{it.label}. {head}</div>}
@@ -323,18 +320,36 @@ export function Explain({ it, rec }: { it: ReviewItem; rec: Rec }) {
           ))}</ul>
         </div>
       )}
-      {(strategy || advice.length > 0) && (
-        <div>
-          <div className="tr-lbl">{plan ? `풀이 전략 · ${plan.name}` : '풀이 전략'}</div>
-          {strategy && <p className="tr-text">{strategy}</p>}
-          {advice.length > 0 && <ul className="tr-lines">{advice.map((t, i) => <li key={i}>{t}</li>)}</ul>}
-        </div>
-      )}
-      {rec.score && <Block head="AI 채점"><ul className="tr-lines">{rec.score.lines.map((l, i) => <li key={i}>{l}</li>)}</ul></Block>}
-      {structure.length > 0 && <More head="문장 구조와 근거">{structure.map((t, i) => <p key={i} className="tr-text">{t}</p>)}</More>}
       {it.q.translationNote && <More head="전문해석"><p className="tr-text">{it.q.translationNote}</p></More>}
       {it.scriptText && !repeat && <More head={it.section === 'Listening' ? '듣기 원문' : '원문'}><Script text={it.scriptText} /></More>}
-      {empty && <p className="tr-note">등록된 풀이가 없어요.</p>}
+      {loading ? <Waiting what="자세한 해설" /> : empty && <p className="tr-note">등록된 풀이가 없어요.</p>}
+    </div>
+  );
+}
+
+/** 분석 창 — 정답 근거와 함정 → 근거 문장 구조 → 풀이 전략 → 강의 · 대화 흐름 (+ 말하기 · 쓰기는 AI 채점) */
+export function Analysis({ it, rec, loading }: { it: ReviewItem; rec: Rec; loading?: boolean }) {
+  const { grammar, tips, memo: bankMemo } = notesOf(it);
+  const text = (...list: unknown[]) => list.map(x => String(x || '').trim()).filter(Boolean);
+  const memo = text(it.q.analysisNote, bankMemo), structure = text(grammar, it.q.aiStructure);
+  const outline = it.section === 'Listening' ? String(it.q.organization || '').trim() : '';
+  const plan = strategyOf(it);
+  const advice = [...tips, ...(plan?.tips || []).filter(t => !tips.includes(t))];
+  const strategy = String(it.q.rule || it.q.strategy || '').trim();
+  const empty = !memo.length && !structure.length && !outline && !strategy && !advice.length && !rec.score;
+  return (
+    <div className="tr-exp">
+      {memo.length > 0 && <Block head={it.kind === 'choice' ? '정답 근거와 함정' : '핵심 분석'}>{memo.map((t, i) => <p key={i} className="tr-text">{t}</p>)}</Block>}
+      {structure.length > 0 && <Block head={it.kind === 'choice' ? '근거 문장 구조' : '문장 구조'}>{structure.map((t, i) => <p key={i} className="tr-text">{t}</p>)}</Block>}
+      {(strategy || advice.length > 0) && (
+        <Block head={plan ? `풀이 전략 · ${plan.name}` : '풀이 전략'}>
+          {strategy && <p className="tr-text">{strategy}</p>}
+          {advice.length > 0 && <ul className="tr-lines">{advice.map((t, i) => <li key={i}>{t}</li>)}</ul>}
+        </Block>
+      )}
+      {outline && <More head={/conversation/i.test(it.type) ? '대화 흐름' : /announce/i.test(it.type) ? '안내 흐름' : '강의 구조'}><p className="tr-text">{outline}</p></More>}
+      {rec.score && <Block head="AI 채점"><ul className="tr-lines">{rec.score.lines.map((l, i) => <li key={i}>{l}</li>)}</ul></Block>}
+      {loading ? <Waiting what="이 문제의 분석" /> : empty && <p className="tr-note">등록된 분석이 없어요.</p>}
     </div>
   );
 }
