@@ -7,6 +7,7 @@
  */
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore, type ReactNode } from 'react';
 import { hlSupported, type TextMark } from './textHighlight';
+import { penCursor } from './penCursor';
 import './penTool.css';
 
 /** 필기가 붙어 있는 글: f 글 앞부분, n 같은 글 가운데 몇 번째, x·y·w·h 쓸 때의 자리(캔버스 기준) */
@@ -429,5 +430,6 @@ export function PenCanvas({ strokes, onCommit, getRoot, fill = false, base }: {
   };
 
   return <canvas ref={cv} className={`pt-ink${fill ? ' pt-fill' : ''}${on ? ` pt-on${tool === 'eraser' ? ' pt-erase' : ''}` : ''}`} aria-hidden="true"
+    style={{ cursor: on ? penCursor(tool === 'eraser' ? 'eraser' : mode, color, width) : undefined }}
     onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up} />;
 }

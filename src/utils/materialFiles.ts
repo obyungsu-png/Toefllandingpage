@@ -4,6 +4,7 @@
  * 분류는 study_materials.category 한 칸에 "Test/Speaking/Take an Interview/Week 2"
  * (탭/영역/유형/주차·번호) 형식으로 저장한다. 유형은 비울 수 있다 (테이블 변경 없음). 예전 값("reading" 등)은 '기타'로 읽는다.
  */
+import { penCursor } from '../components/pen/penCursor';
 import { SERVER_BASE_URL, getServerHeaders } from './apiConfig';
 import { TYPES } from '../components/bank/bankStore';
 
@@ -193,17 +194,27 @@ export function saveMaterialState(id: string, state: unknown) {
 }
 
 /** 자료 안에 들어 있는 펜 막대를 사이트의 펜과 같은 크기로 줄이고, 맨 위에 마우스(필기 끄기) 버튼을 넣는다 */
-const PEN_CURSOR = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cpath d='M2 22l2.4-4.4L18.1 3.9l2 2L6.4 19.6z' fill='none' stroke-linejoin='round' stroke='%23fff' stroke-width='2.4'/%3E%3Cpath d='M4.4 17.6L18.1 3.9l2 2L6.4 19.6z' fill='%2312A594' stroke='%230B4F49' stroke-width='.8'/%3E%3Cpath d='M2 22l2.2-4.6 2.4 2.4z' fill='%230B4F49'/%3E%3C/svg%3E";
 const PEN_STYLE = `<style>
 .fab .tab{width:44px;height:44px;gap:0;border-radius:12px;font-size:11px;line-height:1.2}.fab .tab svg{width:18px;height:18px}
 .pbar2{right:calc(100% + 8px);gap:1px;padding:3px;border-radius:10px}.pbar2 .pt{width:30px;height:30px;border-radius:7px}.pbar2 .pt svg{width:16px;height:16px}
 .psep{margin:2px 3px}.pdot{width:14px;height:14px;box-sizing:border-box}
-#ink[style*="crosshair"]{cursor:url("${PEN_CURSOR}") 2 22,crosshair!important}
 </style>`;
+/**
+ * 자료 안의 펜도 사이트와 같은 색 점 커서로 — 펜 막대를 쓰고 캔버스로 돌아올 때마다 고른 색 · 굵기로 다시 만든다.
+ * 자료마다 펜 변수(pc · pw · pmode)가 가려져 있기도 해서, 그때는 색은 막대의 색 표시에서, 굵기 · 종류는 누른 버튼에서 읽는다.
+ */
+const PEN_CURSOR = `<style>#ink[style*="crosshair"],#ink[style*="cell"]{cursor:var(--pen-cursor,crosshair)!important}</style>
+<script>(function(){var make=${penCursor.toString()},picked={w:2,m:'pen'};
+document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('[data-pw],[data-pm]');if(b){if(b.dataset.pw)picked.w=+b.dataset.pw;if(b.dataset.pm)picked.m=b.dataset.pm}},true);
+document.addEventListener('pointerover',function(e){var ink=e.target;if(!ink||ink.id!=='ink')return;
+var dot=document.getElementById('pdot'),color=dot&&dot.style.background||'#D32F2F',width=picked.w,kind=picked.m;try{color=pc;width=pw;kind=pmode}catch(x){}
+if(ink.style.cursor==='cell')kind='eraser';ink.style.setProperty('--pen-cursor',make(kind,color,width))},true)})();</script>`;
 const MOUSE_BUTTON = '<button class="pt" type="button" data-tool="none" title="마우스 (필기 끄기)" aria-label="마우스"><svg viewBox="0 0 24 24"><path d="M6 3l13 7.5-6 1.5-2.5 6z"/></svg></button>\n ';
 function tidyPenBar(html: string): string {
-  if (!html.includes('class="pbar2"') || html.includes('data-tool="none"')) return html;
-  return html
+  if (!html.includes('class="pbar2"')) return html;
+  const dotted = html.replace(/<\/head>/i, (m) => PEN_CURSOR + m);
+  if (html.includes('data-tool="none"')) return dotted;
+  return dotted
     .replace('<button class="pt" type="button" data-tool="draw"', (m) => MOUSE_BUTTON + m)
     .replace('if(tool===t && t!=="eraser")', 'if(tool===t && t!=="eraser" && t!=="none")') // 마우스를 두 번 눌러도 색 창이 뜨지 않게
     .replace(/<\/head>/i, (m) => PEN_STYLE + m);

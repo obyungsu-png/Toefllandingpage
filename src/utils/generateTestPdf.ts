@@ -27,12 +27,12 @@ function cleanFillBlanks(text: string) {
   return text.replace(/(\S*?)\[([^\]:]+)(?::(\d+))?\]/g, (_, prefix, answer) => `${prefix}${answer}`);
 }
 
-// Fill-in-blank markers: "gu[ides:4]" 또는 "peo[ple]" → "gu____" / "peo____" for student PDF handouts
+/** 빈칸 한 글자 자리 — lineToHtml 이 밑줄 한 칸으로 그린다 */
+const BLANK = '\uE000';
+
+// Fill-in-blank markers: "gu[ides:4]" 또는 "peo[ple]" → 빠진 글자 수만큼 밑줄 칸 ("gu _ _ _ _", "peo _ _ _")
 function renderFillBlanks(text: string) {
-  return text.replace(/(\S*?)\[([^\]:]+)(?::(\d+))?\]/g, (_, prefix, answer) => {
-    const blank = '_'.repeat(Math.max(3, String(answer).length));
-    return `${prefix}${blank}`;
-  });
+  return text.replace(/\[([^\]:]+)(?::\d+)?\]/g, (_, answer: string) => BLANK.repeat(answer.trim().length));
 }
 
 // 빈칸 마커 개수 카운트 — "peo[ple]", "gu[ides:4]" 두 형식 모두 지원
@@ -373,7 +373,10 @@ function escapeHtml(s: string): string {
 
 function lineToHtml(line: PdfLine): string {
   const indentStyle = line.indent ? 'margin-left:20px;' : '';
-  const textHtml = escapeHtml(line.text).replace(/\n/g, '<br>');
+  const textHtml = escapeHtml(line.text)
+    // 빈칸이 있는 단어는 줄 끝에서 갈라지지 않게 통째로 묶는다
+    .replace(/[^\s\uE000]*\uE000[^\s]*/g, word => `<span class="pdf-word">${word.replace(/\uE000/g, '<i></i>')}</span>`)
+    .replace(/\n/g, '<br>');
   if (line.link) {
     return `<div class="pdf-line pdf-link" style="${indentStyle}"><a href="${escapeHtml(line.link)}" style="color:#2563eb;text-decoration:underline;">${textHtml}</a></div>`;
   }
@@ -383,7 +386,7 @@ function lineToHtml(line: PdfLine): string {
   if (line.bold) {
     return `<div class="pdf-line pdf-bold" style="${indentStyle}">${textHtml}</div>`;
   }
-  return `<div class="pdf-line" style="${indentStyle}">${textHtml}</div>`;
+  return `<div class="pdf-line${line.text.includes(BLANK) ? ' pdf-blanks' : ''}" style="${indentStyle}">${textHtml}</div>`;
 }
 
 function sectionHtml(section: TPOSection, mode: PdfMode): string {
@@ -453,6 +456,9 @@ function buildHtml(testData: TPOTest, mode: PdfMode, sectionType: TPOSection['se
       .pdf-question { margin-bottom: 14px; page-break-inside: avoid; }
       .pdf-line { margin: 0 0 4px 0; font-size: 14px; word-wrap: break-word; white-space: pre-wrap; }
       .pdf-heading { font-size: 15px; font-weight: 700; margin: 6px 0 4px 0; }
+      .pdf-word { white-space: nowrap; }
+      .pdf-word i { display: inline-block; width: 13px; height: 14px; margin-left: 4px; border-bottom: 1px solid #000000; vertical-align: -2px; }
+      .pdf-blanks { line-height: 2; }
       .pdf-bold { font-weight: 700; }
       .pdf-link a { color: #2563eb; text-decoration: underline; }
     </style></head><body>
@@ -522,6 +528,12 @@ export async function generateTestPdf(
   iframe.setAttribute('data-pdf-iframe', '1');
   iframe.style.cssText = 'position:fixed;left:-10000px;top:0;width:800px;height:600px;border:0;pointer-events:none;z-index:-1;';
   document.body.appendChild(iframe);
+
+  // html2canvas 는 이 문서에 1px 그림을 넣어 글자 기준선을 잰다. Tailwind 의 img{display:block} 이 걸리면
+  // 글자만 아래로 밀려 밑줄 칸과 어긋나므로, 그 그림만 inline 으로 되돌린다.
+  const baselineFix = document.createElement('style');
+  baselineFix.textContent = 'img[src^="data:image/gif;base64,R0lGODlhAQAB"]{display:inline !important}';
+  document.head.appendChild(baselineFix);
 
   try {
     const idoc = iframe.contentDocument;
@@ -595,6 +607,7 @@ export async function generateTestPdf(
     alert(`PDF 생성에 실패했습니다.\n${msg}`);
     throw err;
   } finally {
+    baselineFix.remove();
     if (iframe.parentNode) iframe.parentNode.removeChild(iframe);
   }
 }
